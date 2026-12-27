@@ -976,7 +976,7 @@
 			description: [
 				"Crush, smelt, double. Put it between two chests and forget about it."
 				""
-				"&7Opens: Thermal Workshop, Full Steam, Pipes \\& Routers, Unfriendly Neighbours&r"
+				"&7Opens: Thermal Workshop, Power Plant, Pipes \\& Routers, Unfriendly Neighbours&r"
 			]
 			id: "78820944175B6A1C"
 			rewards: [

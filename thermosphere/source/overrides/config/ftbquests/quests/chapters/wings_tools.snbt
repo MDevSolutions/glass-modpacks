@@ -1,0 +1,1489 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "wings_tools"
+	group: "39C8BB1E3CC54F30"
+	icon: "ironjetpacks:jetpack"
+	id: "5622AC0527DE6DB4"
+	order_index: 30
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["70678459954065DE"]
+			description: [
+				"Everything in this chapter makes life on an island easier. Take what you like and skip the rest."
+				""
+				"&7This chapter is optional.&r"
+			]
+			id: "77AE46F719AA4741"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "7CED8A5F40EBB690"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "70C4E362705C7331"
+					item: "ae2:certus_quartz_crystal"
+					type: "item"
+				}
+				{
+					id: "7E918AEBED14B0FF"
+					type: "xp"
+					xp: 40
+				}
+			]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "58C26452E1EF881A"
+					item: "minecraft:feather"
+					count: 8L
+					type: "item"
+				}
+				{
+					id: "3FA68E89A23F5594"
+					item: "minecraft:leather"
+					count: 8L
+					type: "item"
+				}
+			]
+			title: "Tired of Falling"
+			x: -6.62d
+			y: -0.6d
+		}
+		{
+			dependencies: ["77AE46F719AA4741"]
+			description: ["The part that keeps you and the engine together."]
+			id: "5B338616340ADEDA"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "7D75245F812EBE74"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "156FBD1472C47642"
+					item: "minecraft:ender_pearl"
+					type: "item"
+				}
+				{
+					id: "192AF17CDBCEB5D2"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "35B615CFE88878F7"
+					item: "ironjetpacks:strap"
+					count: 2L
+					type: "item"
+				}
+			]
+			title: "Strap"
+			x: -4.88d
+			y: -0.6d
+		}
+		{
+			dependencies: ["5B338616340ADEDA"]
+			description: ["It turns flux into lift. Better coils carry better jetpacks."]
+			id: "375BACA398E0902F"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "7361A7370DC85A58"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "36ECC0AF26EDD6B6"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+				{
+					id: "5D509F74B6B571E0"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "3254B037DFE987F4"
+					item: "ironjetpacks:basic_coil"
+					type: "item"
+				}
+			]
+			title: "Basic Coil"
+			x: -3.12d
+			y: -0.6d
+		}
+		{
+			dependencies: ["375BACA398E0902F"]
+			description: ["The tank of an electric jetpack."]
+			id: "3DCA2012AC9E291D"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "35D8D9D010335329"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "573897D6F40D3DC2"
+					item: "minecraft:golden_carrot"
+					type: "item"
+				}
+				{
+					id: "5D8B498C648A2359"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "3041F956C68FF12E"
+					item: "ironjetpacks:cell"
+					type: "item"
+				}
+			]
+			title: "Energy Cell"
+			x: -1.38d
+			y: -0.6d
+		}
+		{
+			dependencies: ["3DCA2012AC9E291D"]
+			description: ["One for each side. Please mount both the right way up."]
+			id: "58891DC93B54134F"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "7C2DBCB2C2AAB029"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "15BFD5E4F8E8DA79"
+					item: "mysticalagriculture:inferium_essence"
+					type: "item"
+				}
+				{
+					id: "1F7D25EF0D428004"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "59FB6B2B76DBBD3A"
+					item: "ironjetpacks:thruster"
+					count: 2L
+					type: "item"
+				}
+			]
+			title: "Thrusters"
+			x: 0.38d
+			y: -0.6d
+		}
+		{
+			dependencies: ["58891DC93B54134F"]
+			description: ["Charge it, jump, keep holding jump. Falling into the void just became optional."]
+			id: "30AB69EE2BB464AD"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "7DE6FA02E34FE273"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "1EE5301D804D3518"
+					item: "minecraft:cooked_beef"
+					type: "item"
+				}
+				{
+					id: "5FFD09579696D9BC"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "50301879BFCBA1AF"
+					item: "ironjetpacks:jetpack"
+					type: "item"
+				}
+			]
+			title: "First Jetpack"
+			x: 2.12d
+			y: -0.6d
+		}
+		{
+			dependencies: ["30AB69EE2BB464AD"]
+			description: ["Upgrade the pack you have. It is the same back, after all."]
+			id: "3BCCC4C5917DE602"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "34D0E7C2A1FDF88C"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "3A764ADD1E84A87F"
+					item: "minecraft:redstone_block"
+					type: "item"
+				}
+				{
+					id: "13D232783D5338FE"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "73A924B73D9BE0B7"
+					item: "ironjetpacks:advanced_coil"
+					type: "item"
+				}
+			]
+			title: "Advanced Coil"
+			x: 2.12d
+			y: -1.9d
+		}
+		{
+			dependencies: ["30AB69EE2BB464AD"]
+			description: ["Faster, higher, thirstier."]
+			id: "1E52F8DC41FF02F0"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "37372039DE1AF1B1"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "503C9E2F4594C3A1"
+					item: "minecraft:glowstone"
+					type: "item"
+				}
+				{
+					id: "3AF49E98700F1B1B"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "5EFE193DDBF307DF"
+					item: "ironjetpacks:elite_coil"
+					type: "item"
+				}
+			]
+			title: "Elite Coil"
+			x: 2.12d
+			y: 0.7d
+		}
+		{
+			dependencies: ["77AE46F719AA4741"]
+			description: ["Pickaxe, axe and shovel in one tool. Your hotbar will thank you."]
+			id: "12417B19064AE769"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "3729AF7383A9C16C"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "552547364743B10C"
+					item: "thermal:cinnabar"
+					type: "item"
+				}
+				{
+					id: "3A686A6B9C4AFF37"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "3C191629B5AED59D"
+					item: "mekanismtools:iron_paxel"
+					type: "item"
+				}
+			]
+			title: "Iron Paxel"
+			x: -4.72d
+			y: -3.0d
+		}
+		{
+			dependencies: ["77AE46F719AA4741"]
+			description: ["Heavy, and it hits like it."]
+			id: "5C557E8099832A29"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "58639120B158CFE6"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "3DDECC6C78E1E213"
+					item: "minecraft:blaze_rod"
+					type: "item"
+				}
+				{
+					id: "5FB357988D608E93"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "585FDBA2E30D442D"
+					item: "mekanismtools:osmium_paxel"
+					type: "item"
+				}
+			]
+			title: "Osmium Paxel"
+			x: -2.98d
+			y: -3.0d
+		}
+		{
+			dependencies: ["77AE46F719AA4741"]
+			description: ["Balanced, and cheap by now."]
+			id: "5AC94F957A881764"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "7640D6B9A5386726"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 32
+					id: "15CCB2C290F8D4CB"
+					item: "minecraft:quartz"
+					type: "item"
+				}
+				{
+					id: "7D64CFC109F9C0D5"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "54FA527AE3A6E808"
+					item: "mekanismtools:bronze_paxel"
+					type: "item"
+				}
+			]
+			title: "Bronze Paxel"
+			x: -1.22d
+			y: -3.0d
+		}
+		{
+			dependencies: ["77AE46F719AA4741"]
+			description: ["Your steelworks, in your hand."]
+			id: "557813CC13006FE5"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "5CC7C7B28CEDB5FC"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "7784B40341C9362C"
+					item: "ae2:sky_stone_block"
+					type: "item"
+				}
+				{
+					id: "5044BD2D53FE98BA"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "30158BEACB1CE62D"
+					item: "mekanismtools:steel_paxel"
+					type: "item"
+				}
+			]
+			title: "Steel Paxel"
+			x: 0.53d
+			y: -3.0d
+		}
+		{
+			dependencies: ["77AE46F719AA4741"]
+			description: ["The classic, times three."]
+			id: "79AF577C8841E8A7"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "3A51838B8D6DE567"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "54EA3A36BCC0363B"
+					item: "mysticalagriculture:mystical_fertilizer"
+					type: "item"
+				}
+				{
+					id: "3EA0DB3DEB5746A8"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "7A508FD01957D1BD"
+					item: "mekanismtools:diamond_paxel"
+					type: "item"
+				}
+			]
+			title: "Diamond Paxel"
+			x: 2.28d
+			y: -3.0d
+		}
+		{
+			dependencies: ["79AF577C8841E8A7"]
+			description: ["It does not burn, and it does not lose arguments."]
+			id: "3F7F9D6986C87D67"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "3CF4710ED84D2A36"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "10BDFD2E54740583"
+					item: "minecraft:slime_ball"
+					type: "item"
+				}
+				{
+					id: "7BF63425B73956C6"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "518CA0C5A1CC716F"
+					item: "mekanismtools:netherite_paxel"
+					type: "item"
+				}
+			]
+			title: "Netherite Paxel"
+			x: 2.28d
+			y: -4.3d
+		}
+		{
+			dependencies: ["12417B19064AE769"]
+			description: ["You will not be knocked off your own island in this."]
+			id: "58466F1BCF643860"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "1BA8951C18CD0A09"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "17202A9759692C49"
+					item: "minecraft:lapis_block"
+					type: "item"
+				}
+				{
+					id: "5D1185B3FC09B761"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "3E6FB42160F4CE13"
+					item: {
+						Count: 1b
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "mekanismtools:osmium_chestplate"
+								}
+								{
+									Count: 1b
+									id: "mekanismtools:osmium_helmet"
+								}
+								{
+									Count: 1b
+									id: "mekanismtools:osmium_leggings"
+								}
+								{
+									Count: 1b
+									id: "mekanismtools:osmium_boots"
+								}
+							]
+						}
+					}
+					title: "Any of These"
+					type: "item"
+				}
+			]
+			title: "Osmium Armour"
+			x: -2.83d
+			y: -5.4d
+		}
+		{
+			dependencies: ["12417B19064AE769"]
+			description: ["Solid protection for the price of a few ingots."]
+			id: "3AC60A056608663A"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "5D748E5F836E1F7B"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "3ABB44A82F767EA7"
+					item: "ae2:certus_quartz_crystal"
+					type: "item"
+				}
+				{
+					id: "3BAEE923277E19B0"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "10E7A0A64B04FB08"
+					item: {
+						Count: 1b
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "mekanismtools:steel_chestplate"
+								}
+								{
+									Count: 1b
+									id: "mekanismtools:steel_helmet"
+								}
+								{
+									Count: 1b
+									id: "mekanismtools:steel_leggings"
+								}
+								{
+									Count: 1b
+									id: "mekanismtools:steel_boots"
+								}
+							]
+						}
+					}
+					title: "Any of These"
+					type: "item"
+				}
+			]
+			title: "Steel Armour"
+			x: -2.83d
+			y: -4.2d
+		}
+		{
+			dependencies: ["12417B19064AE769"]
+			description: ["Piglins do not mind it, and you can find yourself in the dark."]
+			id: "7B1BF62920F8D520"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "3E8ED5C636AE46B7"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "5281C73C0FD68DF6"
+					item: "minecraft:ender_pearl"
+					type: "item"
+				}
+				{
+					id: "1E5572DBF2F82C41"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "1A7BD2E047445F91"
+					item: {
+						Count: 1b
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "mekanismtools:refined_glowstone_chestplate"
+								}
+								{
+									Count: 1b
+									id: "mekanismtools:refined_glowstone_helmet"
+								}
+								{
+									Count: 1b
+									id: "mekanismtools:refined_glowstone_leggings"
+								}
+								{
+									Count: 1b
+									id: "mekanismtools:refined_glowstone_boots"
+								}
+							]
+						}
+					}
+					title: "Any of These"
+					type: "item"
+				}
+			]
+			title: "Glowstone Armour"
+			x: -1.42d
+			y: -5.4d
+		}
+		{
+			dependencies: ["12417B19064AE769"]
+			description: ["About as tough as it sounds."]
+			id: "5A7385CA1BFEDB89"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "542FB4934F466436"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "3C599C8912395058"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+				{
+					id: "5C645200513AA6DA"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "72903B48EEE15E2C"
+					item: {
+						Count: 1b
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "mekanismtools:refined_obsidian_chestplate"
+								}
+								{
+									Count: 1b
+									id: "mekanismtools:refined_obsidian_helmet"
+								}
+								{
+									Count: 1b
+									id: "mekanismtools:refined_obsidian_leggings"
+								}
+								{
+									Count: 1b
+									id: "mekanismtools:refined_obsidian_boots"
+								}
+							]
+						}
+					}
+					title: "Any of These"
+					type: "item"
+				}
+			]
+			title: "Obsidian Armour"
+			x: -1.42d
+			y: -4.2d
+		}
+		{
+			dependencies: ["12417B19064AE769"]
+			description: ["For the visitors."]
+			id: "70E9728E70062978"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "5F26C73C69577592"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "193728C138DDE4C9"
+					item: "minecraft:golden_carrot"
+					type: "item"
+				}
+				{
+					id: "39FA57337F3607F8"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "13271DE4CC709BA6"
+					item: "mekanismtools:steel_shield"
+					type: "item"
+				}
+			]
+			title: "Steel Shield"
+			x: -0.03d
+			y: -5.4d
+		}
+		{
+			dependencies: ["77AE46F719AA4741"]
+			description: ["It pulls items to you. Switch it off near your sorting system."]
+			id: "39681A3F6F2CA714"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "71CB99BC4DCFBDC8"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "3CF76B5EC62A7B2E"
+					item: "mysticalagriculture:inferium_essence"
+					type: "item"
+				}
+				{
+					id: "1DEFC0624C0CC793"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "3F9EFD2774E1C595"
+					item: "simplemagnets:basicmagnet"
+					type: "item"
+				}
+			]
+			title: "Basic Magnet"
+			x: -4.72d
+			y: 0.6d
+		}
+		{
+			dependencies: ["77AE46F719AA4741"]
+			description: ["More reach, and a filter."]
+			id: "5CABC8D20BF89AC5"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "5F1F2E6FFC57726C"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "120F1A037DA95F8C"
+					item: "minecraft:redstone_block"
+					type: "item"
+				}
+				{
+					id: "5F4387F53976931D"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "78E81BE349DD5366"
+					item: "simplemagnets:advancedmagnet"
+					type: "item"
+				}
+			]
+			title: "Advanced Magnet"
+			x: -4.72d
+			y: 1.8d
+		}
+		{
+			dependencies: ["77AE46F719AA4741"]
+			description: ["Marks an area where magnets do nothing. Put one next to your conveyors."]
+			id: "7E94539965E85C77"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "3AA7FE0791562CF1"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "50F2CC87753FBA76"
+					item: "minecraft:glowstone"
+					type: "item"
+				}
+				{
+					id: "34D0F636193E824D"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "3EA35385B8A150E7"
+					item: "simplemagnets:basic_demagnetization_coil"
+					type: "item"
+				}
+			]
+			title: "Demagnetizer"
+			x: -3.33d
+			y: 0.6d
+		}
+		{
+			dependencies: ["77AE46F719AA4741"]
+			description: ["A workbench you never have to place."]
+			id: "730D48EF0EDC88F6"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "3CD4F320AF4D5006"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "72CD8DC50080F073"
+					item: "thermal:cinnabar"
+					type: "item"
+				}
+				{
+					id: "1E7980361278BBEE"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "1036F81A2654F5E4"
+					item: "crafting_on_a_stick:crafting_table"
+					type: "item"
+				}
+			]
+			title: "Crafting on a Stick"
+			x: -4.72d
+			y: 3.0d
+		}
+		{
+			dependencies: ["77AE46F719AA4741"]
+			description: ["Do not drop it."]
+			id: "7C4A3BCD7396087A"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "35AF24951C13A1F6"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "71082A2C997B4206"
+					item: "minecraft:blaze_rod"
+					type: "item"
+				}
+				{
+					id: "14035AACFB45DE0A"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "1AF29FC0830463D9"
+					item: "crafting_on_a_stick:anvil"
+					type: "item"
+				}
+			]
+			title: "Anvil on a Stick"
+			x: -4.72d
+			y: 4.2d
+		}
+		{
+			dependencies: ["77AE46F719AA4741"]
+			description: ["For the upgrade you remember when you are already far away."]
+			id: "178477321961A9B3"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "1B23A66594725210"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 32
+					id: "5E8A4C85E35FA635"
+					item: "minecraft:quartz"
+					type: "item"
+				}
+				{
+					id: "15125CEC28C3B110"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "5D5ECE218F710C27"
+					item: "crafting_on_a_stick:smithing_table"
+					type: "item"
+				}
+			]
+			title: "Smithing on a Stick"
+			x: -3.33d
+			y: 3.0d
+		}
+		{
+			dependencies: ["77AE46F719AA4741"]
+			description: ["Stairs, slabs and walls, anywhere."]
+			id: "3E096A89E4A144F3"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "3329C9590DF5C47E"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "54097401E55B19AE"
+					item: "ae2:sky_stone_block"
+					type: "item"
+				}
+				{
+					id: "39FB5FF7735A1A31"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "51D75AB7C8B6EAF5"
+					item: "crafting_on_a_stick:stonecutter"
+					type: "item"
+				}
+			]
+			title: "Stonecutter on a Stick"
+			x: -3.33d
+			y: 4.2d
+		}
+		{
+			dependencies: ["77AE46F719AA4741"]
+			description: ["Over a hundred blocks with one click."]
+			id: "57886F99AA3B078C"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "38F5A0DD0D184B79"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "77E9630D9FEF98C9"
+					item: "mysticalagriculture:mystical_fertilizer"
+					type: "item"
+				}
+				{
+					id: "51E9E4736390BB38"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "7989E8A9FACE1D8F"
+					item: "constructionwand:diamond_wand"
+					type: "item"
+				}
+			]
+			title: "Diamond Wand"
+			x: -4.72d
+			y: -6.6d
+		}
+		{
+			dependencies: ["77AE46F719AA4741"]
+			description: ["Lets a wand place blocks in empty air. In the void, that is everything."]
+			id: "3CDEB0848465F73F"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "37EB0CE88ECB1F02"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "3C2E92771BBC6680"
+					item: "minecraft:slime_ball"
+					type: "item"
+				}
+				{
+					id: "39DE8BA29C786FC8"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "7C2DD61264ED9E15"
+					item: "constructionwand:core_angel"
+					type: "item"
+				}
+			]
+			title: "Angel Core"
+			x: -4.72d
+			y: -5.4d
+		}
+		{
+			dependencies: ["77AE46F719AA4741"]
+			description: ["The last wand. It never breaks."]
+			id: "783D60C6B9A9A912"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "3A7E6281439F2542"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "3C9C8465C0D716F3"
+					item: "minecraft:lapis_block"
+					type: "item"
+				}
+				{
+					id: "729CA4EDD69D2C29"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "19EA51F86FA5CECA"
+					item: "constructionwand:infinity_wand"
+					type: "item"
+				}
+			]
+			title: "Infinity Wand"
+			x: -3.33d
+			y: -6.6d
+		}
+		{
+			dependencies: ["77AE46F719AA4741"]
+			description: ["Ender pearls, ground fine."]
+			id: "3C1BD3C5410C27D9"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "70797E23C7813351"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "338B6C85595D52B3"
+					item: "ae2:certus_quartz_crystal"
+					type: "item"
+				}
+				{
+					id: "7C8957FD8D3373BF"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "51DDEF73A8121897"
+					item: "waystones:warp_dust"
+					count: 4L
+					type: "item"
+				}
+			]
+			title: "Warp Dust"
+			x: -4.72d
+			y: 5.4d
+		}
+		{
+			dependencies: ["77AE46F719AA4741"]
+			description: ["Takes you to any waystone you know."]
+			id: "7E3B61F498F59C29"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "10073A020E83DDA2"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "389C305D7B17B8E5"
+					item: "minecraft:ender_pearl"
+					type: "item"
+				}
+				{
+					id: "1D325AE0B4D9F8AA"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "16D6FAF399CB7BF2"
+					item: "waystones:warp_scroll"
+					type: "item"
+				}
+			]
+			title: "Warp Scroll"
+			x: -4.72d
+			y: 6.6d
+		}
+		{
+			dependencies: ["77AE46F719AA4741"]
+			description: ["Step on one, arrive at the other. Items travel too."]
+			id: "39DBEC3AA93848A4"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "14110519CCE1F670"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "76D5C2E95AB37A72"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+				{
+					id: "14BFB7BADC59A0EC"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "7A41711B87FB2523"
+					item: "waystones:warp_plate"
+					count: 2L
+					type: "item"
+				}
+			]
+			title: "Warp Plates"
+			x: -3.33d
+			y: 5.4d
+		}
+		{
+			dependencies: ["77AE46F719AA4741"]
+			description: ["Everyone on a server can use them."]
+			id: "588C274CA51F3D7C"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "3DE8A6BDD7608A81"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "1B2E03DB6B596733"
+					item: "minecraft:golden_carrot"
+					type: "item"
+				}
+				{
+					id: "3505545D2DE84F46"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "347CBF1111FD0CDE"
+					item: {
+						Count: 1b
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "waystones:sharestone"
+								}
+								{
+									Count: 1b
+									id: "waystones:red_sharestone"
+								}
+								{
+									Count: 1b
+									id: "waystones:blue_sharestone"
+								}
+								{
+									Count: 1b
+									id: "waystones:green_sharestone"
+								}
+							]
+						}
+					}
+					title: "Any of These"
+					count: 2L
+					type: "item"
+				}
+			]
+			title: "Sharestones"
+			x: -3.33d
+			y: 6.6d
+		}
+		{
+			dependencies: ["77AE46F719AA4741"]
+			description: ["Unlimited trips, after a short rest."]
+			id: "73B106C559FDE415"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "123A9C9396E3E92E"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "351B5C052A66D966"
+					item: "mysticalagriculture:inferium_essence"
+					type: "item"
+				}
+				{
+					id: "761AF5B2A64FC6EF"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "5BC8BB2310C8198F"
+					item: "waystones:warp_stone"
+					type: "item"
+				}
+			]
+			title: "Warp Stone"
+			x: -1.92d
+			y: 5.4d
+		}
+		{
+			dependencies: ["30AB69EE2BB464AD"]
+			description: ["The first piece of real flight. The rest of it waits a few acts ahead."]
+			id: "5C45A7C49C8A7178"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "5805D5432C680602"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "3F3F81B194BE19FA"
+					item: "minecraft:redstone_block"
+					type: "item"
+				}
+				{
+					id: "3803A0B53480B439"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "32CC671A9933599A"
+					item: "angelring:diamond_ring"
+					type: "item"
+				}
+			]
+			title: "Angel Ring"
+			x: 4.03d
+			y: -1.2d
+		}
+		{
+			dependencies: ["30AB69EE2BB464AD"]
+			description: ["The Bees chapter is calmer in this."]
+			id: "35F6D5E71B110126"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "720127296C4FA263"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "3DFF75787A4B89E9"
+					item: "minecraft:glowstone"
+					type: "item"
+				}
+				{
+					id: "593081B8493467A4"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "71AC48FFD801E9CE"
+					item: {
+						Count: 1b
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "thermal:beekeeper_chestplate"
+								}
+								{
+									Count: 1b
+									id: "thermal:beekeeper_helmet"
+								}
+								{
+									Count: 1b
+									id: "thermal:beekeeper_leggings"
+								}
+								{
+									Count: 1b
+									id: "thermal:beekeeper_boots"
+								}
+							]
+						}
+					}
+					title: "Any of These"
+					type: "item"
+				}
+			]
+			title: "Beekeeper Suit"
+			x: 4.03d
+			y: -0.0d
+		}
+		{
+			dependencies: [
+				"30AB69EE2BB464AD"
+				"12417B19064AE769"
+			]
+			description: ["You fly, you dig, and you no longer look down."]
+			id: "3F9DAA9B27C99F55"
+			optional: true
+			rewards: [
+				{
+					count: 10
+					id: "1C5FEC2DF6D20A1A"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "3A319D953F9FACAD"
+					item: "minecraft:golden_carrot"
+					type: "item"
+				}
+				{
+					id: "33C0334EB960486E"
+					table_id: 3806638009867032530L
+					type: "choice"
+				}
+				{
+					id: "3C92B5C6451FDC67"
+					type: "xp"
+					xp: 160
+				}
+			]
+			shape: "hexagon"
+			size: 1.75d
+			tasks: [
+				{
+					id: "1D0076E9C50A74DD"
+					item: "ironjetpacks:jetpack"
+					type: "item"
+				}
+				{
+					id: "395B00A7E0590CD4"
+					item: "mekanismtools:iron_paxel"
+					type: "item"
+				}
+			]
+			title: "Fully Dressed"
+			x: 6.62d
+			y: -1.8d
+		}
+	]
+	subtitle: ["Look down. Now stop worrying about it."]
+	title: "Wings \\& Tools"
+}

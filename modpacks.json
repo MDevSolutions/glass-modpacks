@@ -11,6 +11,16 @@
       "url": "https://github.com/MDevSolutions/glass-modpacks/tree/HEAD/thermosphere",
       "versions": [
         {
+          "version": "1.3.0",
+          "date": "2026-12-27",
+          "minecraft": "1.20.1",
+          "loader": "forge",
+          "file": "thermosphere/releases/Thermosphere-1.3.0.zip",
+          "size": 4625748,
+          "sha1": "a7211f0366a3d4e1bf71ae5abb2c108e3907b259",
+          "changelog": "PneumaticCraft and Thermal Systeams are gone. Two new chapters take their place: Power Plant, and Wings & Tools. Coming from 1.1.0? Install it as a new instance and start a new world."
+        },
+        {
           "version": "1.2.0",
           "date": "2026-12-27",
           "minecraft": "1.20.1",

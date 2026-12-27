@@ -12,7 +12,7 @@
   "manifestType": "minecraftModpack",
   "manifestVersion": 1,
   "name": "Thermosphere",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "author": "Digitalio",
   "files": [
     {
@@ -836,11 +836,6 @@
       "required": true
     },
     {
-      "projectID": 281849,
-      "fileID": 7307654,
-      "required": true
-    },
-    {
       "projectID": 388800,
       "fileID": 6450982,
       "required": true
@@ -1023,11 +1018,6 @@
     {
       "projectID": 1112908,
       "fileID": 5772822,
-      "required": true
-    },
-    {
-      "projectID": 693382,
-      "fileID": 6790580,
       "required": true
     },
     {
