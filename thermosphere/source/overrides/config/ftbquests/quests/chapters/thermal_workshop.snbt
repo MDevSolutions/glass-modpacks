@@ -1,0 +1,1489 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "thermal_workshop"
+	group: "1AAE8C5B183F9276"
+	icon: "thermal:machine_smelter"
+	id: "36614CDD3C300085"
+	order_index: 14
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["78820944175B6A1C"]
+			description: ["Leave space between machines. You will want ducts on every side."]
+			id: "5DEE530A568BD4E9"
+			rewards: [
+				{
+					count: 3
+					id: "58ACCC18E6E18751"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "39843B1E2312B597"
+					item: "minecraft:obsidian"
+					type: "item"
+				}
+				{
+					id: "1A3302F042A8480C"
+					type: "xp"
+					xp: 30
+				}
+			]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "3D11B2BB9BDC85C9"
+					item: "thermal:machine_frame"
+					count: 4L
+					type: "item"
+				}
+			]
+			title: "Workshop Floor"
+			x: -7.25d
+			y: 1.15d
+		}
+		{
+			dependencies: ["5DEE530A568BD4E9"]
+			description: ["Three inputs. It makes alloys, and with sand it squeezes extra metal out of ore."]
+			id: "7ECBBB578C95C75F"
+			rewards: [
+				{
+					count: 3
+					id: "3946A00D49561796"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "3FDC12716546500B"
+					item: "minecraft:redstone"
+					type: "item"
+				}
+				{
+					id: "1ABB7D7960C3A512"
+					type: "xp"
+					xp: 30
+				}
+			]
+			size: 1.25d
+			tasks: [
+				{
+					id: "3F4E7965610EAC8E"
+					item: "thermal:machine_smelter"
+					type: "item"
+				}
+			]
+			title: "Mixing Metals"
+			x: -5.5d
+			y: 1.15d
+		}
+		{
+			dependencies: ["7ECBBB578C95C75F"]
+			description: ["A leftover you will learn to love."]
+			id: "7AF8981E64359F99"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "1E85FB89B0E34EAE"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "77DABD213D640DBB"
+					item: "thermal:phytogro"
+					type: "item"
+				}
+				{
+					id: "149B6D5A5CE0288D"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "3885548CFE840BDB"
+					item: "thermal:slag"
+					count: 8L
+					type: "item"
+				}
+			]
+			title: "Slag"
+			x: -3.75d
+			y: 1.15d
+		}
+		{
+			dependencies: ["7AF8981E64359F99"]
+			description: ["Use it instead of sand for a third ingot."]
+			id: "10C64E091845E832"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "36CF00488C4042B2"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "36A26863B38D7724"
+					item: "minecraft:glowstone_dust"
+					type: "item"
+				}
+				{
+					id: "59007D3FCFF03849"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "343A698B2EDAC84A"
+					item: "thermal:rich_slag"
+					type: "item"
+				}
+			]
+			title: "Rich Slag"
+			x: -2.0d
+			y: 1.15d
+		}
+		{
+			dependencies: ["10C64E091845E832"]
+			description: ["The other way to get more from an ore."]
+			id: "5FDEFE9E3342A2DD"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "3BD271EA482F913B"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "7A5F44633F88EE15"
+					item: "minecraft:golden_carrot"
+					type: "item"
+				}
+				{
+					id: "33BF98225CC8159D"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "1B9FD07EDE1DA219"
+					item: "thermal:cinnabar"
+					count: 4L
+					type: "item"
+				}
+			]
+			title: "Cinnabar"
+			x: -0.25d
+			y: 1.15d
+		}
+		{
+			dependencies: ["5DEE530A568BD4E9"]
+			description: ["Plates, gears, coins. The die decides."]
+			id: "531CB2751DE72677"
+			rewards: [
+				{
+					count: 3
+					id: "33CD259C19F9EB58"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "5B153BAEFDAD3417"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+				{
+					id: "3D3546678CF0FED5"
+					type: "xp"
+					xp: 30
+				}
+			]
+			size: 1.25d
+			tasks: [
+				{
+					id: "78293C337FA87D13"
+					item: "thermal:machine_press"
+					type: "item"
+				}
+			]
+			title: "Multiservo Press"
+			x: -5.35d
+			y: 3.55d
+		}
+		{
+			dependencies: ["531CB2751DE72677"]
+			description: ["Halves the price of every gear. Buy it back in five minutes."]
+			id: "35DDBF8BE230C1A9"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "1E0AF7AE15D469A1"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "5D58B53872ABBB37"
+					item: "thermal:sulfur"
+					type: "item"
+				}
+				{
+					id: "374ABA879C5F5847"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "562F0F89DA87402D"
+					item: "thermal:press_gear_die"
+					type: "item"
+				}
+			]
+			title: "Gear Die"
+			x: -3.6d
+			y: 3.55d
+		}
+		{
+			dependencies: ["35DDBF8BE230C1A9"]
+			description: ["Now you can literally print money."]
+			id: "766D64ACD5C82317"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "5927A6257CA2E6B3"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "70A7ED228FA43F4A"
+					item: "thermal:niter"
+					type: "item"
+				}
+				{
+					id: "1C43BE5A2CCDB539"
+					type: "xp"
+					xp: 15
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "5761E16C5AF52D4E"
+					item: "thermal:press_coin_die"
+					type: "item"
+				}
+			]
+			title: "Coin Die"
+			x: -3.6d
+			y: 2.25d
+		}
+		{
+			dependencies: ["35DDBF8BE230C1A9"]
+			description: ["Nuggets, ingots, blocks."]
+			id: "329F1397FCF2482D"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "32FB204FABE12BC6"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "777DA9A2092597B5"
+					item: "minecraft:quartz"
+					type: "item"
+				}
+				{
+					id: "34A204B5E041863D"
+					type: "xp"
+					xp: 15
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "1A3EB169021B5256"
+					item: "thermal:press_packing_3x3_die"
+					type: "item"
+				}
+			]
+			title: "Packing Dies"
+			x: -3.6d
+			y: 4.85d
+		}
+		{
+			dependencies: ["35DDBF8BE230C1A9"]
+			description: ["Six planks from every log, plus sawdust."]
+			id: "3CA3B69F6F26EF58"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "7DB4C9E7B761FA91"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "35C4EA69F3D8901F"
+					item: "minecraft:ender_pearl"
+					type: "item"
+				}
+				{
+					id: "1B8FE6957744F949"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "393F40AF13F1A5A3"
+					item: "thermal:machine_sawmill"
+					type: "item"
+				}
+			]
+			title: "Sawmill"
+			x: -1.85d
+			y: 3.55d
+		}
+		{
+			dependencies: ["3CA3B69F6F26EF58"]
+			description: ["Pack it into charcoal and nothing is wasted."]
+			id: "1B451C27D474F5E9"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "5CF5EBCAA7D523EA"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 32
+					id: "7EDDBE92F6272A8B"
+					item: "minecraft:charcoal"
+					type: "item"
+				}
+				{
+					id: "3219A834769C71F0"
+					type: "xp"
+					xp: 15
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "5E17ABF6F3D06BB8"
+					item: "thermal:sawdust"
+					count: 16L
+					type: "item"
+				}
+			]
+			title: "Sawdust"
+			x: -1.85d
+			y: 2.25d
+		}
+		{
+			dependencies: ["3CA3B69F6F26EF58"]
+			description: ["Takes mixtures apart again."]
+			id: "1D2251E18E6042A1"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "5D6BA5BE4AC9E3E6"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "18EBB7842D3035A7"
+					item: "minecraft:blaze_powder"
+					type: "item"
+				}
+				{
+					id: "51016A4D0022FD91"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "15E267F563DE42F3"
+					item: "thermal:machine_centrifuge"
+					type: "item"
+				}
+			]
+			title: "Centrifugal Separator"
+			x: -0.1d
+			y: 3.55d
+		}
+		{
+			dependencies: ["5DEE530A568BD4E9"]
+			description: ["Melts cobblestone, redstone, glowstone, ender pearls."]
+			id: "7BD14BE132A982EF"
+			rewards: [
+				{
+					count: 3
+					id: "39B2BAD76D64B334"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "3DB14C61B6246F8A"
+					item: "thermal:apatite"
+					type: "item"
+				}
+				{
+					id: "3E800D54F4617AF4"
+					type: "xp"
+					xp: 30
+				}
+			]
+			size: 1.25d
+			tasks: [
+				{
+					id: "3F0694F9001034B2"
+					item: "thermal:machine_crucible"
+					type: "item"
+				}
+			]
+			title: "Magma Crucible"
+			x: -5.35d
+			y: -1.25d
+		}
+		{
+			dependencies: ["7BD14BE132A982EF"]
+			description: ["Destabilized. Handle with care, or do not."]
+			id: "3AC576A602D1DD00"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "59F9D814471654A8"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "1174FAA018CFA9ED"
+					item: "mysticalagriculture:inferium_essence"
+					type: "item"
+				}
+				{
+					id: "5C7C0BC787BFABC7"
+					type: "xp"
+					xp: 15
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "3A84F6C7C531EE66"
+					item: "thermal:redstone_bucket"
+					type: "item"
+				}
+			]
+			title: "Molten Redstone"
+			x: -5.35d
+			y: -2.55d
+		}
+		{
+			dependencies: ["7BD14BE132A982EF"]
+			description: ["Smells like teleporting."]
+			id: "7214236DD02F6923"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "7F746E5FEB7F7221"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "1FDA0F5504045D6F"
+					item: "botania:fertilizer"
+					type: "item"
+				}
+				{
+					id: "769230CBF5B784C9"
+					type: "xp"
+					xp: 15
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "5E3633C2762E2BAA"
+					item: "thermal:ender_bucket"
+					type: "item"
+				}
+			]
+			title: "Resonant Ender"
+			x: -5.35d
+			y: 0.05d
+		}
+		{
+			dependencies: ["7BD14BE132A982EF"]
+			description: ["It falls upwards. Of course it does."]
+			id: "19744EA20F3B3AD3"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "72305CBBA61828FA"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "15D194B706214CE6"
+					item: "minecraft:obsidian"
+					type: "item"
+				}
+				{
+					id: "385D2D0C2AEA2B02"
+					type: "xp"
+					xp: 15
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "3C9B149FD71D6023"
+					item: "thermal:glowstone_bucket"
+					type: "item"
+				}
+			]
+			title: "Energized Glowstone"
+			x: -4.1d
+			y: -2.55d
+		}
+		{
+			dependencies: ["5DEE530A568BD4E9"]
+			description: ["Puts liquids into things."]
+			id: "74F6579F4CAD0079"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "7F3B071E7B96A504"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "52FC0377161F5AA6"
+					item: "minecraft:redstone"
+					type: "item"
+				}
+				{
+					id: "5F1F1CE034E4D19D"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "1AC72BDDAA3C0896"
+					item: "thermal:machine_bottler"
+					type: "item"
+				}
+			]
+			title: "Fluid Encapsulator"
+			x: -2.35d
+			y: -1.25d
+		}
+		{
+			dependencies: ["5DEE530A568BD4E9"]
+			description: ["Freezes them again. Rods, balls and obsidian."]
+			id: "79FFF19DC9A42C65"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "5ECD7486598AE7E9"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "5AB4C91990E4185C"
+					item: "thermal:phytogro"
+					type: "item"
+				}
+				{
+					id: "38B24376F8E809B2"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "528D7AD9012069F0"
+					item: "thermal:machine_chiller"
+					type: "item"
+				}
+			]
+			title: "Blast Chiller"
+			x: -0.6d
+			y: -1.25d
+		}
+		{
+			dependencies: ["5DEE530A568BD4E9"]
+			description: ["Separates resin, oil and tar."]
+			id: "780C8A30E6791FC3"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "7A5F74313EE4D761"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "1E083C66C6F2B451"
+					item: "minecraft:glowstone_dust"
+					type: "item"
+				}
+				{
+					id: "1005F04950658F87"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "10578706686F0255"
+					item: "thermal:machine_refinery"
+					type: "item"
+				}
+			]
+			title: "Fractionating Still"
+			x: 1.15d
+			y: -1.25d
+		}
+		{
+			dependencies: ["5DEE530A568BD4E9"]
+			description: ["A tank that remembers what is in it when you pick it up."]
+			id: "1C0C969DECB6B1D3"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "7C54168282C3BC40"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "709629EBB325C9EB"
+					item: "minecraft:golden_carrot"
+					type: "item"
+				}
+				{
+					id: "74BA12AD833EE5AA"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "7D8B7EFF7B6A06C0"
+					item: "thermal:fluid_cell"
+					type: "item"
+				}
+			]
+			title: "Fluid Cell"
+			x: 2.9d
+			y: -1.25d
+		}
+		{
+			dependencies: ["5DEE530A568BD4E9"]
+			description: ["The wet version of a fluxduct."]
+			id: "3FC85F4015A65149"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "39A8FD5BD01C0288"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "183C0D47FC73D9B0"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+				{
+					id: "70EB8D9AB106E703"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "5F491168DF35E1AF"
+					item: "thermal:fluid_duct"
+					count: 8L
+					type: "item"
+				}
+			]
+			title: "Fluiducts"
+			x: 4.65d
+			y: -1.25d
+		}
+		{
+			dependencies: ["5DEE530A568BD4E9"]
+			description: ["Seeds, water, power. No sunlight, no soil."]
+			id: "106B03B33A0D4142"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "5C978CBB7EF50C1C"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "59705AA334D68F55"
+					item: "thermal:sulfur"
+					type: "item"
+				}
+				{
+					id: "5E902B1F84B7A581"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "339927AD0EB387EF"
+					item: "thermal:machine_insolator"
+					type: "item"
+				}
+			]
+			title: "Phytogenic Insolator"
+			x: -5.35d
+			y: 7.15d
+		}
+		{
+			dependencies: ["106B03B33A0D4142"]
+			description: ["Fertilizer that makes the insolator truly fast."]
+			id: "7B3B3603FA0838C3"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "5452682EF6DA5688"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "39B8A97CAB4048CA"
+					item: "thermal:niter"
+					type: "item"
+				}
+				{
+					id: "1429E2E44A850C47"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "18834847CB2D84EC"
+					item: "thermal:phytogro"
+					count: 8L
+					type: "item"
+				}
+			]
+			title: "Phyto-Gro"
+			x: -3.6d
+			y: 7.15d
+		}
+		{
+			dependencies: ["7B3B3603FA0838C3"]
+			description: ["Soil that needs no water."]
+			id: "1F31149BAB86E7F5"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "16CC6FC5E022ED08"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "5E6A5E9966EC6F6C"
+					item: "minecraft:quartz"
+					type: "item"
+				}
+				{
+					id: "1626298FC3CE88CA"
+					type: "xp"
+					xp: 15
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "5F1A262FBE76D5E6"
+					item: "thermal:phytosoil"
+					count: 4L
+					type: "item"
+				}
+			]
+			title: "Phytosoil"
+			x: -3.6d
+			y: 5.85d
+		}
+		{
+			dependencies: ["7B3B3603FA0838C3"]
+			description: ["Bigger range than the wooden one."]
+			id: "387E8C13E70BF170"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "10E47A3EEF2CF9B8"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "7AFE081694CC1FEE"
+					item: "minecraft:ender_pearl"
+					type: "item"
+				}
+				{
+					id: "37BD0527E4EB01D6"
+					type: "xp"
+					xp: 15
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "3747F9BA42A19DDF"
+					item: "thermal:watering_can"
+					type: "item"
+				}
+			]
+			title: "Watering Can"
+			x: -3.6d
+			y: 8.45d
+		}
+		{
+			dependencies: ["5DEE530A568BD4E9"]
+			description: ["Coal becomes coke, and creosote comes out as a bonus."]
+			id: "54CAA86B88745DA7"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "3A9CF10384808FAA"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 32
+					id: "3EE10671865F6E9F"
+					item: "minecraft:charcoal"
+					type: "item"
+				}
+				{
+					id: "581BBD2FFF6BF8E9"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "14DCF3EC218A61B5"
+					item: "thermal:machine_pyrolyzer"
+					type: "item"
+				}
+			]
+			title: "Pyrolyzer"
+			x: -5.35d
+			y: -3.65d
+		}
+		{
+			dependencies: ["54CAA86B88745DA7"]
+			description: ["Needed for steel, and a very good fuel."]
+			id: "3480F9E72A9B2C6B"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "7F8E1566C39DCAB1"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "57C0CF708B7E72EC"
+					item: "minecraft:blaze_powder"
+					type: "item"
+				}
+				{
+					id: "7D0CF59754166D07"
+					type: "xp"
+					xp: 15
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "775548A7159D2F51"
+					item: "thermal:coal_coke"
+					count: 8L
+					type: "item"
+				}
+			]
+			title: "Coal Coke"
+			x: -5.35d
+			y: -4.95d
+		}
+		{
+			dependencies: ["54CAA86B88745DA7"]
+			description: ["Grows gems from dust and liquid."]
+			id: "3027BC9EC369682D"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "7CB130CEFF39B4F1"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "31C28DC91B164548"
+					item: "thermal:apatite"
+					type: "item"
+				}
+				{
+					id: "7CD0074AEC830EE1"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "5BC31566FF633862"
+					item: "thermal:machine_crystallizer"
+					type: "item"
+				}
+			]
+			title: "Crystallizer"
+			x: -3.6d
+			y: -3.65d
+		}
+		{
+			dependencies: ["3027BC9EC369682D"]
+			description: ["Potions by the bucket."]
+			id: "368EFEC02BA1562F"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "1E8743D1718A6496"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "32EFD10C804915E8"
+					item: "mysticalagriculture:inferium_essence"
+					type: "item"
+				}
+				{
+					id: "1C4A64B875178193"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "5B469DECF9320C54"
+					item: "thermal:machine_brewer"
+					type: "item"
+				}
+			]
+			title: "Alchemical Imbuer"
+			x: -1.85d
+			y: -3.65d
+		}
+		{
+			dependencies: ["368EFEC02BA1562F"]
+			description: ["Give it a recipe and it repeats that forever."]
+			id: "58D549CC3243C0B0"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "5B6D8E212CBF0C2D"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "5F1F2D18B7E7E2C0"
+					item: "botania:fertilizer"
+					type: "item"
+				}
+				{
+					id: "32F389E8024B0B05"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "51ECA5D41258605D"
+					item: "thermal:machine_crafter"
+					type: "item"
+				}
+			]
+			title: "Sequential Fabricator"
+			x: -0.1d
+			y: -3.65d
+		}
+		{
+			dependencies: ["5DEE530A568BD4E9"]
+			description: ["Attach it to a real tree and it taps resin or latex."]
+			id: "109F9805EEE63B17"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "568277F54D2CCFC3"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "30EF698955449BC8"
+					item: "minecraft:obsidian"
+					type: "item"
+				}
+				{
+					id: "3F8D2D0E0C87B6F0"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "33D2AFD1C5A6A68A"
+					item: "thermal:device_tree_extractor"
+					type: "item"
+				}
+			]
+			title: "Arboreal Extractor"
+			x: -5.35d
+			y: -8.45d
+		}
+		{
+			dependencies: ["5DEE530A568BD4E9"]
+			description: ["Endless water with two water blocks beside it."]
+			id: "7F0FA10AF174338C"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "3D80E6D4CCB58E70"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "5B8FF471DEE6B475"
+					item: "minecraft:redstone"
+					type: "item"
+				}
+				{
+					id: "15F674158E01C26E"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "7F336207BFA1226B"
+					item: "thermal:device_water_gen"
+					type: "item"
+				}
+			]
+			title: "Aqueous Accumulator"
+			x: -5.35d
+			y: -7.25d
+		}
+		{
+			dependencies: ["5DEE530A568BD4E9"]
+			description: ["Cobblestone, stone, obsidian, basalt."]
+			id: "155C785CC4461E39"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "31AB59E364842502"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "12D51B7127B2E39F"
+					item: "thermal:phytogro"
+					type: "item"
+				}
+				{
+					id: "1566DEAF7D8A0573"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "5A66FA9BAE9922F8"
+					item: "thermal:device_rock_gen"
+					type: "item"
+				}
+			]
+			title: "Igneous Extruder"
+			x: -5.35d
+			y: -6.05d
+		}
+		{
+			dependencies: ["5DEE530A568BD4E9"]
+			description: ["Pulls in items from the area."]
+			id: "7459E9D8D696A729"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "164C52E43B58DD90"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "580F623EDF71A52A"
+					item: "minecraft:glowstone_dust"
+					type: "item"
+				}
+				{
+					id: "56750EE2CB9791DB"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "11ACB91CD26F963D"
+					item: "thermal:device_collector"
+					type: "item"
+				}
+			]
+			title: "Vacuumulator"
+			x: -3.95d
+			y: -8.45d
+		}
+		{
+			dependencies: ["5DEE530A568BD4E9"]
+			description: ["It fishes. You sleep."]
+			id: "13258F1E5AB2C37A"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "555B2E81F188C135"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "38FFAF387B7D60AB"
+					item: "minecraft:golden_carrot"
+					type: "item"
+				}
+				{
+					id: "104D97EF4648F6EE"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "35AD0B9105F614E9"
+					item: "thermal:device_fisher"
+					type: "item"
+				}
+			]
+			title: "Aquatic Entangler"
+			x: -3.95d
+			y: -7.25d
+		}
+		{
+			dependencies: ["5DEE530A568BD4E9"]
+			description: ["Empties beehives politely."]
+			id: "7C5DE8C74441C37F"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "72F621AAF85FA040"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "5E5DD636ECAA7961"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+				{
+					id: "1E317A632D59421E"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "7A3A2805B0287181"
+					item: "thermal:device_hive_extractor"
+					type: "item"
+				}
+			]
+			title: "Hive Extractor"
+			x: -3.95d
+			y: -6.05d
+		}
+		{
+			dependencies: ["5DEE530A568BD4E9"]
+			description: ["Turns a room into a permanent potion."]
+			id: "5BAE796747BB71BB"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "79B4674B6343FBF9"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "7EA1F339F13CDDB9"
+					item: "thermal:sulfur"
+					type: "item"
+				}
+				{
+					id: "7D54591CB23D0EE6"
+					type: "xp"
+					xp: 15
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "3240CE333A12CFDF"
+					item: "thermal:device_potion_diffuser"
+					type: "item"
+				}
+			]
+			title: "Decoctive Diffuser"
+			x: -2.55d
+			y: -8.45d
+		}
+		{
+			dependencies: ["5DEE530A568BD4E9"]
+			description: ["Collects experience and bottles it."]
+			id: "3CA66DE4C8054080"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "1F351B34A39F52A2"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "3A5F33FE301241EF"
+					item: "thermal:niter"
+					type: "item"
+				}
+				{
+					id: "5C96670598968462"
+					type: "xp"
+					xp: 15
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "70149246FC5C9945"
+					item: "thermal:device_xp_condenser"
+					type: "item"
+				}
+			]
+			title: "Insightful Condenser"
+			x: -2.55d
+			y: -7.25d
+		}
+		{
+			dependencies: ["5DEE530A568BD4E9"]
+			description: ["From Thermal Extra. Slow, constant, free lava."]
+			id: "54A81530ACE5CC35"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "7751AFAE9515A5F3"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "5247DB5712ED2F38"
+					item: "minecraft:quartz"
+					type: "item"
+				}
+				{
+					id: "53C872595CD5DFFA"
+					type: "xp"
+					xp: 15
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "3E382034B8186E5B"
+					item: "thermal_extra:device_lava_gen"
+					type: "item"
+				}
+			]
+			title: "Lava Gen"
+			x: -2.55d
+			y: -6.05d
+		}
+		{
+			dependencies: ["5DEE530A568BD4E9"]
+			description: ["Also from Thermal Extra. Harvests crops around it."]
+			id: "367CAA4E7E48F5E9"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "7FD1B9EF3DD979F9"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "3A97B73AECCCD96D"
+					item: "minecraft:ender_pearl"
+					type: "item"
+				}
+				{
+					id: "7E119E8B5A80B0EE"
+					type: "xp"
+					xp: 15
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "70012981B2FF3B1D"
+					item: "thermal_extra:device_harvester"
+					type: "item"
+				}
+			]
+			title: "Harvester"
+			x: -1.15d
+			y: -8.45d
+		}
+		{
+			dependencies: [
+				"7ECBBB578C95C75F"
+				"531CB2751DE72677"
+				"7BD14BE132A982EF"
+			]
+			description: [
+				"The rest of the frames are optional, but none of them are useless."
+				""
+				"&7Opens: Alloys \\& Augments, Sap, Rubber \\& Fuel, Through the Portal&r"
+			]
+			id: "17B6708D603F72B1"
+			rewards: [
+				{
+					count: 10
+					id: "38FA3FD50A9F0022"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					id: "1D9B8CF4A4DA4609"
+					table_id: 1281286974177052916L
+					type: "choice"
+				}
+				{
+					id: "505397D611D833F9"
+					type: "xp"
+					xp: 120
+				}
+			]
+			shape: "hexagon"
+			size: 1.75d
+			tasks: [
+				{
+					id: "7975DBE0B01A395D"
+					item: "thermal:machine_smelter"
+					type: "item"
+				}
+				{
+					id: "3D78789D51F6AAB5"
+					item: "thermal:machine_press"
+					type: "item"
+				}
+				{
+					id: "7CC6CFD5EAE6779B"
+					item: "thermal:machine_crucible"
+					type: "item"
+				}
+			]
+			title: "Fully Equipped"
+			x: 7.25d
+			y: 1.15d
+		}
+	]
+	subtitle: ["One frame, seventeen machines."]
+	title: "★ Thermal Workshop"
+}

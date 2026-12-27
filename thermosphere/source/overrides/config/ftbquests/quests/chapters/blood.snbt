@@ -1,0 +1,1613 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "blood"
+	group: "1602DB952370651C"
+	icon: "bloodmagic:altar"
+	id: "195838CBDCD86C11"
+	order_index: 42
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["11D16D4C519B06A7"]
+			description: [
+				"Throw it at a monster and kill the monster. What drops is called demon will."
+				""
+				"&7This chapter is optional.&r"
+			]
+			id: "1A609B92B1FF7E34"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "1886A0E3DE7179E3"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "1DEB2D7648295C32"
+					item: "minecraft:obsidian"
+					type: "item"
+				}
+				{
+					id: "1E5ACAC70DD48656"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "3AE45E2C2F9DCBC6"
+					item: "bloodmagic:soulsnare"
+					count: 4L
+					type: "item"
+				}
+			]
+			title: "Snare a Will"
+			x: -12.03d
+			y: -1.2d
+		}
+		{
+			dependencies: ["1A609B92B1FF7E34"]
+			description: ["It stores will. You need a forge for it."]
+			id: "315C9C45F85E869E"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "33D5BEBD5E3437AC"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "7880C0BB95E48513"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+				{
+					id: "1CE58C131970B2EE"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "5DF6CED1F7BD2092"
+					item: "bloodmagic:soulgempetty"
+					type: "item"
+				}
+			]
+			title: "Petty Gem"
+			x: -10.28d
+			y: -1.2d
+		}
+		{
+			dependencies: ["315C9C45F85E869E"]
+			description: ["Everything begins here, even the altar's best parts."]
+			id: "1B7F84531F5A5A11"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "1D5E85093563F991"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "705B0C16EC883937"
+					item: "bigreactors:graphite_ingot"
+					type: "item"
+				}
+				{
+					id: "11FFB2557A2288D0"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "53A4BC91C6AA89CE"
+					item: "bloodmagic:soulforge"
+					type: "item"
+				}
+			]
+			title: "Hellfire Forge"
+			x: -8.53d
+			y: -1.2d
+		}
+		{
+			dependencies: ["1B7F84531F5A5A11"]
+			description: ["Shows the will in the air of the chunk."]
+			id: "1485A81CE3E77984"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "1850EDAE8BA35E78"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					id: "351A2C4BCCF689FA"
+					item: "minecraft:golden_apple"
+					type: "item"
+				}
+				{
+					id: "3CA3A4F562626DB9"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "15558F6E70371809"
+					item: "bloodmagic:demonwillgauge"
+					type: "item"
+				}
+			]
+			title: "Demon Will Gauge"
+			x: -6.78d
+			y: -1.2d
+		}
+		{
+			dependencies: ["1A609B92B1FF7E34"]
+			description: ["Fill it with your own life. Eat first."]
+			id: "753EA47C0524C208"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "7B3E25A4B6B80E31"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "32EDE26AD27EB6AB"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+				{
+					id: "7BA0EAF14380665C"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "1351891A77B10B0B"
+					item: "bloodmagic:altar"
+					type: "item"
+				}
+			]
+			title: "Blood Altar"
+			x: -10.12d
+			y: 0.0d
+		}
+		{
+			dependencies: ["753EA47C0524C208"]
+			description: ["One heart at a time. Stop at two."]
+			id: "77FB3DA257FFB15C"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "7DEDD102004B0055"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "574C1525C2362168"
+					item: "minecraft:ender_pearl"
+					type: "item"
+				}
+				{
+					id: "149EF01D89497AAB"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "5F1880C3BB556E1D"
+					item: "bloodmagic:sacrificialdagger"
+					type: "item"
+				}
+			]
+			title: "Sacrificial Dagger"
+			x: -8.38d
+			y: 0.0d
+		}
+		{
+			dependencies: ["77FB3DA257FFB15C"]
+			description: ["It binds you to a network and holds your life essence."]
+			id: "1F55C223EE436E90"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "1E57E9D0F54A45DC"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "1260535301826925"
+					item: "mysticalagriculture:mystical_fertilizer"
+					type: "item"
+				}
+				{
+					id: "327A9CB8743E64C9"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "7FC960BB14B73089"
+					item: "bloodmagic:weakbloodorb"
+					type: "item"
+				}
+			]
+			title: "Weak Blood Orb"
+			x: -6.62d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1F55C223EE436E90"]
+			description: ["Blank stone turns to slate, slate turns to reinforced slate. Four reinforced ones are what the Reactor Core accepts from the magic path."]
+			id: "39E2387F2DD13C30"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "3EB1E00F19A4C73C"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "3B32E257F45CC007"
+					item: "minecraft:golden_apple"
+					type: "item"
+				}
+				{
+					id: "7DCACDB6F5405593"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "50D611005BC7F0CB"
+					item: "bloodmagic:blankslate"
+					count: 4L
+					type: "item"
+				}
+				{
+					id: "70840F3B7CC10C6C"
+					item: "bloodmagic:reinforcedslate"
+					count: 4L
+					type: "item"
+				}
+			]
+			title: "Slates"
+			x: -4.88d
+			y: 0.0d
+		}
+		{
+			dependencies: ["39E2387F2DD13C30"]
+			description: ["The altar's second tier is a ring of eight."]
+			id: "1EEFBF89AE4B3105"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "7C10E4D5DBB2B415"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "3C775719EDF7F338"
+					item: "thermal:rich_slag"
+					type: "item"
+				}
+				{
+					id: "3796F025146B8443"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "51605AC1BDC9F54E"
+					item: "bloodmagic:blankrune"
+					count: 8L
+					type: "item"
+				}
+			]
+			title: "Blank Runes"
+			x: -3.12d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1EEFBF89AE4B3105"]
+			description: ["Room for more."]
+			id: "75B706605CA73259"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "300ABBB3D3220FA4"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "560CB0A65084839F"
+					item: "minecraft:blaze_rod"
+					type: "item"
+				}
+				{
+					id: "3752D867944D30BB"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "7C9FE712822EA8E2"
+					item: "bloodmagic:apprenticebloodorb"
+					type: "item"
+				}
+			]
+			title: "Apprentice Orb"
+			x: -1.38d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1EEFBF89AE4B3105"]
+			description: ["Faster infusions."]
+			id: "14D7239E7C12622D"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "358B66388969CDAD"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "1C25861AC66A0AAD"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+				{
+					id: "12827CA3C01BDFFC"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "3404444DB73B49C8"
+					item: "bloodmagic:speedrune"
+					count: 4L
+					type: "item"
+				}
+			]
+			title: "Speed Rune"
+			x: -1.22d
+			y: -2.4d
+		}
+		{
+			dependencies: ["1EEFBF89AE4B3105"]
+			description: ["More from others."]
+			id: "3B80F8A1660FD186"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "51FF85582F757DF1"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "71B7BC208901E528"
+					item: "minecraft:redstone_block"
+					type: "item"
+				}
+				{
+					id: "3E5CB8DED0AF2CA3"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "7E0D580335C926FF"
+					item: "bloodmagic:sacrificerune"
+					count: 4L
+					type: "item"
+				}
+			]
+			title: "Sacrifice Rune"
+			x: -1.22d
+			y: -1.2d
+		}
+		{
+			dependencies: ["1EEFBF89AE4B3105"]
+			description: ["More from you."]
+			id: "31E372F3E520EF61"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "1394B1CB46131B2D"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					id: "33D9B2AF803706A8"
+					item: "minecraft:ghast_tear"
+					type: "item"
+				}
+				{
+					id: "1F3C29E10D777B30"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "3D57601611834869"
+					item: "bloodmagic:selfsacrificerune"
+					count: 4L
+					type: "item"
+				}
+			]
+			title: "Self-Sacrifice Rune"
+			x: 0.17d
+			y: -2.4d
+		}
+		{
+			dependencies: ["1EEFBF89AE4B3105"]
+			description: ["A deeper bowl."]
+			id: "7D265DE2FD818DE4"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "5145AEDC78CEB555"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "795B1A97768AED50"
+					item: "minecraft:obsidian"
+					type: "item"
+				}
+				{
+					id: "139CCB720C5ADFA0"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "739E5BE8F76EF4C0"
+					item: "bloodmagic:altarcapacityrune"
+					count: 4L
+					type: "item"
+				}
+			]
+			title: "Capacity Rune"
+			x: 0.17d
+			y: -1.2d
+		}
+		{
+			dependencies: ["1EEFBF89AE4B3105"]
+			description: ["The altar thinks faster."]
+			id: "322BFFB2E781E22B"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "1E30DC480C4A77CB"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "5DE0988A2D97B0BC"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+				{
+					id: "3A3457C11E16559D"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "3E65E05817804C1E"
+					item: "bloodmagic:accelerationrune"
+					type: "item"
+				}
+			]
+			title: "Acceleration Rune"
+			x: 1.57d
+			y: -2.4d
+		}
+		{
+			dependencies: ["75B706605CA73259"]
+			description: ["Third slate."]
+			id: "5ACC9A9716B49A3D"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "1AF2728AC19125E3"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "3C058718A1F48C28"
+					item: "bigreactors:graphite_ingot"
+					type: "item"
+				}
+				{
+					id: "323465D402617DEC"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "10B64E7B04D934AB"
+					item: "bloodmagic:infusedslate"
+					count: 2L
+					type: "item"
+				}
+			]
+			title: "Infused Slate"
+			x: 0.53d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5ACC9A9716B49A3D"]
+			description: ["Tier three: pillars, glowstone, more runes."]
+			id: "7B8DA6E68C0A4444"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "5A3598C3581F6785"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					id: "3FA4406CEEE27806"
+					item: "minecraft:golden_apple"
+					type: "item"
+				}
+				{
+					id: "3216DECF76CF9DB3"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "11560D848F32500C"
+					item: "bloodmagic:magicianbloodorb"
+					type: "item"
+				}
+			]
+			title: "Magician's Orb"
+			x: 2.28d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7B8DA6E68C0A4444"]
+			description: ["Fourth slate."]
+			id: "50BA41F41FCF2C48"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "752CF6601C3C6EBA"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5588990BD8786589"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+				{
+					id: "54510850296BE506"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "361C965CB3F75074"
+					item: "bloodmagic:demonslate"
+					type: "item"
+				}
+			]
+			title: "Demonic Slate"
+			x: 4.03d
+			y: 0.0d
+		}
+		{
+			dependencies: ["50BA41F41FCF2C48"]
+			description: ["Tier four needs bloodstone and beacons of a sort."]
+			id: "76BB94696448E7B7"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "750B0C1DB71636F2"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "361BD43CFDF5ECCA"
+					item: "minecraft:ender_pearl"
+					type: "item"
+				}
+				{
+					id: "7226D332A0AC7FE5"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "70849E10004CAD90"
+					item: "bloodmagic:masterbloodorb"
+					type: "item"
+				}
+			]
+			title: "Master Orb"
+			x: 5.78d
+			y: 0.0d
+		}
+		{
+			dependencies: ["76BB94696448E7B7"]
+			description: ["The last one."]
+			id: "72DA10B4D6607767"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "304A2892DF45F042"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "58713BE563404C66"
+					item: "mysticalagriculture:mystical_fertilizer"
+					type: "item"
+				}
+				{
+					id: "127560F800025465"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "1A94524EB226B9F2"
+					item: "bloodmagic:etherealslate"
+					type: "item"
+				}
+			]
+			title: "Ethereal Slate"
+			x: 7.53d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1F55C223EE436E90"]
+			description: ["Shows the state of your altar. You need this one."]
+			id: "52985D0ABC1CA0D3"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "3E55AC16A9F569DB"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "575DB760D3DB0467"
+					item: "thermal:rich_slag"
+					type: "item"
+				}
+				{
+					id: "51DC3064D3C749B8"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "33068B806B12A526"
+					item: "bloodmagic:divinationsigil"
+					type: "item"
+				}
+			]
+			title: "Divination Sigil"
+			x: -4.73d
+			y: 1.2d
+		}
+		{
+			dependencies: ["1F55C223EE436E90"]
+			description: ["Free water for a drop of blood."]
+			id: "18C8ECA8D50A98D6"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "7A9B8174F162A36D"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "503F7E50E4A6D07F"
+					item: "minecraft:blaze_rod"
+					type: "item"
+				}
+				{
+					id: "73A2A30F205ADC07"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "7DBAD13DE8C672F7"
+					item: "bloodmagic:watersigil"
+					type: "item"
+				}
+			]
+			title: "Water Sigil"
+			x: -4.73d
+			y: 2.4d
+		}
+		{
+			dependencies: ["1F55C223EE436E90"]
+			description: ["Free lava for a few more."]
+			id: "74653D3EBEF664D7"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "3D652C65A4512E86"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "5260716F1542DE58"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+				{
+					id: "3FE8E8589F8A8457"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "7721A14C06CA8F84"
+					item: "bloodmagic:lavasigil"
+					type: "item"
+				}
+			]
+			title: "Lava Sigil"
+			x: -3.33d
+			y: 1.2d
+		}
+		{
+			dependencies: ["1F55C223EE436E90"]
+			description: ["Jump forward. The void loves it too."]
+			id: "5DEC2CC9A0D6AD0A"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "3E9FE3E64DC1C486"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "55100CC7C151927E"
+					item: "minecraft:redstone_block"
+					type: "item"
+				}
+				{
+					id: "167CCC4611B7EE49"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "5719FFBD4C19E8B9"
+					item: "bloodmagic:airsigil"
+					type: "item"
+				}
+			]
+			title: "Air Sigil"
+			x: -3.33d
+			y: 2.4d
+		}
+		{
+			dependencies: ["1F55C223EE436E90"]
+			description: ["Plants listen to it."]
+			id: "1B7527E8A789BC0C"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "386DF279ED832E31"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					id: "1E809D3CFCDE6EDF"
+					item: "minecraft:ghast_tear"
+					type: "item"
+				}
+				{
+					id: "3B9716AB835D8066"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "16A10F99F71E61BB"
+					item: "bloodmagic:growthsigil"
+					type: "item"
+				}
+			]
+			title: "Growth Sigil"
+			x: -1.93d
+			y: 1.2d
+		}
+		{
+			dependencies: ["1F55C223EE436E90"]
+			description: ["A bloody magnet."]
+			id: "37EDC1116730DF48"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "54D2C84143DBD352"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "12966B18EE9696F4"
+					item: "minecraft:obsidian"
+					type: "item"
+				}
+				{
+					id: "1B8F4AF4259C32EA"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "562A3B8C21132FF5"
+					item: "bloodmagic:sigilofmagnetism"
+					type: "item"
+				}
+			]
+			title: "Magnetism Sigil"
+			x: -1.93d
+			y: 2.4d
+		}
+		{
+			dependencies: ["1F55C223EE436E90"]
+			description: ["Throw lamps."]
+			id: "1B5FD67514DBB06A"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "558F7ABC4BDE54FE"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "156DD9CE823F66B6"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+				{
+					id: "52AD35FEA93CA868"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "54798B1B67FC7DEE"
+					item: "bloodmagic:bloodlightsigil"
+					type: "item"
+				}
+			]
+			title: "Blood Light"
+			x: -0.53d
+			y: 1.2d
+		}
+		{
+			dependencies: ["1F55C223EE436E90"]
+			description: ["For potions, powders and ore dusts."]
+			id: "77C63EDC902B9E56"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "7C338C7707DD2268"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "773538D8F3FAA4FA"
+					item: "bigreactors:graphite_ingot"
+					type: "item"
+				}
+				{
+					id: "767A38CA429AC190"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "5D1179123B6B8D09"
+					item: "bloodmagic:alchemytable"
+					type: "item"
+				}
+			]
+			title: "Alchemy Table"
+			x: -4.73d
+			y: -1.2d
+		}
+		{
+			dependencies: ["77C63EDC902B9E56"]
+			description: ["Ore times two, three or four. With acid that is not Mekanism's."]
+			id: "35B86EFDEFD96D6C"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "59A6826900FCA271"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					id: "3937B59F5D6C78F6"
+					item: "minecraft:golden_apple"
+					type: "item"
+				}
+				{
+					id: "58B477D9A1F875DE"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "118C9DC23262849A"
+					item: "bloodmagic:alchemicalreactionchamber"
+					type: "item"
+				}
+			]
+			title: "Reaction Chamber"
+			x: -2.97d
+			y: -1.2d
+		}
+		{
+			dependencies: ["7B8DA6E68C0A4444"]
+			description: ["Runes on the ground and a crystal in your hand."]
+			id: "3B845E06DC018E70"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "1C196CBCB7421213"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "12D1D2E771DD9698"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+				{
+					id: "7E0ECF30BC4C8E34"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "51505CC0322A0617"
+					item: "bloodmagic:masterritualstone"
+					type: "item"
+				}
+				{
+					id: "59C12E099B07770C"
+					item: "bloodmagic:ritualstone"
+					count: 8L
+					type: "item"
+				}
+			]
+			title: "Ritual Stones"
+			x: 4.17d
+			y: -1.2d
+		}
+		{
+			dependencies: ["3B845E06DC018E70"]
+			description: ["It builds them for you. Buy this one first."]
+			id: "3CBBC2B6CB181E05"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "53035FE9BFCF4427"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "148E3B7205794CD0"
+					item: "minecraft:ender_pearl"
+					type: "item"
+				}
+				{
+					id: "1761E5E260B73726"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "12B872CB75393F6A"
+					item: "bloodmagic:ritualdiviner"
+					type: "item"
+				}
+			]
+			title: "Ritual Diviner"
+			x: 5.92d
+			y: -1.2d
+		}
+		{
+			dependencies: ["3CBBC2B6CB181E05"]
+			description: ["The key."]
+			id: "52733EFF9027C83E"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "1B5CFE6654012C7F"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "77DF949570516BB0"
+					item: "mysticalagriculture:mystical_fertilizer"
+					type: "item"
+				}
+				{
+					id: "127AD9C6F723C840"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "75D712F990CB13F8"
+					item: "bloodmagic:activationcrystalweak"
+					type: "item"
+				}
+			]
+			title: "Activation Crystal"
+			x: 7.67d
+			y: -1.2d
+		}
+		{
+			dependencies: ["52733EFF9027C83E"]
+			description: ["Put it below a mob farm. The altar will never be empty again."]
+			id: "5AB09AF0704A9802"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "33F858272E8E1AAC"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "75F2A81B7B38DA77"
+					item: "thermal:rich_slag"
+					type: "item"
+				}
+				{
+					id: "1FFAFF54A41DCDC4"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "7F2FDC1750AC9926"
+					item: {
+						Count: 1b
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "bloodmagic:sacrificerune2"
+								}
+								{
+									Count: 1b
+									id: "bloodmagic:sacrificerune"
+								}
+							]
+						}
+					}
+					title: "Any of These"
+					count: 8L
+					type: "item"
+				}
+			]
+			title: "Well of Suffering"
+			x: 9.42d
+			y: -1.2d
+		}
+		{
+			dependencies: ["1B7F84531F5A5A11"]
+			description: ["It gets better the more will you carry."]
+			id: "7EAD904E574BEB1B"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "5C182CA50BCECFCB"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "19840CBCFB318AEC"
+					item: "minecraft:blaze_rod"
+					type: "item"
+				}
+				{
+					id: "10ACB60CC93E803F"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "1CD0F81E23C0A100"
+					item: "bloodmagic:soulsword"
+					type: "item"
+				}
+			]
+			title: "Sentient Sword"
+			x: -6.62d
+			y: -3.6d
+		}
+		{
+			dependencies: ["7EAD904E574BEB1B"]
+			description: ["It learns from what happens to you."]
+			id: "1431A7DB1D178E85"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "5896DE0E247BBE75"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "1992B2E507D85C54"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+				{
+					id: "39A52C855256B9CB"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "16EAB3CEB73497CA"
+					item: {
+						Count: 1b
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "bloodmagic:livingplate"
+								}
+								{
+									Count: 1b
+									id: "bloodmagic:livinghelmet"
+								}
+								{
+									Count: 1b
+									id: "bloodmagic:livingleggings"
+								}
+								{
+									Count: 1b
+									id: "bloodmagic:livingboots"
+								}
+							]
+						}
+					}
+					title: "Any of These"
+					type: "item"
+				}
+			]
+			title: "Living Armour"
+			x: -4.88d
+			y: -3.6d
+		}
+		{
+			dependencies: ["1431A7DB1D178E85"]
+			description: ["Will in solid form. Grows on a crystallizer."]
+			id: "707D05F740D1B67F"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "7459AA463EC43ABB"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "3414F7EFCCFA22D8"
+					item: "minecraft:redstone_block"
+					type: "item"
+				}
+				{
+					id: "5910634193B4D45B"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "37B7129B0B806F6E"
+					item: "bloodmagic:rawdemoncrystal"
+					count: 2L
+					type: "item"
+				}
+			]
+			title: "Demon Crystals"
+			x: -3.12d
+			y: -3.6d
+		}
+		{
+			dependencies: ["707D05F740D1B67F"]
+			description: ["Transport through the air."]
+			id: "78052364198D9EC3"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "14F4BA3A0F1A7F0C"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					id: "7E874686ECB0EC75"
+					item: "minecraft:ghast_tear"
+					type: "item"
+				}
+				{
+					id: "53F2E31C141287A0"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "59A1B3FE86CA9575"
+					item: "bloodmagic:masterroutingnode"
+					type: "item"
+				}
+				{
+					id: "31803C034AD53A71"
+					item: "bloodmagic:itemroutingnode"
+					count: 2L
+					type: "item"
+				}
+			]
+			title: "Routing Nodes"
+			x: -1.38d
+			y: -3.6d
+		}
+		{
+			dependencies: ["75B706605CA73259"]
+			description: ["From Animus. It comes back."]
+			id: "5F9220F460A8353B"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "7CF049038FAD10F6"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "542F226D5DB5CFD4"
+					item: "minecraft:obsidian"
+					type: "item"
+				}
+				{
+					id: "1105CD95D677718E"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "5C50BC16EE59A838"
+					item: "animus:spear_bound"
+					type: "item"
+				}
+			]
+			title: "Bound Spear"
+			x: 0.53d
+			y: 2.4d
+		}
+		{
+			dependencies: ["75B706605CA73259"]
+			description: ["Catches a mob, keeps it."]
+			id: "5A12901C7BEB4B90"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "3413732857CAE075"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "5ECAFA788BE019C8"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+				{
+					id: "72F0BEC825D44600"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "1FBC0655D9640B99"
+					item: "animus:sigil_chains"
+					type: "item"
+				}
+			]
+			title: "Sigil of Chains"
+			x: 0.53d
+			y: 3.6d
+		}
+		{
+			dependencies: ["75B706605CA73259"]
+			description: ["Ars spells that cost blood instead of mana."]
+			id: "3658E0716428CD4F"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "16235245A4A30664"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "7B0DE2081134180B"
+					item: "bigreactors:graphite_ingot"
+					type: "item"
+				}
+				{
+					id: "5893DB615E70AAD9"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "131E2042B016EEAC"
+					item: "tomeofblood:novice_tome_of_blood"
+					type: "item"
+				}
+			]
+			title: "Tome of Blood"
+			x: 1.92d
+			y: 2.4d
+		}
+		{
+			dependencies: ["75B706605CA73259"]
+			description: ["Simulated monsters, real life essence. Somebody thought long about this."]
+			id: "3FE3347A2BDFCFB1"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "783CC59105705F60"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					id: "33C6B2EC7597B017"
+					item: "minecraft:golden_apple"
+					type: "item"
+				}
+				{
+					id: "7E9B84678B9730FC"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "5CE86D5E26105408"
+					item: "sanguine_networks:virtual_sacrificer"
+					type: "item"
+				}
+			]
+			title: "Virtual Sacrificer"
+			x: 1.92d
+			y: 3.6d
+		}
+		{
+			dependencies: ["75B706605CA73259"]
+			description: ["BM Addon lets the ME network craft in the altar."]
+			id: "56D763A7A6F53EAD"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "1CB51F7FA0DD28B1"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "15AD7BC1BA884DFC"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+				{
+					id: "3485C40B8C60F785"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "59B454D4B694417C"
+					item: "bmaddon:blood_altar_assembler"
+					type: "item"
+				}
+			]
+			title: "Altar Assembler"
+			x: 3.32d
+			y: 2.4d
+		}
+		{
+			dependencies: [
+				"39E2387F2DD13C30"
+				"75B706605CA73259"
+			]
+			description: ["You look a little pale."]
+			id: "3BCF63C3A1A5A61C"
+			optional: true
+			rewards: [
+				{
+					count: 10
+					id: "53F426D77EFBCD5B"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					id: "74085C235EDF4FAE"
+					table_id: 3803642281431384652L
+					type: "choice"
+				}
+				{
+					id: "5808CE1A3BCA0C18"
+					type: "xp"
+					xp: 200
+				}
+			]
+			shape: "hexagon"
+			size: 1.75d
+			tasks: [
+				{
+					id: "7B04F33F5AB34488"
+					item: "bloodmagic:reinforcedslate"
+					count: 8L
+					type: "item"
+				}
+				{
+					id: "5084544D9755DD06"
+					item: "bloodmagic:apprenticebloodorb"
+					type: "item"
+				}
+			]
+			title: "Blood Mage"
+			x: 12.03d
+			y: 0.0d
+		}
+	]
+	subtitle: ["Strong magic with an honest price."]
+	title: "Blood \\& Sacrifice"
+}

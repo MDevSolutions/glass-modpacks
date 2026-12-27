@@ -1,0 +1,34 @@
+{
+  "defaultOffset": 0,
+  "spawn": null,
+  "spawns": {
+    "default": {
+      "north": [],
+      "west": [],
+      "east": [],
+      "south": [
+        [
+          1,
+          3,
+          5
+        ]
+      ]
+    }
+  },
+  "spreads": {
+    "default": []
+  },
+  "surroundingBlocks": {
+    "default": []
+  },
+  "templates": [
+    {
+      "name": "default",
+      "desc": "One tree, some dirt. Good luck.",
+      "file": "default.nbt",
+      "spawns": "default",
+      "surroundingBlocks": "default",
+      "spreads": "default"
+    }
+  ]
+}

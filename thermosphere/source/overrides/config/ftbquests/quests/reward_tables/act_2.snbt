@@ -1,0 +1,35 @@
+{
+	icon: "kubejs:thermo_coin"
+	id: "370E33DA79C5156C"
+	loot_size: 1
+	order_index: 1
+	rewards: [
+		{
+			count: 2
+			item: "minecraft:diamond"
+		}
+		{
+			count: 8
+			item: "create:brass_ingot"
+		}
+		{
+			item: "minecraft:golden_apple"
+		}
+		{
+			item: "sophisticatedbackpacks:upgrade_base"
+		}
+		{
+			count: 32
+			item: "minecraft:quartz"
+		}
+		{
+			count: 8
+			item: "minecraft:experience_bottle"
+		}
+		{
+			count: 32
+			item: "create:andesite_alloy"
+		}
+	]
+	title: "Act II Supplies"
+}

@@ -1,0 +1,994 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "fire_water"
+	group: "3248A3B0BDB9E4F3"
+	icon: "exdeorum:porcelain_crucible"
+	id: "395FE2931CD6EB7D"
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["56B2F196B0001D0E"]
+			description: ["Fill it with leaves or saplings and they melt down into water."]
+			id: "5AF6FD007AB5AB1A"
+			rewards: [
+				{
+					count: 3
+					id: "58371440E17E8A53"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "1F6799EF29F37E89"
+					item: "minecraft:string"
+					type: "item"
+				}
+				{
+					id: "32A7F0A99D366915"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "3D0E282D536C227E"
+					item: "exdeorum:oak_crucible"
+					type: "item"
+				}
+			]
+			title: "Oak Crucible"
+			x: -11.15d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5AF6FD007AB5AB1A"]
+			description: ["Three iron ingots and you can finally carry a liquid."]
+			id: "52B411FA81A95080"
+			rewards: [
+				{
+					count: 3
+					id: "79CF917FB5DA9080"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "3A0B132A81138A92"
+					item: "minecraft:apple"
+					type: "item"
+				}
+				{
+					id: "5DE389998FE6BB94"
+					type: "xp"
+					xp: 10
+				}
+			]
+			size: 1.25d
+			tasks: [
+				{
+					id: "7E0F7E4F7E961AC4"
+					item: "minecraft:bucket"
+					type: "item"
+				}
+			]
+			title: "Bucket"
+			x: -9.4d
+			y: 0.0d
+		}
+		{
+			dependencies: ["52B411FA81A95080"]
+			description: ["Two buckets in a two by two hole make an endless pool."]
+			id: "70D7C75DB45D1905"
+			rewards: [
+				{
+					count: 3
+					id: "1C5100C1255138BD"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "30938B80A3574385"
+					item: "exdeorum:grass_seeds"
+					type: "item"
+				}
+				{
+					id: "32FEEF529895DE7A"
+					type: "xp"
+					xp: 10
+				}
+			]
+			size: 1.25d
+			tasks: [
+				{
+					id: "394126810BBD730A"
+					item: "minecraft:water_bucket"
+					type: "item"
+				}
+			]
+			title: "Water, Finally"
+			x: -7.65d
+			y: 0.0d
+		}
+		{
+			dependencies: ["70D7C75DB45D1905"]
+			description: ["Water next to tilled soil. No more watering by hand."]
+			id: "5AF1220C629C24DA"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "756CF7E804A5F23B"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "1AE8FCF4F075AEDE"
+					item: "minecraft:clay_ball"
+					type: "item"
+				}
+				{
+					id: "14A9500654820530"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "7DA1D96EC9C670B8"
+					item: "minecraft:wheat"
+					count: 8L
+					type: "item"
+				}
+			]
+			title: "Farmland"
+			x: -7.65d
+			y: -1.3d
+		}
+		{
+			dependencies: ["70D7C75DB45D1905"]
+			description: ["Drop dust into a barrel of water."]
+			id: "3BE722F7A621BF2A"
+			rewards: [
+				{
+					count: 3
+					id: "5705A6A71C1F26F3"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "34513299A5B91AD8"
+					item: "minecraft:coal"
+					type: "item"
+				}
+				{
+					id: "72AEB3DDF17566AF"
+					type: "xp"
+					xp: 10
+				}
+			]
+			size: 1.25d
+			tasks: [
+				{
+					id: "386CBA637AE45D35"
+					item: "minecraft:clay"
+					type: "item"
+				}
+			]
+			title: "Playing With Clay"
+			x: -5.75d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3BE722F7A621BF2A"]
+			description: ["Mix clay with bone meal, which you can sift from dust."]
+			id: "5D9BABC1B220DA2C"
+			rewards: [
+				{
+					count: 3
+					id: "7731EB6CDED323C7"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "16711247A8FD834F"
+					item: "minecraft:gravel"
+					type: "item"
+				}
+				{
+					id: "343AB1843B57F4D6"
+					type: "xp"
+					xp: 10
+				}
+			]
+			size: 1.25d
+			tasks: [
+				{
+					id: "12BED63EB54E6ADE"
+					item: "exdeorum:porcelain_clay_ball"
+					count: 7L
+					type: "item"
+				}
+			]
+			title: "Porcelain"
+			x: -4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5D9BABC1B220DA2C"]
+			description: ["Shape it, bake it, and you have a pot that can hold molten stone."]
+			id: "1A63C4700F279DFD"
+			rewards: [
+				{
+					count: 3
+					id: "541D6CCAB2ABB4F8"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "1FC51A65DA0E92A4"
+					item: "minecraft:bone"
+					type: "item"
+				}
+				{
+					id: "75F1F79A0A3C25E6"
+					type: "xp"
+					xp: 10
+				}
+			]
+			size: 1.25d
+			tasks: [
+				{
+					id: "5798B17E410915D3"
+					item: "exdeorum:porcelain_crucible"
+					type: "item"
+				}
+			]
+			title: "Porcelain Crucible"
+			x: -2.25d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1A63C4700F279DFD"]
+			description: ["While the furnace is hot anyway. Coke ovens will want a lot of them."]
+			id: "198786B56DBE86DD"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "38E4D2734D197BB2"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "3BDAED6969701ABA"
+					item: "minecraft:glass"
+					type: "item"
+				}
+				{
+					id: "3D1F13507D6A489F"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "16EBC7277BFF6E76"
+					item: "minecraft:brick"
+					count: 16L
+					type: "item"
+				}
+			]
+			title: "Bricks"
+			x: -2.25d
+			y: -1.3d
+		}
+		{
+			dependencies: ["1A63C4700F279DFD"]
+			description: ["A torch under the crucible works. It is slow, but it works."]
+			id: "58A18CF86758BCF2"
+			rewards: [
+				{
+					count: 3
+					id: "3F41201DA604B40B"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "382CC14D1C47A23A"
+					item: "minecraft:bone_meal"
+					type: "item"
+				}
+				{
+					id: "50C56AEBD903CA44"
+					type: "xp"
+					xp: 10
+				}
+			]
+			size: 1.25d
+			tasks: [
+				{
+					id: "596E37DE4997FA64"
+					item: "minecraft:torch"
+					count: 4L
+					type: "item"
+				}
+			]
+			title: "Slow Heat"
+			x: -0.35d
+			y: 0.0d
+		}
+		{
+			dependencies: ["58A18CF86758BCF2"]
+			description: ["Four cobblestone make a bucket. Put lava under the crucible and the next ones go three times faster."]
+			id: "1A27314EF3D3D3F9"
+			rewards: [
+				{
+					count: 3
+					id: "38B4B98FFE8191D8"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "7731EFACAAFC2742"
+					item: "minecraft:oak_sapling"
+					type: "item"
+				}
+				{
+					id: "593ED11BF36ECA47"
+					type: "xp"
+					xp: 10
+				}
+			]
+			size: 1.25d
+			tasks: [
+				{
+					id: "50ABA7D46F8DDD22"
+					item: "minecraft:lava_bucket"
+					type: "item"
+				}
+			]
+			title: "Melt the Rock"
+			x: 1.4d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1A27314EF3D3D3F9"]
+			description: ["Real fire is the best early heat source. Mind the trees."]
+			id: "52999C319AD85930"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "1D0B6E601555B2FD"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "5F797107585756EC"
+					item: "minecraft:dirt"
+					type: "item"
+				}
+				{
+					id: "384DC0CEC326C86F"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "32782B4A1F803FB5"
+					item: "minecraft:flint_and_steel"
+					type: "item"
+				}
+			]
+			title: "Fire Below"
+			x: 1.4d
+			y: -1.3d
+		}
+		{
+			dependencies: ["1A27314EF3D3D3F9"]
+			description: ["Lava in a barrel, then water on top. Ten blocks is a portal frame."]
+			id: "3CF292D1A9810AB8"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "36CBC2C679BC15C4"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "3C61ED529A86647A"
+					item: "minecraft:bread"
+					type: "item"
+				}
+				{
+					id: "1513A42E8DDEDDF5"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "780998376A708EF2"
+					item: "minecraft:obsidian"
+					count: 10L
+					type: "item"
+				}
+			]
+			title: "Obsidian"
+			x: 3.15d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1A27314EF3D3D3F9"]
+			description: ["Lava meets water. You will never run out of stone again."]
+			id: "3FBB29A5D547BA6D"
+			rewards: [
+				{
+					count: 3
+					id: "182FC0AED6499784"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "5A0DF07BCC656586"
+					item: "exdeorum:stone_pebble"
+					type: "item"
+				}
+				{
+					id: "36126B36CD4541BC"
+					type: "xp"
+					xp: 10
+				}
+			]
+			size: 1.25d
+			tasks: [
+				{
+					id: "34F24700C99FAEE5"
+					item: "minecraft:cobblestone"
+					count: 64L
+					type: "item"
+				}
+			]
+			title: "Endless Stone"
+			x: 3.3d
+			y: 1.2d
+		}
+		{
+			dependencies: ["3FBB29A5D547BA6D"]
+			description: ["A generator in a single block, no digging required."]
+			id: "3818EA13C8D2B1CB"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "5C3FEAFA58866A5C"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "7D488056E399A8C7"
+					item: "minecraft:torch"
+					type: "item"
+				}
+				{
+					id: "7C5A5804E1733502"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "16D1D29481AA9055"
+					item: "cobblefordays:tier_1"
+					type: "item"
+				}
+			]
+			title: "Cobble in a Box"
+			x: 5.05d
+			y: 1.2d
+		}
+		{
+			dependencies: ["3818EA13C8D2B1CB"]
+			description: ["Twice as quick. There are five tiers in total."]
+			id: "7661A6690C2D22FE"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "3C11A77299404729"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "5A269CD4EF65C3D3"
+					item: "minecraft:string"
+					type: "item"
+				}
+				{
+					id: "1B88C042319F8A57"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "132D39D3EE19E1ED"
+					item: "cobblefordays:tier_2"
+					type: "item"
+				}
+			]
+			title: "Faster Cobble"
+			x: 6.8d
+			y: 1.2d
+		}
+		{
+			dependencies: ["7661A6690C2D22FE"]
+			description: ["Point a hopper at it and walk away."]
+			id: "378BBA01B4B8A3AE"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "77F59D187243138D"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "56B68A930BDE996F"
+					item: "minecraft:apple"
+					type: "item"
+				}
+				{
+					id: "5CA2CC80AEC9F396"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "5A9C49CEB017BCA2"
+					item: "cobblefordays:tier_3"
+					type: "item"
+				}
+			]
+			title: "Stone Factory"
+			x: 6.8d
+			y: -0.1d
+		}
+		{
+			dependencies: ["7661A6690C2D22FE"]
+			description: ["Machines need windows. So do you."]
+			id: "1C9A51E1B62AD66B"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "7F057A2EF508AA24"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "397E4A0D5F168408"
+					item: "exdeorum:grass_seeds"
+					type: "item"
+				}
+				{
+					id: "33579FFD8BD5FA9F"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "55D43D77990D4E1E"
+					item: "minecraft:glass"
+					count: 16L
+					type: "item"
+				}
+			]
+			title: "Glass"
+			x: 8.55d
+			y: 1.2d
+		}
+		{
+			dependencies: ["70D7C75DB45D1905"]
+			description: ["Sift dirt, then use them on dirt to grow mycelium."]
+			id: "33DC8EF4B95604F6"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "73577679F9067023"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "3D0DB2DBD445B464"
+					item: "minecraft:clay_ball"
+					type: "item"
+				}
+				{
+					id: "5C2C4EFB808F0127"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "37A2FFE107555CEC"
+					item: "exdeorum:mycelium_spores"
+					type: "item"
+				}
+			]
+			title: "Spores"
+			x: -5.75d
+			y: -2.4d
+		}
+		{
+			dependencies: ["33DC8EF4B95604F6"]
+			description: ["A water barrel near mycelium slowly turns purple. Do not drink it."]
+			id: "5D9FC5B27BA3CFC8"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "7EBDCE2E57FBB8CF"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "72782C06D7934ECB"
+					item: "minecraft:coal"
+					type: "item"
+				}
+				{
+					id: "590B36BF77200CF3"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "363CB19AADDD3EAA"
+					item: "exdeorum:witch_water_bucket"
+					type: "item"
+				}
+			]
+			title: "Witch Water"
+			x: -4.0d
+			y: -2.4d
+		}
+		{
+			dependencies: ["5D9FC5B27BA3CFC8"]
+			description: ["Pour lava into witch water. The Nether, without the travel."]
+			id: "1CE1AEC78C34C838"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "340927D82D9DFAB8"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "38F3CC6DACB54BF5"
+					item: "minecraft:gravel"
+					type: "item"
+				}
+				{
+					id: "58BC71FE091052FA"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "3DB9F8DFDB36A8B4"
+					item: "minecraft:netherrack"
+					count: 8L
+					type: "item"
+				}
+			]
+			title: "Netherrack"
+			x: -2.25d
+			y: -2.4d
+		}
+		{
+			dependencies: ["1CE1AEC78C34C838"]
+			description: ["Sand dropped into witch water."]
+			id: "7DD0F5230AD84970"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "52E2A489F90F7D50"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "5CC4EB86A0500725"
+					item: "minecraft:bone"
+					type: "item"
+				}
+				{
+					id: "1C58FF5681D3383C"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "3EF387E5BFE175E8"
+					item: "minecraft:soul_sand"
+					count: 8L
+					type: "item"
+				}
+			]
+			title: "Soul Sand"
+			x: -0.5d
+			y: -2.4d
+		}
+		{
+			dependencies: ["7DD0F5230AD84970"]
+			description: ["Sift soul sand. No portal needed."]
+			id: "314B51B124E6C1FF"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "723CB1D106C7A7BD"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "36B1AE1593A4089F"
+					item: "minecraft:glass"
+					type: "item"
+				}
+				{
+					id: "17817ABF0B8D1B8A"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "74AB5D3CDAF0422E"
+					item: "minecraft:quartz"
+					count: 8L
+					type: "item"
+				}
+			]
+			title: "Quartz From Nothing"
+			x: 1.25d
+			y: -2.4d
+		}
+		{
+			dependencies: ["314B51B124E6C1FF"]
+			description: ["Glowstone dust in a barrel of lava. The universe has strange rules."]
+			id: "11EEE42CBDE3424D"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "1BCE0B9C2D07349B"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "56F6BD3EDBCF69F7"
+					item: "minecraft:bone_meal"
+					type: "item"
+				}
+				{
+					id: "54C5D9E9DED9D500"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "39184D05B8D6FF64"
+					item: "minecraft:end_stone"
+					count: 8L
+					type: "item"
+				}
+			]
+			title: "End Stone"
+			x: 3.0d
+			y: -2.4d
+		}
+		{
+			dependencies: ["11EEE42CBDE3424D"]
+			description: ["Witch water into lava, the other way around."]
+			id: "5F43F80E3549B653"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "3A27557634B161E7"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "10764C4C3F631FA8"
+					item: "minecraft:oak_sapling"
+					type: "item"
+				}
+				{
+					id: "7C52412F3D88B69D"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "388E2BA1268234DD"
+					item: "minecraft:blackstone"
+					count: 8L
+					type: "item"
+				}
+			]
+			title: "Blackstone"
+			x: 4.75d
+			y: -2.4d
+		}
+		{
+			dependencies: ["70D7C75DB45D1905"]
+			description: ["Paper, and later spell books."]
+			id: "326EBE1AD311353F"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "56AADAB55E61977A"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "5F6FD8A27FB1B2DE"
+					item: "minecraft:dirt"
+					type: "item"
+				}
+				{
+					id: "7E1E8A614F2AD447"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "59BB9F69AB525AFD"
+					item: "minecraft:sugar_cane"
+					count: 4L
+					type: "item"
+				}
+			]
+			title: "Sugar Cane"
+			x: -5.75d
+			y: 1.2d
+		}
+		{
+			dependencies: ["70D7C75DB45D1905"]
+			description: ["Sift sand with an iron mesh. Dried kelp becomes conveyor belts."]
+			id: "1BE851AFF76DF300"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "593A358251202C9D"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "5BF669B75825779C"
+					item: "minecraft:bread"
+					type: "item"
+				}
+				{
+					id: "51D2C5FBAA7EB70E"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "79D12BC0D1B95C4C"
+					item: "minecraft:dried_kelp"
+					count: 8L
+					type: "item"
+				}
+			]
+			title: "Kelp"
+			x: -5.75d
+			y: 2.4d
+		}
+		{
+			dependencies: [
+				"3FBB29A5D547BA6D"
+				"70D7C75DB45D1905"
+			]
+			description: [
+				"Endless water, endless stone. Water can push a wheel, and a wheel can push everything else."
+				""
+				"&7Opens: Rotation, Green Thumb, First Spells&r"
+			]
+			id: "1617D86743F97753"
+			rewards: [
+				{
+					count: 10
+					id: "59C65577A3C6AEEC"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					id: "39E4AC85DF199DDB"
+					table_id: 9069394377884102190L
+					type: "choice"
+				}
+				{
+					id: "7ADB1FCDD09A85E0"
+					type: "xp"
+					xp: 40
+				}
+			]
+			shape: "hexagon"
+			size: 1.75d
+			tasks: [
+				{
+					id: "791C1D56E0947D9B"
+					item: "minecraft:water_bucket"
+					count: 2L
+					type: "item"
+				}
+				{
+					id: "756087F5F8EC836F"
+					item: "minecraft:cobblestone"
+					count: 64L
+					type: "item"
+				}
+			]
+			title: "Ready for Machines"
+			x: 11.15d
+			y: 0.6d
+		}
+	]
+	subtitle: ["Two liquids that make everything else possible."]
+	title: "★ Fire \\& Water"
+}

@@ -1,0 +1,26 @@
+{
+  "formatVersion": 1,
+  "name": "Glass Modpacks",
+  "packs": [
+    {
+      "id": "thermosphere",
+      "name": "Thermosphere",
+      "author": "MDevSolutions",
+      "summary": "Tech-first skyblock: Thermal, Applied Energistics 2, Extreme Reactors and Mystical Agriculture, with magic on the side. 50 chapters and over 1600 quests lead from one tree to the endgame.",
+      "logo": "thermosphere/logo.png",
+      "url": "https://github.com/MDevSolutions/glass-modpacks/tree/HEAD/thermosphere",
+      "versions": [
+        {
+          "version": "1.1.0",
+          "date": "2026-12-27",
+          "minecraft": "1.20.1",
+          "loader": "forge",
+          "file": "thermosphere/releases/Thermosphere-1.1.0.zip",
+          "size": 4627643,
+          "sha1": "974835b4910209b9d4ae1f41c66b75bf54802b50",
+          "changelog": "Custom main menu and loading screen."
+        }
+      ]
+    }
+  ]
+}

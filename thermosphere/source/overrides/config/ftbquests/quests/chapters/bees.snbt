@@ -1,0 +1,1315 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "bees"
+	group: "39C8BB1E3CC54F30"
+	icon: "productivebees:honey_treat"
+	id: "7BDC8D359B98828A"
+	order_index: 33
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["14AF55528FA8763A"]
+			description: [
+				"Trees grown next to flowers carry nests. Smoke first, then honeycomb."
+				""
+				"&7This chapter is optional.&r"
+			]
+			id: "5C98B93C7A3F4C39"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "3D91964FDF8377B3"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "32D79785BDDE8234"
+					item: "minecraft:ender_pearl"
+					type: "item"
+				}
+				{
+					id: "32B634E6A577CCAD"
+					type: "xp"
+					xp: 40
+				}
+			]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "38AF62EE1D8C6A3A"
+					item: "minecraft:oak_sapling"
+					count: 4L
+					type: "item"
+				}
+				{
+					id: "50E2C546A36037B0"
+					item: "minecraft:beehive"
+					type: "item"
+				}
+			]
+			title: "First Buzz"
+			x: -9.25d
+			y: -2.95d
+		}
+		{
+			dependencies: ["5C98B93C7A3F4C39"]
+			description: ["Catch a bee, carry a bee, release a bee."]
+			id: "77EB736B8B8FBE45"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "7A283707068A9B36"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "33841FB8527DF3EF"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+				{
+					id: "58D95A2B3468F9A3"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "104ABB610F576206"
+					item: "productivebees:bee_cage"
+					count: 4L
+					type: "item"
+				}
+			]
+			title: "Bee Cage"
+			x: -7.5d
+			y: -2.95d
+		}
+		{
+			dependencies: ["77EB736B8B8FBE45"]
+			description: ["The same one, for as long as you like."]
+			id: "51C9478BB6850A9A"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "705CC178C1B88A2C"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "5B8E8E3498DFB34F"
+					item: "minecraft:golden_carrot"
+					type: "item"
+				}
+				{
+					id: "54A9D80B83756A95"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "1187D356D2865B2D"
+					item: "productivebees:sturdy_bee_cage"
+					type: "item"
+				}
+			]
+			title: "Sturdy Cage"
+			x: -5.75d
+			y: -2.95d
+		}
+		{
+			dependencies: ["51C9478BB6850A9A"]
+			description: ["Put a nest somewhere sensible, click it with a honey treat, and wait for a guest."]
+			id: "1574520A33A461B6"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "7B9F297F1688AD00"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "3072CB5386F1AAC4"
+					item: "mysticalagriculture:inferium_essence"
+					type: "item"
+				}
+				{
+					id: "52A4F5BF7FED9090"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "19F4D029EEBF3E4D"
+					item: {
+						Count: 1b
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "productivebees:stone_nest"
+								}
+								{
+									Count: 1b
+									id: "productivebees:sand_nest"
+								}
+								{
+									Count: 1b
+									id: "productivebees:oak_wood_nest"
+								}
+								{
+									Count: 1b
+									id: "productivebees:gravel_nest"
+								}
+								{
+									Count: 1b
+									id: "productivebees:coarse_dirt_nest"
+								}
+								{
+									Count: 1b
+									id: "productivebees:slimy_nest"
+								}
+								{
+									Count: 1b
+									id: "productivebees:nether_quartz_nest"
+								}
+								{
+									Count: 1b
+									id: "productivebees:glowstone_nest"
+								}
+								{
+									Count: 1b
+									id: "productivebees:end_stone_nest"
+								}
+								{
+									Count: 1b
+									id: "productivebees:obsidian_nest"
+								}
+							]
+						}
+					}
+					title: "Any of These"
+					type: "item"
+				}
+			]
+			title: "Solitary Nests"
+			x: -4.0d
+			y: -2.95d
+		}
+		{
+			dependencies: ["1574520A33A461B6"]
+			description: ["Bribery for insects."]
+			id: "5BA18C2DCCDDC8F6"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "3824AD3650A8D5C5"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "39AFEC82C7BEA47D"
+					item: "minecraft:redstone_block"
+					type: "item"
+				}
+				{
+					id: "5B5265FAAAC4D219"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "1A460EB261E5AE6D"
+					item: "productivebees:honey_treat"
+					count: 4L
+					type: "item"
+				}
+			]
+			title: "Honey Treat"
+			x: -2.25d
+			y: -2.95d
+		}
+		{
+			dependencies: ["5BA18C2DCCDDC8F6"]
+			description: ["Finds nests nearby. On your island, that means yours."]
+			id: "3D506E94EEC8FF90"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "55A4C61AF8FB6724"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "1DDAAB9D28D32940"
+					item: "minecraft:glowstone"
+					type: "item"
+				}
+				{
+					id: "3CAFE98ABD59DB39"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "12923EEDF34F2A00"
+					item: "productivebees:nest_locator"
+					type: "item"
+				}
+			]
+			title: "Nest Locator"
+			x: -2.25d
+			y: -4.25d
+		}
+		{
+			dependencies: ["77EB736B8B8FBE45"]
+			description: ["Combs go straight into its inventory."]
+			id: "1D0B63D788CD5CE8"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "7AF0A6B8A6BCE5A6"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "720009640994B179"
+					item: "thermal:cinnabar"
+					type: "item"
+				}
+				{
+					id: "35B14B38A54B6D69"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "1B37B509B43FD477"
+					item: "productivebees:advanced_oak_beehive"
+					type: "item"
+				}
+			]
+			title: "Advanced Hive"
+			x: -5.6d
+			y: -0.55d
+		}
+		{
+			dependencies: ["1D0B63D788CD5CE8"]
+			description: ["Two more bees and room for upgrades."]
+			id: "701C36B67B0F5A02"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "5246F8EE80F58454"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5658712030BABC30"
+					item: "minecraft:blaze_rod"
+					type: "item"
+				}
+				{
+					id: "7F232EC1D4934B11"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "33566EA29CB19F37"
+					item: "productivebees:expansion_box_oak"
+					type: "item"
+				}
+			]
+			title: "Expansion Box"
+			x: -3.85d
+			y: -0.55d
+		}
+		{
+			dependencies: ["701C36B67B0F5A02"]
+			description: ["Flowers on a plate, so the garden can be small."]
+			id: "353DBF6BE36AA60C"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "3A6F1F52AC393DD0"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 32
+					id: "1C7D7EEACF060444"
+					item: "minecraft:quartz"
+					type: "item"
+				}
+				{
+					id: "1FF0611A0FC4C567"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "30FB2347EAFAAFEE"
+					item: "productivebees:feeder"
+					type: "item"
+				}
+			]
+			title: "Feeder"
+			x: -3.85d
+			y: -1.85d
+		}
+		{
+			dependencies: ["701C36B67B0F5A02"]
+			description: ["A bee in a jar. It just looks at you."]
+			id: "1EE29FE02D445702"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "74D88E6E8712741D"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "30347AE5E150D754"
+					item: "ae2:sky_stone_block"
+					type: "item"
+				}
+				{
+					id: "5966CB42CA8A2B7D"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "7D1B4132D00B508E"
+					item: "productivebees:jar_oak"
+					type: "item"
+				}
+			]
+			title: "Jar"
+			x: -3.85d
+			y: 0.75d
+		}
+		{
+			dependencies: ["701C36B67B0F5A02"]
+			description: ["For cookies, slime and generators."]
+			id: "5A28EF58AF52BEB1"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "1B0FDAC7241C6BD4"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "1CEED56F4D59B9FF"
+					item: "mysticalagriculture:mystical_fertilizer"
+					type: "item"
+				}
+				{
+					id: "73595549E5B88A58"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "5A6540039AFAA965"
+					item: "minecraft:honey_bottle"
+					count: 4L
+					type: "item"
+				}
+			]
+			title: "Honey Farm"
+			x: -2.6d
+			y: -1.85d
+		}
+		{
+			dependencies: ["5BA18C2DCCDDC8F6"]
+			description: ["Sorts genes, because there will be hundreds."]
+			id: "58C851E990CA2A61"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "5477C597492987DE"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "72CE541124BE1576"
+					item: "minecraft:slime_ball"
+					type: "item"
+				}
+				{
+					id: "7927233D853E67BB"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "7E78097F543A4357"
+					item: "productivebees:gene_indexer"
+					type: "item"
+				}
+			]
+			title: "Gene Indexer"
+			x: -0.35d
+			y: -2.95d
+		}
+		{
+			dependencies: ["58C851E990CA2A61"]
+			description: ["Press a bee under a piston. It is kinder than it sounds. A little."]
+			id: "31CE38D9649866CC"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "198890F30F8AC4BF"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "7B68CDC6AA4F8380"
+					item: "minecraft:lapis_block"
+					type: "item"
+				}
+				{
+					id: "14F77EDA3CA82910"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "59323A21B83A34C1"
+					item: "productivebees:bottler"
+					type: "item"
+				}
+			]
+			title: "Gene Bottle"
+			x: 1.4d
+			y: -2.95d
+		}
+		{
+			dependencies: ["31CE38D9649866CC"]
+			description: ["Turns eggs and genes into adult bees."]
+			id: "39EC8AF5FEF1BE66"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "189EAF2B7A40CF5F"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "5DC5FE0EA764B641"
+					item: "ae2:certus_quartz_crystal"
+					type: "item"
+				}
+				{
+					id: "7245E9107C48F713"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "32F1C5EF07619FAB"
+					item: "productivebees:incubator"
+					type: "item"
+				}
+			]
+			title: "Incubator"
+			x: 3.15d
+			y: -2.95d
+		}
+		{
+			dependencies: ["39EC8AF5FEF1BE66"]
+			description: ["Two bees and a flower, on repeat."]
+			id: "7C9C1439917553D0"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "5C6EB157B4FD892F"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "139784D0816BF283"
+					item: "minecraft:ender_pearl"
+					type: "item"
+				}
+				{
+					id: "33B7CAC5FA9D9B7D"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "51185F500C47B934"
+					item: "productivebees:breeding_chamber"
+					type: "item"
+				}
+			]
+			title: "Breeding Chamber"
+			x: 4.9d
+			y: -2.95d
+		}
+		{
+			dependencies: ["7C9C1439917553D0"]
+			description: ["Start with bees that love stone and ore. Every comb is a different material."]
+			id: "7AC21B96C0A4D337"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "7635A0D40BB78544"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "7AE11144B55BEEC7"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+				{
+					id: "153C9CA9FB522E9B"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "102752AEA2C8F643"
+					item: "productivebees:configurable_honeycomb"
+					count: 2L
+					type: "item"
+				}
+			]
+			title: "Quarry Bee"
+			x: 6.65d
+			y: -2.95d
+		}
+		{
+			dependencies: ["1D0B63D788CD5CE8"]
+			description: ["Combs become ore, dust, wax and honey."]
+			id: "3B38330F8983D70E"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "5F14DCD0D812DF6A"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "1490F21A329B6EA3"
+					item: "minecraft:golden_carrot"
+					type: "item"
+				}
+				{
+					id: "7769923E465F552D"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "7BEC4D9B94162FAE"
+					item: "productivebees:centrifuge"
+					type: "item"
+				}
+			]
+			title: "Centrifuge"
+			x: -3.7d
+			y: 1.85d
+		}
+		{
+			dependencies: ["3B38330F8983D70E"]
+			description: ["With electricity."]
+			id: "7584B017FD1A408C"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "123E380004C882A9"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "31B9764C704527FB"
+					item: "mysticalagriculture:inferium_essence"
+					type: "item"
+				}
+				{
+					id: "1CB521D99913DE33"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "79C70E27D1B3A8D1"
+					item: "productivebees:powered_centrifuge"
+					type: "item"
+				}
+			]
+			title: "Powered Centrifuge"
+			x: -1.95d
+			y: 1.85d
+		}
+		{
+			dependencies: ["7584B017FD1A408C"]
+			description: ["Whole blocks of combs at once."]
+			id: "776426E892B2F0AE"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "1AE5C24C6935F0F7"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5BD9E045ED2518F6"
+					item: "minecraft:redstone_block"
+					type: "item"
+				}
+				{
+					id: "1BC0243A0D6D1B7A"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "1FCA843AD1722DE0"
+					item: "productivebees:heated_centrifuge"
+					type: "item"
+				}
+			]
+			title: "Heated Centrifuge"
+			x: -0.2d
+			y: 1.85d
+		}
+		{
+			dependencies: ["776426E892B2F0AE"]
+			description: ["For candles, rails and more wax."]
+			id: "5038E45F6C1ABE82"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "779805AD3A6DCBEA"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "1CABCD8D8279AB84"
+					item: "minecraft:glowstone"
+					type: "item"
+				}
+				{
+					id: "3104FAA86594550B"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "7810F882231B7B93"
+					item: "productivebees:wax"
+					count: 8L
+					type: "item"
+				}
+			]
+			title: "Wax"
+			x: 1.55d
+			y: 1.85d
+		}
+		{
+			dependencies: ["5038E45F6C1ABE82"]
+			description: ["Iron bees, gold bees, diamond bees. Each new one comes from two you already have."]
+			id: "7722C440AC95BD9F"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "3EF322FBFA4BA63C"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "37CA6923B0A0A1B0"
+					item: "thermal:cinnabar"
+					type: "item"
+				}
+				{
+					id: "151988BD99156B06"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "56B40F969F1E6598"
+					item: "productivebees:configurable_honeycomb"
+					count: 16L
+					type: "item"
+				}
+			]
+			title: "Resource Combs"
+			x: 3.3d
+			y: 1.85d
+		}
+		{
+			dependencies: ["7722C440AC95BD9F"]
+			description: ["Nine combs, half the time."]
+			id: "50689F7934C3C145"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "5CEE390BAA9503BE"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5A7BF67B6E7FE581"
+					item: "minecraft:blaze_rod"
+					type: "item"
+				}
+				{
+					id: "506F2EA8A61557DB"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "72B127C8EBB9ABC8"
+					item: "productivebees:configurable_comb"
+					type: "item"
+				}
+			]
+			title: "Comb Blocks"
+			x: 3.3d
+			y: 0.55d
+		}
+		{
+			dependencies: ["701C36B67B0F5A02"]
+			description: ["For all the ones below."]
+			id: "18DDE7DEE4BAA44F"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "717ED72D2A280891"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 32
+					id: "5F46FE7692C8D707"
+					item: "minecraft:quartz"
+					type: "item"
+				}
+				{
+					id: "14F531003CE00A8F"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "120DE4F6E247577F"
+					item: "productivebees:upgrade_base"
+					count: 2L
+					type: "item"
+				}
+			]
+			title: "Upgrade Base"
+			x: -1.95d
+			y: 3.05d
+		}
+		{
+			dependencies: ["701C36B67B0F5A02"]
+			description: ["More combs."]
+			id: "19F58FFE5D384564"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "335A99BA8FB65C57"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "781A6CA772350D99"
+					item: "ae2:sky_stone_block"
+					type: "item"
+				}
+				{
+					id: "511D1094B4474507"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "545B78D96E7BCB57"
+					item: "productivebees:upgrade_productivity"
+					count: 2L
+					type: "item"
+				}
+			]
+			title: "Productivity"
+			x: -1.95d
+			y: 4.25d
+		}
+		{
+			dependencies: ["701C36B67B0F5A02"]
+			description: ["Shorter trips."]
+			id: "3A60939DC90B230F"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "3331F2240BBE0463"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5C27D6FC46A5079D"
+					item: "mysticalagriculture:mystical_fertilizer"
+					type: "item"
+				}
+				{
+					id: "37E047A737DF1023"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "1F7A56DD16750C4D"
+					item: "productivebees:upgrade_time"
+					count: 2L
+					type: "item"
+				}
+			]
+			title: "Time"
+			x: -0.55d
+			y: 3.05d
+		}
+		{
+			dependencies: ["701C36B67B0F5A02"]
+			description: ["Babies."]
+			id: "563AA62B0A9D8916"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "109CAFC5F13EED79"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "58AB3B5D1292E404"
+					item: "minecraft:slime_ball"
+					type: "item"
+				}
+				{
+					id: "54D8044D7690213D"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "78376F92D1632303"
+					item: "productivebees:upgrade_breeding"
+					type: "item"
+				}
+			]
+			title: "Breeding"
+			x: -0.55d
+			y: 4.25d
+		}
+		{
+			dependencies: ["701C36B67B0F5A02"]
+			description: ["Bees can go on holiday."]
+			id: "128001CDF05C3899"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "5D0A491DD2974DC7"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "7B39A1FE7ADE0524"
+					item: "minecraft:lapis_block"
+					type: "item"
+				}
+				{
+					id: "3BDD5BDD3FCD90C1"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "73C26D132C84C7EC"
+					item: "productivebees:upgrade_range"
+					type: "item"
+				}
+			]
+			title: "Range"
+			x: 0.85d
+			y: 3.05d
+		}
+		{
+			dependencies: ["701C36B67B0F5A02"]
+			description: ["Not that one."]
+			id: "1A8BAF059BCFCB5C"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "34207F75520C1633"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "11602F4A83928906"
+					item: "ae2:certus_quartz_crystal"
+					type: "item"
+				}
+				{
+					id: "77394582AA0ABF59"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "71064D110BD01D7B"
+					item: "productivebees:upgrade_filter"
+					type: "item"
+				}
+			]
+			title: "Filter"
+			x: 0.85d
+			y: 4.25d
+		}
+		{
+			dependencies: ["701C36B67B0F5A02"]
+			description: ["The bees stay at home and only think about work. Good for your frame rate."]
+			id: "722ADA5526DBEE1B"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "35A3DFE79403F4EF"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "5BE77FD8F879597A"
+					item: "minecraft:ender_pearl"
+					type: "item"
+				}
+				{
+					id: "5F92F3EFA3DF4D40"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "3C2734F78636E8D3"
+					item: "productivebees:upgrade_simulator"
+					type: "item"
+				}
+			]
+			title: "Simulator"
+			x: 2.25d
+			y: 3.05d
+		}
+		{
+			dependencies: ["701C36B67B0F5A02"]
+			description: ["The end of the line."]
+			id: "1AF9A1663107D047"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "3A015F732F09EFB9"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "53397FEAAFB02FC1"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+				{
+					id: "57B8A6805063E0C3"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "777302B8352BF443"
+					item: "productivebees:upgrade_productivity_4"
+					type: "item"
+				}
+			]
+			title: "Omega Productivity"
+			x: 2.25d
+			y: 4.25d
+		}
+		{
+			dependencies: ["3B38330F8983D70E"]
+			description: ["Honey to flux."]
+			id: "1E0C989CAF7026F8"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "10A42D9C8BAF0107"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "382A9316F2498C74"
+					item: "minecraft:golden_carrot"
+					type: "item"
+				}
+				{
+					id: "709C1FF2AF561C33"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "1E63FFA934617218"
+					item: {
+						Count: 1b
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "productivebees:honey_generator"
+								}
+								{
+									Count: 1b
+									id: "generatorgalore:honey_generator"
+								}
+							]
+						}
+					}
+					title: "Any of These"
+					type: "item"
+				}
+			]
+			title: "Honey Generator"
+			x: -1.8d
+			y: -0.55d
+		}
+		{
+			dependencies: ["3B38330F8983D70E"]
+			description: ["Pull the pin, hear the buzz."]
+			id: "3433AF756BAF1B3E"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "5A92453957A74B68"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "17CBE968523169BA"
+					item: "mysticalagriculture:inferium_essence"
+					type: "item"
+				}
+				{
+					id: "17392C8BD08E3D84"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "5EC87A2F61FC4887"
+					item: "productivebees:bee_bomb"
+					type: "item"
+				}
+			]
+			title: "Bee Bomb"
+			x: -1.8d
+			y: 0.65d
+		}
+		{
+			dependencies: ["3B38330F8983D70E"]
+			description: ["More bees, less walking."]
+			id: "10AB1922214B3DDD"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "7B2C2887EEA33DE2"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "160D1E2EC583069D"
+					item: "minecraft:redstone_block"
+					type: "item"
+				}
+				{
+					id: "181D0BE2EE598A54"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "53AC97181714F271"
+					item: "productivebees:expansion_box_oak"
+					count: 2L
+					type: "item"
+				}
+			]
+			title: "Bee Nest Helper"
+			x: -0.4d
+			y: -0.55d
+		}
+		{
+			dependencies: [
+				"3B38330F8983D70E"
+				"7722C440AC95BD9F"
+			]
+			description: ["They never complain, and they never take a day off."]
+			id: "71FB55292B98C893"
+			optional: true
+			rewards: [
+				{
+					count: 10
+					id: "1BED78ACBEA236CA"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					id: "7AC1C8B4C822A795"
+					table_id: 3806638009867032530L
+					type: "choice"
+				}
+				{
+					id: "3B0DCD4A1B14057D"
+					type: "xp"
+					xp: 160
+				}
+			]
+			shape: "hexagon"
+			size: 1.75d
+			tasks: [
+				{
+					id: "13BE2A048251A3FF"
+					item: "productivebees:configurable_honeycomb"
+					count: 32L
+					type: "item"
+				}
+				{
+					id: "5C2AF9C0ABE8F38E"
+					item: "productivebees:centrifuge"
+					type: "item"
+				}
+			]
+			title: "Beekeeper"
+			x: 9.25d
+			y: 1.85d
+		}
+	]
+	subtitle: ["They work for flowers."]
+	title: "Bees"
+}

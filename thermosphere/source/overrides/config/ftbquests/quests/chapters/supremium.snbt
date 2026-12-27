@@ -1,0 +1,1461 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "supremium"
+	group: "7C5F48267AA29259"
+	icon: "mysticalagriculture:supremium_essence"
+	id: "51BA9D1C776DB114"
+	order_index: 48
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"76CB252E5E08EFFD"
+				"32D1C75FCB37D223"
+			]
+			description: [
+				"Good soil for expensive seeds."
+				""
+				"&7This chapter is optional.&r"
+			]
+			id: "54439CE61D120753"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "7227FDE1EB3FE04D"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "1423D566A4CFE9A7"
+					item: "minecraft:lapis_block"
+					type: "item"
+				}
+				{
+					id: "182F398C31C6E384"
+					type: "xp"
+					xp: 60
+				}
+			]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "14F4D1A9239E2589"
+					item: "mysticalagriculture:imperium_farmland"
+					count: 4L
+					type: "item"
+				}
+			]
+			title: "Imperium Soil"
+			x: -8.38d
+			y: 1.85d
+		}
+		{
+			dependencies: ["54439CE61D120753"]
+			description: ["Imperium in bulk."]
+			id: "3C9E493BF8339194"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "314F46EFB2595EEC"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "164D0577A75B3309"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+				{
+					id: "76B2FF8A450A208C"
+					type: "xp"
+					xp: 60
+				}
+			]
+			tasks: [
+				{
+					id: "1F84F97AD66DD4DB"
+					item: "matc:imperium_crystal"
+					type: "item"
+				}
+			]
+			title: "Imperium Crystal"
+			x: -6.62d
+			y: 1.85d
+		}
+		{
+			dependencies: ["3C9E493BF8339194"]
+			description: ["Four of these are the farm path to the Synthesis Core."]
+			id: "1D2EE9628881EFA4"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "1108C68A0DDD4482"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "35559F3AE02C1F8C"
+					item: "mysticalagriculture:mystical_fertilizer"
+					type: "item"
+				}
+				{
+					id: "51EDAC4F1AB0FF05"
+					type: "xp"
+					xp: 60
+				}
+			]
+			tasks: [
+				{
+					id: "31AB10FDAD900413"
+					item: "mysticalagriculture:supremium_essence"
+					count: 4L
+					type: "item"
+				}
+			]
+			title: "Supremium Essence"
+			x: -4.88d
+			y: 1.85d
+		}
+		{
+			dependencies: [
+				"1D2EE9628881EFA4"
+				"38D4F8C2FFC43BF9"
+			]
+			description: [
+				"It needs the Synthesis Core for insanium."
+				""
+				"&7Needs the Synthesis Core.&r"
+			]
+			id: "11413F363112B437"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "143E59802A658066"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "30D71725C922B591"
+					item: "minecraft:golden_apple"
+					type: "item"
+				}
+				{
+					id: "17112E37A76F0785"
+					type: "xp"
+					xp: 60
+				}
+			]
+			tasks: [
+				{
+					id: "5B20FDAC514CDCEA"
+					item: "matc:supremium_crystal"
+					type: "item"
+				}
+			]
+			title: "Supremium Crystal"
+			x: -3.12d
+			y: 1.85d
+		}
+		{
+			dependencies: ["11413F363112B437"]
+			description: ["The best one."]
+			id: "77262219CEF11777"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "52A193F575C0D4B2"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "59EC1469A59AD9F0"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+				{
+					id: "55CE774146F29D99"
+					type: "xp"
+					xp: 60
+				}
+			]
+			tasks: [
+				{
+					id: "1B834E595DE6CC05"
+					item: "mysticalagriculture:supremium_growth_accelerator"
+					count: 2L
+					type: "item"
+				}
+			]
+			title: "Supremium Accelerator"
+			x: -1.38d
+			y: 1.85d
+		}
+		{
+			dependencies: ["77262219CEF11777"]
+			description: ["The best soil."]
+			id: "7CE395C009FCA135"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "53DD32834CFB0D7C"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "58A709E78E7E7278"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+				{
+					id: "58EB7949044279E5"
+					type: "xp"
+					xp: 60
+				}
+			]
+			tasks: [
+				{
+					id: "58B8793E0CEAEAF9"
+					item: "mysticalagriculture:supremium_farmland"
+					count: 4L
+					type: "item"
+				}
+			]
+			title: "Supremium Farmland"
+			x: 0.38d
+			y: 1.85d
+		}
+		{
+			dependencies: ["54439CE61D120753"]
+			description: ["Thermal's best metal."]
+			id: "36850094E866261F"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "7E637E1FB1E9E27A"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "1F9B3DB0CF71EE91"
+					item: "mysticalagriculture:mystical_fertilizer"
+					type: "item"
+				}
+				{
+					id: "5DC42DBFA9E61332"
+					type: "xp"
+					xp: 30
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "172FC456DCA333D9"
+					item: "mysticalagriculture:enderium_seeds"
+					type: "item"
+				}
+			]
+			title: "Enderium Seeds"
+			x: -6.47d
+			y: 3.05d
+		}
+		{
+			dependencies: ["54439CE61D120753"]
+			description: ["Debris without the debris."]
+			id: "5E89318C347A4523"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "32C0C0320234D562"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					id: "3BF393B15686C045"
+					item: "minecraft:netherite_scrap"
+					type: "item"
+				}
+				{
+					id: "714E16996E5AF9C2"
+					type: "xp"
+					xp: 30
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "161F35760D737BD2"
+					item: "mysticalagriculture:netherite_seeds"
+					type: "item"
+				}
+			]
+			title: "Netherite Seeds"
+			x: -6.47d
+			y: 4.25d
+		}
+		{
+			dependencies: ["54439CE61D120753"]
+			description: ["A shining pair."]
+			id: "7008DF1E992A4DB9"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "16727175C319856A"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "79B78084ABDA9E59"
+					item: "minecraft:ender_pearl"
+					type: "item"
+				}
+				{
+					id: "7C862415475EF7B6"
+					type: "xp"
+					xp: 30
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "1AC3BF96E7C0957C"
+					item: "mysticalagriculture:signalum_seeds"
+					type: "item"
+				}
+				{
+					id: "105099D9F2E5C67F"
+					item: "mysticalagriculture:lumium_seeds"
+					type: "item"
+				}
+			]
+			title: "Signalum and Lumium"
+			x: -6.47d
+			y: 5.45d
+		}
+		{
+			dependencies: ["54439CE61D120753"]
+			description: ["The flowers stopped talking to you."]
+			id: "52EC37C12E7BA6DA"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "1AA191E3B09414E9"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "1B8EA3ED1100FCC8"
+					item: "minecraft:echo_shard"
+					type: "item"
+				}
+				{
+					id: "3BAD64274C0ECB42"
+					type: "xp"
+					xp: 30
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "57B30D61E5D05ADC"
+					item: "mysticalagriculture:terrasteel_seeds"
+					type: "item"
+				}
+			]
+			title: "Terrasteel Seeds"
+			x: -5.08d
+			y: 3.05d
+		}
+		{
+			dependencies: ["54439CE61D120753"]
+			description: ["Reactor fuel in rows."]
+			id: "7A972649762F55E6"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "1FA1BE96A590F8DB"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "3A44C6DD189AD228"
+					item: "minecraft:glowstone"
+					type: "item"
+				}
+				{
+					id: "35DEF368C8D72053"
+					type: "xp"
+					xp: 30
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "7D0461DFAA6EB9F7"
+					item: "mysticalagriculture:yellorium_seeds"
+					type: "item"
+				}
+			]
+			title: "Yellorium Seeds"
+			x: -5.08d
+			y: 4.25d
+		}
+		{
+			dependencies: ["54439CE61D120753"]
+			description: ["And for the other reactor."]
+			id: "516D04B0D88CCEAC"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "315A58EDB9650987"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "39760BA809CDA271"
+					item: "minecraft:lapis_block"
+					type: "item"
+				}
+				{
+					id: "13B4F43F96344B83"
+					type: "xp"
+					xp: 30
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "12A75911D95461C4"
+					item: "mysticalagriculture:uraninite_seeds"
+					type: "item"
+				}
+			]
+			title: "Uraninite Seeds"
+			x: -5.08d
+			y: 5.45d
+		}
+		{
+			dependencies: ["54439CE61D120753"]
+			description: ["For atomic alloys."]
+			id: "1E091E93EBE73FE4"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "37F986155A944C8F"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "79ECD58BADCB0014"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+				{
+					id: "1AB906F32BA00182"
+					type: "xp"
+					xp: 30
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "19FDA037C32A5A11"
+					item: "mysticalagriculture:refined_obsidian_seeds"
+					type: "item"
+				}
+			]
+			title: "Refined Obsidian Seeds"
+			x: -3.67d
+			y: 3.05d
+		}
+		{
+			dependencies: ["54439CE61D120753"]
+			description: ["For the lamps of the rich."]
+			id: "345CB5DF9CD4F1DB"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "11614D1CB50BF5A0"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "18E21B0118404281"
+					item: "minecraft:golden_apple"
+					type: "item"
+				}
+				{
+					id: "3FDE6DF00C2936E9"
+					type: "xp"
+					xp: 30
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "32A9C105EF98FDCB"
+					item: "mysticalagriculture:refined_glowstone_seeds"
+					type: "item"
+				}
+			]
+			title: "Refined Glowstone Seeds"
+			x: -3.67d
+			y: 4.25d
+		}
+		{
+			dependencies: ["54439CE61D120753"]
+			description: ["No more orbs."]
+			id: "1D9B7F34F1FA96EC"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "3EDDED85D3391904"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "72B10510BBD25E6F"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+				{
+					id: "515FF1BA83709896"
+					type: "xp"
+					xp: 30
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "7AF3481324095C23"
+					item: "mysticalagriculture:energized_steel_seeds"
+					type: "item"
+				}
+			]
+			title: "Energized Steel Seeds"
+			x: -3.67d
+			y: 5.45d
+		}
+		{
+			dependencies: ["54439CE61D120753"]
+			description: ["Crystals grow on trees. Small ones."]
+			id: "11D5CF095D21D6FC"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "3215A0623565C3AA"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "5E62FC6605B54A41"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+				{
+					id: "7BC83CBD92CB9BAA"
+					type: "xp"
+					xp: 30
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "5C92317AE98F4C55"
+					item: {
+						Count: 1b
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "mysticalagriculture:niotic_crystal_seeds"
+								}
+								{
+									Count: 1b
+									id: "mysticalagriculture:spirited_crystal_seeds"
+								}
+								{
+									Count: 1b
+									id: "mysticalagriculture:blazing_crystal_seeds"
+								}
+							]
+						}
+					}
+					title: "Any of These"
+					type: "item"
+				}
+			]
+			title: "Niotic and Spirited"
+			x: -2.28d
+			y: 3.05d
+		}
+		{
+			dependencies: ["54439CE61D120753"]
+			description: ["They tickle."]
+			id: "71F0A3672FAA2538"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "51C46F079449566A"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "5010F54BE726346D"
+					item: "mysticalagriculture:mystical_fertilizer"
+					type: "item"
+				}
+				{
+					id: "1AAE4409BC987971"
+					type: "xp"
+					xp: 30
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "1663EDE4C3302033"
+					item: {
+						Count: 1b
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "mysticalagriculture:flux_infused_ingot_seeds"
+								}
+								{
+									Count: 1b
+									id: "mysticalagriculture:flux_infused_gem_seeds"
+								}
+							]
+						}
+					}
+					title: "Any of These"
+					type: "item"
+				}
+			]
+			title: "Flux-Infused Seeds"
+			x: -2.28d
+			y: 4.25d
+		}
+		{
+			dependencies: ["54439CE61D120753"]
+			description: ["Skulls in a flower bed."]
+			id: "388A3028923E1D1E"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "7FD5809AF26EECA1"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					id: "5DFB60CDC593C67F"
+					item: "minecraft:netherite_scrap"
+					type: "item"
+				}
+				{
+					id: "7E26D08F8656FE82"
+					type: "xp"
+					xp: 30
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "33F4737B7229A2CA"
+					item: "mysticalagriculture:wither_skeleton_seeds"
+					type: "item"
+				}
+			]
+			title: "Wither Skeleton Seeds"
+			x: -2.28d
+			y: 5.45d
+		}
+		{
+			dependencies: ["54439CE61D120753"]
+			description: ["The End, at home."]
+			id: "150C75BC248DC09D"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "34189D15738858C1"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "32B124B51668211C"
+					item: "minecraft:ender_pearl"
+					type: "item"
+				}
+				{
+					id: "1CFCAC224F44E3B2"
+					type: "xp"
+					xp: 30
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "1D503422C51DD77B"
+					item: "mysticalagriculture:draconium_seeds"
+					type: "item"
+				}
+			]
+			title: "Draconium Seeds"
+			x: -0.88d
+			y: 3.05d
+		}
+		{
+			dependencies: ["1D2EE9628881EFA4"]
+			description: ["They need a crux block below. It is a star with leaves."]
+			id: "1B1CE36DE35E0E02"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "31CA7BC77148D1B7"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "3DCAF0A2EEC35E4D"
+					item: "minecraft:echo_shard"
+					type: "item"
+				}
+				{
+					id: "76B637678A890C2A"
+					type: "xp"
+					xp: 60
+				}
+			]
+			tasks: [
+				{
+					id: "3D94D3882CD4AA5E"
+					item: "mysticalagriculture:nether_star_seeds"
+					type: "item"
+				}
+			]
+			title: "Nether Star Seeds"
+			x: -2.97d
+			y: -0.55d
+		}
+		{
+			dependencies: [
+				"1D2EE9628881EFA4"
+				"38D4F8C2FFC43BF9"
+			]
+			description: [
+				"This is that block."
+				""
+				"&7Needs the Synthesis Core.&r"
+			]
+			id: "1EB7F5A3252B6FD7"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "74FC50912331C4E6"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "1795650C7D9C07C5"
+					item: "minecraft:glowstone"
+					type: "item"
+				}
+				{
+					id: "107885E5CC35878D"
+					type: "xp"
+					xp: 60
+				}
+			]
+			tasks: [
+				{
+					id: "36D3907FCAF899A2"
+					item: "mysticalagradditions:nether_star_crux"
+					type: "item"
+				}
+			]
+			title: "Nether Star Crux"
+			x: -2.97d
+			y: 0.65d
+		}
+		{
+			dependencies: ["1D2EE9628881EFA4"]
+			description: ["One egg is never enough."]
+			id: "731FED6249463586"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "74D80E5DB4ED8EDD"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "5DAF692ABBB8506C"
+					item: "minecraft:lapis_block"
+					type: "item"
+				}
+				{
+					id: "3FC0585C82950978"
+					type: "xp"
+					xp: 60
+				}
+			]
+			tasks: [
+				{
+					id: "584AB559A321278F"
+					item: {
+						Count: 1b
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "mysticalagriculture:dragon_egg_seeds"
+								}
+								{
+									Count: 1b
+									id: "mysticalagradditions:dragon_egg_crux"
+								}
+							]
+						}
+					}
+					title: "Any of These"
+					type: "item"
+				}
+			]
+			title: "Dragon Egg Seeds"
+			x: -1.58d
+			y: -0.55d
+		}
+		{
+			dependencies: ["1D2EE9628881EFA4"]
+			description: ["She will not like this."]
+			id: "106BBE4DB69E94EA"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "3B7A63A680E2EEBC"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "58B879F2F496DD59"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+				{
+					id: "3C5AC19EF1AAB9C5"
+					type: "xp"
+					xp: 60
+				}
+			]
+			tasks: [
+				{
+					id: "540F67110B925B76"
+					item: {
+						Count: 1b
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "mysticalagriculture:gaia_spirit_seeds"
+								}
+								{
+									Count: 1b
+									id: "mysticalagradditions:gaia_spirit_crux"
+								}
+							]
+						}
+					}
+					title: "Any of These"
+					type: "item"
+				}
+			]
+			title: "Gaia Spirit Seeds"
+			x: -1.58d
+			y: 0.65d
+		}
+		{
+			dependencies: ["1D2EE9628881EFA4"]
+			description: ["Cheaper than the orb. A little."]
+			id: "1B35173F4E667E14"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "717C915C0D5B42F6"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "14E4C9F1F132170C"
+					item: "minecraft:golden_apple"
+					type: "item"
+				}
+				{
+					id: "3CD53E846AAD5E8A"
+					type: "xp"
+					xp: 60
+				}
+			]
+			tasks: [
+				{
+					id: "1103C6D60CB25F84"
+					item: {
+						Count: 1b
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "mysticalagriculture:nitro_crystal_seeds"
+								}
+								{
+									Count: 1b
+									id: "mysticalagradditions:nitro_crystal_crux"
+								}
+							]
+						}
+					}
+					title: "Any of These"
+					type: "item"
+				}
+			]
+			title: "Nitro Crystal Seeds"
+			x: -0.18d
+			y: -0.55d
+		}
+		{
+			dependencies: ["11413F363112B437"]
+			description: ["Another recipe with the Synthesis Core."]
+			id: "3753774269C40711"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "716BB89D9DF4778A"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "1E177CC1576C0E62"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+				{
+					id: "5216D0D72CC1E07B"
+					type: "xp"
+					xp: 60
+				}
+			]
+			tasks: [
+				{
+					id: "14D3799370E8B800"
+					item: "mysticalagriculture:awakening_altar"
+					type: "item"
+				}
+			]
+			title: "Awakening Altar"
+			x: -1.22d
+			y: -1.75d
+		}
+		{
+			dependencies: ["3753774269C40711"]
+			description: ["They hold the elements."]
+			id: "5DEA520D9FA04238"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "30A6BA05167108F4"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "3D9A4E45C2856CF0"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+				{
+					id: "7DB60847E7BC8222"
+					type: "xp"
+					xp: 60
+				}
+			]
+			tasks: [
+				{
+					id: "3A6B68A120304D11"
+					item: "mysticalagriculture:essence_vessel"
+					count: 4L
+					type: "item"
+				}
+				{
+					id: "5796F0B47746C89C"
+					item: "mysticalagriculture:awakening_pedestal"
+					count: 4L
+					type: "item"
+				}
+			]
+			title: "Essence Vessels"
+			x: 0.53d
+			y: -1.75d
+		}
+		{
+			dependencies: ["5DEA520D9FA04238"]
+			description: ["Woke up like this."]
+			id: "70E2AEAFDB062233"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "5E65CC5DC2B46935"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "50A67ADBFE13E282"
+					item: "mysticalagriculture:mystical_fertilizer"
+					type: "item"
+				}
+				{
+					id: "7657B6041E1CE693"
+					type: "xp"
+					xp: 60
+				}
+			]
+			tasks: [
+				{
+					id: "30AA5069EE6D7A32"
+					item: "mysticalagriculture:awakened_supremium_ingot"
+					type: "item"
+				}
+			]
+			title: "Awakened Supremium"
+			x: 2.28d
+			y: -1.75d
+		}
+		{
+			dependencies: ["70E2AEAFDB062233"]
+			description: ["One tier above the highest."]
+			id: "381447ABA5C5D98F"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "1D514D3FE99C769C"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					id: "3A3E0FB78AABEB51"
+					item: "minecraft:netherite_scrap"
+					type: "item"
+				}
+				{
+					id: "1A7F2BED2760073A"
+					type: "xp"
+					xp: 60
+				}
+			]
+			tasks: [
+				{
+					id: "5716021EFF7AAEAD"
+					item: "mysticalagradditions:insanium_essence"
+					count: 4L
+					type: "item"
+				}
+			]
+			title: "Insanium"
+			x: 4.03d
+			y: -1.75d
+		}
+		{
+			dependencies: ["381447ABA5C5D98F"]
+			description: ["It hums at night."]
+			id: "1450E964F78748BD"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "1DD50E5B3CA913E1"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "7E066A6A25057058"
+					item: "minecraft:ender_pearl"
+					type: "item"
+				}
+				{
+					id: "7181756D6167FA5C"
+					type: "xp"
+					xp: 60
+				}
+			]
+			tasks: [
+				{
+					id: "38B8DC1C550A9F40"
+					item: "mysticalagradditions:insanium_farmland"
+					type: "item"
+				}
+			]
+			title: "Insanium Farmland"
+			x: 5.78d
+			y: -1.75d
+		}
+		{
+			dependencies: ["1D2EE9628881EFA4"]
+			description: ["Five augment slots worth of trouble."]
+			id: "583E40B96AD4EB8A"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "7A4289DA71AEDED5"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5A45B78F4076CDE2"
+					item: "minecraft:echo_shard"
+					type: "item"
+				}
+				{
+					id: "7E3FD4666903995C"
+					type: "xp"
+					xp: 60
+				}
+			]
+			tasks: [
+				{
+					id: "7F721EEE77878E2D"
+					item: {
+						Count: 1b
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "mysticalagriculture:supremium_chestplate"
+								}
+								{
+									Count: 1b
+									id: "mysticalagriculture:supremium_helmet"
+								}
+								{
+									Count: 1b
+									id: "mysticalagriculture:supremium_sword"
+								}
+								{
+									Count: 1b
+									id: "mysticalagriculture:supremium_pickaxe"
+								}
+							]
+						}
+					}
+					title: "Any of These"
+					type: "item"
+				}
+			]
+			title: "Supremium Gear"
+			x: -2.97d
+			y: -4.15d
+		}
+		{
+			dependencies: ["583E40B96AD4EB8A"]
+			description: ["Full creative flight from a carrot patch."]
+			id: "530B68024D40AF3B"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "700F5F4AB4A26C7A"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "5774016CAEDACF8B"
+					item: "minecraft:glowstone"
+					type: "item"
+				}
+				{
+					id: "14EDE6FAD993379B"
+					type: "xp"
+					xp: 60
+				}
+			]
+			tasks: [
+				{
+					id: "1CEC71D961DAE232"
+					item: "mysticalagriculture:flight_augment"
+					type: "item"
+				}
+			]
+			title: "Flight Augment"
+			x: -1.22d
+			y: -4.15d
+		}
+		{
+			dependencies: ["530B68024D40AF3B"]
+			description: ["Big numbers."]
+			id: "14CE7A404DE3E55C"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "32357B3C97D722AB"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "5E8C30D403A6FFE3"
+					item: "minecraft:lapis_block"
+					type: "item"
+				}
+				{
+					id: "71845650BC8EC28F"
+					type: "xp"
+					xp: 30
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "50B5FBFF3AF00836"
+					item: {
+						Count: 1b
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "mysticalagriculture:strength_iii_augment"
+								}
+								{
+									Count: 1b
+									id: "mysticalagriculture:haste_iii_augment"
+								}
+							]
+						}
+					}
+					title: "Any of These"
+					type: "item"
+				}
+			]
+			title: "Strength III"
+			x: -1.22d
+			y: -5.45d
+		}
+		{
+			dependencies: ["530B68024D40AF3B"]
+			description: ["Eleven by eleven? Try it."]
+			id: "1661B2A56F6417E0"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "7BC94B5252C8259C"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "52B4FCF4B1FB797E"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+				{
+					id: "780C09132C2BD2C4"
+					type: "xp"
+					xp: 30
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "5EB72972FF676BF2"
+					item: "mysticalagriculture:mining_aoe_iv_augment"
+					type: "item"
+				}
+			]
+			title: "Mining AoE IV"
+			x: -1.22d
+			y: -2.85d
+		}
+		{
+			dependencies: [
+				"530B68024D40AF3B"
+				"38D4F8C2FFC43BF9"
+			]
+			description: [
+				"It never wears out. At last."
+				""
+				"&7Needs the Synthesis Core.&r"
+			]
+			id: "10C2EFE468700B3A"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "1B0881AE5128C952"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "12A51C84A86E5A86"
+					item: "minecraft:golden_apple"
+					type: "item"
+				}
+				{
+					id: "16CF817DDD88EB06"
+					type: "xp"
+					xp: 30
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "3F927A05AC5FCA0C"
+					item: "mysticalagriculture:master_infusion_crystal"
+					type: "item"
+				}
+			]
+			title: "Master Crystal"
+			x: 0.03d
+			y: -5.45d
+		}
+		{
+			dependencies: ["530B68024D40AF3B"]
+			description: ["An apple a day."]
+			id: "588AAB3FEA491578"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "3536F85107AB01AE"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "3AE192AE92D396AD"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+				{
+					id: "533B8F017BDEF75B"
+					type: "xp"
+					xp: 30
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "18EED5C57DA82BD9"
+					item: "mysticalagradditions:supremium_apple"
+					type: "item"
+				}
+			]
+			title: "Supremium Apple"
+			x: 0.03d
+			y: -2.85d
+		}
+		{
+			dependencies: ["1D2EE9628881EFA4"]
+			description: ["You planted a seed in dirt once. Look at it now."]
+			id: "520FEF9ED09EEC89"
+			optional: true
+			rewards: [
+				{
+					count: 10
+					id: "3D7E61BD83880023"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					id: "5ECB438FB3F52EA5"
+					table_id: 6544962787385443454L
+					type: "choice"
+				}
+				{
+					id: "12256ADFE58E352A"
+					type: "xp"
+					xp: 240
+				}
+			]
+			shape: "hexagon"
+			size: 1.75d
+			tasks: [
+				{
+					id: "7E1AA98CD1957886"
+					item: "mysticalagriculture:supremium_essence"
+					count: 32L
+					type: "item"
+				}
+			]
+			title: "Green God"
+			x: 8.38d
+			y: 1.85d
+		}
+	]
+	subtitle: ["The last seeds in the packet."]
+	title: "Supremium"
+}

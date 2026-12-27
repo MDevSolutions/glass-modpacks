@@ -1,0 +1,903 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "portal"
+	group: "1AAE8C5B183F9276"
+	icon: "minecraft:obsidian"
+	id: "52B2B8B4A89BA4DF"
+	order_index: 21
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["17B6708D603F72B1"]
+			description: [
+				"Four wide, five tall. The other side is a void too, so bring blocks."
+				""
+				"&7This chapter is optional.&r"
+			]
+			id: "1896E6056CF64E3F"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "3C4C43EF04C8E2D6"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "79F8242EAAE08FA3"
+					item: "minecraft:glowstone_dust"
+					type: "item"
+				}
+				{
+					id: "1D2E2E1CF81BB104"
+					type: "xp"
+					xp: 30
+				}
+			]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "3FFE5C20AC16EC67"
+					item: "minecraft:obsidian"
+					count: 10L
+					type: "item"
+				}
+				{
+					id: "39FE6DF39B3D3828"
+					item: "minecraft:flint_and_steel"
+					type: "item"
+				}
+			]
+			title: "Portal"
+			x: -6.55d
+			y: 1.2d
+		}
+		{
+			dependencies: ["1896E6056CF64E3F"]
+			description: ["Build a floor first. Ghasts do not respect architecture."]
+			id: "10A3325B5567D355"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "15F01E3F739172BD"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "7B57113CD1529C98"
+					item: "minecraft:golden_carrot"
+					type: "item"
+				}
+				{
+					id: "506A553B75934955"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "3E51F6FDB9E6B277"
+					item: "minecraft:cobblestone"
+					count: 64L
+					type: "item"
+				}
+				{
+					id: "1B8E25329A351143"
+					item: "minecraft:bread"
+					count: 8L
+					type: "item"
+				}
+			]
+			title: "Safe Landing"
+			x: -4.8d
+			y: 1.2d
+		}
+		{
+			dependencies: ["10A3325B5567D355"]
+			description: ["Every Nether region still has its fortress floating around. Bridge along until you find it."]
+			id: "784AE161C21586F6"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "79613E07ADE7E238"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "3B95EB6210C163A1"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+				{
+					id: "14111B3E6048B31F"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "1D7F326A83D664B8"
+					item: "minecraft:nether_brick"
+					count: 16L
+					type: "item"
+				}
+			]
+			title: "Fortress"
+			x: -3.05d
+			y: 1.2d
+		}
+		{
+			dependencies: ["784AE161C21586F6"]
+			description: ["The real thing. No more sifting for powder."]
+			id: "18D4C999DA6358A7"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "587C2DEA1321A0E9"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "3F0E45F728ED2DAC"
+					item: "thermal:sulfur"
+					type: "item"
+				}
+				{
+					id: "72F4B4476CBBCFF9"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "16CB8A6DC6AD2E4F"
+					item: "minecraft:blaze_rod"
+					count: 8L
+					type: "item"
+				}
+			]
+			title: "Blaze Rods"
+			x: -1.3d
+			y: 1.2d
+		}
+		{
+			dependencies: ["18D4C999DA6358A7"]
+			description: ["Looting helps. So does patience."]
+			id: "378BF292EF1C85C3"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "5329AF06107965A3"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "1C3CEBAEB5C720BF"
+					item: "thermal:niter"
+					type: "item"
+				}
+				{
+					id: "3F5DD10EFEFD02C6"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "5DDA099FBC1585F4"
+					item: "minecraft:wither_skeleton_skull"
+					count: 3L
+					type: "item"
+				}
+			]
+			title: "Wither Skulls"
+			x: 0.45d
+			y: 1.2d
+		}
+		{
+			dependencies: ["378BF292EF1C85C3"]
+			description: ["Fight it far away from your base. Very far."]
+			id: "136EE60AC1CCD930"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "387EBA75D27EA3BC"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "110B2C9D1F23B7DE"
+					item: "minecraft:golden_apple"
+					type: "item"
+				}
+				{
+					id: "743B64E0393A5B3B"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "76404DAFEBC45B14"
+					item: "minecraft:nether_star"
+					type: "item"
+				}
+			]
+			title: "The Wither"
+			x: 2.2d
+			y: 1.2d
+		}
+		{
+			dependencies: ["136EE60AC1CCD930"]
+			description: ["A light in the void that makes you faster."]
+			id: "78399E1DE2A57090"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "1D3EEAC55C5913F1"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "122834D42F5D11ED"
+					item: "minecraft:quartz"
+					type: "item"
+				}
+				{
+					id: "5920A00BBE10113D"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "1A767ABEAC99852D"
+					item: "minecraft:beacon"
+					type: "item"
+				}
+			]
+			title: "Beacon"
+			x: 3.95d
+			y: 1.2d
+		}
+		{
+			dependencies: ["1896E6056CF64E3F"]
+			description: ["For lumium, energized fluid and mood."]
+			id: "32C55425867EC18C"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "34C73544921EEA97"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "72790F5681774915"
+					item: "minecraft:ender_pearl"
+					type: "item"
+				}
+				{
+					id: "1EB2C38EA9FA8F10"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "5E9D9E0C1BD2A317"
+					item: "minecraft:glowstone"
+					count: 16L
+					type: "item"
+				}
+			]
+			title: "Glowstone"
+			x: -4.65d
+			y: 3.6d
+		}
+		{
+			dependencies: ["32C55425867EC18C"]
+			description: ["Applied Energistics is about to need a lot."]
+			id: "31D8F51FC71CF32F"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "75A5C617652961DA"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 32
+					id: "71D46AD6435FF21E"
+					item: "minecraft:charcoal"
+					type: "item"
+				}
+				{
+					id: "1DD2400E44BD3722"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "593D232DB80FFFB5"
+					item: "minecraft:quartz"
+					count: 32L
+					type: "item"
+				}
+			]
+			title: "Quartz"
+			x: -2.9d
+			y: 3.6d
+		}
+		{
+			dependencies: ["31D8F51FC71CF32F"]
+			description: ["Fire resistance in a bottle."]
+			id: "3C3D727EECF1F633"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "7BB49C7F2196B7F2"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "3731B44D775D43B9"
+					item: "minecraft:blaze_powder"
+					type: "item"
+				}
+				{
+					id: "77C4DA9FD6977CBD"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "7EFB6342DA2C0488"
+					item: "minecraft:magma_cream"
+					count: 4L
+					type: "item"
+				}
+			]
+			title: "Magma Cream"
+			x: -1.15d
+			y: 3.6d
+		}
+		{
+			dependencies: ["3C3D727EECF1F633"]
+			description: ["Catch them before they fall into nothing."]
+			id: "1FF99BEE96E396F4"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "1953FAC0EAA90E33"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "586CFEE86F636020"
+					item: "thermal:apatite"
+					type: "item"
+				}
+				{
+					id: "19A533CD98675E7E"
+					type: "xp"
+					xp: 15
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "7C294D2E15CF440C"
+					item: "minecraft:ghast_tear"
+					count: 2L
+					type: "item"
+				}
+			]
+			title: "Ghast Tears"
+			x: -1.15d
+			y: 2.3d
+		}
+		{
+			dependencies: ["3C3D727EECF1F633"]
+			description: ["Bring the forests home."]
+			id: "72047336571E82ED"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "7D768F5DB0DF2B5E"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "1DFC22835504BC73"
+					item: "mysticalagriculture:inferium_essence"
+					type: "item"
+				}
+				{
+					id: "5C6A6871012D38AA"
+					type: "xp"
+					xp: 15
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "705CF16CFFB556AA"
+					item: {
+						Count: 1b
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "minecraft:crimson_fungus"
+								}
+								{
+									Count: 1b
+									id: "minecraft:warped_fungus"
+								}
+							]
+						}
+					}
+					title: "Any of These"
+					count: 2L
+					type: "item"
+				}
+			]
+			title: "Crimson and Warped"
+			x: -1.15d
+			y: 4.9d
+		}
+		{
+			dependencies: ["3C3D727EECF1F633"]
+			description: ["They still love gold and still have no manners."]
+			id: "3642A1D9EF9336D3"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "159E04E94B2550DA"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "1DB13DF56D9F4519"
+					item: "botania:fertilizer"
+					type: "item"
+				}
+				{
+					id: "75F8CFC77A39108F"
+					type: "xp"
+					xp: 15
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "5B136D64EEE91B4A"
+					item: "minecraft:gold_ingot"
+					count: 16L
+					type: "item"
+				}
+			]
+			title: "Piglin Trade"
+			x: 0.1d
+			y: 2.3d
+		}
+		{
+			dependencies: [
+				"3C3D727EECF1F633"
+				"70678459954065DE"
+			]
+			description: [
+				"For a respawn point where beds explode."
+				""
+				"&7Needs the Thermal Core.&r"
+			]
+			id: "58BDEAE8F4600F53"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "3A464E5E2A7BEC59"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "7CA05893BF48476A"
+					item: "minecraft:obsidian"
+					type: "item"
+				}
+				{
+					id: "1E1A742DB89C4BFD"
+					type: "xp"
+					xp: 15
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "75FAB0233B0D01B2"
+					item: "minecraft:crying_obsidian"
+					count: 2L
+					type: "item"
+				}
+			]
+			title: "Crying Obsidian"
+			x: 0.1d
+			y: 4.9d
+		}
+		{
+			dependencies: ["32C55425867EC18C"]
+			description: ["Crushed netherrack and blackstone hide a few pieces."]
+			id: "52101DDDACA31C15"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "519F7C9C1D307320"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "15B6DBF1CD597556"
+					item: "minecraft:redstone"
+					type: "item"
+				}
+				{
+					id: "7C59929DC42012EA"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "3D087A71C1B3EC17"
+					item: {
+						Count: 1b
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "minecraft:ancient_debris"
+								}
+								{
+									Count: 1b
+									id: "minecraft:netherite_scrap"
+								}
+							]
+						}
+					}
+					title: "Any of These"
+					count: 4L
+					type: "item"
+				}
+			]
+			title: "Ancient Debris"
+			x: -2.75d
+			y: -0.0d
+		}
+		{
+			dependencies: ["52101DDDACA31C15"]
+			description: ["Four scrap, four gold."]
+			id: "7CB80036659D612F"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "32EC3B1C40D8E503"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "5A5EE5313C16C3F4"
+					item: "thermal:phytogro"
+					type: "item"
+				}
+				{
+					id: "5787B217D3A79F79"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "3F8BF139959BA3EB"
+					item: "minecraft:netherite_ingot"
+					type: "item"
+				}
+			]
+			title: "Netherite"
+			x: -1.0d
+			y: -0.0d
+		}
+		{
+			dependencies: ["7CB80036659D612F"]
+			description: ["Rare in crushed blackstone. Copy it with diamonds."]
+			id: "78032AAAEE4E712A"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "588F267366385CF9"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "173517F91DA288EC"
+					item: "minecraft:glowstone_dust"
+					type: "item"
+				}
+				{
+					id: "554B3F912CAB630B"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "7BC62EE35AD95752"
+					item: "minecraft:netherite_upgrade_smithing_template"
+					type: "item"
+				}
+			]
+			title: "Smithing Template"
+			x: 0.75d
+			y: -0.0d
+		}
+		{
+			dependencies: ["78032AAAEE4E712A"]
+			description: ["They do not burn. You still do."]
+			id: "3F1E6F9E9DE6BB18"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "3A7933647AC5CD95"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "57CC23EA551C64D7"
+					item: "minecraft:golden_carrot"
+					type: "item"
+				}
+				{
+					id: "150299263D633C47"
+					type: "xp"
+					xp: 15
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "7607576857C03FE0"
+					item: {
+						Count: 1b
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "minecraft:netherite_pickaxe"
+								}
+								{
+									Count: 1b
+									id: "minecraft:netherite_sword"
+								}
+								{
+									Count: 1b
+									id: "minecraft:netherite_axe"
+								}
+							]
+						}
+					}
+					title: "Any of These"
+					type: "item"
+				}
+			]
+			title: "Netherite Tools"
+			x: 0.75d
+			y: -1.3d
+		}
+		{
+			dependencies: ["18D4C999DA6358A7"]
+			description: ["Keep them. The portal frame itself comes after the Digital Core."]
+			id: "781BE8BEF3852363"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "57E91982AFC2280F"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "79C490ECB95CFBBC"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+				{
+					id: "101CAA9B45B576D1"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "33699FD633211412"
+					item: "minecraft:ender_eye"
+					count: 12L
+					type: "item"
+				}
+			]
+			title: "Eyes of Ender"
+			x: 0.6d
+			y: -3.6d
+		}
+		{
+			dependencies: ["781BE8BEF3852363"]
+			description: ["Speed, strength, fire resistance."]
+			id: "5576ACFB65213E4E"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "573AD32E3E0FF302"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "190EAA4455A579AF"
+					item: "thermal:sulfur"
+					type: "item"
+				}
+				{
+					id: "5CFEB1C231774751"
+					type: "xp"
+					xp: 15
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "16C5832C1A8E8AC7"
+					item: "minecraft:brewing_stand"
+					type: "item"
+				}
+			]
+			title: "Brewing"
+			x: 0.6d
+			y: -4.9d
+		}
+		{
+			dependencies: [
+				"781BE8BEF3852363"
+				"70678459954065DE"
+			]
+			description: [
+				"Now you can live there. Should you, though?"
+				""
+				"&7Needs the Thermal Core.&r"
+			]
+			id: "1D5FCE786D133F8C"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "7BEBA887EA26E8F9"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "7E369D97DD795311"
+					item: "thermal:niter"
+					type: "item"
+				}
+				{
+					id: "5A7A6B9900A7462C"
+					type: "xp"
+					xp: 15
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "14ACF6622B21E904"
+					item: "minecraft:respawn_anchor"
+					type: "item"
+				}
+			]
+			title: "Respawn Anchor"
+			x: 0.6d
+			y: -2.3d
+		}
+		{
+			dependencies: [
+				"32C55425867EC18C"
+				"18D4C999DA6358A7"
+			]
+			description: [
+				"You know the way now. It is easier with a waystone on both sides."
+				""
+				"&7Opens: Gems \\& Affixes&r"
+			]
+			id: "5EFAEAC8E02763D5"
+			optional: true
+			rewards: [
+				{
+					count: 10
+					id: "39FC618E3259A8C1"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					id: "3495048AAB14734A"
+					table_id: 1281286974177052916L
+					type: "choice"
+				}
+				{
+					id: "126CE4DD3E7BC543"
+					type: "xp"
+					xp: 120
+				}
+			]
+			shape: "hexagon"
+			size: 1.75d
+			tasks: [
+				{
+					id: "53DCC4519AED105C"
+					item: "minecraft:glowstone"
+					count: 32L
+					type: "item"
+				}
+				{
+					id: "3E9BBBABFFB2DE4F"
+					item: "minecraft:blaze_rod"
+					count: 8L
+					type: "item"
+				}
+			]
+			title: "Tourist"
+			x: 6.55d
+			y: 2.4d
+		}
+	]
+	subtitle: ["A short trip with a long shopping list."]
+	title: "Through the Portal"
+}

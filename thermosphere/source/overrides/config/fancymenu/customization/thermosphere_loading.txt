@@ -1,0 +1,285 @@
+type = fancymenu_layout
+
+layout-meta {
+  identifier = drippy_loading_overlay
+  render_custom_elements_behind_vanilla = true
+  last_edited_time = 1766800000000
+  is_enabled = true
+  randommode = false
+  randomgroup = 1
+  randomonlyfirsttime = false
+  layout_index = 0
+  [loading_requirement_container_meta:f463b337-d20b-5d59-db61-0487c89da11b-1766800000000] = [groups:][instances:]
+}
+
+menu_background {
+  image_path = [source:local]/config/fancymenu/assets/loading_anim.png
+  slide = false
+  repeat_texture = false
+  parallax = false
+  parallax_intensity_x = 0.02
+  parallax_intensity_y = 0.02
+  invert_parallax = false
+  restart_animated_on_menu_load = false
+  instance_identifier = 83333218-bd91-a1b7-f03e-dca7e2dcaa37-1766800000000
+  background_type = image
+}
+
+customization {
+  action = backgroundoptions
+  keepaspectratio = true
+}
+
+element {
+  source = [source:local]/config/fancymenu/assets/logo.png
+  repeat_texture = false
+  nine_slice_texture = false
+  image_tint = #FFFFFF
+  restart_animated_on_menu_load = false
+  element_type = image
+  instance_identifier = c7038069-84c8-1999-2116-7d8fcf23cae8-1766800000000
+  appearance_delay = no_delay
+  appearance_delay_seconds = 1.0
+  fade_in_v2 = no_fading
+  fade_in_speed = 1.0
+  fade_out = no_fading
+  fade_out_speed = 1.0
+  base_opacity = 1.0
+  auto_sizing = false
+  sticky_anchor = false
+  anchor_point = mid-centered
+  x = -131
+  y = -124
+  width = 263
+  height = 48
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = false
+  element_loading_requirement_container_identifier = f320cd57-6d14-475b-349a-ae908fb5262c-1766800000000
+  [loading_requirement_container_meta:f320cd57-6d14-475b-349a-ae908fb5262c-1766800000000] = [groups:][instances:]
+  enable_parallax = false
+  parallax_intensity_x = 0.5
+  parallax_intensity_y = 0.5
+  invert_parallax = false
+  animated_offset_x = 0
+  animated_offset_y = 0
+  load_once_per_session = false
+  in_editor_color = #FFC800FF
+  layer_hidden_in_editor = false
+}
+
+element {
+  source = [source:local]/config/fancymenu/assets/gauge.png
+  repeat_texture = false
+  nine_slice_texture = false
+  image_tint = #FFFFFF
+  restart_animated_on_menu_load = false
+  element_type = image
+  instance_identifier = 5d5f576c-deb8-fc4c-7b29-7d0b0e5e18ba-1766800000000
+  appearance_delay = no_delay
+  appearance_delay_seconds = 1.0
+  fade_in_v2 = no_fading
+  fade_in_speed = 1.0
+  fade_out = no_fading
+  fade_out_speed = 1.0
+  base_opacity = 1.0
+  auto_sizing = false
+  sticky_anchor = false
+  anchor_point = bottom-centered
+  x = -130
+  y = -54
+  width = 260
+  height = 18
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = false
+  element_loading_requirement_container_identifier = f0e642f4-3328-ad08-8ded-3c9691eb79fa-1766800000000
+  [loading_requirement_container_meta:f0e642f4-3328-ad08-8ded-3c9691eb79fa-1766800000000] = [groups:][instances:]
+  enable_parallax = false
+  parallax_intensity_x = 0.5
+  parallax_intensity_y = 0.5
+  invert_parallax = false
+  animated_offset_x = 0
+  animated_offset_y = 0
+  load_once_per_session = false
+  in_editor_color = #FFC800FF
+  layer_hidden_in_editor = false
+  advanced_posy = {"placeholder":"calc","values":{"decimal":"false","expression":"({"placeholder":"guiheight"} * 0.8325) -9"}}
+}
+
+element {
+  bar_color = #FFFFFF
+  bar_texture = [source:local]/config/fancymenu/assets/gauge_fill.png
+  background_color = #FFFFFF00
+  direction = right
+  progress_for_element_anchor = false
+  progress_source = {"placeholder":"game_loading_progress"}
+  value_mode = percentage
+  smooth_filling_animation = true
+  element_type = progress_bar
+  instance_identifier = d037cdff-7c24-0d49-69d4-95dd81355c53-1766800000000
+  appearance_delay = no_delay
+  appearance_delay_seconds = 1.0
+  fade_in_v2 = no_fading
+  fade_in_speed = 1.0
+  fade_out = no_fading
+  fade_out_speed = 1.0
+  base_opacity = 1.0
+  auto_sizing = false
+  sticky_anchor = false
+  anchor_point = bottom-centered
+  x = -130
+  y = -54
+  width = 260
+  height = 18
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = false
+  element_loading_requirement_container_identifier = 0067dba8-5898-9008-6a17-b9af5b569643-1766800000000
+  [loading_requirement_container_meta:0067dba8-5898-9008-6a17-b9af5b569643-1766800000000] = [groups:][instances:]
+  enable_parallax = false
+  parallax_intensity_x = 0.5
+  parallax_intensity_y = 0.5
+  invert_parallax = false
+  animated_offset_x = 0
+  animated_offset_y = 0
+  load_once_per_session = false
+  in_editor_color = #FFC800FF
+  layer_hidden_in_editor = false
+  advanced_posy = {"placeholder":"calc","values":{"decimal":"false","expression":"({"placeholder":"guiheight"} * 0.8325) -9"}}
+}
+
+element {
+  interactable = false
+  source = ^^^%n%{"placeholder":"randomtext","values":{"interval":"6","source":"/config/fancymenu/assets/tips.txt"}}%n%^^^
+  source_mode = direct
+  markdown_style_text_shadow = true
+  scale = 1.0
+  markdown_style_text_color = #E9C9A8
+  text_border = 0
+  line_spacing = 2
+  enable_scrolling = false
+  auto_line_wrapping = true
+  remove_html_breaks = true
+  element_type = text_v2
+  instance_identifier = c9546b43-9f9d-0129-8a44-9ebe89d9bf02-1766800000000
+  appearance_delay = no_delay
+  appearance_delay_seconds = 1.0
+  fade_in_v2 = no_fading
+  fade_in_speed = 1.0
+  fade_out = no_fading
+  fade_out_speed = 1.0
+  base_opacity = 1.0
+  auto_sizing = false
+  sticky_anchor = false
+  anchor_point = bottom-centered
+  x = -190
+  y = -31
+  width = 380
+  height = 24
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = false
+  element_loading_requirement_container_identifier = 99901c04-7549-1bc3-54c5-6c9a9cc9af4e-1766800000000
+  [loading_requirement_container_meta:99901c04-7549-1bc3-54c5-6c9a9cc9af4e-1766800000000] = [groups:][instances:]
+  enable_parallax = false
+  parallax_intensity_x = 0.5
+  parallax_intensity_y = 0.5
+  invert_parallax = false
+  animated_offset_x = 0
+  animated_offset_y = 0
+  load_once_per_session = false
+  in_editor_color = #FFC800FF
+  layer_hidden_in_editor = false
+}
+
+vanilla_button {
+  button_element_executable_block_identifier = a2a7ae1f-3ac7-652c-cdf8-440407295e42-1766800000000
+  [executable_block:a2a7ae1f-3ac7-652c-cdf8-440407295e42-1766800000000][type:generic] = [executables:]
+  restartbackgroundanimations = true
+  nine_slice_custom_background = false
+  nine_slice_border_x = 5
+  nine_slice_border_y = 5
+  navigatable = true
+  widget_active_state_requirement_container_identifier = 2e47dc0e-959f-3a51-8cfe-5cd12d5db79b-1766800000000
+  [loading_requirement_container_meta:2e47dc0e-959f-3a51-8cfe-5cd12d5db79b-1766800000000] = [groups:][instances:]
+  is_template = false
+  element_type = vanilla_button
+  instance_identifier = mojang_logo
+  appearance_delay = no_delay
+  appearance_delay_seconds = 1.0
+  fade_in_v2 = no_fading
+  fade_in_speed = 1.0
+  fade_out = no_fading
+  fade_out_speed = 1.0
+  base_opacity = 1.0
+  auto_sizing = false
+  sticky_anchor = false
+  anchor_point = vanilla
+  x = 0
+  y = 0
+  width = 20
+  height = 20
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = false
+  element_loading_requirement_container_identifier = 8d103ed3-cc66-7e97-1773-308cdc6b13ab-1766800000000
+  [loading_requirement_container_meta:8d103ed3-cc66-7e97-1773-308cdc6b13ab-1766800000000] = [groups:][instances:]
+  enable_parallax = false
+  parallax_intensity_x = 0.5
+  parallax_intensity_y = 0.5
+  invert_parallax = false
+  animated_offset_x = 0
+  animated_offset_y = 0
+  load_once_per_session = false
+  in_editor_color = #FFC800FF
+  layer_hidden_in_editor = false
+  is_hidden = true
+  automated_button_clicks = 0
+}
+
+vanilla_button {
+  button_element_executable_block_identifier = ee52bdb6-d102-0a15-d9ed-17e3cc0e95ee-1766800000000
+  [executable_block:ee52bdb6-d102-0a15-d9ed-17e3cc0e95ee-1766800000000][type:generic] = [executables:]
+  restartbackgroundanimations = true
+  nine_slice_custom_background = false
+  nine_slice_border_x = 5
+  nine_slice_border_y = 5
+  navigatable = true
+  widget_active_state_requirement_container_identifier = f18dd1ee-d77c-96c0-084f-3dd6415af341-1766800000000
+  [loading_requirement_container_meta:f18dd1ee-d77c-96c0-084f-3dd6415af341-1766800000000] = [groups:][instances:]
+  is_template = false
+  element_type = vanilla_button
+  instance_identifier = progress_bar
+  appearance_delay = no_delay
+  appearance_delay_seconds = 1.0
+  fade_in_v2 = no_fading
+  fade_in_speed = 1.0
+  fade_out = no_fading
+  fade_out_speed = 1.0
+  base_opacity = 1.0
+  auto_sizing = false
+  sticky_anchor = false
+  anchor_point = vanilla
+  x = 0
+  y = 0
+  width = 20
+  height = 20
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = false
+  element_loading_requirement_container_identifier = de3a5db5-154e-d512-1209-3d26ac512b01-1766800000000
+  [loading_requirement_container_meta:de3a5db5-154e-d512-1209-3d26ac512b01-1766800000000] = [groups:][instances:]
+  enable_parallax = false
+  parallax_intensity_x = 0.5
+  parallax_intensity_y = 0.5
+  invert_parallax = false
+  animated_offset_x = 0
+  animated_offset_y = 0
+  load_once_per_session = false
+  in_editor_color = #FFC800FF
+  layer_hidden_in_editor = false
+  is_hidden = true
+  automated_button_clicks = 0
+}
+

@@ -1,0 +1,1073 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "rotation"
+	group: "7CAADF4AD9502F37"
+	icon: "create:water_wheel"
+	id: "342B2942A2C7613D"
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"1B274BFF71B65137"
+				"1617D86743F97753"
+			]
+			description: ["Andesite and iron nuggets. Everything in this act starts here."]
+			id: "5FC7634C04014831"
+			rewards: [
+				{
+					count: 3
+					id: "1615E958D8CB764E"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 18
+					id: "5E7FE91722CE0769"
+					item: "minecraft:iron_nugget"
+					type: "item"
+				}
+				{
+					id: "738467F6A7C16F9F"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "3A21311002318073"
+					item: "create:andesite_alloy"
+					count: 16L
+					type: "item"
+				}
+			]
+			title: "The Grey Stuff"
+			x: -9.7d
+			y: 0.05d
+		}
+		{
+			dependencies: ["5FC7634C04014831"]
+			description: ["They carry rotation in a straight line."]
+			id: "7F3A04CC294F4BC0"
+			rewards: [
+				{
+					count: 3
+					id: "345420C937B313C8"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "5B14F80C7999B16D"
+					item: "minecraft:redstone"
+					type: "item"
+				}
+				{
+					id: "555F419CA2A997B3"
+					type: "xp"
+					xp: 20
+				}
+			]
+			size: 1.25d
+			tasks: [
+				{
+					id: "324ADAFEA488EF9D"
+					item: "create:shaft"
+					count: 8L
+					type: "item"
+				}
+			]
+			title: "Shafts"
+			x: -7.95d
+			y: 0.05d
+		}
+		{
+			dependencies: ["7F3A04CC294F4BC0"]
+			description: ["They pass rotation to their neighbours, and turn it around."]
+			id: "7784DEC16F346977"
+			rewards: [
+				{
+					count: 3
+					id: "7562B949D072044C"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "5174B2DD4AA9DC1D"
+					item: "minecraft:dried_kelp"
+					type: "item"
+				}
+				{
+					id: "541AD00BFA9C3541"
+					type: "xp"
+					xp: 20
+				}
+			]
+			size: 1.25d
+			tasks: [
+				{
+					id: "1A11F9B47372C259"
+					item: "create:cogwheel"
+					count: 4L
+					type: "item"
+				}
+			]
+			title: "Cogwheels"
+			x: -6.2d
+			y: 0.05d
+		}
+		{
+			dependencies: ["7784DEC16F346977"]
+			description: ["Large to small doubles the speed. Small to large halves it."]
+			id: "78D9B346B6B793D5"
+			rewards: [
+				{
+					count: 3
+					id: "3D78DD63020A2A64"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "304F5AC54F2420A1"
+					item: "minecraft:cooked_beef"
+					type: "item"
+				}
+				{
+					id: "3159A4DB70E1A205"
+					type: "xp"
+					xp: 20
+				}
+			]
+			size: 1.25d
+			tasks: [
+				{
+					id: "3974987C5C3C3693"
+					item: "create:large_cogwheel"
+					type: "item"
+				}
+			]
+			title: "Large Cogwheel"
+			x: -4.45d
+			y: 0.05d
+		}
+		{
+			dependencies: ["78D9B346B6B793D5"]
+			description: ["Use alloy on a stripped log. This is the body of most early machines."]
+			id: "52E75C6C4BAD84BB"
+			rewards: [
+				{
+					count: 3
+					id: "746D0B3DD63ECE0C"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "1326BE0DDAA27646"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+				{
+					id: "33F6546106D135A5"
+					type: "xp"
+					xp: 20
+				}
+			]
+			size: 1.25d
+			tasks: [
+				{
+					id: "1A6BC9BAFCE0B084"
+					item: "create:andesite_casing"
+					count: 4L
+					type: "item"
+				}
+			]
+			title: "Solid Frame"
+			x: -2.7d
+			y: 0.05d
+		}
+		{
+			dependencies: ["52E75C6C4BAD84BB"]
+			description: ["Rotates things, picks things up, and looks professional."]
+			id: "10F024644907E9FD"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "7807CE3BD5BD02EC"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "1ADEF002E50F7127"
+					item: "minecraft:quartz"
+					type: "item"
+				}
+				{
+					id: "5DF52D9E881E53B1"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "3959DC4FB96CDB4C"
+					item: "create:wrench"
+					type: "item"
+				}
+			]
+			title: "Wrench"
+			x: -0.95d
+			y: 0.05d
+		}
+		{
+			dependencies: ["10F024644907E9FD"]
+			description: ["Wear them and machines tell you what is wrong."]
+			id: "506BB702AF5124BE"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "7338FF814D9F422E"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "5DCC8B23A02B36C9"
+					item: "minecraft:bone_meal"
+					type: "item"
+				}
+				{
+					id: "58C5482192DDFD7A"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "1626FB7F79839321"
+					item: "create:goggles"
+					type: "item"
+				}
+			]
+			title: "Goggles"
+			x: 0.8d
+			y: 0.05d
+		}
+		{
+			dependencies: ["7F3A04CC294F4BC0"]
+			description: ["Let your endless pool push it. Rotation is power, and it is free."]
+			id: "52B77A24D93F9510"
+			rewards: [
+				{
+					count: 3
+					id: "31BE35E8A01C8870"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "122B2F70434592AD"
+					item: "create:shaft"
+					type: "item"
+				}
+				{
+					id: "32ADB5B7DD4BD0F7"
+					type: "xp"
+					xp: 20
+				}
+			]
+			size: 1.25d
+			tasks: [
+				{
+					id: "5654779DC574C405"
+					item: "create:water_wheel"
+					type: "item"
+				}
+			]
+			title: "Going Round"
+			x: -6.05d
+			y: -1.15d
+		}
+		{
+			dependencies: ["52B77A24D93F9510"]
+			description: ["Wheels on one shaft add up."]
+			id: "3A045BC9BDEBB92E"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "112FDF4B2F8A4A06"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "7E2C55516EDFB40A"
+					item: "minecraft:paper"
+					type: "item"
+				}
+				{
+					id: "5A8F6A6821F44855"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "75DC25B8F98A3061"
+					item: "create:water_wheel"
+					count: 4L
+					type: "item"
+				}
+			]
+			title: "More Wheels"
+			x: -6.05d
+			y: -2.45d
+		}
+		{
+			dependencies: ["7F3A04CC294F4BC0"]
+			description: ["One big wheel is stronger than a row of small ones."]
+			id: "7DCBF120557A5CF7"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "3AE0961F341E59E7"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "3877B9E69B54834A"
+					item: "minecraft:leather"
+					type: "item"
+				}
+				{
+					id: "198569D4F1472FE7"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "1562B0F349025707"
+					item: "create:large_water_wheel"
+					type: "item"
+				}
+			]
+			title: "Bigger Wheel"
+			x: -4.3d
+			y: -1.15d
+		}
+		{
+			dependencies: ["7F3A04CC294F4BC0"]
+			description: ["For when you need a machine right now and nowhere to put water."]
+			id: "50B28F3508865E1C"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "1C95F7E2698B46A0"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "351244D2E4EBBE6C"
+					item: "minecraft:charcoal"
+					type: "item"
+				}
+				{
+					id: "34BE2B28107E3CC6"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "387078AB31AB7CAE"
+					item: "create:hand_crank"
+					type: "item"
+				}
+			]
+			title: "Hand Crank"
+			x: -2.55d
+			y: -1.15d
+		}
+		{
+			dependencies: ["7F3A04CC294F4BC0"]
+			description: ["Up here the wind never stops."]
+			id: "502CA5634181A389"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "1CFA9F2F61D668DC"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "75E8089B428DAD68"
+					item: "minecraft:slime_ball"
+					type: "item"
+				}
+				{
+					id: "74C9BED682E27ADF"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "75B48BB795AC0AF8"
+					item: "create:windmill_bearing"
+					type: "item"
+				}
+			]
+			title: "Windmill"
+			x: -0.8d
+			y: -1.15d
+		}
+		{
+			dependencies: ["7F3A04CC294F4BC0"]
+			description: ["Wool or empty frames both count. Eight is the minimum."]
+			id: "385966BD76D37E2A"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "3504F2B8C8F8165A"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 32
+					id: "3AA601D02FBF920F"
+					item: "minecraft:oak_planks"
+					type: "item"
+				}
+				{
+					id: "30A17ECD31830B0D"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "1F36B2D8B08AAFF4"
+					item: "create:sail_frame"
+					count: 8L
+					type: "item"
+				}
+			]
+			title: "Sails"
+			x: 0.95d
+			y: -1.15d
+		}
+		{
+			dependencies: ["7784DEC16F346977"]
+			description: ["Turns a corner in every direction at once."]
+			id: "79E0B55E47C315D2"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "355D41929C9BAD93"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "305FFD31E950D616"
+					item: "minecraft:lapis_lazuli"
+					type: "item"
+				}
+				{
+					id: "72D352173A507813"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "19AD6E180A686738"
+					item: "create:gearbox"
+					type: "item"
+				}
+			]
+			title: "Gearbox"
+			x: -4.3d
+			y: 1.25d
+		}
+		{
+			dependencies: ["7784DEC16F346977"]
+			description: ["Redstone cuts the rotation."]
+			id: "3B024A5DC092DFD2"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "723DA6B34A798129"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "792C45E5E6DB5AA7"
+					item: "minecraft:amethyst_shard"
+					type: "item"
+				}
+				{
+					id: "31D33EBF701D2B42"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "31DF75A40DBDBA65"
+					item: "create:clutch"
+					type: "item"
+				}
+			]
+			title: "Clutch"
+			x: -4.3d
+			y: 2.45d
+		}
+		{
+			dependencies: ["7784DEC16F346977"]
+			description: ["Redstone reverses it."]
+			id: "526969C9A56BAAE6"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "183613E7C7D2FBB3"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "333764D085A05FC8"
+					item: "create:andesite_alloy"
+					type: "item"
+				}
+				{
+					id: "3F215F205FFBD474"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "7F013AD69467A651"
+					item: "create:gearshift"
+					type: "item"
+				}
+			]
+			title: "Gearshift"
+			x: -2.9d
+			y: 1.25d
+		}
+		{
+			dependencies: ["7784DEC16F346977"]
+			description: ["Compact rows of machines on a single input."]
+			id: "54B27677A94ED1E5"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "1FDEE695A69C3CDF"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 18
+					id: "7F0FFAB9AF4C01AD"
+					item: "minecraft:iron_nugget"
+					type: "item"
+				}
+				{
+					id: "588669D8214F9D3E"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "30E133EF99B601E0"
+					item: "create:encased_chain_drive"
+					count: 4L
+					type: "item"
+				}
+			]
+			title: "Chain Drive"
+			x: -2.9d
+			y: 2.45d
+		}
+		{
+			dependencies: ["7784DEC16F346977"]
+			description: ["A belt moves items and rotation at the same time."]
+			id: "709A4C1F381D91FC"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "5D3F8C5DA5810572"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "77D0888FCD4DB618"
+					item: "minecraft:redstone"
+					type: "item"
+				}
+				{
+					id: "1341CFC5718673C6"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "1665B03F70ACDBFD"
+					item: "create:belt_connector"
+					count: 2L
+					type: "item"
+				}
+			]
+			title: "Belts Carry Too"
+			x: -1.5d
+			y: 1.25d
+		}
+		{
+			dependencies: ["7784DEC16F346977"]
+			description: ["Create: Connected fills the gaps. All six sides turn."]
+			id: "525101F8B7A04AAA"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "5121C532652583D0"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "7967756998ABC121"
+					item: "minecraft:dried_kelp"
+					type: "item"
+				}
+				{
+					id: "59373EFDEDF83058"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "5186C8EFE530CFB3"
+					item: "create_connected:six_way_gearbox"
+					type: "item"
+				}
+			]
+			title: "Fancy Gearbox"
+			x: -1.5d
+			y: 2.45d
+		}
+		{
+			dependencies: ["506BB702AF5124BE"]
+			description: ["Some machines refuse to work below a certain speed."]
+			id: "16EB1F5E78991BA3"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "1B873F13D85A09FC"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "11C189D3C23B67EE"
+					item: "minecraft:cooked_beef"
+					type: "item"
+				}
+				{
+					id: "124ED47C7BE9B901"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "50C5115F82692F5E"
+					item: "create:speedometer"
+					type: "item"
+				}
+			]
+			title: "Speedometer"
+			x: 2.7d
+			y: 0.05d
+		}
+		{
+			dependencies: ["16EB1F5E78991BA3"]
+			description: ["If everything stops at once, you asked for more than you make."]
+			id: "561CBC903AC06C33"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "1FBE1C6AAB753055"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "3C2EB7D7A1240C1C"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+				{
+					id: "5FD54A5EE0C77229"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "7711896142B0AA78"
+					item: "create:stressometer"
+					type: "item"
+				}
+			]
+			title: "Stressometer"
+			x: 4.45d
+			y: 0.05d
+		}
+		{
+			dependencies: ["561CBC903AC06C33"]
+			description: ["Store spare rotation for later."]
+			id: "56970E1938639D44"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "5CF6FDE708F81046"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "13F4F0A088201EC0"
+					item: "minecraft:quartz"
+					type: "item"
+				}
+				{
+					id: "58CD421492D33508"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "1B62FC1A2BE54B07"
+					item: "create_connected:kinetic_battery"
+					type: "item"
+				}
+			]
+			title: "Kinetic Battery"
+			x: 6.2d
+			y: 0.05d
+		}
+		{
+			dependencies: [
+				"52B77A24D93F9510"
+				"52E75C6C4BAD84BB"
+			]
+			description: ["The mechanical sifter uses its own meshes. They never wear out."]
+			id: "38FC1CB086ADAC9C"
+			rewards: [
+				{
+					count: 3
+					id: "79F115ADBBE06EC8"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "33F9EB21DF1E1ACB"
+					item: "minecraft:bone_meal"
+					type: "item"
+				}
+				{
+					id: "7A10F84F6430E9EC"
+					type: "xp"
+					xp: 20
+				}
+			]
+			size: 1.25d
+			tasks: [
+				{
+					id: "3A24B331F5305FC7"
+					item: "createsifter:string_mesh"
+					type: "item"
+				}
+			]
+			title: "Machine Mesh"
+			x: -0.8d
+			y: -2.35d
+		}
+		{
+			dependencies: ["38FC1CB086ADAC9C"]
+			description: ["This is why you are here. Connect it to the wheel, drop gravel in and put your arm down."]
+			id: "10CCA12686B0971C"
+			rewards: [
+				{
+					count: 3
+					id: "1432641AB80CA466"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "7B26CEE2CD98AE20"
+					item: "create:shaft"
+					type: "item"
+				}
+				{
+					id: "308598EE71CC3EE7"
+					type: "xp"
+					xp: 20
+				}
+			]
+			size: 1.25d
+			tasks: [
+				{
+					id: "5C4A3991EDEAE380"
+					item: "createsifter:sifter"
+					type: "item"
+				}
+			]
+			title: "It Sifts Itself"
+			x: 0.95d
+			y: -2.35d
+		}
+		{
+			dependencies: ["10CCA12686B0971C"]
+			description: ["More of everything."]
+			id: "7F950BA11EABB22C"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "5180C1C17BAC41CC"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "3462A20F3CEB78D4"
+					item: "minecraft:paper"
+					type: "item"
+				}
+				{
+					id: "7497B83DBD2B6A74"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "74B4897C8F07041F"
+					item: "createsifter:andesite_mesh"
+					type: "item"
+				}
+			]
+			title: "Andesite Mesh"
+			x: 2.7d
+			y: -2.35d
+		}
+		{
+			dependencies: ["7F950BA11EABB22C"]
+			description: ["One tier up from andesite."]
+			id: "1BA99FFCCBE2FB9A"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "1E93380D8A6DD493"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "788A3DD1D552D6EC"
+					item: "minecraft:leather"
+					type: "item"
+				}
+				{
+					id: "53B1C16BF492874A"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "17556B47808C23DF"
+					item: "createsifter:zinc_mesh"
+					type: "item"
+				}
+			]
+			title: "Zinc Mesh"
+			x: 4.45d
+			y: -2.35d
+		}
+		{
+			dependencies: ["1BA99FFCCBE2FB9A"]
+			description: ["Take the output away or the machine will clog."]
+			id: "79C4DCE1475BA576"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "786A0D819FA88C15"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "1C6D9F4C4D0085F2"
+					item: "minecraft:charcoal"
+					type: "item"
+				}
+				{
+					id: "15A65CC50F34BC98"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "5D6872ADF5CC791F"
+					item: {
+						Count: 1b
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "minecraft:hopper"
+								}
+								{
+									Count: 1b
+									id: "create:chute"
+								}
+							]
+						}
+					}
+					title: "Any of These"
+					type: "item"
+				}
+			]
+			title: "Catch the Drops"
+			x: 6.2d
+			y: -2.35d
+		}
+		{
+			dependencies: ["10CCA12686B0971C"]
+			description: [
+				"Made while you were doing something else. That is the whole idea."
+				""
+				"&7Opens: Assembly Line&r"
+			]
+			id: "7BF591CCCFB6EF6A"
+			rewards: [
+				{
+					count: 10
+					id: "35D92B367CF5313E"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					id: "301CDAFF5D35086A"
+					table_id: 3967165335198831980L
+					type: "choice"
+				}
+				{
+					id: "7B84EAF2FFB9F102"
+					type: "xp"
+					xp: 80
+				}
+			]
+			shape: "hexagon"
+			size: 1.75d
+			tasks: [
+				{
+					id: "1C22CFC3434F7134"
+					item: "minecraft:iron_ingot"
+					count: 64L
+					type: "item"
+				}
+				{
+					id: "15C78A2B798FB8A8"
+					item: "minecraft:copper_ingot"
+					count: 32L
+					type: "item"
+				}
+			]
+			title: "One Hundred Ingots"
+			x: 7.95d
+			y: -2.35d
+		}
+		{
+			dependencies: ["10CCA12686B0971C"]
+			description: ["One wheel can feed several. Watch your stress."]
+			id: "12D30A5E6A4BF8EE"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "3590B58C36F95EF1"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "1959123A6904D473"
+					item: "minecraft:slime_ball"
+					type: "item"
+				}
+				{
+					id: "32A5CB47449CA2DC"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "3A92AFDE4BAF06DD"
+					item: "createsifter:sifter"
+					count: 3L
+					type: "item"
+				}
+			]
+			title: "Three in a Row"
+			x: 9.7d
+			y: -2.35d
+		}
+	]
+	subtitle: ["Free power, as long as it spins."]
+	title: "★ Rotation"
+}

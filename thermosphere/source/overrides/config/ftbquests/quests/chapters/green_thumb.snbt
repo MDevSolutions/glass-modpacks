@@ -1,0 +1,1127 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "green_thumb"
+	group: "7CAADF4AD9502F37"
+	icon: "botanypots:terracotta_botany_pot"
+	id: "3F850169C7C54530"
+	order_index: 10
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["1617D86743F97753"]
+			description: [
+				"Real farming starts with a real field."
+				""
+				"&7This chapter is optional.&r"
+			]
+			id: "51F5E319B2FC78E8"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "388A48E57CF0EF9A"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "3C8C5060FA4D34F0"
+					item: "minecraft:leather"
+					type: "item"
+				}
+				{
+					id: "59B9B2CF8C9BF489"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "7A420D6F59906014"
+					item: "minecraft:hay_block"
+					type: "item"
+				}
+			]
+			title: "Growing Up"
+			x: -5.75d
+			y: -0.6d
+		}
+		{
+			dependencies: ["51F5E319B2FC78E8"]
+			description: ["Dirt, straw and scraps. Give it time and it becomes rich soil."]
+			id: "34A45311CF0E8828"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "52AD634CA89E0034"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "5E0C94168C8D6A40"
+					item: "minecraft:charcoal"
+					type: "item"
+				}
+				{
+					id: "345528AEEB41CFD4"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "7F0EE0DE6AD23A11"
+					item: "farmersdelight:organic_compost"
+					type: "item"
+				}
+			]
+			title: "Organic Compost"
+			x: -4.0d
+			y: -0.6d
+		}
+		{
+			dependencies: ["34A45311CF0E8828"]
+			description: ["Plants on it grow faster and mushrooms spread like mad."]
+			id: "3A8AB1B7C42BB819"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "547B785F4B2E76B9"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "5ADACEB52D440503"
+					item: "minecraft:slime_ball"
+					type: "item"
+				}
+				{
+					id: "33FD270158B654C7"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "33ED930519A72013"
+					item: "farmersdelight:rich_soil"
+					type: "item"
+				}
+			]
+			title: "Rich Soil"
+			x: -2.25d
+			y: -0.6d
+		}
+		{
+			dependencies: ["3A8AB1B7C42BB819"]
+			description: ["Till it with any hoe."]
+			id: "1AA1A9E3EDA58543"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "3EABE51E10A87CD0"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 32
+					id: "74BBCEDA678AB147"
+					item: "minecraft:oak_planks"
+					type: "item"
+				}
+				{
+					id: "177B1396DFA00F14"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "581B7F2878FF15FE"
+					item: "farmersdelight:rich_soil_farmland"
+					type: "item"
+				}
+			]
+			title: "Rich Farmland"
+			x: -0.5d
+			y: -0.6d
+		}
+		{
+			dependencies: ["1AA1A9E3EDA58543"]
+			description: ["Cut grass with it for straw."]
+			id: "559A1EFA45670D8B"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "7F9DDF1A6EA9BD2D"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "3323EC1415CA723F"
+					item: "minecraft:lapis_lazuli"
+					type: "item"
+				}
+				{
+					id: "15871C31F567B63A"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "51B50A56F0EB1375"
+					item: "farmersdelight:flint_knife"
+					type: "item"
+				}
+			]
+			title: "Knife"
+			x: 1.25d
+			y: -0.6d
+		}
+		{
+			dependencies: ["559A1EFA45670D8B"]
+			description: ["For compost, mats and baskets."]
+			id: "7A56B96F39BC10C6"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "3BE1F3C9BB585947"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "7C4D8BE0FB13659C"
+					item: "minecraft:amethyst_shard"
+					type: "item"
+				}
+				{
+					id: "391BC46F26B46C6B"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "50D8CFF917B7A385"
+					item: "farmersdelight:straw"
+					count: 8L
+					type: "item"
+				}
+			]
+			title: "Straw"
+			x: 3.0d
+			y: -0.6d
+		}
+		{
+			dependencies: ["7A56B96F39BC10C6"]
+			description: ["It catches whatever falls in front of it."]
+			id: "3F0DCC0418118067"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "792F44E965E9598A"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "774B6F0C619B376C"
+					item: "create:andesite_alloy"
+					type: "item"
+				}
+				{
+					id: "5D70A636B9BB7649"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "3BBA8292DAC7009F"
+					item: "farmersdelight:basket"
+					type: "item"
+				}
+			]
+			title: "Basket"
+			x: 3.0d
+			y: -1.9d
+		}
+		{
+			dependencies: ["51F5E319B2FC78E8"]
+			description: ["One soil, one seed, no water, no walking."]
+			id: "1A0FD163D67D5FAA"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "711529DAE2195051"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 18
+					id: "30164DF8443D43D5"
+					item: "minecraft:iron_nugget"
+					type: "item"
+				}
+				{
+					id: "3D5E4FFD7AF444E5"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "3A0D2AFFB4FD9ECF"
+					item: "botanypots:terracotta_botany_pot"
+					type: "item"
+				}
+			]
+			title: "Botany Pot"
+			x: -3.85d
+			y: 1.8d
+		}
+		{
+			dependencies: ["1A0FD163D67D5FAA"]
+			description: ["Harvests itself into the inventory below. This is the good one."]
+			id: "166B3B8965DEE421"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "3F7A041D9850B2B8"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "5294EBDA8AEF15E7"
+					item: "minecraft:redstone"
+					type: "item"
+				}
+				{
+					id: "1705EE8599A55F13"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "100857D00ABF4DAF"
+					item: "botanypots:terracotta_hopper_botany_pot"
+					type: "item"
+				}
+			]
+			title: "Hopper Pot"
+			x: -2.1d
+			y: 1.8d
+		}
+		{
+			dependencies: ["166B3B8965DEE421"]
+			description: ["Eight pots over eight hoppers feed a small village."]
+			id: "5C6221DB16B246DB"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "7816FF9F28A00BA7"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "34349C1016CCD718"
+					item: "minecraft:dried_kelp"
+					type: "item"
+				}
+				{
+					id: "3AAD858AF0AE7C04"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "16EA76DA3A3EBD8D"
+					item: "botanypots:terracotta_hopper_botany_pot"
+					count: 8L
+					type: "item"
+				}
+			]
+			title: "Pot Row"
+			x: -0.35d
+			y: 1.8d
+		}
+		{
+			dependencies: ["5C6221DB16B246DB"]
+			description: ["Faster, and it gives more."]
+			id: "3657E5D0755CE098"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "5EFEDEC8013F629B"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "165D90E8C953D94D"
+					item: "minecraft:cooked_beef"
+					type: "item"
+				}
+				{
+					id: "5637DD7EEC8034F1"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "3D4B72613034E2AC"
+					item: "botanypotstiers:elite_terracotta_botany_pot"
+					type: "item"
+				}
+			]
+			title: "Elite Pot"
+			x: 1.4d
+			y: 1.8d
+		}
+		{
+			dependencies: ["3657E5D0755CE098"]
+			description: ["Same footprint, silly speed."]
+			id: "7605EE33470CA143"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "50F8AB3E30755BD3"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5AAE81668842C49A"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+				{
+					id: "501481E0893F3658"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "5F685C004BF7E4E8"
+					item: "botanypotstiers:ultra_terracotta_botany_pot"
+					type: "item"
+				}
+			]
+			title: "Ultra Pot"
+			x: 3.15d
+			y: 1.8d
+		}
+		{
+			dependencies: ["7605EE33470CA143"]
+			description: ["Botany Trees lets a full oak grow in a pot. Say goodbye to your axe."]
+			id: "1A372166270CE6B5"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "3A22921F806DAF37"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "5F3F983B746EE0DC"
+					item: "minecraft:quartz"
+					type: "item"
+				}
+				{
+					id: "101A5A3A9EED9CAC"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "754E68943BFC02EC"
+					item: "minecraft:oak_sapling"
+					count: 16L
+					type: "item"
+				}
+			]
+			title: "Tree in a Pot"
+			x: 3.15d
+			y: 0.5d
+		}
+		{
+			dependencies: ["7605EE33470CA143"]
+			description: ["Flowers work too. Botania will want hundreds."]
+			id: "5202206D28F6A46D"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "3380A3974A961150"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "7D6B6AB72019F759"
+					item: "minecraft:bone_meal"
+					type: "item"
+				}
+				{
+					id: "7B5ACD245E9008AA"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "72A3D62420BA1009"
+					item: "minecraft:poppy"
+					count: 8L
+					type: "item"
+				}
+				{
+					id: "3B0BDA2F334A02F6"
+					item: "minecraft:dandelion"
+					count: 8L
+					type: "item"
+				}
+			]
+			title: "Flower Pot"
+			x: 3.15d
+			y: 3.1d
+		}
+		{
+			dependencies: ["51F5E319B2FC78E8"]
+			description: ["Paper, sugar and rocket fuel."]
+			id: "543E84FA88175F60"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "3DD12596EC160FC9"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "5A6AF996F20FE0B1"
+					item: "create:shaft"
+					type: "item"
+				}
+				{
+					id: "1483E31A321702AF"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "33B518DC1892F5E8"
+					item: "minecraft:sugar_cane"
+					count: 32L
+					type: "item"
+				}
+			]
+			title: "Sugar Cane Field"
+			x: -3.85d
+			y: -3.0d
+		}
+		{
+			dependencies: ["543E84FA88175F60"]
+			description: ["Sift for it. Fast wood, and scaffolding."]
+			id: "54352BAE6EA04C51"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "5D6EA2BCDD8C7F0F"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "7E8E5096054E5963"
+					item: "minecraft:paper"
+					type: "item"
+				}
+				{
+					id: "5156DBF5B4E52846"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "33E7AE23FF09C392"
+					item: "minecraft:bamboo"
+					count: 16L
+					type: "item"
+				}
+			]
+			title: "Bamboo"
+			x: -2.1d
+			y: -3.0d
+		}
+		{
+			dependencies: ["54352BAE6EA04C51"]
+			description: ["Green dye that also guards your door."]
+			id: "519F794E3D258317"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "12FF947FA9E55393"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "31EDD8C5C9963AEF"
+					item: "minecraft:leather"
+					type: "item"
+				}
+				{
+					id: "3CB966ED9087B09D"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "1FE8722950BA63F1"
+					item: "minecraft:cactus"
+					count: 8L
+					type: "item"
+				}
+			]
+			title: "Cactus"
+			x: -0.35d
+			y: -3.0d
+		}
+		{
+			dependencies: ["519F794E3D258317"]
+			description: ["Soul sand on your own island is enough."]
+			id: "3557FF2A4E7237DA"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "19A53A6761FE5060"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "3C2449F16A11E3AB"
+					item: "minecraft:charcoal"
+					type: "item"
+				}
+				{
+					id: "704078C3392FEDDD"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "5A90C19A2DF7745C"
+					item: "minecraft:nether_wart"
+					count: 4L
+					type: "item"
+				}
+			]
+			title: "Nether Wart"
+			x: -0.35d
+			y: -4.3d
+		}
+		{
+			dependencies: ["519F794E3D258317"]
+			description: ["They grow next to the stem, so leave room."]
+			id: "5D2F0407DA9A39FF"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "5F7F3DA4FE2A9F24"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "73563916520478A7"
+					item: "minecraft:slime_ball"
+					type: "item"
+				}
+				{
+					id: "3A1BEB9EC80DABF5"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "5F30A7132C150B57"
+					item: "minecraft:melon_slice"
+					count: 16L
+					type: "item"
+				}
+				{
+					id: "33AC812CB0E3BCC3"
+					item: "minecraft:pumpkin"
+					count: 4L
+					type: "item"
+				}
+			]
+			title: "Melons and Pumpkins"
+			x: -0.35d
+			y: -1.7d
+		}
+		{
+			dependencies: ["519F794E3D258317"]
+			description: ["It wants jungle wood."]
+			id: "3B815F3945EEDAA4"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "1D3C3AA6D42BD4CD"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 32
+					id: "76E3469368CB3540"
+					item: "minecraft:oak_planks"
+					type: "item"
+				}
+				{
+					id: "725A014D41D5EE19"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "58AD243D7C18A83D"
+					item: "minecraft:cocoa_beans"
+					count: 4L
+					type: "item"
+				}
+			]
+			title: "Cocoa"
+			x: 0.9d
+			y: -4.3d
+		}
+		{
+			dependencies: ["519F794E3D258317"]
+			description: ["Best grown on rich soil in the dark."]
+			id: "73350B973130B81B"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "7E65F0CA5F129786"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "172DA68C569B6361"
+					item: "minecraft:lapis_lazuli"
+					type: "item"
+				}
+				{
+					id: "36A1E853F0CE034E"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "1FDC0A5159C25F97"
+					item: "minecraft:red_mushroom"
+					count: 4L
+					type: "item"
+				}
+				{
+					id: "524E91134CD30924"
+					item: "minecraft:brown_mushroom"
+					count: 4L
+					type: "item"
+				}
+			]
+			title: "Mushrooms"
+			x: 0.9d
+			y: -1.7d
+		}
+		{
+			dependencies: ["51F5E319B2FC78E8"]
+			description: ["It grows in water. Rice panicles keep getting lost, so plant plenty."]
+			id: "54C73D7079FBA9BB"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "7D47030C098389AF"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "10A45757F8228E03"
+					item: "minecraft:amethyst_shard"
+					type: "item"
+				}
+				{
+					id: "77AAD80FC531E961"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "7A0183587770196C"
+					item: "farmersdelight:rice"
+					count: 8L
+					type: "item"
+				}
+			]
+			title: "Rice"
+			x: -3.85d
+			y: 4.2d
+		}
+		{
+			dependencies: ["54C73D7079FBA9BB"]
+			description: ["They climb ropes."]
+			id: "15F2F164A7E35CD0"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "38986489BBBD3AC8"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "350AD41183FE7506"
+					item: "create:andesite_alloy"
+					type: "item"
+				}
+				{
+					id: "10C9CFAF04F23319"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "5DC103E1151798DD"
+					item: "farmersdelight:tomato"
+					count: 8L
+					type: "item"
+				}
+			]
+			title: "Tomatoes"
+			x: -3.85d
+			y: 2.9d
+		}
+		{
+			dependencies: ["54C73D7079FBA9BB"]
+			description: ["Half of all recipes in the next chapter begin with these."]
+			id: "314A27193B67B185"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "54EFF2267F9FDEEA"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 18
+					id: "111A44D1185BD298"
+					item: "minecraft:iron_nugget"
+					type: "item"
+				}
+				{
+					id: "5F55FB223870315B"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "34B3B7DB99460735"
+					item: "farmersdelight:cabbage"
+					count: 4L
+					type: "item"
+				}
+				{
+					id: "53237A4F42B4B8D2"
+					item: "farmersdelight:onion"
+					count: 4L
+					type: "item"
+				}
+			]
+			title: "Cabbage and Onion"
+			x: -3.85d
+			y: 5.5d
+		}
+		{
+			dependencies: ["54C73D7079FBA9BB"]
+			description: ["Sift for the seeds. Corn is a surprisingly good fuel."]
+			id: "5231A1C6A4A64E0F"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "141A700A4AC9D9F6"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "34FE6E07AF767D6D"
+					item: "minecraft:redstone"
+					type: "item"
+				}
+				{
+					id: "715EFD2ADD111159"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "3DD9944CDC03DDDB"
+					item: {
+						Count: 1b
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "thermal:corn"
+								}
+								{
+									Count: 1b
+									id: "thermal:strawberry"
+								}
+								{
+									Count: 1b
+									id: "thermal:peanut"
+								}
+								{
+									Count: 1b
+									id: "thermal:bell_pepper"
+								}
+							]
+						}
+					}
+					title: "Any of These"
+					count: 4L
+					type: "item"
+				}
+			]
+			title: "Thermal Crops"
+			x: -2.6d
+			y: 2.9d
+		}
+		{
+			dependencies: ["51F5E319B2FC78E8"]
+			description: ["Animals come to grass at daylight. Build them a pasture and light it up."]
+			id: "186458E63375E774"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "7584D9B2374C46FE"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "30111CE12FAF32E3"
+					item: "minecraft:dried_kelp"
+					type: "item"
+				}
+				{
+					id: "5D8FF9BE9479823A"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "17F519C131E2D13E"
+					item: "minecraft:leather"
+					count: 4L
+					type: "item"
+				}
+			]
+			title: "Company"
+			x: -3.85d
+			y: -4.2d
+		}
+		{
+			dependencies: ["186458E63375E774"]
+			description: ["Pies, cakes and very cheap friends."]
+			id: "19335BFA951D7DF7"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "59A8A4298F7F0668"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "3CB035A875985751"
+					item: "minecraft:cooked_beef"
+					type: "item"
+				}
+				{
+					id: "5565B2FA43FD595C"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "14646B50AD7C7217"
+					item: "minecraft:egg"
+					count: 8L
+					type: "item"
+				}
+			]
+			title: "Chickens"
+			x: -2.1d
+			y: -4.2d
+		}
+		{
+			dependencies: ["19335BFA951D7DF7"]
+			description: ["Sails, beds, carpets."]
+			id: "384E59FC34CEB254"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "341CB44291EB5232"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "1C4BD68FAC871165"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+				{
+					id: "5321F62E0D18291A"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "57AF034D873E3EAE"
+					item: "minecraft:white_wool"
+					count: 16L
+					type: "item"
+				}
+			]
+			title: "Wool"
+			x: -2.1d
+			y: -5.5d
+		}
+		{
+			dependencies: [
+				"166B3B8965DEE421"
+				"34A45311CF0E8828"
+			]
+			description: [
+				"The pantry is full and nobody has to walk the field."
+				""
+				"&7Opens: Kitchen&r"
+			]
+			id: "31398D80A8C97B2A"
+			optional: true
+			rewards: [
+				{
+					count: 10
+					id: "5C5CBC79324D947A"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					id: "77DA7E4CBAB4E709"
+					table_id: 3967165335198831980L
+					type: "choice"
+				}
+				{
+					id: "1F45E7C856212E60"
+					type: "xp"
+					xp: 80
+				}
+			]
+			shape: "hexagon"
+			size: 1.75d
+			tasks: [
+				{
+					id: "360502A1F6138521"
+					item: "botanypots:terracotta_hopper_botany_pot"
+					count: 2L
+					type: "item"
+				}
+				{
+					id: "1EF62A4CEEA2690C"
+					item: "minecraft:wheat"
+					count: 64L
+					type: "item"
+				}
+			]
+			title: "Self-Sufficient"
+			x: 5.75d
+			y: 0.6d
+		}
+	]
+	subtitle: ["Food, wood and flowers in one flower pot."]
+	title: "Green Thumb"
+}

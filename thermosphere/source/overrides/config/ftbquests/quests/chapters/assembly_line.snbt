@@ -1,0 +1,1249 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "assembly_line"
+	group: "7CAADF4AD9502F37"
+	icon: "create:belt_connector"
+	id: "1345B94E9A056E01"
+	order_index: 5
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["7BF591CCCFB6EF6A"]
+			description: ["Feed the sifter with a belt and catch the output. Your first production line."]
+			id: "50DD0F88FD53C4E4"
+			rewards: [
+				{
+					count: 3
+					id: "32B62442D48C72DC"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "16CD2CF5DE02C477"
+					item: "minecraft:quartz"
+					type: "item"
+				}
+				{
+					id: "5CBA8BA07C1BEF3D"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "74F25DF6C9CA2862"
+					item: "create:belt_connector"
+					count: 4L
+					type: "item"
+				}
+				{
+					id: "7251E8929B86B213"
+					item: "create:depot"
+					type: "item"
+				}
+			]
+			title: "Keep It Moving"
+			x: -8.45d
+			y: -1.2d
+		}
+		{
+			dependencies: ["50DD0F88FD53C4E4"]
+			description: ["Pulls items off a belt, or puts them on."]
+			id: "7E1EA37A4C8F61A4"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "7910BE055DDA870B"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "70556DE1B9CF2B04"
+					item: "minecraft:bone_meal"
+					type: "item"
+				}
+				{
+					id: "1684B5B91DFAFFB6"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "5A80650F71DE9BB0"
+					item: "create:andesite_funnel"
+					count: 2L
+					type: "item"
+				}
+			]
+			title: "Andesite Funnel"
+			x: -6.7d
+			y: -1.2d
+		}
+		{
+			dependencies: ["7E1EA37A4C8F61A4"]
+			description: ["Gravity is free logistics."]
+			id: "30CE18382A04987C"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "11869D34D06E5C74"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "334FC236F034F048"
+					item: "create:shaft"
+					type: "item"
+				}
+				{
+					id: "5573A335256FB81F"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "103244ECF226F678"
+					item: "create:chute"
+					count: 4L
+					type: "item"
+				}
+			]
+			title: "Chutes"
+			x: -4.95d
+			y: -1.2d
+		}
+		{
+			dependencies: ["30CE18382A04987C"]
+			description: ["They split stacks between neighbouring belts."]
+			id: "53E8E470DC5AE613"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "72B8F45F0560CB6C"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "16948662A40D8ECE"
+					item: "minecraft:paper"
+					type: "item"
+				}
+				{
+					id: "56E8D72321BED5EE"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "5DB9A617DCEDF4BA"
+					item: "create:andesite_tunnel"
+					type: "item"
+				}
+			]
+			title: "Tunnels"
+			x: -3.2d
+			y: -1.2d
+		}
+		{
+			dependencies: ["53E8E470DC5AE613"]
+			description: ["Cheap bulk storage that grows with every block."]
+			id: "382B170A0851604D"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "7E12990AD7FD4420"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "3FC3F4DC672B2B36"
+					item: "minecraft:leather"
+					type: "item"
+				}
+				{
+					id: "5426EB649B92E956"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "5C354722A105B994"
+					item: "create:item_vault"
+					count: 2L
+					type: "item"
+				}
+			]
+			title: "Item Vault"
+			x: -1.45d
+			y: -1.2d
+		}
+		{
+			dependencies: ["382B170A0851604D"]
+			description: ["Tell a funnel exactly what to take."]
+			id: "32BECBF97A1104EE"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "7B227E13C69299EC"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "3B36B47B4A50566F"
+					item: "minecraft:charcoal"
+					type: "item"
+				}
+				{
+					id: "1D0CDF1BC1EFBD54"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "3057386F802623C6"
+					item: "create:filter"
+					type: "item"
+				}
+			]
+			title: "Filter"
+			x: 0.3d
+			y: -1.2d
+		}
+		{
+			dependencies: ["50DD0F88FD53C4E4"]
+			description: ["Sheets open the second half of Create."]
+			id: "5B80393D7115159B"
+			rewards: [
+				{
+					count: 3
+					id: "378C879F4F728A08"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "3F0501C2A2C29505"
+					item: "minecraft:slime_ball"
+					type: "item"
+				}
+				{
+					id: "5A691F8B4703E8DE"
+					type: "xp"
+					xp: 20
+				}
+			]
+			size: 1.25d
+			tasks: [
+				{
+					id: "30F4F46DFD64C624"
+					item: "create:mechanical_press"
+					type: "item"
+				}
+			]
+			title: "Under Pressure"
+			x: -6.55d
+			y: -0.0d
+		}
+		{
+			dependencies: ["5B80393D7115159B"]
+			description: ["Put ingots on a belt or depot below the press."]
+			id: "36653E4FD4368DB8"
+			rewards: [
+				{
+					count: 3
+					id: "1700003EBDA23DE6"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 32
+					id: "5EA1B0161372BF22"
+					item: "minecraft:oak_planks"
+					type: "item"
+				}
+				{
+					id: "397CD290C81F1C51"
+					type: "xp"
+					xp: 20
+				}
+			]
+			size: 1.25d
+			tasks: [
+				{
+					id: "12E377D694EECC6D"
+					item: {
+						Count: 1b
+						id: "itemfilters:tag"
+						tag: {
+							value: "forge:plates/iron"
+						}
+					}
+					title: "Any Iron Plate"
+					count: 8L
+					type: "item"
+				}
+			]
+			title: "Iron Sheets"
+			x: -4.8d
+			y: -0.0d
+		}
+		{
+			dependencies: ["36653E4FD4368DB8"]
+			description: ["For pipes, tanks and everything wet."]
+			id: "1517F65051421F6D"
+			rewards: [
+				{
+					count: 3
+					id: "7946378734FDF14B"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "1D56B9F8F2B7C904"
+					item: "minecraft:lapis_lazuli"
+					type: "item"
+				}
+				{
+					id: "7994D9CFEDF5276D"
+					type: "xp"
+					xp: 20
+				}
+			]
+			size: 1.25d
+			tasks: [
+				{
+					id: "7B98D07240DC0F69"
+					item: {
+						Count: 1b
+						id: "itemfilters:tag"
+						tag: {
+							value: "forge:plates/copper"
+						}
+					}
+					title: "Any Copper Plate"
+					count: 8L
+					type: "item"
+				}
+			]
+			title: "Copper Sheets"
+			x: -3.05d
+			y: -0.0d
+		}
+		{
+			dependencies: ["1517F65051421F6D"]
+			description: ["Keep these. A certain mechanism needs them."]
+			id: "5E45890009E8854D"
+			rewards: [
+				{
+					count: 3
+					id: "5A68BA4713D5109C"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "1D2282EA31B4AA09"
+					item: "minecraft:amethyst_shard"
+					type: "item"
+				}
+				{
+					id: "75C6AAC42DDD3455"
+					type: "xp"
+					xp: 20
+				}
+			]
+			size: 1.25d
+			tasks: [
+				{
+					id: "31208FCFD4B0FF7C"
+					item: {
+						Count: 1b
+						id: "itemfilters:tag"
+						tag: {
+							value: "forge:plates/gold"
+						}
+					}
+					title: "Any Gold Plate"
+					count: 4L
+					type: "item"
+				}
+			]
+			title: "Golden Sheets"
+			x: -1.3d
+			y: -0.0d
+		}
+		{
+			dependencies: ["5E45890009E8854D"]
+			description: ["The press can also squash whatever is inside."]
+			id: "3236E1394C9984ED"
+			rewards: [
+				{
+					count: 3
+					id: "3FDBC2C926653443"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "590FB2DE130817F7"
+					item: "create:andesite_alloy"
+					type: "item"
+				}
+				{
+					id: "533DAAB5BA3F85E5"
+					type: "xp"
+					xp: 20
+				}
+			]
+			size: 1.25d
+			tasks: [
+				{
+					id: "360B7CD1C26BD413"
+					item: "create:basin"
+					type: "item"
+				}
+			]
+			title: "Basin"
+			x: 0.45d
+			y: -0.0d
+		}
+		{
+			dependencies: ["3236E1394C9984ED"]
+			description: ["Not for eggs."]
+			id: "111950F127AE2792"
+			rewards: [
+				{
+					count: 3
+					id: "333B2B750652EEE2"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 18
+					id: "5C8CA5EADFD749D7"
+					item: "minecraft:iron_nugget"
+					type: "item"
+				}
+				{
+					id: "728E371A8FCB2C57"
+					type: "xp"
+					xp: 20
+				}
+			]
+			size: 1.25d
+			tasks: [
+				{
+					id: "346CC228F694F232"
+					item: "create:whisk"
+					type: "item"
+				}
+			]
+			title: "Whisk"
+			x: 2.2d
+			y: -0.0d
+		}
+		{
+			dependencies: ["111950F127AE2792"]
+			description: ["Two things in one basin become something better."]
+			id: "7EE9A72127AB6A77"
+			rewards: [
+				{
+					count: 3
+					id: "36C7626DBBFE30D7"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "361F47CD6FF51034"
+					item: "minecraft:redstone"
+					type: "item"
+				}
+				{
+					id: "1F5287EBB1D79B8E"
+					type: "xp"
+					xp: 20
+				}
+			]
+			size: 1.25d
+			tasks: [
+				{
+					id: "78C44FCB60D2A686"
+					item: "create:mechanical_mixer"
+					type: "item"
+				}
+			]
+			title: "Mix It Up"
+			x: 3.95d
+			y: -0.0d
+		}
+		{
+			dependencies: ["7EE9A72127AB6A77"]
+			description: ["The mixer turns the same nuggets into more alloy."]
+			id: "12D76E1DBCD71508"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "78B1ABEAB5EF1AE6"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "7076147CE9B59279"
+					item: "minecraft:dried_kelp"
+					type: "item"
+				}
+				{
+					id: "5EE42B025030FC49"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "10FC6A7740ADA600"
+					item: "create:andesite_alloy"
+					count: 32L
+					type: "item"
+				}
+			]
+			title: "Cheaper Alloy"
+			x: 5.7d
+			y: -0.0d
+		}
+		{
+			dependencies: ["50DD0F88FD53C4E4"]
+			description: ["Spin it slowly and it is just decoration."]
+			id: "399123F8C1879F29"
+			rewards: [
+				{
+					count: 3
+					id: "5F6E3A975FECEED8"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "7D477BEC6D99F590"
+					item: "minecraft:cooked_beef"
+					type: "item"
+				}
+				{
+					id: "50900C74C29E5BBA"
+					type: "xp"
+					xp: 20
+				}
+			]
+			size: 1.25d
+			tasks: [
+				{
+					id: "544C289893BBD0F8"
+					item: "create:propeller"
+					type: "item"
+				}
+			]
+			title: "Propeller"
+			x: -6.55d
+			y: -2.4d
+		}
+		{
+			dependencies: ["399123F8C1879F29"]
+			description: ["What it blows through decides what it does."]
+			id: "30E594F287C51F18"
+			rewards: [
+				{
+					count: 3
+					id: "52BEC497F00B59C0"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "10EC72FD65D772ED"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+				{
+					id: "31ECE944A8DCC729"
+					type: "xp"
+					xp: 20
+				}
+			]
+			size: 1.25d
+			tasks: [
+				{
+					id: "1A1E30160FD0DF4A"
+					item: "create:encased_fan"
+					type: "item"
+				}
+			]
+			title: "Encased Fan"
+			x: -4.8d
+			y: -2.4d
+		}
+		{
+			dependencies: ["30E594F287C51F18"]
+			description: ["Blow through water. Gravel, sand and crushed ore all change."]
+			id: "3CDB94C3F40012E7"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "3E537900378FEC7C"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "7DCDB70F7150D007"
+					item: "minecraft:quartz"
+					type: "item"
+				}
+				{
+					id: "566D8471505EE7E6"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "51E2A79C7C797C32"
+					item: "minecraft:clay_ball"
+					count: 8L
+					type: "item"
+				}
+			]
+			title: "Bulk Washing"
+			x: -3.05d
+			y: -2.4d
+		}
+		{
+			dependencies: ["3CDB94C3F40012E7"]
+			description: ["Blow through lava and a whole belt smelts at once."]
+			id: "1ECF6E46B89C90FF"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "13FC262899C1EE23"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "308E79E5ADC3356B"
+					item: "minecraft:bone_meal"
+					type: "item"
+				}
+				{
+					id: "3CAEC421F30D43F4"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "10F0DEEA4B37B7D0"
+					item: "create:encased_fan"
+					count: 2L
+					type: "item"
+				}
+			]
+			title: "Bulk Smelting"
+			x: -1.3d
+			y: -2.4d
+		}
+		{
+			dependencies: ["1ECF6E46B89C90FF"]
+			description: ["Blow through soul fire. Things get weird."]
+			id: "3E7972905ED8D523"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "1C033D6069DA5D5D"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "1D8E1821A31AB8B2"
+					item: "create:shaft"
+					type: "item"
+				}
+				{
+					id: "1CB076ECD3F7878A"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "1973FEED7BE870CF"
+					item: {
+						Count: 1b
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "minecraft:soul_campfire"
+								}
+								{
+									Count: 1b
+									id: "minecraft:soul_torch"
+								}
+							]
+						}
+					}
+					title: "Any of These"
+					type: "item"
+				}
+			]
+			title: "Haunting"
+			x: 0.45d
+			y: -2.4d
+		}
+		{
+			dependencies: ["3E7972905ED8D523"]
+			description: ["A campfire in front of a fan feeds the whole island."]
+			id: "3C177FFE5E92D8DB"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "724ACA2800E7455F"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "562F4506BD380F47"
+					item: "minecraft:paper"
+					type: "item"
+				}
+				{
+					id: "19673744A264ED11"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "3786390A9F733D6F"
+					item: {
+						Count: 1b
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "minecraft:cooked_beef"
+								}
+								{
+									Count: 1b
+									id: "minecraft:cooked_chicken"
+								}
+								{
+									Count: 1b
+									id: "minecraft:cooked_porkchop"
+								}
+								{
+									Count: 1b
+									id: "minecraft:cooked_mutton"
+								}
+								{
+									Count: 1b
+									id: "minecraft:baked_potato"
+								}
+							]
+						}
+					}
+					title: "Any of These"
+					count: 8L
+					type: "item"
+				}
+			]
+			title: "Smoked Lunch"
+			x: 2.2d
+			y: -2.4d
+		}
+		{
+			dependencies: ["50DD0F88FD53C4E4"]
+			description: ["Early crushing. Gravel becomes flint, wheat becomes flour."]
+			id: "352D5E2771F437F0"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "5D99149071BEA2E9"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "559FC3E610C20F75"
+					item: "minecraft:leather"
+					type: "item"
+				}
+				{
+					id: "31A099AF5A38BED6"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "78F2CCE61C515DC5"
+					item: "create:millstone"
+					type: "item"
+				}
+			]
+			title: "Millstone"
+			x: -6.55d
+			y: 1.2d
+		}
+		{
+			dependencies: ["50DD0F88FD53C4E4"]
+			description: ["One log becomes six planks. It also cuts whole trees if you let it."]
+			id: "71BDEB3B3824B31A"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "74FB9C393D46C295"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "1B21335CBB4941CF"
+					item: "minecraft:charcoal"
+					type: "item"
+				}
+				{
+					id: "183A5255E0D77107"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "540B834EC8CAC9D9"
+					item: "create:mechanical_saw"
+					type: "item"
+				}
+			]
+			title: "Mechanical Saw"
+			x: -6.55d
+			y: 2.4d
+		}
+		{
+			dependencies: ["50DD0F88FD53C4E4"]
+			description: ["A saw on a rotating bearing, saplings around it."]
+			id: "3B390D5E5C22E0B6"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "16195B127ACAE155"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "3958A906AC9626A7"
+					item: "minecraft:slime_ball"
+					type: "item"
+				}
+				{
+					id: "777287A090C0872F"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "5A53931BE2042A0E"
+					item: "minecraft:oak_log"
+					count: 64L
+					type: "item"
+				}
+			]
+			title: "Tree Farm"
+			x: -5.15d
+			y: 1.2d
+		}
+		{
+			dependencies: ["50DD0F88FD53C4E4"]
+			description: ["Same trick for crops."]
+			id: "31E072384BF92743"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "3DDEA28473C3D08A"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 32
+					id: "16A29E38F3C8FC33"
+					item: "minecraft:oak_planks"
+					type: "item"
+				}
+				{
+					id: "33DCB66327B3C416"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "3AF6A86DC07CD367"
+					item: "create:mechanical_harvester"
+					count: 2L
+					type: "item"
+				}
+			]
+			title: "Harvesters"
+			x: -5.15d
+			y: 2.4d
+		}
+		{
+			dependencies: ["50DD0F88FD53C4E4"]
+			description: ["Point one at a cobblestone generator."]
+			id: "3E5B4470D5C95E04"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "7FB4F5D2646F378E"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "7E667C6F7FF28426"
+					item: "minecraft:lapis_lazuli"
+					type: "item"
+				}
+				{
+					id: "72B2FC1BC67192B5"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "50F6E3D7F2DB4D58"
+					item: "create:mechanical_drill"
+					type: "item"
+				}
+			]
+			title: "Mechanical Drill"
+			x: -3.75d
+			y: 1.2d
+		}
+		{
+			dependencies: ["50DD0F88FD53C4E4"]
+			description: ["Two millstones keep one sifter fed with sand and flint."]
+			id: "3AC171D3C7F5D4BF"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "7B93106BD1F1AB7D"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "10C5DF41427F0773"
+					item: "minecraft:amethyst_shard"
+					type: "item"
+				}
+				{
+					id: "734C25197D4824B6"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "1336ABCABF206E03"
+					item: "create:millstone"
+					count: 2L
+					type: "item"
+				}
+			]
+			title: "Crushed Gravel"
+			x: -3.75d
+			y: 2.4d
+		}
+		{
+			dependencies: ["1517F65051421F6D"]
+			description: ["Water, lava, and later things you should not touch."]
+			id: "5520F1768E3F6165"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "3F4F6FBD33F2F157"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "3C81304479CCFFB0"
+					item: "create:andesite_alloy"
+					type: "item"
+				}
+				{
+					id: "1A53758B324B231D"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "78D2BC0B0EAC9B39"
+					item: "create:fluid_pipe"
+					count: 8L
+					type: "item"
+				}
+			]
+			title: "Fluid Pipes"
+			x: -1.15d
+			y: 1.2d
+		}
+		{
+			dependencies: ["5520F1768E3F6165"]
+			description: ["The arrow shows the direction."]
+			id: "1F087B6C7AC87E5E"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "112ABA4379C4D77A"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 18
+					id: "3926AC8FE82BF0E1"
+					item: "minecraft:iron_nugget"
+					type: "item"
+				}
+				{
+					id: "355BBF3C9F90C86A"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "7B7232472F70C934"
+					item: "create:mechanical_pump"
+					type: "item"
+				}
+			]
+			title: "Mechanical Pump"
+			x: 0.6d
+			y: 1.2d
+		}
+		{
+			dependencies: ["1F087B6C7AC87E5E"]
+			description: ["Stack them wide and tall."]
+			id: "15948A13C760C93B"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "77A439C791F57A6F"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "748AF7201E3ED19A"
+					item: "minecraft:redstone"
+					type: "item"
+				}
+				{
+					id: "7909C4E0A815EE72"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "7CCC155933E192A3"
+					item: "create:fluid_tank"
+					count: 4L
+					type: "item"
+				}
+			]
+			title: "Fluid Tank"
+			x: 2.35d
+			y: 1.2d
+		}
+		{
+			dependencies: ["15948A13C760C93B"]
+			description: ["Fills buckets, bottles and stranger things."]
+			id: "3A3A4F8505FF060F"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "59C03DB16245B1DC"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "57497C6A7B79D74F"
+					item: "minecraft:dried_kelp"
+					type: "item"
+				}
+				{
+					id: "37294D24A1E571E3"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "5F97D810BDE94A2F"
+					item: "create:spout"
+					type: "item"
+				}
+			]
+			title: "Spout"
+			x: 4.1d
+			y: 1.2d
+		}
+		{
+			dependencies: ["3A3A4F8505FF060F"]
+			description: ["And empties them again."]
+			id: "520EF176F819745B"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "52DAC1C674C89139"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "58F148EF30F04CE0"
+					item: "minecraft:cooked_beef"
+					type: "item"
+				}
+				{
+					id: "7550ADB726223357"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "5FCC056518D73C31"
+					item: "create:item_drain"
+					type: "item"
+				}
+			]
+			title: "Item Drain"
+			x: 5.85d
+			y: 1.2d
+		}
+		{
+			dependencies: [
+				"5B80393D7115159B"
+				"7EE9A72127AB6A77"
+				"30E594F287C51F18"
+			]
+			description: [
+				"Ore in, parts out. One thing is missing: brass, and brass needs real heat."
+				""
+				"&7Opens: Brass Age&r"
+			]
+			id: "5807C8D97C192386"
+			rewards: [
+				{
+					count: 10
+					id: "76291500B6492DB4"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					id: "34703AEB0151A4F1"
+					table_id: 3967165335198831980L
+					type: "choice"
+				}
+				{
+					id: "73255175D574AD64"
+					type: "xp"
+					xp: 80
+				}
+			]
+			shape: "hexagon"
+			size: 1.75d
+			tasks: [
+				{
+					id: "7D8721EB77B126B5"
+					item: "minecraft:iron_ingot"
+					count: 64L
+					type: "item"
+				}
+				{
+					id: "1177D03FF19E1CBD"
+					item: {
+						Count: 1b
+						id: "itemfilters:tag"
+						tag: {
+							value: "forge:plates/iron"
+						}
+					}
+					title: "Any Iron Plate"
+					count: 16L
+					type: "item"
+				}
+				{
+					id: "751F9894100870DB"
+					item: "create:andesite_alloy"
+					count: 32L
+					type: "item"
+				}
+			]
+			title: "First Factory"
+			x: 8.45d
+			y: -0.8d
+		}
+	]
+	subtitle: ["Items that move without you."]
+	title: "★ Assembly Line"
+}

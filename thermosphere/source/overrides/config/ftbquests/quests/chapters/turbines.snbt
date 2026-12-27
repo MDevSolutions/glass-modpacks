@@ -1,0 +1,1160 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "turbines"
+	group: "1602DB952370651C"
+	icon: "bigreactors:basic_turbinecontroller"
+	id: "7460362208A52332"
+	order_index: 38
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["11D16D4C519B06A7"]
+			description: ["A turbine turns steam into far more power than a passive reactor."]
+			id: "7B299F0A79475F7A"
+			rewards: [
+				{
+					count: 3
+					id: "3EFACF4C94BB1683"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "777A0C0778482AE2"
+					item: "minecraft:obsidian"
+					type: "item"
+				}
+				{
+					id: "1404CED76857824B"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "5F25812D8B3920E5"
+					item: "bigreactors:basic_turbinecasing"
+					count: 32L
+					type: "item"
+				}
+			]
+			title: "Turbine Casing"
+			x: -7.58d
+			y: 0.65d
+		}
+		{
+			dependencies: ["7B299F0A79475F7A"]
+			description: ["A straight line from one bearing to the other end."]
+			id: "1E9AD2666F3EE4AD"
+			rewards: [
+				{
+					count: 3
+					id: "769C256E4FCE2D97"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "3B08AB657AD871E7"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+				{
+					id: "72A01A488CB9453C"
+					type: "xp"
+					xp: 50
+				}
+			]
+			size: 1.25d
+			tasks: [
+				{
+					id: "32738D1A2DBCB07B"
+					item: "bigreactors:basic_turbinerotorshaft"
+					count: 6L
+					type: "item"
+				}
+				{
+					id: "3BDCA552F07EB4F7"
+					item: "bigreactors:basic_turbinerotorbearing"
+					type: "item"
+				}
+			]
+			title: "Rotor"
+			x: -5.83d
+			y: 0.65d
+		}
+		{
+			dependencies: ["1E9AD2666F3EE4AD"]
+			description: ["Four around each shaft. More blades need more steam."]
+			id: "30E5643852AC2630"
+			rewards: [
+				{
+					count: 3
+					id: "58A998CAB282B3CB"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "55711FEBD05DAB95"
+					item: "bigreactors:graphite_ingot"
+					type: "item"
+				}
+				{
+					id: "339AEA163C662589"
+					type: "xp"
+					xp: 50
+				}
+			]
+			size: 1.25d
+			tasks: [
+				{
+					id: "38644B7448333390"
+					item: "bigreactors:basic_turbinerotorblade"
+					count: 16L
+					type: "item"
+				}
+			]
+			title: "Blades"
+			x: -4.08d
+			y: 0.65d
+		}
+		{
+			dependencies: ["30E5643852AC2630"]
+			description: ["Metal rings around the shaft. Iron works, gold is better, enderium is much better."]
+			id: "191859C2C29A6433"
+			rewards: [
+				{
+					count: 3
+					id: "727DAFBDE7335C9B"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					id: "5427BF37235DA707"
+					item: "minecraft:golden_apple"
+					type: "item"
+				}
+				{
+					id: "34A68CB8F2C1AAE9"
+					type: "xp"
+					xp: 50
+				}
+			]
+			size: 1.25d
+			tasks: [
+				{
+					id: "3EA52FBA881E360C"
+					item: {
+						Count: 1b
+						id: "itemfilters:tag"
+						tag: {
+							value: "forge:storage_blocks/iron"
+						}
+					}
+					title: "Any Iron Storage Block"
+					count: 8L
+					type: "item"
+				}
+			]
+			title: "Coils"
+			x: -2.33d
+			y: 0.65d
+		}
+		{
+			dependencies: ["191859C2C29A6433"]
+			description: ["One of the parts of the next core."]
+			id: "3A9A2645E5A5B3CA"
+			rewards: [
+				{
+					count: 3
+					id: "39D068504FDBE8FE"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "7EF74437E206F506"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+				{
+					id: "7887A3E046CA192E"
+					type: "xp"
+					xp: 50
+				}
+			]
+			size: 1.25d
+			tasks: [
+				{
+					id: "79AA5A02CA817FB8"
+					item: "bigreactors:basic_turbinecontroller"
+					type: "item"
+				}
+			]
+			title: "Turbine Controller"
+			x: -0.58d
+			y: 0.65d
+		}
+		{
+			dependencies: ["3A9A2645E5A5B3CA"]
+			description: ["Steam in, water out. It is a circle."]
+			id: "79E3DE2AFF73A067"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "577756E6F55BDBAD"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "14DA96DADE257B14"
+					item: "minecraft:ender_pearl"
+					type: "item"
+				}
+				{
+					id: "5CC0FBA8F2214127"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "1B2DD275C8E15283"
+					item: {
+						Count: 1b
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "bigreactors:basic_turbinefluidport_forge_passive"
+								}
+								{
+									Count: 1b
+									id: "bigreactors:basic_turbinefluidport_forge_active"
+								}
+							]
+						}
+					}
+					title: "Any of These"
+					count: 2L
+					type: "item"
+				}
+			]
+			title: "Fluid Ports"
+			x: 1.17d
+			y: 0.65d
+		}
+		{
+			dependencies: ["79E3DE2AFF73A067"]
+			description: ["Keep the rotor near 900 or 1800 RPM."]
+			id: "7A7FBEC1D38D6C6E"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "3DD3DAE4E596958F"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "7112E66583B97194"
+					item: "mysticalagriculture:mystical_fertilizer"
+					type: "item"
+				}
+				{
+					id: "194C455C4AE9C8CA"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "343F1458BEFA2B6B"
+					item: {
+						Count: 1b
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "bigreactors:basic_turbinepowertapfe_passive"
+								}
+								{
+									Count: 1b
+									id: "bigreactors:basic_turbinepowertapfe_active"
+								}
+							]
+						}
+					}
+					title: "Any of These"
+					type: "item"
+				}
+			]
+			title: "Turbine Power Tap"
+			x: 2.92d
+			y: 0.65d
+		}
+		{
+			dependencies: ["7A7FBEC1D38D6C6E"]
+			description: ["A cheap way to double the output."]
+			id: "71C798B980F851C3"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "7275F72BA7A1C83E"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "54695DAD5A15348C"
+					item: "thermal:rich_slag"
+					type: "item"
+				}
+				{
+					id: "184816E7D6F5D188"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "142A052433BA8739"
+					item: "minecraft:gold_block"
+					count: 8L
+					type: "item"
+				}
+			]
+			title: "Golden Coils"
+			x: 4.67d
+			y: 0.65d
+		}
+		{
+			dependencies: ["71C798B980F851C3"]
+			description: ["Spare one, because you will build another."]
+			id: "3EA73C333E90ADCB"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "19EB841B2F4D5404"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "10061E0537BE7CC4"
+					item: "minecraft:blaze_rod"
+					type: "item"
+				}
+				{
+					id: "19F15D7C1848BFC4"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "113E7B71F5CA90C3"
+					item: "bigreactors:basic_turbinerotorbearing"
+					count: 2L
+					type: "item"
+				}
+			]
+			title: "Bearing"
+			x: 4.67d
+			y: -0.65d
+		}
+		{
+			dependencies: ["71C798B980F851C3"]
+			description: ["It spins. Look at it."]
+			id: "13BF2D35BF8C85C0"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "1EFB2F1426DDB981"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "10618B9A29E1415A"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+				{
+					id: "7370270316B27AE0"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "5EC34B30462CECCD"
+					item: "bigreactors:basic_turbineglass"
+					count: 16L
+					type: "item"
+				}
+			]
+			title: "Turbine Glass"
+			x: 4.67d
+			y: 1.95d
+		}
+		{
+			dependencies: ["7B299F0A79475F7A"]
+			description: ["The Reprocessor is a tower, three by three by seven."]
+			id: "1B69E9EE23D54793"
+			rewards: [
+				{
+					count: 3
+					id: "7A9FCDA318D9C44E"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "7C0183801FB6275D"
+					item: "minecraft:redstone_block"
+					type: "item"
+				}
+				{
+					id: "7FFEE06363F558EF"
+					type: "xp"
+					xp: 50
+				}
+			]
+			size: 1.25d
+			tasks: [
+				{
+					id: "7070EF1E053C330E"
+					item: "bigreactors:reprocessorcontroller"
+					type: "item"
+				}
+			]
+			title: "Waste Into Fuel"
+			x: -5.68d
+			y: 1.85d
+		}
+		{
+			dependencies: ["1B69E9EE23D54793"]
+			description: ["One of each port."]
+			id: "3B4AB18193DF39F9"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "1DC6C45E4637E3DA"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					id: "16AE0BA2077D3275"
+					item: "minecraft:ghast_tear"
+					type: "item"
+				}
+				{
+					id: "5E65919234535E64"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "3926E67079A00A2D"
+					item: "bigreactors:reprocessorcasing"
+					count: 24L
+					type: "item"
+				}
+				{
+					id: "3D5A76CDBF6E6279"
+					item: "bigreactors:reprocessorwasteinjector"
+					type: "item"
+				}
+				{
+					id: "324F3D2F3D8C13A0"
+					item: "bigreactors:reprocessoroutputport"
+					type: "item"
+				}
+			]
+			title: "Reprocessor Parts"
+			x: -3.93d
+			y: 1.85d
+		}
+		{
+			dependencies: ["3B4AB18193DF39F9"]
+			description: ["It sits at the bottom, in the middle."]
+			id: "3BE27E1414699A03"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "7D78DFFB5B26F318"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "7C6FF9749CCC7265"
+					item: "minecraft:obsidian"
+					type: "item"
+				}
+				{
+					id: "51524CEF53B6CC2D"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "5E545EA851E1A89A"
+					item: "bigreactors:reprocessorcollector"
+					type: "item"
+				}
+				{
+					id: "5B6719B3E55469E6"
+					item: "bigreactors:reprocessorfluidinjector"
+					type: "item"
+				}
+				{
+					id: "1215FB13FFDCCCFC"
+					item: "bigreactors:reprocessorpowerport"
+					type: "item"
+				}
+			]
+			title: "Collector"
+			x: -2.17d
+			y: 1.85d
+		}
+		{
+			dependencies: ["3BE27E1414699A03"]
+			description: ["Two cyanite and some water. Burns longer than yellorium."]
+			id: "5FF8FC25E006065F"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "33D5270F4BBE428D"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "3E40F202B61D02E0"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+				{
+					id: "538216169069E9AA"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "3448814432514A8B"
+					item: "bigreactors:blutonium_ingot"
+					count: 4L
+					type: "item"
+				}
+			]
+			title: "Blutonium"
+			x: -0.42d
+			y: 1.85d
+		}
+		{
+			dependencies: ["3A9A2645E5A5B3CA"]
+			description: ["Bigger, stronger, and it can be cooled with steam."]
+			id: "707EC747AE935C0A"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "1C1A6CA39ABA3896"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "381A721E22BE7902"
+					item: "bigreactors:graphite_ingot"
+					type: "item"
+				}
+				{
+					id: "30F0605DAABF1B41"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "5651156684587AF6"
+					item: "bigreactors:reinforced_reactorcasing"
+					count: 32L
+					type: "item"
+				}
+			]
+			title: "Reinforced Casing"
+			x: 1.33d
+			y: -1.75d
+		}
+		{
+			dependencies: ["707EC747AE935C0A"]
+			description: ["Up to thirty-two blocks long."]
+			id: "399184058F83426A"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "1A8A065EC485EB82"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					id: "3A17D2E130AEC8AE"
+					item: "minecraft:golden_apple"
+					type: "item"
+				}
+				{
+					id: "706CFB33FECCA6DB"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "15F6BDDFD2D0250A"
+					item: "bigreactors:reinforced_turbinecasing"
+					count: 32L
+					type: "item"
+				}
+			]
+			title: "Reinforced Turbine"
+			x: 3.08d
+			y: -1.75d
+		}
+		{
+			dependencies: ["399184058F83426A"]
+			description: ["The controller for this one needs the Reactor Core."]
+			id: "52D4ED4B5DEFA019"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "5D7B60E75CBC089F"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "356572E9341F9BBC"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+				{
+					id: "11E983FFB89BC4EF"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "7BAE77D67F51D355"
+					item: "bigreactors:reinforced_reactorfuelrod"
+					count: 4L
+					type: "item"
+				}
+				{
+					id: "3DD5F2ADCFCB10A6"
+					item: "bigreactors:reinforced_reactorcontrolrod"
+					count: 4L
+					type: "item"
+				}
+			]
+			title: "Reinforced Rods"
+			x: 4.83d
+			y: -1.75d
+		}
+		{
+			dependencies: ["52D4ED4B5DEFA019"]
+			description: ["For people who script."]
+			id: "1FAF28B70CCA0D37"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "74145061540539FD"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "3B8A80D8F64C83B0"
+					item: "minecraft:ender_pearl"
+					type: "item"
+				}
+				{
+					id: "5826463B2A189D77"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "1880474CA662B515"
+					item: "bigreactors:reinforced_reactorcomputerport"
+					type: "item"
+				}
+			]
+			title: "Computer Port"
+			x: 4.83d
+			y: -3.05d
+		}
+		{
+			dependencies: [
+				"5FF8FC25E006065F"
+				"32D1C75FCB37D223"
+			]
+			description: [
+				"A more dangerous colour."
+				""
+				"&7Needs the Reactor Core.&r"
+			]
+			id: "176CF7138A6DD57F"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "5283ED2324E56A1F"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "3B2EC7B4281818C0"
+					item: "mysticalagriculture:mystical_fertilizer"
+					type: "item"
+				}
+				{
+					id: "39FD81BCEAA85469"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "53EF3E6F63B4BC6F"
+					item: "bigreactors:magentite_ingot"
+					type: "item"
+				}
+			]
+			title: "Magentite"
+			x: 1.48d
+			y: 3.05d
+		}
+		{
+			dependencies: ["176CF7138A6DD57F"]
+			description: ["Melts fuels together into liquid ones."]
+			id: "51C214994CD80A73"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "749897477E2C017B"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "1C9A27BDA180515C"
+					item: "thermal:rich_slag"
+					type: "item"
+				}
+				{
+					id: "739F4EB0368F85F9"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "5B9EA531A600BF34"
+					item: "bigreactors:fluidizercontroller"
+					type: "item"
+				}
+				{
+					id: "5C6BBB4A101924D0"
+					item: "bigreactors:fluidizercasing"
+					count: 24L
+					type: "item"
+				}
+			]
+			title: "Fluidizer"
+			x: 3.23d
+			y: 3.05d
+		}
+		{
+			dependencies: ["51C214994CD80A73"]
+			description: ["Injectors on the sides."]
+			id: "7D3D2E5643D26561"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "378A8D1565080F74"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "7A4E7F542C952384"
+					item: "minecraft:blaze_rod"
+					type: "item"
+				}
+				{
+					id: "12172CCFD4DA7D9D"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "5E820702FE65EC43"
+					item: "bigreactors:fluidizersolidinjector"
+					count: 2L
+					type: "item"
+				}
+				{
+					id: "354D9ECF94DDD3A4"
+					item: "bigreactors:fluidizeroutputport"
+					type: "item"
+				}
+				{
+					id: "1B42BCEE94F695DC"
+					item: "bigreactors:fluidizerpowerport"
+					type: "item"
+				}
+			]
+			title: "Fluidizer Ports"
+			x: 3.23d
+			y: 1.75d
+		}
+		{
+			dependencies: ["51C214994CD80A73"]
+			description: ["Green, glowing and very efficient."]
+			id: "39C238A06E847FD7"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "35D11DE1EAD52F88"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "3A6C2D9812F1730B"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+				{
+					id: "72440DD7B08389F2"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "5FF808EED8365D10"
+					item: "bigreactors:verderium_bucket"
+					type: "item"
+				}
+			]
+			title: "Verderium"
+			x: 4.98d
+			y: 3.05d
+		}
+		{
+			dependencies: ["7B299F0A79475F7A"]
+			description: ["Sift crushed end stone with a golden mesh."]
+			id: "72FB98618CBF2A05"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "553080E065051822"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "5D92B631F7DFE1E1"
+					item: "minecraft:redstone_block"
+					type: "item"
+				}
+				{
+					id: "30342B35429A1752"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "1AD2C7826C1D2630"
+					item: "bigreactors:anglesite_crystal"
+					count: 2L
+					type: "item"
+				}
+			]
+			title: "Anglesite"
+			x: -5.68d
+			y: -0.55d
+		}
+		{
+			dependencies: ["72FB98618CBF2A05"]
+			description: ["Sift crushed netherrack with a golden mesh."]
+			id: "7A2D1C1866CEE5E7"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "575A958A3A9EC73B"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					id: "12633004CA430E50"
+					item: "minecraft:ghast_tear"
+					type: "item"
+				}
+				{
+					id: "1398EBED6C82BC4C"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "319100083193E579"
+					item: "bigreactors:benitoite_crystal"
+					count: 2L
+					type: "item"
+				}
+			]
+			title: "Benitoite"
+			x: -3.93d
+			y: -0.55d
+		}
+		{
+			dependencies: ["7A2D1C1866CEE5E7"]
+			description: ["The best coils money can grow."]
+			id: "3567CE36507495F2"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "18A44B8584483489"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "7188CE975E1440D6"
+					item: "minecraft:obsidian"
+					type: "item"
+				}
+				{
+					id: "5CCB977B2FF8E888"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "1E057C31EE467435"
+					item: "bigreactors:ludicrite_ingot"
+					type: "item"
+				}
+			]
+			title: "Ludicrite"
+			x: -3.93d
+			y: -1.85d
+		}
+		{
+			dependencies: ["7B299F0A79475F7A"]
+			description: ["Steam comes from somewhere."]
+			id: "347EA3A2C6F3C6AF"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "1BB0A5850E791F56"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "74D378F3C880B5DE"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+				{
+					id: "10C8296EEF6CC28C"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "30A6CE1D374A1001"
+					item: "thermal:device_water_gen"
+					count: 4L
+					type: "item"
+				}
+			]
+			title: "Extra Water"
+			x: -5.68d
+			y: 3.05d
+		}
+		{
+			dependencies: [
+				"3A9A2645E5A5B3CA"
+				"1B69E9EE23D54793"
+			]
+			description: ["Moderator, core and pencils."]
+			id: "1DA3DB9BF26FCFB3"
+			rewards: [
+				{
+					count: 3
+					id: "71B859324625C983"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					id: "7A8C88A878971283"
+					item: "minecraft:golden_apple"
+					type: "item"
+				}
+				{
+					id: "3E76A1DD8C563631"
+					type: "xp"
+					xp: 50
+				}
+			]
+			size: 1.25d
+			tasks: [
+				{
+					id: "776969D32B25D801"
+					item: "bigreactors:graphite_ingot"
+					count: 32L
+					type: "item"
+				}
+			]
+			title: "Graphite Stock"
+			x: 1.33d
+			y: -0.55d
+		}
+		{
+			dependencies: [
+				"3A9A2645E5A5B3CA"
+				"39E2387F2DD13C30"
+				"3D33CC1E0C21F4E2"
+			]
+			description: ["Four Reinforced Slates (Blood \\& Sacrifice) or four Imperium Essence (Industrial Farm). One of them is enough."]
+			id: "127F1DAF74069E25"
+			min_required_dependencies: 2
+			rewards: [
+				{
+					count: 3
+					id: "59FC4AA793EDC871"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					id: "391DC4F7A6CFC223"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "diamond"
+			size: 1.5d
+			tasks: [
+				{
+					id: "19999EF600999EF2"
+					type: "checkmark"
+					title: "Ready"
+				}
+			]
+			title: "Pick a Path"
+			x: 3.08d
+			y: -0.55d
+		}
+		{
+			dependencies: [
+				"127F1DAF74069E25"
+				"1DA3DB9BF26FCFB3"
+			]
+			description: [
+				"Fusion, lasers and simulations need it. The big numbers start here."
+				""
+				"&6The Fusion Reactor Controller, Simulation Chamber, Ore Laser Base, reinforced reactors and the Imperium Crystal need this core.&r"
+				"It stays in the grid when you craft with it. One is enough."
+				""
+				"&7Opens: Fusion, Lasers \\& Simulations, Resonant, Supremium&r"
+			]
+			id: "32D1C75FCB37D223"
+			rewards: [
+				{
+					count: 10
+					id: "168CA7A47B68C695"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					id: "5BAC8C3DAE8A26BD"
+					item: "sophisticatedbackpacks:netherite_backpack"
+					type: "item"
+				}
+				{
+					id: "7B037E01B6A9E7B1"
+					table_id: 3803642281431384652L
+					type: "choice"
+				}
+				{
+					id: "5EC0C3DC9AC733C0"
+					type: "xp"
+					xp: 200
+				}
+			]
+			shape: "gear"
+			size: 2.25d
+			tasks: [
+				{
+					id: "1CCE8FC53C6AA0D8"
+					item: "kubejs:reactor_core"
+					type: "item"
+				}
+			]
+			title: "Reactor Core"
+			x: 7.58d
+			y: -0.55d
+		}
+	]
+	subtitle: ["Boil water with style."]
+	title: "★ Turbines \\& Fuels"
+}

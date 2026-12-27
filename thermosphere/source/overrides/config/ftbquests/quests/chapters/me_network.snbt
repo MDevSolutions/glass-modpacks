@@ -1,0 +1,1476 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "me_network"
+	group: "39C8BB1E3CC54F30"
+	icon: "ae2:controller"
+	id: "53FAC53D1145E887"
+	order_index: 25
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["7540E9DC35FBD4F8"]
+			description: ["A network is just blocks that touch each other. Cables count."]
+			id: "78D18B773D40B6FB"
+			rewards: [
+				{
+					count: 3
+					id: "31DA68F58469484D"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "13DC4AB4957C58EA"
+					item: "thermal:cinnabar"
+					type: "item"
+				}
+				{
+					id: "54A84CECD841BA0F"
+					type: "xp"
+					xp: 40
+				}
+			]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "726CD2990E5D0FF7"
+					item: "ae2:fluix_glass_cable"
+					count: 16L
+					type: "item"
+				}
+			]
+			title: "Glass Cable"
+			x: -11.88d
+			y: -0.6d
+		}
+		{
+			dependencies: ["78D18B773D40B6FB"]
+			description: ["Feed it flux, it feeds the network."]
+			id: "353269361AF2CE03"
+			rewards: [
+				{
+					count: 3
+					id: "37FD96CAC442BADD"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "77D447FAC1C5C01B"
+					item: "minecraft:blaze_rod"
+					type: "item"
+				}
+				{
+					id: "7F25EEC3EF5B1260"
+					type: "xp"
+					xp: 40
+				}
+			]
+			size: 1.25d
+			tasks: [
+				{
+					id: "3A101EAB8A526008"
+					item: "ae2:energy_acceptor"
+					type: "item"
+				}
+			]
+			title: "Energy Acceptor"
+			x: -10.12d
+			y: -0.6d
+		}
+		{
+			dependencies: ["353269361AF2CE03"]
+			description: ["Ten slots for ten cells."]
+			id: "3F1DF14BC27653AD"
+			rewards: [
+				{
+					count: 3
+					id: "59AB432E512BF0AA"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 32
+					id: "16F5AD6DC49588C9"
+					item: "minecraft:quartz"
+					type: "item"
+				}
+				{
+					id: "733486AC702FE428"
+					type: "xp"
+					xp: 40
+				}
+			]
+			size: 1.25d
+			tasks: [
+				{
+					id: "594F8DFDB86CBB0E"
+					item: "ae2:drive"
+					type: "item"
+				}
+			]
+			title: "ME Drive"
+			x: -8.38d
+			y: -0.6d
+		}
+		{
+			dependencies: ["3F1DF14BC27653AD"]
+			description: ["Everything you own, with a search bar."]
+			id: "30A26DD9023D047B"
+			rewards: [
+				{
+					count: 3
+					id: "783C54F4B2468591"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "5341551DFF017CDC"
+					item: "ae2:sky_stone_block"
+					type: "item"
+				}
+				{
+					id: "3A359494E1E6250F"
+					type: "xp"
+					xp: 40
+				}
+			]
+			size: 1.25d
+			tasks: [
+				{
+					id: "12A74C0552CEF5AF"
+					item: "ae2:terminal"
+					type: "item"
+				}
+			]
+			title: "Terminal"
+			x: -6.62d
+			y: -0.6d
+		}
+		{
+			dependencies: ["30A26DD9023D047B"]
+			description: ["The shell of a cell."]
+			id: "545A3EE83424FF05"
+			rewards: [
+				{
+					count: 3
+					id: "59151F543DEF4884"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "70857B0E344F962A"
+					item: "mysticalagriculture:mystical_fertilizer"
+					type: "item"
+				}
+				{
+					id: "39725748CEE67FAE"
+					type: "xp"
+					xp: 40
+				}
+			]
+			size: 1.25d
+			tasks: [
+				{
+					id: "3C216C7469FF2A56"
+					item: "ae2:item_cell_housing"
+					count: 2L
+					type: "item"
+				}
+			]
+			title: "Cell Housing"
+			x: -4.88d
+			y: -0.6d
+		}
+		{
+			dependencies: ["545A3EE83424FF05"]
+			description: ["Sixty-three types of things. Types matter more than size."]
+			id: "340764D0FE2BDFAC"
+			rewards: [
+				{
+					count: 3
+					id: "729A3691CEA618C2"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "74A2384647CA9B90"
+					item: "minecraft:slime_ball"
+					type: "item"
+				}
+				{
+					id: "3D0CCD7E27CC4017"
+					type: "xp"
+					xp: 40
+				}
+			]
+			size: 1.25d
+			tasks: [
+				{
+					id: "34D60D2459C2E8B7"
+					item: "ae2:item_storage_cell_1k"
+					type: "item"
+				}
+			]
+			title: "1k Cell"
+			x: -3.12d
+			y: -0.6d
+		}
+		{
+			dependencies: ["340764D0FE2BDFAC"]
+			description: ["The grid is inside. This is the one you will use from now on."]
+			id: "1A93D1AA2869B422"
+			rewards: [
+				{
+					count: 3
+					id: "3CC8AE070555BD51"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "7BC780DA73B47A68"
+					item: "minecraft:lapis_block"
+					type: "item"
+				}
+				{
+					id: "14AF4460DDA62F65"
+					type: "xp"
+					xp: 40
+				}
+			]
+			size: 1.25d
+			tasks: [
+				{
+					id: "513323457E7043A8"
+					item: "ae2:crafting_terminal"
+					type: "item"
+				}
+			]
+			title: "Crafting Terminal"
+			x: -1.38d
+			y: -0.6d
+		}
+		{
+			dependencies: ["340764D0FE2BDFAC"]
+			description: ["Four times as much, same number of types."]
+			id: "75EEFA400988931E"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "5ECD8B62354FF48E"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "19D04EBDCAE13D51"
+					item: "ae2:certus_quartz_crystal"
+					type: "item"
+				}
+				{
+					id: "5B12A767BD8323EB"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "78202F5B6AAC1B3D"
+					item: "ae2:item_storage_cell_4k"
+					type: "item"
+				}
+			]
+			title: "4k Cell"
+			x: -1.22d
+			y: 0.6d
+		}
+		{
+			dependencies: ["75EEFA400988931E"]
+			description: ["A respectable amount of stuff."]
+			id: "3BAC4F82793DB120"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "7DED4D9110834E93"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "5333C105759B4B27"
+					item: "minecraft:ender_pearl"
+					type: "item"
+				}
+				{
+					id: "378A5319C972202A"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "7CF556A81C01D0C9"
+					item: "ae2:item_storage_cell_16k"
+					type: "item"
+				}
+			]
+			title: "16k Cell"
+			x: 0.53d
+			y: 0.6d
+		}
+		{
+			dependencies: ["3BAC4F82793DB120"]
+			description: ["For when the cobblestone wins."]
+			id: "796F111FDEF4D713"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "38BDCC3557592A4A"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "538B38E388729B44"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+				{
+					id: "397704B2554077C9"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "54C21B9F992B98C4"
+					item: "ae2:item_storage_cell_64k"
+					type: "item"
+				}
+			]
+			title: "64k Cell"
+			x: 2.28d
+			y: 0.6d
+		}
+		{
+			dependencies: ["796F111FDEF4D713"]
+			description: ["You are allowed to stop now."]
+			id: "3DD757E4C9E93284"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "33E0FA8A17D4312C"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "515218F42551992C"
+					item: "minecraft:golden_carrot"
+					type: "item"
+				}
+				{
+					id: "7E4B200EF188EFF0"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "346A0E169685635B"
+					item: "ae2:item_storage_cell_256k"
+					type: "item"
+				}
+			]
+			title: "256k Cell"
+			x: 4.03d
+			y: 0.6d
+		}
+		{
+			dependencies: ["3DD757E4C9E93284"]
+			description: ["Tell a cell what it may hold."]
+			id: "760B2584D9012391"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "1C27781FF9CF25D2"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "1884CA5BDD21481C"
+					item: "mysticalagriculture:inferium_essence"
+					type: "item"
+				}
+				{
+					id: "5D297E8D4B783DBB"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "1B016F47107DA121"
+					item: "ae2:cell_workbench"
+					type: "item"
+				}
+			]
+			title: "Cell Workbench"
+			x: 5.77d
+			y: 0.6d
+		}
+		{
+			dependencies: ["760B2584D9012391"]
+			description: ["Cells take upgrades. Void cards stop overflow."]
+			id: "55E5AE2DD7E6E357"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "76C3957E77091FE0"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "73DEA984FA37D2B7"
+					item: "minecraft:redstone_block"
+					type: "item"
+				}
+				{
+					id: "32341D6522DA3547"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "3EC71D9B2E4D0689"
+					item: {
+						Count: 1b
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "ae2:equal_distribution_card"
+								}
+								{
+									Count: 1b
+									id: "ae2:void_card"
+								}
+							]
+						}
+					}
+					title: "Any of These"
+					type: "item"
+				}
+			]
+			title: "Cell Cards"
+			x: 5.77d
+			y: -0.7d
+		}
+		{
+			dependencies: ["760B2584D9012391"]
+			description: ["Your tanks can go too."]
+			id: "5B111B660E430AFC"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "57DCAFDAA7BAF494"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "3CFF09F63FC85F7F"
+					item: "minecraft:glowstone"
+					type: "item"
+				}
+				{
+					id: "74C2E2CF29E2412B"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "5254B47953DC5E1C"
+					item: "ae2:fluid_storage_cell_1k"
+					type: "item"
+				}
+			]
+			title: "Fluid Cells"
+			x: 7.52d
+			y: 0.6d
+		}
+		{
+			dependencies: ["5B111B660E430AFC"]
+			description: ["Empties old cells into the network."]
+			id: "1B664EB41D9C1F8C"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "5A40E5DB50CE0127"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "58925F5F3DEB3BE5"
+					item: "thermal:cinnabar"
+					type: "item"
+				}
+				{
+					id: "76364EAF75A74955"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "5460A593F6A9D052"
+					item: "ae2:io_port"
+					type: "item"
+				}
+			]
+			title: "IO Port"
+			x: 9.27d
+			y: 0.6d
+		}
+		{
+			dependencies: ["3F1DF14BC27653AD"]
+			description: ["Thirty-two channels on every side."]
+			id: "5B6A5075B2B6B08C"
+			rewards: [
+				{
+					count: 3
+					id: "771710CD11B8244F"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "76C4F7053EC87A21"
+					item: "minecraft:blaze_rod"
+					type: "item"
+				}
+				{
+					id: "75400924F86E1E16"
+					type: "xp"
+					xp: 40
+				}
+			]
+			size: 1.25d
+			tasks: [
+				{
+					id: "526375BADC5A4446"
+					item: "ae2:controller"
+					type: "item"
+				}
+			]
+			title: "ME Controller"
+			x: -6.47d
+			y: -3.0d
+		}
+		{
+			dependencies: ["5B6A5075B2B6B08C"]
+			description: ["Each device uses one. Smart cable shows how many are taken."]
+			id: "3AEA310D3018C177"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "3E62DBC4251CF76C"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 32
+					id: "771B0792CFCEAACE"
+					item: "minecraft:quartz"
+					type: "item"
+				}
+				{
+					id: "1E656D7BCD6EFF41"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "3F9981BA67028DFA"
+					item: "ae2:fluix_smart_cable"
+					count: 8L
+					type: "item"
+				}
+			]
+			title: "Channels"
+			x: -4.72d
+			y: -3.0d
+		}
+		{
+			dependencies: ["3AEA310D3018C177"]
+			description: ["A highway for thirty-two channels."]
+			id: "126B4FC3CFD10F3E"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "1B5D26B148BDBB8A"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "7076915CEF9CA4E0"
+					item: "ae2:sky_stone_block"
+					type: "item"
+				}
+				{
+					id: "592AED312ABBCEC3"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "39E353BF7F931127"
+					item: "ae2:fluix_smart_dense_cable"
+					count: 8L
+					type: "item"
+				}
+			]
+			title: "Dense Cable"
+			x: -2.97d
+			y: -3.0d
+		}
+		{
+			dependencies: ["126B4FC3CFD10F3E"]
+			description: ["A dense cable inside a normal cable. Read about it in the guide first."]
+			id: "36D5BA987FEF56DA"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "1429E9FCFC8690DC"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "7EB024652F70B006"
+					item: "mysticalagriculture:mystical_fertilizer"
+					type: "item"
+				}
+				{
+					id: "12A8819009A4CA6C"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "3E815E70A4B2C79B"
+					item: "ae2:me_p2p_tunnel"
+					count: 2L
+					type: "item"
+				}
+			]
+			title: "P2P Tunnel"
+			x: -1.22d
+			y: -3.0d
+		}
+		{
+			dependencies: ["36D5BA987FEF56DA"]
+			description: ["Different colours do not connect. This is useful, not annoying."]
+			id: "3177E64AE744F142"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "39000D3B3CBD9FD9"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "10EDD707CD13DAA3"
+					item: "minecraft:slime_ball"
+					type: "item"
+				}
+				{
+					id: "300E76E24CB41D2E"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "3E24ACF06E2412D3"
+					item: {
+						Count: 1b
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "ae2:color_applicator"
+								}
+								{
+									Count: 1b
+									id: "ae2:white_glass_cable"
+								}
+							]
+						}
+					}
+					title: "Any of These"
+					count: 4L
+					type: "item"
+				}
+			]
+			title: "Colours"
+			x: -1.22d
+			y: -4.3d
+		}
+		{
+			dependencies: ["36D5BA987FEF56DA"]
+			description: ["A battery for the network."]
+			id: "5CF6823F87DDDEED"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "59A07BB39D01C97C"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5C34AC8C9B9BF8F0"
+					item: "minecraft:lapis_block"
+					type: "item"
+				}
+				{
+					id: "7D9E1514D6B40415"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "18AB7BCC664DC6DE"
+					item: "ae2:energy_cell"
+					type: "item"
+				}
+			]
+			title: "Energy Cell"
+			x: -1.22d
+			y: -1.7d
+		}
+		{
+			dependencies: ["36D5BA987FEF56DA"]
+			description: ["A big battery for the network."]
+			id: "535EF838F3EC73BA"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "1CA5A7108421D1B5"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "7A67305BF9E68490"
+					item: "ae2:certus_quartz_crystal"
+					type: "item"
+				}
+				{
+					id: "53DF3727F6601E42"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "70CF6E5DD53BB20C"
+					item: "ae2:dense_energy_cell"
+					type: "item"
+				}
+			]
+			title: "Dense Energy Cell"
+			x: 0.03d
+			y: -4.3d
+		}
+		{
+			dependencies: ["30A26DD9023D047B"]
+			description: ["Pulls from a chest or a machine."]
+			id: "337C973A2E4FAF50"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "1C476ADD263044FA"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "5F0FE100DDC8C590"
+					item: "minecraft:ender_pearl"
+					type: "item"
+				}
+				{
+					id: "32686833D18E6051"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "3BA36A8DE417BFD2"
+					item: "ae2:import_bus"
+					type: "item"
+				}
+			]
+			title: "Import Bus"
+			x: -4.72d
+			y: 3.0d
+		}
+		{
+			dependencies: ["30A26DD9023D047B"]
+			description: ["Pushes into one."]
+			id: "550F1C847885C368"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "320B3F4A7A2BD543"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "1BA04CF24586ADF2"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+				{
+					id: "110DDA1F87B29192"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "3F82A1D990AADC67"
+					item: "ae2:export_bus"
+					type: "item"
+				}
+			]
+			title: "Export Bus"
+			x: -2.97d
+			y: 3.0d
+		}
+		{
+			dependencies: ["30A26DD9023D047B"]
+			description: ["Your drawers become part of the network. Do this today."]
+			id: "7E791248FDD018BD"
+			rewards: [
+				{
+					count: 3
+					id: "7B86080E0A0ACD68"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "1F6C64F648CB8208"
+					item: "minecraft:golden_carrot"
+					type: "item"
+				}
+				{
+					id: "395E08A161A4E9B9"
+					type: "xp"
+					xp: 40
+				}
+			]
+			size: 1.25d
+			tasks: [
+				{
+					id: "3DA882A2B674FBA3"
+					item: "ae2:storage_bus"
+					count: 2L
+					type: "item"
+				}
+			]
+			title: "Storage Bus"
+			x: -1.22d
+			y: 3.0d
+		}
+		{
+			dependencies: ["30A26DD9023D047B"]
+			description: ["Keeps a few items ready for others to take."]
+			id: "389D99CC564160D2"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "70274BC0A51DD19E"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "7BFD6AFB62C943EC"
+					item: "mysticalagriculture:inferium_essence"
+					type: "item"
+				}
+				{
+					id: "72325C6C2BBFBF7E"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "1167E6F09FC7D472"
+					item: "ae2:interface"
+					type: "item"
+				}
+			]
+			title: "Interface"
+			x: 0.53d
+			y: 3.0d
+		}
+		{
+			dependencies: ["30A26DD9023D047B"]
+			description: ["Redstone when you have enough. Or too little."]
+			id: "38A1AF16B4A1B7E3"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "37364E56F3CB3ADA"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "76CFC492F0E427F3"
+					item: "minecraft:redstone_block"
+					type: "item"
+				}
+				{
+					id: "3C643F7B394AF98B"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "39A902EC1BA6921F"
+					item: "ae2:level_emitter"
+					type: "item"
+				}
+			]
+			title: "Level Emitter"
+			x: 2.28d
+			y: 3.0d
+		}
+		{
+			dependencies: ["38A1AF16B4A1B7E3"]
+			description: ["Place and break blocks with the network."]
+			id: "3008B24BC11FB6DE"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "1FBA3800B1784E9E"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "392C8F2462D04067"
+					item: "minecraft:glowstone"
+					type: "item"
+				}
+				{
+					id: "7D75C2356A16F6FC"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "3ADA0DA29418FDC1"
+					item: {
+						Count: 1b
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "ae2:formation_plane"
+								}
+								{
+									Count: 1b
+									id: "ae2:annihilation_plane"
+								}
+							]
+						}
+					}
+					title: "Any of These"
+					type: "item"
+				}
+			]
+			title: "Planes"
+			x: 2.28d
+			y: 1.7d
+		}
+		{
+			dependencies: ["38A1AF16B4A1B7E3"]
+			description: ["Show off the number of diamonds."]
+			id: "75D0320150F5D9DB"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "5542DC0163EFF5FE"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "3C51EB5707638862"
+					item: "thermal:cinnabar"
+					type: "item"
+				}
+				{
+					id: "52B7DEAD4DFBCDC6"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "14E8462305684204"
+					item: "ae2:conversion_monitor"
+					type: "item"
+				}
+			]
+			title: "Monitor"
+			x: 2.28d
+			y: 4.3d
+		}
+		{
+			dependencies: ["38A1AF16B4A1B7E3"]
+			description: ["Switches off part of the network."]
+			id: "7A5194D19B390172"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "5577CA2846CB7397"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "187C0150F80795E5"
+					item: "minecraft:blaze_rod"
+					type: "item"
+				}
+				{
+					id: "3A2C6424F4BB4D2F"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "1475A0E7E15CB312"
+					item: "ae2:toggle_bus"
+					type: "item"
+				}
+			]
+			title: "Toggle Bus"
+			x: 3.53d
+			y: 1.7d
+		}
+		{
+			dependencies: ["38A1AF16B4A1B7E3"]
+			description: ["Shows only what you want to see."]
+			id: "1D415641AE8536C9"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "78D53235DEB7395B"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 32
+					id: "70F3111DC12DDB5E"
+					item: "minecraft:quartz"
+					type: "item"
+				}
+				{
+					id: "52343085FF303FC9"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "30C7C03873BC5C3D"
+					item: "ae2:view_cell"
+					type: "item"
+				}
+			]
+			title: "View Cell"
+			x: 3.53d
+			y: 4.3d
+		}
+		{
+			dependencies: ["337C973A2E4FAF50"]
+			description: ["Four per bus."]
+			id: "13B433AE5594F6EE"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "1386D406AEB342D8"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "34A59288BEFD66C1"
+					item: "ae2:sky_stone_block"
+					type: "item"
+				}
+				{
+					id: "711B92DA165BF532"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "1984F4F24A1CBA01"
+					item: "ae2:speed_card"
+					count: 4L
+					type: "item"
+				}
+			]
+			title: "Speed Card"
+			x: -2.82d
+			y: 4.2d
+		}
+		{
+			dependencies: ["337C973A2E4FAF50"]
+			description: ["More filter slots."]
+			id: "5BB9ACB4C9AEDE08"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "1CB8E6B2D1C2B0AB"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "78E6A7E6ABB1683B"
+					item: "mysticalagriculture:mystical_fertilizer"
+					type: "item"
+				}
+				{
+					id: "78AC946921C66F12"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "7CCB2341153ABC9C"
+					item: "ae2:capacity_card"
+					count: 2L
+					type: "item"
+				}
+			]
+			title: "Capacity Card"
+			x: -2.82d
+			y: 5.4d
+		}
+		{
+			dependencies: ["337C973A2E4FAF50"]
+			description: ["Only when asked."]
+			id: "3EE649438481553E"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "338B3EB9C51EDC02"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "70B914A6049627ED"
+					item: "minecraft:slime_ball"
+					type: "item"
+				}
+				{
+					id: "5E80D1A99D6A812B"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "308EC198BB6C09AD"
+					item: "ae2:redstone_card"
+					type: "item"
+				}
+			]
+			title: "Redstone Card"
+			x: -1.43d
+			y: 4.2d
+		}
+		{
+			dependencies: ["337C973A2E4FAF50"]
+			description: ["Close enough is good enough."]
+			id: "7DA4F0C965B52DD0"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "3B1F3AD0AC52350E"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "7ABD811066C69200"
+					item: "minecraft:lapis_block"
+					type: "item"
+				}
+				{
+					id: "50C7A2ED85FCAA58"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "514CC26E383D9B06"
+					item: "ae2:fuzzy_card"
+					type: "item"
+				}
+			]
+			title: "Fuzzy Card"
+			x: -1.43d
+			y: 5.4d
+		}
+		{
+			dependencies: ["337C973A2E4FAF50"]
+			description: ["Everything except this."]
+			id: "32F596B6DCCEC0DE"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "38D07B9ACAD2B031"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "5437537E12514882"
+					item: "ae2:certus_quartz_crystal"
+					type: "item"
+				}
+				{
+					id: "32EBF69C116CAF88"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "72E548DBCBC8AECB"
+					item: "ae2:inverter_card"
+					type: "item"
+				}
+			]
+			title: "Inverter Card"
+			x: -0.03d
+			y: 4.2d
+		}
+		{
+			dependencies: ["5B6A5075B2B6B08C"]
+			description: ["Shows what uses how much power."]
+			id: "3B6CA97CFE30A22F"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "7FFE1F8EC0F00C0B"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "5FB03DACF43EFA8B"
+					item: "minecraft:ender_pearl"
+					type: "item"
+				}
+				{
+					id: "7CA3E2E3FD80641E"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "3F378A270E7E2FDA"
+					item: "ae2:network_tool"
+					type: "item"
+				}
+			]
+			title: "Network Tool"
+			x: -4.58d
+			y: -5.4d
+		}
+		{
+			dependencies: ["5B6A5075B2B6B08C"]
+			description: ["Copies settings from one device to the next."]
+			id: "32F93C95C361F287"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "1A79E7F4165FAE9C"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "3FFCF587CC220B9F"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+				{
+					id: "7D1C68847B607389"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "3253EC97FF2E7594"
+					item: "ae2:memory_card"
+					type: "item"
+				}
+			]
+			title: "Memory Card"
+			x: -4.58d
+			y: -4.2d
+		}
+		{
+			dependencies: [
+				"1A93D1AA2869B422"
+				"5B6A5075B2B6B08C"
+				"7E791248FDD018BD"
+			]
+			description: [
+				"Keep the drawers for bulk, the cells for everything else."
+				""
+				"&7Opens: Autocrafting&r"
+			]
+			id: "70A7A999C570577E"
+			rewards: [
+				{
+					count: 10
+					id: "10BE9BC5339DE9F2"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					id: "58E42994D9DCCB0D"
+					table_id: 3806638009867032530L
+					type: "choice"
+				}
+				{
+					id: "56EDE76E1C544280"
+					type: "xp"
+					xp: 160
+				}
+			]
+			shape: "hexagon"
+			size: 1.75d
+			tasks: [
+				{
+					id: "7BF06E5C72CB0123"
+					item: "ae2:controller"
+					type: "item"
+				}
+				{
+					id: "7BCE24068290DCEA"
+					item: "ae2:drive"
+					type: "item"
+				}
+				{
+					id: "7B02773312E8E10D"
+					item: "ae2:crafting_terminal"
+					type: "item"
+				}
+				{
+					id: "1B21AAA701260603"
+					item: "ae2:item_storage_cell_4k"
+					count: 2L
+					type: "item"
+				}
+			]
+			title: "One Window"
+			x: 11.88d
+			y: -0.2d
+		}
+	]
+	subtitle: ["All your chests, in one window."]
+	title: "★ ME Network"
+}

@@ -1,0 +1,33 @@
+{
+	icon: "kubejs:thermo_coin"
+	id: "34C940809D5FC24C"
+	loot_size: 1
+	order_index: 4
+	rewards: [
+		{
+			item: "minecraft:diamond_block"
+		}
+		{
+			count: 2
+			item: "minecraft:netherite_scrap"
+		}
+		{
+			count: 4
+			item: "mekanism:upgrade_speed"
+		}
+		{
+			item: "minecraft:totem_of_undying"
+		}
+		{
+			count: 32
+			item: "minecraft:experience_bottle"
+		}
+		{
+			item: "minecraft:nether_star"
+		}
+		{
+			item: "minecraft:elytra"
+		}
+	]
+	title: "Act V Supplies"
+}

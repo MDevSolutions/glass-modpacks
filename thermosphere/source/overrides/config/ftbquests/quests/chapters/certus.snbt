@@ -1,0 +1,1099 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "certus"
+	group: "39C8BB1E3CC54F30"
+	icon: "ae2:certus_quartz_crystal"
+	id: "776EED0B43C69FC0"
+	order_index: 24
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["70678459954065DE"]
+			description: ["Inscribers and their presses need this core on the crafting grid. Like every core, you get it back."]
+			id: "107C70A500F22AB5"
+			rewards: [
+				{
+					count: 3
+					id: "10D735B503254983"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "3DB1BD5A6D462296"
+					item: "ae2:certus_quartz_crystal"
+					type: "item"
+				}
+				{
+					id: "3AB750FFC1850DEC"
+					type: "xp"
+					xp: 40
+				}
+			]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "7304F06F53CF9B14"
+					item: "kubejs:thermal_core"
+					type: "item"
+				}
+			]
+			title: "Second Key"
+			x: -11.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["107C70A500F22AB5"]
+			description: ["The sieve drops a little. Below is the way to never sift for it again."]
+			id: "50851FC034163B93"
+			rewards: [
+				{
+					count: 3
+					id: "3BB1642598B99C3D"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "18D5030716681F61"
+					item: "minecraft:ender_pearl"
+					type: "item"
+				}
+				{
+					id: "5E07CB750D09FBE0"
+					type: "xp"
+					xp: 40
+				}
+			]
+			size: 1.25d
+			tasks: [
+				{
+					id: "36A759634E8BAC05"
+					item: "ae2:certus_quartz_crystal"
+					count: 16L
+					type: "item"
+				}
+			]
+			title: "Certus Quartz"
+			x: -9.25d
+			y: 1.75d
+		}
+		{
+			dependencies: ["50851FC034163B93"]
+			description: ["Clicking it with a crystal is enough. It holds one at a time."]
+			id: "58AF4D563474F265"
+			rewards: [
+				{
+					count: 3
+					id: "341F82D9DC6F1E17"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "5608F71D941405C9"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+				{
+					id: "7A51BE8D89065337"
+					type: "xp"
+					xp: 40
+				}
+			]
+			size: 1.25d
+			tasks: [
+				{
+					id: "5B176AD8A8185E88"
+					item: "ae2:charger"
+					type: "item"
+				}
+			]
+			title: "Charger"
+			x: -7.5d
+			y: 1.75d
+		}
+		{
+			dependencies: ["58AF4D563474F265"]
+			description: ["It buzzes."]
+			id: "5A015BDE43877E85"
+			rewards: [
+				{
+					count: 3
+					id: "7336F96E13D303DC"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "7671FBBEDC2E8155"
+					item: "minecraft:golden_carrot"
+					type: "item"
+				}
+				{
+					id: "580058CFE2422B46"
+					type: "xp"
+					xp: 40
+				}
+			]
+			size: 1.25d
+			tasks: [
+				{
+					id: "5BA29989CD5D9D63"
+					item: "ae2:charged_certus_quartz_crystal"
+					count: 4L
+					type: "item"
+				}
+			]
+			title: "Charged Certus"
+			x: -5.75d
+			y: 1.75d
+		}
+		{
+			dependencies: ["5A015BDE43877E85"]
+			description: ["Charged certus, redstone and quartz in water. They want to be together."]
+			id: "715A65DD361558C3"
+			rewards: [
+				{
+					count: 3
+					id: "1FD274791CC28870"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "33EE75B010F00EB1"
+					item: "mysticalagriculture:inferium_essence"
+					type: "item"
+				}
+				{
+					id: "33743678399698CE"
+					type: "xp"
+					xp: 40
+				}
+			]
+			size: 1.25d
+			tasks: [
+				{
+					id: "756D48F26B8BC727"
+					item: "ae2:fluix_crystal"
+					count: 8L
+					type: "item"
+				}
+			]
+			title: "Fluix"
+			x: -4.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["715A65DD361558C3"]
+			description: ["For a charger with no power. Good exercise."]
+			id: "7E6AB5F4BFCE3B88"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "30DC816CA57D8F03"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5E53ECFF3CF8D4DD"
+					item: "minecraft:redstone_block"
+					type: "item"
+				}
+				{
+					id: "301A8E03EA59228D"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "5F44C5E89A642229"
+					item: "ae2:crank"
+					type: "item"
+				}
+			]
+			title: "Crank"
+			x: -4.0d
+			y: 0.45d
+		}
+		{
+			dependencies: ["715A65DD361558C3"]
+			description: ["Drop charged certus and a certus block into water. It grows crystals on every open side."]
+			id: "538C6A39FC34CC64"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "5ED1BF908BB7C48C"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "12DC6800859FD8AA"
+					item: "minecraft:glowstone"
+					type: "item"
+				}
+				{
+					id: "371C5C35FF22E698"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "702E987D60CAFA12"
+					item: {
+						Count: 1b
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "ae2:damaged_budding_quartz"
+								}
+								{
+									Count: 1b
+									id: "ae2:chipped_budding_quartz"
+								}
+								{
+									Count: 1b
+									id: "ae2:flawed_budding_quartz"
+								}
+							]
+						}
+					}
+					title: "Any of These"
+					type: "item"
+				}
+			]
+			title: "Budding Quartz"
+			x: -2.1d
+			y: 1.75d
+		}
+		{
+			dependencies: ["538C6A39FC34CC64"]
+			description: ["Break only the full grown ones."]
+			id: "1739A87982DB86C1"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "1534C9E55924F6FA"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "3EA6844356ED12AE"
+					item: "thermal:cinnabar"
+					type: "item"
+				}
+				{
+					id: "58EAADB5AED95FCA"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "50CE71EA235D25B7"
+					item: {
+						Count: 1b
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "ae2:quartz_cluster"
+								}
+								{
+									Count: 1b
+									id: "ae2:certus_quartz_crystal"
+								}
+							]
+						}
+					}
+					title: "Any of These"
+					count: 32L
+					type: "item"
+				}
+			]
+			title: "Clusters"
+			x: -0.35d
+			y: 1.75d
+		}
+		{
+			dependencies: ["1739A87982DB86C1"]
+			description: ["Next to the budding block. Up to five of them."]
+			id: "1AC3B82F06CBD9E1"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "11A8CA9C11240118"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "13C3748A08E9E002"
+					item: "minecraft:blaze_rod"
+					type: "item"
+				}
+				{
+					id: "54858C2C849B310F"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "3AB83B677E22E3C2"
+					item: "ae2:growth_accelerator"
+					count: 2L
+					type: "item"
+				}
+			]
+			title: "Growth Accelerator"
+			x: 1.4d
+			y: 1.75d
+		}
+		{
+			dependencies: ["1AC3B82F06CBD9E1"]
+			description: ["Growth Tiers adds four stronger versions."]
+			id: "31C8CAE4DA62CBA1"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "726CAAAD2033B478"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 32
+					id: "37E647BB0EE06768"
+					item: "minecraft:quartz"
+					type: "item"
+				}
+				{
+					id: "3897DC119CACA040"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "7A04E9637681A927"
+					item: "ae2growthtiers:advanced_growth_accelerator"
+					type: "item"
+				}
+			]
+			title: "Better Accelerators"
+			x: 1.4d
+			y: 0.45d
+		}
+		{
+			dependencies: ["1AC3B82F06CBD9E1"]
+			description: ["Crystal Science grows seeds in a machine."]
+			id: "7B9CE4936F06B971"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "549F878BA7C320A0"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "14120500B149B229"
+					item: "ae2:sky_stone_block"
+					type: "item"
+				}
+				{
+					id: "791831E2D8618794"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "718FE139DF945963"
+					item: "ae2cs:crystal_growth_chamber"
+					type: "item"
+				}
+			]
+			title: "Crystal Growth Chamber"
+			x: 3.15d
+			y: 1.75d
+		}
+		{
+			dependencies: ["7B9CE4936F06B971"]
+			description: ["Dust and sand. Cheap input, pure output."]
+			id: "768E6A364F4728DF"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "76EEB4F7A2E0FBAB"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "1DE00C8F11523254"
+					item: "mysticalagriculture:mystical_fertilizer"
+					type: "item"
+				}
+				{
+					id: "15CDB52E6B775028"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "3C256A90C86D2CF4"
+					item: "ae2cs:certus_quartz_seed"
+					count: 8L
+					type: "item"
+				}
+			]
+			title: "Seeds"
+			x: 3.15d
+			y: 0.45d
+		}
+		{
+			dependencies: ["7B9CE4936F06B971"]
+			description: ["They stretch your certus a lot further."]
+			id: "5160AE5E6B84A091"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "5CA3A856AB730CEC"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "5DCF6576CCEA2AC6"
+					item: "minecraft:slime_ball"
+					type: "item"
+				}
+				{
+					id: "5534AC93299D8C1E"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "52888EAA71506070"
+					item: "ae2cs:purified_certus_quartz_crystal"
+					count: 8L
+					type: "item"
+				}
+			]
+			title: "Pure Crystals"
+			x: 3.15d
+			y: 3.05d
+		}
+		{
+			dependencies: ["7B9CE4936F06B971"]
+			description: ["A crusher that only understands crystals."]
+			id: "33BC4B52157CB9B3"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "5BA0CCF0BBDEA54E"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "156EB023BB7F4A5B"
+					item: "minecraft:lapis_block"
+					type: "item"
+				}
+				{
+					id: "587E9DC02AA3A59B"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "5477FB392CDD89C7"
+					item: "ae2cs:crystal_pulverizer"
+					type: "item"
+				}
+			]
+			title: "Pulverized Science"
+			x: 4.4d
+			y: 0.45d
+		}
+		{
+			dependencies: ["715A65DD361558C3"]
+			description: ["It prints circuits. Four of them make a line."]
+			id: "1573FC63AA964452"
+			rewards: [
+				{
+					count: 3
+					id: "701A0BA9EEF7F354"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "79CD6ABD574C69A1"
+					item: "ae2:certus_quartz_crystal"
+					type: "item"
+				}
+				{
+					id: "55E1B085DB6C3B8D"
+					type: "xp"
+					xp: 40
+				}
+			]
+			size: 1.25d
+			tasks: [
+				{
+					id: "5462BEF087CA6D72"
+					item: "ae2:inscriber"
+					type: "item"
+				}
+			]
+			title: "Inscriber"
+			x: -2.1d
+			y: -0.65d
+		}
+		{
+			dependencies: ["1573FC63AA964452"]
+			description: ["No meteorites here. You craft them with the Thermal Core."]
+			id: "3712F76D8131CDD6"
+			rewards: [
+				{
+					count: 3
+					id: "563341EC5E279B6D"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "13861E4EF9DDCD66"
+					item: "minecraft:ender_pearl"
+					type: "item"
+				}
+				{
+					id: "13C15BF82DAC8EE2"
+					type: "xp"
+					xp: 40
+				}
+			]
+			size: 1.25d
+			tasks: [
+				{
+					id: "1598DF323951B036"
+					item: "ae2:calculation_processor_press"
+					type: "item"
+				}
+				{
+					id: "36F0022E9A9074B3"
+					item: "ae2:engineering_processor_press"
+					type: "item"
+				}
+				{
+					id: "5AA490BFC240BB33"
+					item: "ae2:logic_processor_press"
+					type: "item"
+				}
+				{
+					id: "740E21DA8376709F"
+					item: "ae2:silicon_press"
+					type: "item"
+				}
+			]
+			title: "Presses"
+			x: -0.35d
+			y: -0.65d
+		}
+		{
+			dependencies: ["3712F76D8131CDD6"]
+			description: ["Smelt certus dust. Or quartz dust. Everyone is happy."]
+			id: "557CDC1507E7D069"
+			rewards: [
+				{
+					count: 3
+					id: "7E2EAB0FF9E0F47D"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "5EE55C78F4848127"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+				{
+					id: "714FCA155AD610E7"
+					type: "xp"
+					xp: 40
+				}
+			]
+			size: 1.25d
+			tasks: [
+				{
+					id: "190C283A3988FFB3"
+					item: {
+						Count: 1b
+						id: "itemfilters:tag"
+						tag: {
+							value: "forge:silicon"
+						}
+					}
+					title: "Any Silicon"
+					count: 16L
+					type: "item"
+				}
+			]
+			title: "Silicon"
+			x: 1.4d
+			y: -0.65d
+		}
+		{
+			dependencies: ["557CDC1507E7D069"]
+			description: ["The lower half of every processor."]
+			id: "1BE45A0110F96220"
+			rewards: [
+				{
+					count: 3
+					id: "361484A18ACD06D6"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "596D2B22B472F50D"
+					item: "minecraft:golden_carrot"
+					type: "item"
+				}
+				{
+					id: "15D5EC7DB85AA6DD"
+					type: "xp"
+					xp: 40
+				}
+			]
+			size: 1.25d
+			tasks: [
+				{
+					id: "50B81BE8EDA137DC"
+					item: "ae2:printed_silicon"
+					count: 4L
+					type: "item"
+				}
+			]
+			title: "Printed Silicon"
+			x: 3.15d
+			y: -0.65d
+		}
+		{
+			dependencies: ["1BE45A0110F96220"]
+			description: ["Gold on silicon."]
+			id: "35695D5E1146CAB3"
+			rewards: [
+				{
+					count: 3
+					id: "31699E65BFA6452E"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "79861CD3FA8CE7F9"
+					item: "mysticalagriculture:inferium_essence"
+					type: "item"
+				}
+				{
+					id: "1EBD0511E4702354"
+					type: "xp"
+					xp: 40
+				}
+			]
+			size: 1.25d
+			tasks: [
+				{
+					id: "35759C5C1B4F1099"
+					item: "ae2:logic_processor"
+					count: 4L
+					type: "item"
+				}
+			]
+			title: "Logic Processor"
+			x: 4.9d
+			y: -0.65d
+		}
+		{
+			dependencies: ["35695D5E1146CAB3"]
+			description: ["Certus on silicon."]
+			id: "54F73EC81D681BF3"
+			rewards: [
+				{
+					count: 3
+					id: "1282847FC87D8ACD"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "12785CD745A4B7F3"
+					item: "minecraft:redstone_block"
+					type: "item"
+				}
+				{
+					id: "52C5090C14C0B24C"
+					type: "xp"
+					xp: 40
+				}
+			]
+			size: 1.25d
+			tasks: [
+				{
+					id: "1B3A161887902B3D"
+					item: "ae2:calculation_processor"
+					count: 4L
+					type: "item"
+				}
+			]
+			title: "Calculation Processor"
+			x: 6.65d
+			y: -0.65d
+		}
+		{
+			dependencies: ["54F73EC81D681BF3"]
+			description: ["Diamond on silicon. One of these goes into your third core."]
+			id: "560A912D62C8FAC4"
+			rewards: [
+				{
+					count: 3
+					id: "1B945225FF2FB59D"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "30DDB76366D81814"
+					item: "minecraft:glowstone"
+					type: "item"
+				}
+				{
+					id: "5454C1056231ADCD"
+					type: "xp"
+					xp: 40
+				}
+			]
+			size: 1.25d
+			tasks: [
+				{
+					id: "1E4453EE8A11C616"
+					item: "ae2:engineering_processor"
+					count: 4L
+					type: "item"
+				}
+			]
+			title: "Engineering Processor"
+			x: 8.4d
+			y: -0.65d
+		}
+		{
+			dependencies: ["1573FC63AA964452"]
+			description: ["A press-free way to make processors, once you have some fluix."]
+			id: "129B8F7554841083"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "52AA5D0FD6E41B16"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "10C3B6FAB3036F57"
+					item: "thermal:cinnabar"
+					type: "item"
+				}
+				{
+					id: "1878D53F17230F6E"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "3AE76AA518FE0F26"
+					item: "ae2cs:circuit_etcher"
+					type: "item"
+				}
+			]
+			title: "Circuit Etcher"
+			x: -0.2d
+			y: -3.05d
+		}
+		{
+			dependencies: ["1573FC63AA964452"]
+			description: ["Four in one. From Extended AE."]
+			id: "3E4BE343A2F50573"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "1C54594FE8C79BC6"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "505284B6B868F375"
+					item: "minecraft:blaze_rod"
+					type: "item"
+				}
+				{
+					id: "1ECE2F1E4E83E9FB"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "705F1E4E8E72DD5F"
+					item: "expatternprovider:ex_inscriber"
+					type: "item"
+				}
+			]
+			title: "Extended Inscriber"
+			x: -0.2d
+			y: -1.85d
+		}
+		{
+			dependencies: ["1573FC63AA964452"]
+			description: ["Four at a time."]
+			id: "72E93E53A84BE4BA"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "34684049E1F93D3D"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 32
+					id: "582B38E41B86EDDD"
+					item: "minecraft:quartz"
+					type: "item"
+				}
+				{
+					id: "5C5AA54E4A09EBBA"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "17A58F480B828EFC"
+					item: "expatternprovider:ex_charger"
+					type: "item"
+				}
+			]
+			title: "Extended Charger"
+			x: 1.2d
+			y: -3.05d
+		}
+		{
+			dependencies: ["50851FC034163B93"]
+			description: ["A wrench that knows about cables."]
+			id: "7B5E4C93CF8B2A00"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "598C4805FCCD8630"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "7AF6691C541A75D0"
+					item: "ae2:sky_stone_block"
+					type: "item"
+				}
+				{
+					id: "52D3A05C922B7CAF"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "388508052F46FCA0"
+					item: "ae2:certus_quartz_wrench"
+					type: "item"
+				}
+			]
+			title: "Quartz Tools"
+			x: -7.35d
+			y: -0.65d
+		}
+		{
+			dependencies: ["50851FC034163B93"]
+			description: ["Moves energy between networks and nothing else."]
+			id: "3101732710036CD9"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "76D1411C2CB527C5"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "1009D128A0C130BF"
+					item: "mysticalagriculture:mystical_fertilizer"
+					type: "item"
+				}
+				{
+					id: "5F220870D4B2EC56"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "16E7DD3B0AFFE583"
+					item: "ae2:quartz_fiber"
+					count: 4L
+					type: "item"
+				}
+			]
+			title: "Quartz Fibre"
+			x: -7.35d
+			y: 0.55d
+		}
+		{
+			dependencies: ["50851FC034163B93"]
+			description: ["Meteor rock without the meteor."]
+			id: "3F477C2D38FF4E43"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "70CED371B6D6CF80"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "1FCAD6CB95E2F9A2"
+					item: "minecraft:slime_ball"
+					type: "item"
+				}
+				{
+					id: "1EB21BAC6EAE3E41"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "37D2EE33F7EFDA2E"
+					item: "ae2:sky_stone_block"
+					count: 8L
+					type: "item"
+				}
+			]
+			title: "Sky Stone"
+			x: -5.95d
+			y: -0.65d
+		}
+		{
+			dependencies: [
+				"560A912D62C8FAC4"
+				"35695D5E1146CAB3"
+				"54F73EC81D681BF3"
+			]
+			description: [
+				"Three kinds of thinking in your pocket. Now give them something to remember."
+				""
+				"&7Opens: ME Network&r"
+			]
+			id: "7540E9DC35FBD4F8"
+			rewards: [
+				{
+					count: 10
+					id: "1A1D847E13DEC4F8"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					id: "3D1F87FAA71D56AB"
+					table_id: 3806638009867032530L
+					type: "choice"
+				}
+				{
+					id: "3AED0B52369713CD"
+					type: "xp"
+					xp: 160
+				}
+			]
+			shape: "hexagon"
+			size: 1.75d
+			tasks: [
+				{
+					id: "7EEDC8ABA15C89CA"
+					item: "ae2:engineering_processor"
+					count: 4L
+					type: "item"
+				}
+				{
+					id: "554E13586FB01847"
+					item: "ae2:logic_processor"
+					count: 4L
+					type: "item"
+				}
+				{
+					id: "19C4170047955A3B"
+					item: "ae2:calculation_processor"
+					count: 4L
+					type: "item"
+				}
+			]
+			title: "Digital Dawn"
+			x: 11.0d
+			y: -0.65d
+		}
+	]
+	subtitle: ["The crystals behind digital storage."]
+	title: "★ Certus \\& Fluix"
+}

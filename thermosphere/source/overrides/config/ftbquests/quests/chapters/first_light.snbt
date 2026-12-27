@@ -1,0 +1,843 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "first_light"
+	group: "3248A3B0BDB9E4F3"
+	icon: "minecraft:oak_sapling"
+	id: "797E99011F3702F1"
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"The void has nothing to offer, so everything from here on is something you made. Read each quest: it tells you what to build and why you will want it."
+				""
+				"&6How this book works&r"
+				"Finish quests, take your reward and collect &6Thermo Coins&r. The Shop at the bottom of the chapter list trades them for things a sky island cannot give you easily."
+				""
+				"Chapters with a &e★&r are the main tech line. Big shapes are the shortest way through. Round quests are extras, so take them or leave them."
+				""
+				"Five cores mark your progress. They are never used up when you craft with them, so keep one of each."
+			]
+			id: "5172DCD10C91BA1B"
+			rewards: [
+				{
+					count: 3
+					id: "3C5C31853492D0DD"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					id: "7B5693518E1D9ED5"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "5EF3B5664386277A"
+					type: "checkmark"
+					title: "Ready"
+				}
+			]
+			title: "First Light"
+			x: -7.15d
+			y: 0.9d
+		}
+		{
+			dependencies: ["5172DCD10C91BA1B"]
+			description: ["You know this part. Leave the leaves alone for now, they are worth more than the logs."]
+			id: "353986C786F1BCF5"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "5C7C33871D677064"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "32282F4FBA12CF77"
+					item: "minecraft:gravel"
+					type: "item"
+				}
+				{
+					id: "51FCE7485A3B1062"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "7F745A5619C7EC70"
+					item: "minecraft:oak_log"
+					count: 4L
+					type: "item"
+				}
+			]
+			title: "Punch Wood"
+			x: -7.15d
+			y: -0.4d
+		}
+		{
+			dependencies: ["5172DCD10C91BA1B"]
+			description: ["Every factory in this pack starts on this block."]
+			id: "190DF8B82BD63AD6"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "1487B34FFFFD8969"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "3933F76021AE2101"
+					item: "minecraft:bone"
+					type: "item"
+				}
+				{
+					id: "305AA305F332F3D3"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "539D5CCF684CF799"
+					item: "minecraft:crafting_table"
+					type: "item"
+				}
+			]
+			title: "Workbench"
+			x: -7.15d
+			y: 2.2d
+		}
+		{
+			dependencies: ["5172DCD10C91BA1B"]
+			description: ["Replant before you chop the rest. This tree is your only source of wood."]
+			id: "1A315D4DC997CFF7"
+			rewards: [
+				{
+					count: 3
+					id: "1352F9B0AD4EA2C4"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "761342BA97C2495B"
+					item: "minecraft:glass"
+					type: "item"
+				}
+				{
+					id: "740A01C1D88D5040"
+					type: "xp"
+					xp: 10
+				}
+			]
+			size: 1.25d
+			tasks: [
+				{
+					id: "11027B01DCB26FE4"
+					item: "minecraft:oak_sapling"
+					count: 4L
+					type: "item"
+				}
+			]
+			title: "Plan Ahead"
+			x: -5.4d
+			y: 0.9d
+		}
+		{
+			dependencies: ["1A315D4DC997CFF7"]
+			description: ["Three or four trees growing at once means you never have to wait for wood again."]
+			id: "55569B2C41F0B80C"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "79DD675CF0DCCD8E"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "393A2E879E05D2FE"
+					item: "minecraft:bone_meal"
+					type: "item"
+				}
+				{
+					id: "7D35988F244F8C3F"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "126146E6D744FDB1"
+					item: "minecraft:oak_log"
+					count: 32L
+					type: "item"
+				}
+			]
+			title: "A Small Forest"
+			x: -5.4d
+			y: -0.4d
+		}
+		{
+			dependencies: ["5172DCD10C91BA1B"]
+			description: ["Breaking leaves with a crook drops far more saplings and sometimes a silk worm."]
+			id: "379ED9B6F2A255E1"
+			rewards: [
+				{
+					count: 3
+					id: "58723E1E8C65D591"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "7C489CF3CD4C0455"
+					item: "minecraft:oak_sapling"
+					type: "item"
+				}
+				{
+					id: "597EFF7062EC359F"
+					type: "xp"
+					xp: 10
+				}
+			]
+			size: 1.25d
+			tasks: [
+				{
+					id: "51378FAFBF29FE92"
+					item: "exdeorum:crook"
+					type: "item"
+				}
+			]
+			title: "By Hook or by Crook"
+			x: -5.25d
+			y: 2.1d
+		}
+		{
+			dependencies: ["379ED9B6F2A255E1"]
+			description: ["Right-click leaves with it. The infestation spreads through the whole tree by itself."]
+			id: "73465888A954768B"
+			rewards: [
+				{
+					count: 3
+					id: "3C58D01F6019326F"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "1476B4A982A2FAEC"
+					item: "minecraft:dirt"
+					type: "item"
+				}
+				{
+					id: "785271F77C72F3CE"
+					type: "xp"
+					xp: 10
+				}
+			]
+			size: 1.25d
+			tasks: [
+				{
+					id: "15EEEF031085EA19"
+					item: "exdeorum:silk_worm"
+					type: "item"
+				}
+			]
+			title: "Silk Worm"
+			x: -3.5d
+			y: 2.1d
+		}
+		{
+			dependencies: ["73465888A954768B"]
+			description: ["Wait until the leaves turn fully white, then harvest them with the crook. That is your string."]
+			id: "520FC95E2F038387"
+			rewards: [
+				{
+					count: 3
+					id: "58495ECDEFEDA452"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "7CC6034B0FDD27EB"
+					item: "minecraft:bread"
+					type: "item"
+				}
+				{
+					id: "31BCBE0E8FBEC597"
+					type: "xp"
+					xp: 10
+				}
+			]
+			size: 1.25d
+			tasks: [
+				{
+					id: "7ED35A69CEC3F2CC"
+					item: "minecraft:string"
+					count: 9L
+					type: "item"
+				}
+			]
+			title: "Worms at Work"
+			x: -1.75d
+			y: 2.1d
+		}
+		{
+			dependencies: ["520FC95E2F038387"]
+			description: ["Keep one worm back for the next tree and you will never run out."]
+			id: "16E9C594DC1598F7"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "3469C476CA01A59F"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "578D0F12BA6B9E3B"
+					item: "exdeorum:stone_pebble"
+					type: "item"
+				}
+				{
+					id: "7D8E6F058C229900"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "78F802EC25A482E9"
+					item: "minecraft:string"
+					count: 24L
+					type: "item"
+				}
+			]
+			title: "Second Harvest"
+			x: -1.75d
+			y: 0.8d
+		}
+		{
+			dependencies: ["520FC95E2F038387"]
+			description: ["Crunchy. Do not think about it too much."]
+			id: "537B3613131F6DFC"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "7343C59234A17490"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "170FE4477AD89AD3"
+					item: "minecraft:torch"
+					type: "item"
+				}
+				{
+					id: "521C006075632660"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "32D96DA89A6D081D"
+					item: "exdeorum:cooked_silk_worm"
+					type: "item"
+				}
+			]
+			title: "Snack Time"
+			x: -1.75d
+			y: 3.4d
+		}
+		{
+			dependencies: ["1A315D4DC997CFF7"]
+			description: ["Leaves, saplings and crops rot into dirt inside a barrel."]
+			id: "3B4BC803DC362FC0"
+			rewards: [
+				{
+					count: 3
+					id: "7D95886FF647687F"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "106F56A9E4535577"
+					item: "minecraft:string"
+					type: "item"
+				}
+				{
+					id: "7CBB484CF8B16AAC"
+					type: "xp"
+					xp: 10
+				}
+			]
+			size: 1.25d
+			tasks: [
+				{
+					id: "39F43D20BB33A99A"
+					item: "exdeorum:oak_barrel"
+					type: "item"
+				}
+			]
+			title: "Waste Not"
+			x: -3.5d
+			y: -2.1d
+		}
+		{
+			dependencies: ["3B4BC803DC362FC0"]
+			description: ["Your island can finally grow. Build outward, one block at a time."]
+			id: "7C0E082BC6466B63"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "17246255DF03644B"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "37E6CC13469BE00E"
+					item: "minecraft:apple"
+					type: "item"
+				}
+				{
+					id: "78332BD68C5C3B06"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "7261740E206F31F0"
+					item: "minecraft:dirt"
+					count: 16L
+					type: "item"
+				}
+			]
+			title: "Room to Stand"
+			x: -1.75d
+			y: -2.1d
+		}
+		{
+			dependencies: ["7C0E082BC6466B63"]
+			description: ["Compost runs in parallel. Rain fills open barrels with water too."]
+			id: "35BD5D59EBA2666D"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "14FB985BDCAA75BC"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "779B286C497493A0"
+					item: "exdeorum:grass_seeds"
+					type: "item"
+				}
+				{
+					id: "36EAAA7FFFA3EAFB"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "161299512E615C7A"
+					item: "exdeorum:oak_barrel"
+					count: 3L
+					type: "item"
+				}
+			]
+			title: "Second Barrel"
+			x: -1.75d
+			y: -3.4d
+		}
+		{
+			dependencies: ["7C0E082BC6466B63"]
+			description: ["Till some dirt near water, or use the watering can you will craft soon."]
+			id: "1A7D438D5E038CF8"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "163A8CDBA71F3269"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "5D0C074A527D20BD"
+					item: "minecraft:clay_ball"
+					type: "item"
+				}
+				{
+					id: "1D987F03C92D920C"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "74F997B3FA0F3905"
+					item: "minecraft:bread"
+					count: 3L
+					type: "item"
+				}
+			]
+			title: "Bread and Butter"
+			x: -1.75d
+			y: -0.8d
+		}
+		{
+			dependencies: ["7C0E082BC6466B63"]
+			description: ["It makes saplings and crops grow faster. Yes, really. Hold right-click."]
+			id: "10DA1EA238AA082E"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "15ECABB7BA090485"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "5B0AB25DC0D7288C"
+					item: "minecraft:coal"
+					type: "item"
+				}
+				{
+					id: "39FD62679F32FE0D"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "5514E2840597C830"
+					item: "exdeorum:wooden_watering_can"
+					type: "item"
+				}
+			]
+			title: "Watering Can"
+			x: 0.0d
+			y: -2.1d
+		}
+		{
+			dependencies: [
+				"520FC95E2F038387"
+				"3B4BC803DC362FC0"
+			]
+			description: ["A mesh decides what a sieve can catch. String is the first of six."]
+			id: "51DEFF0920218A65"
+			rewards: [
+				{
+					count: 3
+					id: "34ED2C386368DCD5"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "5E2863713036D45E"
+					item: "minecraft:gravel"
+					type: "item"
+				}
+				{
+					id: "36AA922A2479318D"
+					type: "xp"
+					xp: 10
+				}
+			]
+			size: 1.25d
+			tasks: [
+				{
+					id: "3A19966F034CDF35"
+					item: "exdeorum:string_mesh"
+					type: "item"
+				}
+			]
+			title: "String Mesh"
+			x: 0.15d
+			y: 2.1d
+		}
+		{
+			dependencies: ["51DEFF0920218A65"]
+			description: ["Put the mesh on the frame and click it with dirt in your hand."]
+			id: "17FA95F532C7C92C"
+			rewards: [
+				{
+					count: 3
+					id: "331E6C19BAA6F176"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "34308C3D048918A9"
+					item: "minecraft:bone"
+					type: "item"
+				}
+				{
+					id: "538D83A9D3C7B18E"
+					type: "xp"
+					xp: 10
+				}
+			]
+			size: 1.25d
+			tasks: [
+				{
+					id: "51B879DC00628674"
+					item: "exdeorum:oak_sieve"
+					type: "item"
+				}
+			]
+			title: "First Sift"
+			x: 1.9d
+			y: 2.1d
+		}
+		{
+			dependencies: ["17FA95F532C7C92C"]
+			description: ["Sifted dirt is full of pebbles. Four of them make a block."]
+			id: "717728D0043A49DF"
+			rewards: [
+				{
+					count: 3
+					id: "5630EDBACC511237"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "5F737C8F884F4F97"
+					item: "minecraft:glass"
+					type: "item"
+				}
+				{
+					id: "3EFBB5DDE8F48C3E"
+					type: "xp"
+					xp: 10
+				}
+			]
+			size: 1.25d
+			tasks: [
+				{
+					id: "16BD5CF63D7B6EC8"
+					item: "exdeorum:stone_pebble"
+					count: 8L
+					type: "item"
+				}
+			]
+			title: "Rock Bottom"
+			x: 3.65d
+			y: 2.1d
+		}
+		{
+			dependencies: ["717728D0043A49DF"]
+			description: ["The first block that does not burn."]
+			id: "3C1D488EDD7B759B"
+			rewards: [
+				{
+					count: 3
+					id: "56BC31565FB84CE3"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "570862DA24FDB0F4"
+					item: "minecraft:bone_meal"
+					type: "item"
+				}
+				{
+					id: "31B5F2AF802E0ABA"
+					type: "xp"
+					xp: 10
+				}
+			]
+			size: 1.25d
+			tasks: [
+				{
+					id: "3AC4B1439C6E9B1B"
+					item: "minecraft:cobblestone"
+					count: 8L
+					type: "item"
+				}
+			]
+			title: "Cobblestone"
+			x: 5.4d
+			y: 2.1d
+		}
+		{
+			dependencies: ["3C1D488EDD7B759B"]
+			description: [
+				"You have tools and fire. Now it is time to break some of that hard-earned stone."
+				""
+				"&7Opens: Sieve \\& Hammer, Fire \\& Water&r"
+			]
+			id: "56B2F196B0001D0E"
+			rewards: [
+				{
+					count: 10
+					id: "57776175568C67B0"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					id: "50C5563C05D2D5D7"
+					table_id: 9069394377884102190L
+					type: "choice"
+				}
+				{
+					id: "532BE46F17BA12B9"
+					type: "xp"
+					xp: 40
+				}
+			]
+			shape: "hexagon"
+			size: 1.75d
+			tasks: [
+				{
+					id: "7A894A3765BC949D"
+					item: "minecraft:stone_pickaxe"
+					type: "item"
+				}
+				{
+					id: "3A8B0159EA6A51FF"
+					item: "minecraft:furnace"
+					type: "item"
+				}
+			]
+			title: "Stone Age"
+			x: 7.15d
+			y: 2.1d
+		}
+		{
+			dependencies: ["17FA95F532C7C92C"]
+			description: ["Use them on dirt. Grass brings animals, animals bring dinner."]
+			id: "59DC5A51D9CDBF41"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "7854E65582B2B202"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "7627A535C644F9E4"
+					item: "minecraft:oak_sapling"
+					type: "item"
+				}
+				{
+					id: "16E985D31EA51602"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "5C5A304762C1109A"
+					item: "exdeorum:grass_seeds"
+					type: "item"
+				}
+			]
+			title: "Grass Is Greener"
+			x: 3.8d
+			y: -0.3d
+		}
+		{
+			dependencies: ["17FA95F532C7C92C"]
+			description: ["Dirt hides more seeds than you would expect."]
+			id: "3F2C02E932CE997F"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "32E1DD7CB77736F0"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "5DA49E2E6DFC9988"
+					item: "minecraft:dirt"
+					type: "item"
+				}
+				{
+					id: "71C20D01959BCFDA"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "7B33346F6615552F"
+					item: "minecraft:wheat_seeds"
+					type: "item"
+				}
+				{
+					id: "1D1E5F4767B9EAC6"
+					item: {
+						Count: 1b
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "minecraft:carrot"
+								}
+								{
+									Count: 1b
+									id: "minecraft:potato"
+								}
+								{
+									Count: 1b
+									id: "minecraft:beetroot_seeds"
+								}
+							]
+						}
+					}
+					title: "Any of These"
+					type: "item"
+				}
+			]
+			title: "Something to Plant"
+			x: 3.8d
+			y: 0.9d
+		}
+	]
+	subtitle: ["One tree, some dirt and a torch."]
+	title: "★ First Light"
+}

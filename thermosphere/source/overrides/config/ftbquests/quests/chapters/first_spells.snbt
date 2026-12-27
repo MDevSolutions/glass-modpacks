@@ -1,0 +1,1535 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "first_spells"
+	group: "7CAADF4AD9502F37"
+	icon: "ars_nouveau:novice_spell_book"
+	id: "7E7BC7EC65396570"
+	order_index: 12
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["1617D86743F97753"]
+			description: [
+				"A book and some lapis. It explains everything about Ars Nouveau, and it is worth keeping."
+				""
+				"&7This chapter is optional.&r"
+			]
+			id: "1338DB9216141EDF"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "53979E0EBB7132AF"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "782891A12FD3275B"
+					item: "minecraft:dried_kelp"
+					type: "item"
+				}
+				{
+					id: "58C8611BD031D8EA"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "163284C2999D90C1"
+					item: "ars_nouveau:worn_notebook"
+					type: "item"
+				}
+			]
+			title: "Worn Notebook"
+			x: -8.9d
+			y: -2.1d
+		}
+		{
+			dependencies: ["1338DB9216141EDF"]
+			description: ["Sift dirt and dust for the odd ones. Archwood trees come in four colours and hum with magic."]
+			id: "5CF8151C42C345D2"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "311ADACF4BA3C677"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "58361EF2FAA7CF74"
+					item: "minecraft:cooked_beef"
+					type: "item"
+				}
+				{
+					id: "782BD3FFBE7C68B6"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "308CD39E7D17C2E0"
+					item: {
+						Count: 1b
+						id: "itemfilters:tag"
+						tag: {
+							value: "minecraft:saplings"
+						}
+					}
+					title: "Any Saplings"
+					count: 4L
+					type: "item"
+				}
+			]
+			title: "Strange Saplings"
+			x: -7.15d
+			y: -2.1d
+		}
+		{
+			dependencies: ["5CF8151C42C345D2"]
+			description: ["Drop amethyst or lapis into an imbuement chamber and wait."]
+			id: "56C17D66A94379F7"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "382033AEB2F10F92"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "1BA7FB862729C277"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+				{
+					id: "5811E67E68F8C603"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "16BABBF07B3C7727"
+					item: "ars_nouveau:source_gem"
+					count: 8L
+					type: "item"
+				}
+			]
+			title: "Source Gem"
+			x: -5.4d
+			y: -2.1d
+		}
+		{
+			dependencies: ["56C17D66A94379F7"]
+			description: ["It works on its own, but slowly. Source makes it quick."]
+			id: "5AA05EDA6984E2A8"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "172947252BF0E4BC"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "7944A0F4A1D8BDAD"
+					item: "minecraft:quartz"
+					type: "item"
+				}
+				{
+					id: "390BAF6C1B6B2D44"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "7D79E75DDD490818"
+					item: "ars_nouveau:imbuement_chamber"
+					type: "item"
+				}
+			]
+			title: "Imbuement Chamber"
+			x: -3.65d
+			y: -2.1d
+		}
+		{
+			dependencies: ["5AA05EDA6984E2A8"]
+			description: ["This is one of the two things the Mechanical Core will accept."]
+			id: "3C41A8F7FD5DCCD2"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "592822F909FDB978"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "7196D7FE7817FA0A"
+					item: "ars_nouveau:source_berry_pie"
+					type: "item"
+				}
+				{
+					id: "38192E0EC752251A"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "5799A9D88FF175AB"
+					item: "ars_nouveau:source_gem_block"
+					type: "item"
+				}
+			]
+			title: "Source Gem Block"
+			x: -1.9d
+			y: -2.1d
+		}
+		{
+			dependencies: ["5AA05EDA6984E2A8"]
+			description: ["Magic comes in jars here."]
+			id: "78C5E6750810D321"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "3C04CC6A5EBC7B57"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "3907CE8F53DEC975"
+					item: "minecraft:bone_meal"
+					type: "item"
+				}
+				{
+					id: "7B4BA748C6F17FE3"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "378FCE2F2F6E74F8"
+					item: "ars_nouveau:source_jar"
+					type: "item"
+				}
+			]
+			title: "Source Jar"
+			x: -1.75d
+			y: -0.9d
+		}
+		{
+			dependencies: ["78C5E6750810D321"]
+			description: ["Plants growing nearby fill your jars. Put it in your wheat field."]
+			id: "56021B602538874B"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "5A000CFFE34256AE"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "74269DC8F512A879"
+					item: "create:shaft"
+					type: "item"
+				}
+				{
+					id: "15DDB71F7F0A8A6A"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "50AC3E88FF4CB24D"
+					item: "ars_nouveau:agronomic_sourcelink"
+					type: "item"
+				}
+			]
+			title: "Growing Source"
+			x: 0.0d
+			y: -0.9d
+		}
+		{
+			dependencies: ["56021B602538874B"]
+			description: ["Burns whatever you drop next to it, archwood best of all."]
+			id: "5EFC8BE7CD8910DA"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "744567E76CEC9D19"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "137F1E86B53F42E1"
+					item: "minecraft:paper"
+					type: "item"
+				}
+				{
+					id: "16DDBC6D1ED909BE"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "79234D7FFC720066"
+					item: "ars_nouveau:volcanic_sourcelink"
+					type: "item"
+				}
+			]
+			title: "Fire Source"
+			x: 0.0d
+			y: -2.2d
+		}
+		{
+			dependencies: ["56021B602538874B"]
+			description: ["Drinks potions from a cauldron nearby."]
+			id: "7D6A1C9A926B7B8C"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "1856185D3EA4B9EE"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "782700E4FFB71FA8"
+					item: "minecraft:leather"
+					type: "item"
+				}
+				{
+					id: "755B31E3085B4008"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "56AD574E7A86D199"
+					item: "ars_nouveau:alchemical_sourcelink"
+					type: "item"
+				}
+			]
+			title: "Potion Source"
+			x: 0.0d
+			y: 0.4d
+		}
+		{
+			dependencies: ["56021B602538874B"]
+			description: ["Feeds on food. Your kitchen makes too much anyway."]
+			id: "1821344F86943D5D"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "7BE7D07140D5347E"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "749330BB8941FB06"
+					item: "minecraft:charcoal"
+					type: "item"
+				}
+				{
+					id: "3685DBE97E9006BB"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "5FA74248FE61AB2A"
+					item: "ars_nouveau:mycelial_sourcelink"
+					type: "item"
+				}
+			]
+			title: "Mushroom Source"
+			x: 1.25d
+			y: -2.2d
+		}
+		{
+			dependencies: ["56021B602538874B"]
+			description: ["Collects from things being born and dying around it."]
+			id: "365C0AF660498770"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "70245D49B0AF0B87"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "79890CB1AEEDCAC6"
+					item: "minecraft:slime_ball"
+					type: "item"
+				}
+				{
+					id: "1CDD1D3B16E44C4C"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "1EFAC0385D821ADC"
+					item: "ars_nouveau:vitalic_sourcelink"
+					type: "item"
+				}
+			]
+			title: "Life and Death"
+			x: 1.25d
+			y: 0.4d
+		}
+		{
+			dependencies: ["56021B602538874B"]
+			description: ["Moves source over distance. Click one, then the other, with the dominion wand."]
+			id: "3EF177E00076FE93"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "72937EAF2FE055D3"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 32
+					id: "31AEEA1BE4663A40"
+					item: "minecraft:oak_planks"
+					type: "item"
+				}
+				{
+					id: "10BB46DB34EE4114"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "17CC80AA824184AD"
+					item: "ars_nouveau:relay"
+					count: 2L
+					type: "item"
+				}
+			]
+			title: "Relay"
+			x: 3.0d
+			y: -0.9d
+		}
+		{
+			dependencies: ["3EF177E00076FE93"]
+			description: ["The tool for connecting things."]
+			id: "1BF7A4AE059957CD"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "1C28273E3612D661"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "382C4745C58898AB"
+					item: "minecraft:lapis_lazuli"
+					type: "item"
+				}
+				{
+					id: "7EC70876684BA1E4"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "5B4EE9238B9E55A7"
+					item: "ars_nouveau:dominion_wand"
+					type: "item"
+				}
+			]
+			title: "Dominion Wand"
+			x: 4.75d
+			y: -0.9d
+		}
+		{
+			dependencies: ["56C17D66A94379F7"]
+			description: ["Press the spell key, pick a form, add an effect."]
+			id: "5F91EFB8AF5A83FE"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "389C6038F96E0E13"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "1452437456DBBD2D"
+					item: "minecraft:amethyst_shard"
+					type: "item"
+				}
+				{
+					id: "3D8E6C765E2DE479"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "3E09391929DF5CD5"
+					item: "ars_nouveau:novice_spell_book"
+					type: "item"
+				}
+			]
+			title: "Novice Spell Book"
+			x: -3.5d
+			y: -5.1d
+		}
+		{
+			dependencies: ["5F91EFB8AF5A83FE"]
+			description: ["Write new glyphs here. They pull ingredients from chests nearby."]
+			id: "16BD9680E2793C2E"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "5AFA8D2BE26CC09C"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "192EE77BA9564B76"
+					item: "create:andesite_alloy"
+					type: "item"
+				}
+				{
+					id: "3A68896EF5927EB0"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "50656409BF31B4A0"
+					item: "ars_nouveau:scribes_table"
+					type: "item"
+				}
+			]
+			title: "Scribe's Table"
+			x: -1.75d
+			y: -5.1d
+		}
+		{
+			dependencies: ["16BD9680E2793C2E"]
+			description: ["Your first pickaxe that is not a pickaxe."]
+			id: "5C13E62816BA3784"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "18B91A536F05801B"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 18
+					id: "705579AAE73E89B9"
+					item: "minecraft:iron_nugget"
+					type: "item"
+				}
+				{
+					id: "7141ED4D2AB6027D"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "3F6D1DF2BFFA5FC5"
+					item: "ars_nouveau:glyph_break"
+					type: "item"
+				}
+			]
+			title: "Break"
+			x: 0.0d
+			y: -5.1d
+		}
+		{
+			dependencies: ["5C13E62816BA3784"]
+			description: ["Simple. Effective. Rude."]
+			id: "3B38D8FAA694BA7F"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "16CD69570752A742"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "56D7752FC69FFFC0"
+					item: "minecraft:redstone"
+					type: "item"
+				}
+				{
+					id: "35B9965816C70D50"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "1E1D86188510208B"
+					item: "ars_nouveau:glyph_harm"
+					type: "item"
+				}
+			]
+			title: "Harm"
+			x: 0.0d
+			y: -6.4d
+		}
+		{
+			dependencies: ["5C13E62816BA3784"]
+			description: ["The form that throws the effect at something far away."]
+			id: "365303621F7C3C42"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "75D612EF7E5D1903"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "37B92AE5720F63E4"
+					item: "minecraft:dried_kelp"
+					type: "item"
+				}
+				{
+					id: "1D0CAC593451CBC5"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "3B615A2D42C0AE7A"
+					item: "ars_nouveau:glyph_projectile"
+					type: "item"
+				}
+			]
+			title: "Projectile"
+			x: 0.0d
+			y: -3.8d
+		}
+		{
+			dependencies: ["5C13E62816BA3784"]
+			description: ["Nobody needs buckets."]
+			id: "33C82106C377CE53"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "16E33BDAA71B67A3"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "58E244B8F9DD6323"
+					item: "minecraft:cooked_beef"
+					type: "item"
+				}
+				{
+					id: "1E8CC3CABA4242B6"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "588F69F3BD0E4FB9"
+					item: "ars_nouveau:glyph_conjure_water"
+					type: "item"
+				}
+			]
+			title: "Conjure Water"
+			x: 1.25d
+			y: -6.4d
+		}
+		{
+			dependencies: ["5C13E62816BA3784"]
+			description: ["The void fears this combination."]
+			id: "18AAE192EA53954A"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "579F9D0B42F35677"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "590A0CB1B6BFF444"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+				{
+					id: "1D4426313F6D5501"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "792907282F316715"
+					item: "ars_nouveau:glyph_leap"
+					type: "item"
+				}
+				{
+					id: "501C64DB91B54CB5"
+					item: "ars_nouveau:glyph_slowfall"
+					type: "item"
+				}
+			]
+			title: "Leap and Slowfall"
+			x: 1.25d
+			y: -3.8d
+		}
+		{
+			dependencies: ["5C13E62816BA3784"]
+			description: ["One cast clears a field and replants it."]
+			id: "107A4DE4A91D5C18"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "39FAF236BA39949D"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "1FD1A376C96951FF"
+					item: "minecraft:quartz"
+					type: "item"
+				}
+				{
+					id: "13AE336221CCD487"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "7CE5F2BA8D2A4A80"
+					item: "ars_nouveau:glyph_harvest"
+					type: "item"
+				}
+			]
+			title: "Harvest"
+			x: 2.5d
+			y: -6.4d
+		}
+		{
+			dependencies: ["5C13E62816BA3784"]
+			description: ["Bigger, wider, better."]
+			id: "3FDD9551312A5FDC"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "7259157529CD3718"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "392A0CC377AA8C91"
+					item: "minecraft:bone_meal"
+					type: "item"
+				}
+				{
+					id: "5D444F8B8C6D87FF"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "15441F7037853846"
+					item: "ars_nouveau:glyph_amplify"
+					type: "item"
+				}
+				{
+					id: "7FE9149C8205AE14"
+					item: "ars_nouveau:glyph_aoe"
+					type: "item"
+				}
+			]
+			title: "Amplify and AoE"
+			x: 2.5d
+			y: -3.8d
+		}
+		{
+			dependencies: ["5C13E62816BA3784"]
+			description: ["No more torches."]
+			id: "1A3FAF9C2F21AA6F"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "7228E052F9E4BA21"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "32791B64F53FDD49"
+					item: "create:shaft"
+					type: "item"
+				}
+				{
+					id: "18FC0CC155976BC0"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "70B6F9B754B2A2CB"
+					item: "ars_nouveau:glyph_light"
+					type: "item"
+				}
+			]
+			title: "Magelight"
+			x: 3.75d
+			y: -6.4d
+		}
+		{
+			dependencies: ["5CF8151C42C345D2"]
+			description: ["Drop a tablet in, light it, step back."]
+			id: "11800CD1D52BDF06"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "16B9AE57FF820A11"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "3BA7F538A7A221E1"
+					item: "minecraft:paper"
+					type: "item"
+				}
+				{
+					id: "3694196A092E6D77"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "1DBB2DEA1D89543B"
+					item: "ars_nouveau:ritual_brazier"
+					type: "item"
+				}
+			]
+			title: "Ritual Brazier"
+			x: -5.25d
+			y: 0.3d
+		}
+		{
+			dependencies: ["11800CD1D52BDF06"]
+			description: ["Skip the night without a bed."]
+			id: "5BA2B4C21D05666F"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "5622B8304636B726"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "3E16B321B78260A9"
+					item: "minecraft:leather"
+					type: "item"
+				}
+				{
+					id: "198B0C5DA93987C8"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "5660F7E6D505BDF1"
+					item: "ars_nouveau:ritual_sunrise"
+					type: "item"
+				}
+			]
+			title: "Sunrise"
+			x: -5.25d
+			y: -1.0d
+		}
+		{
+			dependencies: ["11800CD1D52BDF06"]
+			description: ["Everything around grows as if it were late."]
+			id: "3D11A5C371D14405"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "15D651B23F0DD78A"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "7A89253423A97C71"
+					item: "minecraft:charcoal"
+					type: "item"
+				}
+				{
+					id: "78BF0A2C3D8A1B67"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "7131D06F9C68D68E"
+					item: "ars_nouveau:ritual_overgrowth"
+					type: "item"
+				}
+			]
+			title: "Overgrowth"
+			x: -5.25d
+			y: 1.6d
+		}
+		{
+			dependencies: ["11800CD1D52BDF06"]
+			description: ["Fauna on demand. Excellent for a sky island."]
+			id: "556A5DFAAB542AC5"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "5F7D060E586A89F4"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "748C5D02069630BB"
+					item: "minecraft:slime_ball"
+					type: "item"
+				}
+				{
+					id: "3B578737A3E2FED9"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "3773AED83886212A"
+					item: "ars_nouveau:ritual_animal_summon"
+					type: "item"
+				}
+			]
+			title: "Call the Animals"
+			x: -4.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["11800CD1D52BDF06"]
+			description: ["Trees where there was nothing."]
+			id: "79AA5BA5E49F356A"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "5D938CC3C07B9588"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 32
+					id: "53028D9208D111B4"
+					item: "minecraft:oak_planks"
+					type: "item"
+				}
+				{
+					id: "755ED3DFFF7D6BEB"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "1678583463CACCD5"
+					item: "ars_nouveau:ritual_forestation"
+					type: "item"
+				}
+			]
+			title: "Island in a Bottle"
+			x: -2.25d
+			y: 0.3d
+		}
+		{
+			dependencies: ["78C5E6750810D321"]
+			description: ["They hold ingredients around the apparatus."]
+			id: "555AE2C9007611AE"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "330B34A8B4430127"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "75A8153786B9E272"
+					item: "minecraft:lapis_lazuli"
+					type: "item"
+				}
+				{
+					id: "5AFD207DE75D73BF"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "537D2EC7D3EEBC36"
+					item: "ars_nouveau:arcane_pedestal"
+					count: 8L
+					type: "item"
+				}
+			]
+			title: "Arcane Pedestals"
+			x: 0.15d
+			y: 2.7d
+		}
+		{
+			dependencies: ["555AE2C9007611AE"]
+			description: ["The heart of the workshop. Core below, apparatus above."]
+			id: "1A3DE71503AA2953"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "1377F117D0365CD5"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "779D91FDD6BD0F03"
+					item: "minecraft:amethyst_shard"
+					type: "item"
+				}
+				{
+					id: "1753ED4ECC69A797"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "3B67F2BD0555A629"
+					item: "ars_nouveau:enchanting_apparatus"
+					type: "item"
+				}
+				{
+					id: "3A2D8BFD78D920DC"
+					item: "ars_nouveau:arcane_core"
+					type: "item"
+				}
+			]
+			title: "Enchanting Apparatus"
+			x: 1.9d
+			y: 2.7d
+		}
+		{
+			dependencies: ["1A3DE71503AA2953"]
+			description: ["Cast more often."]
+			id: "3F21C12FFF1C64A2"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "3D78780FFA319AE1"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "3611E9DFFBC58271"
+					item: "create:andesite_alloy"
+					type: "item"
+				}
+				{
+					id: "368540CA0A0826FB"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "554FEA7A17A8726F"
+					item: "ars_nouveau:amulet_of_mana_regen"
+					type: "item"
+				}
+			]
+			title: "Mana Regeneration"
+			x: 1.9d
+			y: 1.4d
+		}
+		{
+			dependencies: ["1A3DE71503AA2953"]
+			description: ["Cast bigger."]
+			id: "3A9F9E9481BDDC95"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "7F85BDB6DF125F69"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 18
+					id: "387E8A699F70635D"
+					item: "minecraft:iron_nugget"
+					type: "item"
+				}
+				{
+					id: "78415D6455BAD48B"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "3735A92FA5685A13"
+					item: "ars_nouveau:amulet_of_mana_boost"
+					type: "item"
+				}
+			]
+			title: "Mana Boost"
+			x: 1.9d
+			y: 4.0d
+		}
+		{
+			dependencies: ["1A3DE71503AA2953"]
+			description: ["Spin it into fibre for robes."]
+			id: "3AEDFEB265F94725"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "7E2DE97BABA57724"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "5903DA8E133AEC00"
+					item: "minecraft:redstone"
+					type: "item"
+				}
+				{
+					id: "754052511E27B8BB"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "5D7193B46CDE986B"
+					item: "ars_nouveau:magebloom"
+					count: 8L
+					type: "item"
+				}
+			]
+			title: "Magebloom"
+			x: 3.15d
+			y: 1.4d
+		}
+		{
+			dependencies: ["1A3DE71503AA2953"]
+			description: ["Light, medium or heavy. They all look good."]
+			id: "51DF0E22491C8CEC"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "35662DF9CB3650E3"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "3E5C2E0782034DD1"
+					item: "minecraft:dried_kelp"
+					type: "item"
+				}
+				{
+					id: "12A30C951B88150D"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "772529261F050A52"
+					item: {
+						Count: 1b
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "ars_nouveau:sorcerer_robes"
+								}
+								{
+									Count: 1b
+									id: "ars_nouveau:arcanist_robes"
+								}
+								{
+									Count: 1b
+									id: "ars_nouveau:battlemage_robes"
+								}
+							]
+						}
+					}
+					title: "Any of These"
+					type: "item"
+				}
+			]
+			title: "Robes"
+			x: 4.9d
+			y: 2.7d
+		}
+		{
+			dependencies: ["1A3DE71503AA2953"]
+			description: ["It carries items for gold nuggets. It is also your best friend now."]
+			id: "5311D4417406C2FD"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "385A2EDA016BF071"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "57FF84AD680825DE"
+					item: "minecraft:cooked_beef"
+					type: "item"
+				}
+				{
+					id: "73A05A08AF6DD905"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "7DFC9233DC559894"
+					item: "ars_nouveau:starbuncle_charm"
+					type: "item"
+				}
+			]
+			title: "Starbuncle"
+			x: 3.8d
+			y: 5.1d
+		}
+		{
+			dependencies: ["5311D4417406C2FD"]
+			description: ["Give it a garden and it gives back."]
+			id: "15B19B733B1C48CF"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "589699DF1208BCC0"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "78B2F056214DAC99"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+				{
+					id: "5560A3074ACD4246"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "3988EFCA95A979F5"
+					item: "ars_nouveau:whirlisprig_charm"
+					type: "item"
+				}
+			]
+			title: "Whirlisprig"
+			x: 3.8d
+			y: 3.8d
+		}
+		{
+			dependencies: ["5311D4417406C2FD"]
+			description: ["Collects drops from animals without hurting them."]
+			id: "7CAF58E20DCBD6A4"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "11A74F456E76B732"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "149BF994E5908C4B"
+					item: "minecraft:quartz"
+					type: "item"
+				}
+				{
+					id: "78B0E4E980BD37C8"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "57252608658FB931"
+					item: "ars_nouveau:drygmy_charm"
+					type: "item"
+				}
+			]
+			title: "Drygmy"
+			x: 3.8d
+			y: 6.4d
+		}
+		{
+			dependencies: ["5311D4417406C2FD"]
+			description: ["Brews potions and crafts with a hat on."]
+			id: "563614EF5EEF458C"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "378FD7950F7BC7EE"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "1972939198E612ED"
+					item: "minecraft:bone_meal"
+					type: "item"
+				}
+				{
+					id: "759502E9B19DEF8E"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "5BA5EE6A5AD46C9F"
+					item: "ars_nouveau:wixie_charm"
+					type: "item"
+				}
+			]
+			title: "Wixie"
+			x: 5.05d
+			y: 3.8d
+		}
+		{
+			dependencies: ["5311D4417406C2FD"]
+			description: ["Write a place on it. Burn it in a portal and you have a door."]
+			id: "1BBED080FA6CD364"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "3D3CDBEC7930FC9F"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "587EB39EAE9BEBD9"
+					item: "create:shaft"
+					type: "item"
+				}
+				{
+					id: "30F1C5ADAECF4238"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "1BE134ADB0D397CD"
+					item: "ars_nouveau:warp_scroll"
+					count: 2L
+					type: "item"
+				}
+			]
+			title: "Warp Scroll"
+			x: 5.05d
+			y: 6.4d
+		}
+		{
+			dependencies: ["5311D4417406C2FD"]
+			description: ["Ars Creo. A happy little motor for your Create machines."]
+			id: "30FFC57C9EFF5E2F"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "518636EB4D550A61"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "144A591DA0044BCB"
+					item: "minecraft:paper"
+					type: "item"
+				}
+				{
+					id: "791CCDB7D02A352C"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "3098E2A8C9DA26C2"
+					item: "ars_creo:starbuncle_wheel"
+					type: "item"
+				}
+			]
+			title: "Starbuncle Wheel"
+			x: 6.3d
+			y: 3.8d
+		}
+		{
+			dependencies: [
+				"1A3DE71503AA2953"
+				"5C13E62816BA3784"
+			]
+			description: ["More glyph tiers, more mana, more trouble."]
+			id: "1C49C9ED2A2865AE"
+			optional: true
+			rewards: [
+				{
+					count: 10
+					id: "383933A536C71120"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "76A0BF2428D0C06F"
+					item: "ars_nouveau:source_gem"
+					type: "item"
+				}
+				{
+					id: "16BDC8AA0585B3F7"
+					table_id: 3967165335198831980L
+					type: "choice"
+				}
+				{
+					id: "316FE785A43ECE20"
+					type: "xp"
+					xp: 80
+				}
+			]
+			shape: "hexagon"
+			size: 1.75d
+			tasks: [
+				{
+					id: "354704B407573C37"
+					item: "ars_nouveau:apprentice_spell_book"
+					type: "item"
+				}
+			]
+			title: "Apprentice"
+			x: 8.9d
+			y: -1.2d
+		}
+	]
+	subtitle: ["Words that move blocks."]
+	title: "First Spells"
+}

@@ -1,0 +1,1869 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "flowers"
+	group: "1AAE8C5B183F9276"
+	icon: "botania:mana_pool"
+	id: "7E98DBAECDF78022"
+	order_index: 23
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["32C7D36DFFE0FBD5"]
+			description: [
+				"A book and any sapling. It is the best manual in the whole game."
+				""
+				"&7This chapter is optional.&r"
+			]
+			id: "727254C90687840C"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "55EB544B06DF1E6C"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "3962399EB0C3CD80"
+					item: "thermal:sulfur"
+					type: "item"
+				}
+				{
+					id: "509FF67A86319D0A"
+					type: "xp"
+					xp: 30
+				}
+			]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "354B69CB23FFEDBA"
+					item: "botania:lexicon"
+					type: "item"
+				}
+			]
+			title: "Lexica Botania"
+			x: -13.85d
+			y: -3.9d
+		}
+		{
+			dependencies: ["727254C90687840C"]
+			description: ["Sift dirt with a flint mesh. Use it on grass and mystical flowers appear."]
+			id: "5D5DDBEA78F24374"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "5AA0B76A1E576204"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "1FF58F3179C1D064"
+					item: "thermal:niter"
+					type: "item"
+				}
+				{
+					id: "192F2E38DB254912"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "79BE964CC4A2476E"
+					item: "botania:fertilizer"
+					count: 4L
+					type: "item"
+				}
+			]
+			title: "Floral Fertilizer"
+			x: -12.1d
+			y: -3.9d
+		}
+		{
+			dependencies: ["5D5DDBEA78F24374"]
+			description: ["Sixteen colours. Grow them all, you will use them all."]
+			id: "109EFEFAF4AF9F01"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "1DD436DBAF420B63"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "304935F369086904"
+					item: "minecraft:quartz"
+					type: "item"
+				}
+				{
+					id: "7FF4A0B427E005D8"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "1E4D8163002594B5"
+					item: {
+						Count: 1b
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "botania:white_mystical_flower"
+								}
+								{
+									Count: 1b
+									id: "botania:light_gray_mystical_flower"
+								}
+								{
+									Count: 1b
+									id: "botania:gray_mystical_flower"
+								}
+								{
+									Count: 1b
+									id: "botania:black_mystical_flower"
+								}
+								{
+									Count: 1b
+									id: "botania:brown_mystical_flower"
+								}
+								{
+									Count: 1b
+									id: "botania:red_mystical_flower"
+								}
+								{
+									Count: 1b
+									id: "botania:orange_mystical_flower"
+								}
+								{
+									Count: 1b
+									id: "botania:yellow_mystical_flower"
+								}
+								{
+									Count: 1b
+									id: "botania:lime_mystical_flower"
+								}
+								{
+									Count: 1b
+									id: "botania:green_mystical_flower"
+								}
+								{
+									Count: 1b
+									id: "botania:cyan_mystical_flower"
+								}
+								{
+									Count: 1b
+									id: "botania:light_blue_mystical_flower"
+								}
+								{
+									Count: 1b
+									id: "botania:blue_mystical_flower"
+								}
+								{
+									Count: 1b
+									id: "botania:purple_mystical_flower"
+								}
+								{
+									Count: 1b
+									id: "botania:magenta_mystical_flower"
+								}
+								{
+									Count: 1b
+									id: "botania:pink_mystical_flower"
+								}
+							]
+						}
+					}
+					title: "Any of These"
+					count: 8L
+					type: "item"
+				}
+			]
+			title: "Mystical Flowers"
+			x: -10.35d
+			y: -3.9d
+		}
+		{
+			dependencies: ["109EFEFAF4AF9F01"]
+			description: ["Crush flowers by hand, or in a pestle for powder."]
+			id: "53495FC0BE51F3A1"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "77A5D99055A5E0CD"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "7AB1085EA02013E9"
+					item: "minecraft:ender_pearl"
+					type: "item"
+				}
+				{
+					id: "10E3675590A58099"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "54D0B8F73371214F"
+					item: {
+						Count: 1b
+						id: "itemfilters:tag"
+						tag: {
+							value: "botania:petals"
+						}
+					}
+					title: "Any Petals"
+					count: 16L
+					type: "item"
+				}
+			]
+			title: "Petals"
+			x: -8.6d
+			y: -3.9d
+		}
+		{
+			dependencies: ["53495FC0BE51F3A1"]
+			description: ["A stone basin. Water first, petals second, seed last."]
+			id: "5279D81AC1870B96"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "1C2914ACA8F83284"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 32
+					id: "7D46A760F5AD0A00"
+					item: "minecraft:charcoal"
+					type: "item"
+				}
+				{
+					id: "51A2105F85E543A8"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "31DF9105DB48D370"
+					item: {
+						Count: 1b
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "botania:apothecary_default"
+								}
+								{
+									Count: 1b
+									id: "botania:apothecary_forest"
+								}
+								{
+									Count: 1b
+									id: "botania:apothecary_plains"
+								}
+								{
+									Count: 1b
+									id: "botania:apothecary_mountain"
+								}
+								{
+									Count: 1b
+									id: "botania:apothecary_fungal"
+								}
+								{
+									Count: 1b
+									id: "botania:apothecary_swamp"
+								}
+								{
+									Count: 1b
+									id: "botania:apothecary_desert"
+								}
+								{
+									Count: 1b
+									id: "botania:apothecary_taiga"
+								}
+								{
+									Count: 1b
+									id: "botania:apothecary_mesa"
+								}
+								{
+									Count: 1b
+									id: "botania:apothecary_mossy"
+								}
+								{
+									Count: 1b
+									id: "botania:apothecary_livingrock"
+								}
+								{
+									Count: 1b
+									id: "botania:apothecary_deepslate"
+								}
+							]
+						}
+					}
+					title: "Any of These"
+					type: "item"
+				}
+			]
+			title: "Petal Apothecary"
+			x: -6.85d
+			y: -3.9d
+		}
+		{
+			dependencies: ["5279D81AC1870B96"]
+			description: ["Turns the wood and stone around it into something better."]
+			id: "557F88B140CD462C"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "106269998528EAE5"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "75A04DB5289EAA43"
+					item: "minecraft:blaze_powder"
+					type: "item"
+				}
+				{
+					id: "7E99612D443AC47A"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "532319266A179702"
+					item: "botania:pure_daisy"
+					type: "item"
+				}
+			]
+			title: "Pure Daisy"
+			x: -4.95d
+			y: -3.9d
+		}
+		{
+			dependencies: ["557F88B140CD462C"]
+			description: ["The bricks and bones of Botania."]
+			id: "33EF0D32FCA2C7C3"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "1BAB494E0C1595E8"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "19D66255D4D0E906"
+					item: "thermal:apatite"
+					type: "item"
+				}
+				{
+					id: "7565BA9026D2CF70"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "3C062E5DC36EA61F"
+					item: "botania:livingrock"
+					count: 16L
+					type: "item"
+				}
+				{
+					id: "7423F46072AC6594"
+					item: "botania:livingwood_log"
+					count: 8L
+					type: "item"
+				}
+			]
+			title: "Living Materials"
+			x: -3.2d
+			y: -3.9d
+		}
+		{
+			dependencies: ["33EF0D32FCA2C7C3"]
+			description: ["Binds, turns, inspects."]
+			id: "766191270DD88D44"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "5780D5763128D899"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "74E51A93067EC8C0"
+					item: "mysticalagriculture:inferium_essence"
+					type: "item"
+				}
+				{
+					id: "74463BA67BB849E7"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "5E158C03797F3B31"
+					item: "botania:twig_wand"
+					type: "item"
+				}
+			]
+			title: "Wand of the Forest"
+			x: -1.45d
+			y: -3.9d
+		}
+		{
+			dependencies: ["766191270DD88D44"]
+			description: ["It holds a million of something that has no unit."]
+			id: "50A3DDD265BC8E6D"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "7AB02B34E122608C"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "1F916F6027E9515C"
+					item: "botania:fertilizer"
+					type: "item"
+				}
+				{
+					id: "1C1ACC7F2745E62A"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "13416D97042B16E2"
+					item: "botania:mana_pool"
+					type: "item"
+				}
+			]
+			title: "Mana Pool"
+			x: 0.3d
+			y: -3.9d
+		}
+		{
+			dependencies: ["50A3DDD265BC8E6D"]
+			description: ["The cheap one. Fine as a buffer."]
+			id: "5C5C879266E9FC4E"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "5398BC2B3879C15E"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "5E5E166E199FF7D2"
+					item: "minecraft:obsidian"
+					type: "item"
+				}
+				{
+					id: "39FD7ECE696B8D82"
+					type: "xp"
+					xp: 15
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "1E642BC94F3B89F1"
+					item: "botania:diluted_pool"
+					type: "item"
+				}
+			]
+			title: "Diluted Pool"
+			x: 0.3d
+			y: -5.2d
+		}
+		{
+			dependencies: ["50A3DDD265BC8E6D"]
+			description: ["Shoots mana in a straight line. Mind your windows."]
+			id: "544CDF3A06C72FAA"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "329365DD96AC2ECE"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "5E478F16B3AC1C0C"
+					item: "minecraft:redstone"
+					type: "item"
+				}
+				{
+					id: "7BF227B1FFA9D031"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "36A2D66D0A593182"
+					item: "botania:mana_spreader"
+					count: 2L
+					type: "item"
+				}
+			]
+			title: "Mana Spreader"
+			x: 2.05d
+			y: -3.9d
+		}
+		{
+			dependencies: ["544CDF3A06C72FAA"]
+			description: ["Burns coal that you drop beside it. A dispenser clock runs it forever."]
+			id: "187A0E85237BC35A"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "3EBDEF74949AA190"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "1D69C3B308775949"
+					item: "thermal:phytogro"
+					type: "item"
+				}
+				{
+					id: "57B3D8266461DC50"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "5F1CCA440249F7DC"
+					item: "botania:endoflame"
+					count: 4L
+					type: "item"
+				}
+			]
+			title: "Endoflame"
+			x: 3.95d
+			y: -4.5d
+		}
+		{
+			dependencies: ["544CDF3A06C72FAA"]
+			description: ["Drinks water. Slow and peaceful."]
+			id: "113CC3EA79CE1B35"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "59B1008F6499B630"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "3C00CD30C80A03A3"
+					item: "minecraft:glowstone_dust"
+					type: "item"
+				}
+				{
+					id: "395BCA2FD11B60C9"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "5F3F01D349851FA5"
+					item: "botania:hydroangeas"
+					count: 4L
+					type: "item"
+				}
+			]
+			title: "Hydroangeas"
+			x: 3.95d
+			y: -3.3d
+		}
+		{
+			dependencies: ["544CDF3A06C72FAA"]
+			description: ["Drinks lava, then needs a nap."]
+			id: "1240737EE980EE66"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "7BBA6C53FB7D7F5E"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "5160CA8D18CC0ABC"
+					item: "minecraft:golden_carrot"
+					type: "item"
+				}
+				{
+					id: "30F7CA3D122EEC35"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "127A425E8E2E357A"
+					item: "botania:thermalily"
+					type: "item"
+				}
+			]
+			title: "Thermalily"
+			x: 5.35d
+			y: -4.5d
+		}
+		{
+			dependencies: ["544CDF3A06C72FAA"]
+			description: ["Eats your experience."]
+			id: "1672E0A7261D3A0A"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "35E7847AEA33B440"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "7D21C33F729EBD28"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+				{
+					id: "11C7FAD607E9B255"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "15F075ADB4B92F81"
+					item: "botania:rosa_arcana"
+					type: "item"
+				}
+			]
+			title: "Rosa Arcana"
+			x: 5.35d
+			y: -3.3d
+		}
+		{
+			dependencies: ["544CDF3A06C72FAA"]
+			description: ["Eats leaves. Whole trees of them."]
+			id: "3257614C27C5F6A0"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "1B51D691FFAC9098"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "19517A76F0528FB7"
+					item: "thermal:sulfur"
+					type: "item"
+				}
+				{
+					id: "171106DC4F7C8772"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "3B69FDFFB35571EC"
+					item: "botania:munchdew"
+					type: "item"
+				}
+			]
+			title: "Munchdew"
+			x: 6.75d
+			y: -4.5d
+		}
+		{
+			dependencies: ["544CDF3A06C72FAA"]
+			description: ["Eats food. Vary the menu."]
+			id: "5AFBEA87440F6BC7"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "775C4BC62C5D9A91"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "7227437F3B6710C0"
+					item: "thermal:niter"
+					type: "item"
+				}
+				{
+					id: "7815AA5F44F50D80"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "13067AE7B5A30201"
+					item: "botania:gourmaryllis"
+					type: "item"
+				}
+			]
+			title: "Gourmaryllis"
+			x: 6.75d
+			y: -3.3d
+		}
+		{
+			dependencies: ["544CDF3A06C72FAA"]
+			description: ["Eats TNT. Yes, exploding."]
+			id: "79CCDB36D7171E24"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "77582C8501DD1E73"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "1D2F97E3D01F8541"
+					item: "minecraft:quartz"
+					type: "item"
+				}
+				{
+					id: "1E801AE447CCF511"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "7E82EC007D4705EA"
+					item: "botania:entropinnyum"
+					type: "item"
+				}
+			]
+			title: "Entropinnyum"
+			x: 8.15d
+			y: -4.5d
+		}
+		{
+			dependencies: ["544CDF3A06C72FAA"]
+			description: ["Eats cake. Best flower."]
+			id: "58D2930D7454283B"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "7E3C6FCADC80E156"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "7F99BCFB7735E239"
+					item: "minecraft:ender_pearl"
+					type: "item"
+				}
+				{
+					id: "5BBC7D9685960EF8"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "7BDC285A55E61668"
+					item: "botania:kekimurus"
+					type: "item"
+				}
+			]
+			title: "Kekimurus"
+			x: 8.15d
+			y: -3.3d
+		}
+		{
+			dependencies: ["50A3DDD265BC8E6D"]
+			description: ["Throw iron into a full pool. Four of these are the magic way to a Thermal Core."]
+			id: "1001DABE7D4597EE"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "3249A91975E260A4"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "39E91F4FEEAA3AA0"
+					item: "botania:mana_powder"
+					type: "item"
+				}
+				{
+					id: "74B86A6B9F9EE440"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "5061B11392E96D0B"
+					item: "botania:manasteel_ingot"
+					count: 4L
+					type: "item"
+				}
+			]
+			title: "Manasteel"
+			x: 2.2d
+			y: -0.9d
+		}
+		{
+			dependencies: ["1001DABE7D4597EE"]
+			description: ["The other two things you throw into pools."]
+			id: "1360A2E0984EC974"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "39F70B6BAF7B209E"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 32
+					id: "76786D971BD59760"
+					item: "minecraft:charcoal"
+					type: "item"
+				}
+				{
+					id: "1A13F57A6478A3AE"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "328EA7D28A0342E6"
+					item: "botania:mana_pearl"
+					type: "item"
+				}
+				{
+					id: "33490ECD9CDE5B1C"
+					item: "botania:mana_diamond"
+					type: "item"
+				}
+			]
+			title: "Mana Pearl and Diamond"
+			x: 3.95d
+			y: -0.9d
+		}
+		{
+			dependencies: ["1360A2E0984EC974"]
+			description: ["They repair themselves with mana."]
+			id: "770AC348BC363378"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "75D69601D85BE3E3"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "7312D25B6B1CF651"
+					item: "minecraft:blaze_powder"
+					type: "item"
+				}
+				{
+					id: "3CB1383E7C5CE776"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "367277D97C5D3F82"
+					item: {
+						Count: 1b
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "botania:manasteel_pick"
+								}
+								{
+									Count: 1b
+									id: "botania:manasteel_sword"
+								}
+								{
+									Count: 1b
+									id: "botania:manasteel_chestplate"
+								}
+							]
+						}
+					}
+					title: "Any of These"
+					type: "item"
+				}
+			]
+			title: "Manasteel Tools"
+			x: 5.7d
+			y: -0.9d
+		}
+		{
+			dependencies: ["770AC348BC363378"]
+			description: ["A pool you can carry."]
+			id: "1EF20BB3DBAF5E6B"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "31F0123CEAF2E81D"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "3327E96E335BA704"
+					item: "thermal:apatite"
+					type: "item"
+				}
+				{
+					id: "7B6AEF3924E9E22E"
+					type: "xp"
+					xp: 15
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "70C6683197D8E409"
+					item: "botania:mana_tablet"
+					type: "item"
+				}
+			]
+			title: "Mana Tablet"
+			x: 5.7d
+			y: -2.2d
+		}
+		{
+			dependencies: ["770AC348BC363378"]
+			description: ["One stores, one makes."]
+			id: "343E9CBF2BE20E38"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "5D809505572B7F5D"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "71F08D8F16FBF802"
+					item: "mysticalagriculture:inferium_essence"
+					type: "item"
+				}
+				{
+					id: "51A0652F72F85B85"
+					type: "xp"
+					xp: 15
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "1A9BC9697B51BAC0"
+					item: "botania:mana_ring"
+					type: "item"
+				}
+				{
+					id: "7BBB70D3C70A9008"
+					item: "botania:aura_ring"
+					type: "item"
+				}
+			]
+			title: "Bands of Mana"
+			x: 5.7d
+			y: 0.4d
+		}
+		{
+			dependencies: ["770AC348BC363378"]
+			description: ["This is the third magnet. There will be more."]
+			id: "53BC8268ABC5ED8C"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "5D9471205746EF7C"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "3E1D1CD47796B760"
+					item: "botania:fertilizer"
+					type: "item"
+				}
+				{
+					id: "3E3793616C4F1DD1"
+					type: "xp"
+					xp: 15
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "74C4CE33166C911A"
+					item: "botania:magnet_ring"
+					type: "item"
+				}
+			]
+			title: "Magnet Ring"
+			x: 6.95d
+			y: -2.2d
+		}
+		{
+			dependencies: ["1001DABE7D4597EE"]
+			description: ["Ingredients, mana, livingrock, wand. In that order."]
+			id: "5AF224410465D125"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "11D7FE4819FDF85E"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "71C75837A755AA83"
+					item: "minecraft:obsidian"
+					type: "item"
+				}
+				{
+					id: "56B21078F8D0A479"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "59F38FB0B0BC3677"
+					item: "botania:runic_altar"
+					type: "item"
+				}
+			]
+			title: "Runic Altar"
+			x: 4.1d
+			y: 1.5d
+		}
+		{
+			dependencies: ["5AF224410465D125"]
+			description: ["You get them back when you craft better ones."]
+			id: "3075F1548BEBC81B"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "3261A3E283283B57"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "5B48381D0CFF4579"
+					item: "minecraft:redstone"
+					type: "item"
+				}
+				{
+					id: "73AA8BB8344F3316"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "59F183AC5ED953F7"
+					item: "botania:rune_water"
+					type: "item"
+				}
+				{
+					id: "5793DD041D0B27EE"
+					item: "botania:rune_fire"
+					type: "item"
+				}
+				{
+					id: "3150BF404F6DCC8C"
+					item: "botania:rune_earth"
+					type: "item"
+				}
+				{
+					id: "138C4F69745CC17E"
+					item: "botania:rune_air"
+					type: "item"
+				}
+			]
+			title: "Elemental Runes"
+			x: 5.85d
+			y: 1.5d
+		}
+		{
+			dependencies: ["3075F1548BEBC81B"]
+			description: ["Weather in a stone."]
+			id: "5C1724810B02AF59"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "72AF7EB69B6E32B4"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "3787ACA5C4514581"
+					item: "thermal:phytogro"
+					type: "item"
+				}
+				{
+					id: "18A347B67C2A72D1"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "1909D09B1412D609"
+					item: {
+						Count: 1b
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "botania:rune_spring"
+								}
+								{
+									Count: 1b
+									id: "botania:rune_summer"
+								}
+								{
+									Count: 1b
+									id: "botania:rune_autumn"
+								}
+								{
+									Count: 1b
+									id: "botania:rune_winter"
+								}
+							]
+						}
+					}
+					title: "Any of These"
+					count: 2L
+					type: "item"
+				}
+			]
+			title: "Seasonal Runes"
+			x: 7.6d
+			y: 1.5d
+		}
+		{
+			dependencies: ["5C1724810B02AF59"]
+			description: ["It is pure and simple."]
+			id: "35D8458494E86F7B"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "17E542F1F3C53E3E"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "75AC59628FE1CF5C"
+					item: "minecraft:glowstone_dust"
+					type: "item"
+				}
+				{
+					id: "10FF65D6D9909DE5"
+					type: "xp"
+					xp: 15
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "14C6210A6D25C74B"
+					item: "botania:rune_mana"
+					type: "item"
+				}
+			]
+			title: "Rune of Mana"
+			x: 7.6d
+			y: 0.2d
+		}
+		{
+			dependencies: ["5C1724810B02AF59"]
+			description: ["Everybody has a favourite."]
+			id: "5CC8A785EC15C918"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "7B4AD7F4D63594F6"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "58BF39B6E3428BCF"
+					item: "minecraft:golden_carrot"
+					type: "item"
+				}
+				{
+					id: "51552AD6A4F8C182"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "5AC8062297D2966C"
+					item: {
+						Count: 1b
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "botania:rune_lust"
+								}
+								{
+									Count: 1b
+									id: "botania:rune_gluttony"
+								}
+								{
+									Count: 1b
+									id: "botania:rune_greed"
+								}
+								{
+									Count: 1b
+									id: "botania:rune_sloth"
+								}
+								{
+									Count: 1b
+									id: "botania:rune_wrath"
+								}
+								{
+									Count: 1b
+									id: "botania:rune_envy"
+								}
+								{
+									Count: 1b
+									id: "botania:rune_pride"
+								}
+							]
+						}
+					}
+					title: "Any of These"
+					type: "item"
+				}
+			]
+			title: "Deadly Runes"
+			x: 9.35d
+			y: 1.5d
+		}
+		{
+			dependencies: ["5AF224410465D125"]
+			description: ["Collects items into chests nearby."]
+			id: "1D395B0049CB0F1A"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "1F44B9359C24723D"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "1AB22E83B91CF435"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+				{
+					id: "50D95B1D7D5CCADA"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "5E07CC15C836B599"
+					item: "botania:hopperhock"
+					type: "item"
+				}
+			]
+			title: "Hopperhock"
+			x: 6.0d
+			y: 2.7d
+		}
+		{
+			dependencies: ["5AF224410465D125"]
+			description: ["Crops grow quicker."]
+			id: "30CBC98B1AFA2A0C"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "116123ABAD882E5E"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "35ED30C2CEEF3F6C"
+					item: "thermal:sulfur"
+					type: "item"
+				}
+				{
+					id: "52A077098D5BAE4B"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "13CF2E04A0D86151"
+					item: "botania:agricarnation"
+					type: "item"
+				}
+			]
+			title: "Agricarnation"
+			x: 6.0d
+			y: 3.9d
+		}
+		{
+			dependencies: ["5AF224410465D125"]
+			description: ["Heats furnaces."]
+			id: "12A2566D84D119D8"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "7AF79E17D8BA42A1"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "7605ADAB77BFFAF5"
+					item: "thermal:niter"
+					type: "item"
+				}
+				{
+					id: "7458E01E780D9BA7"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "524823825D6AD253"
+					item: "botania:exoflame"
+					type: "item"
+				}
+			]
+			title: "Exoflame"
+			x: 7.4d
+			y: 2.7d
+		}
+		{
+			dependencies: ["5AF224410465D125"]
+			description: ["Places blocks."]
+			id: "32B1F8050F525341"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "33923925D310B920"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "5C61393E0C981E7E"
+					item: "minecraft:quartz"
+					type: "item"
+				}
+				{
+					id: "7C18FA6479EDC1A4"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "7AC1C476153D73EA"
+					item: "botania:rannuncarpus"
+					type: "item"
+				}
+			]
+			title: "Rannuncarpus"
+			x: 7.4d
+			y: 3.9d
+		}
+		{
+			dependencies: ["5AF224410465D125"]
+			description: ["Turns stone into ore. On a sky island that is a mine."]
+			id: "574A3CDAC93E74DF"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "17FAA4B225967C25"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "12577CDFF17543B8"
+					item: "minecraft:ender_pearl"
+					type: "item"
+				}
+				{
+					id: "1E34EA4D82BD274F"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "5DCCEFD9EB1723B5"
+					item: "botania:orechid"
+					type: "item"
+				}
+			]
+			title: "Orechid"
+			x: 8.8d
+			y: 2.7d
+		}
+		{
+			dependencies: ["5AF224410465D125"]
+			description: ["Makes mystical flowers out of mana."]
+			id: "548F5273B3FA5DF8"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "5D670F6957CD9605"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 32
+					id: "72DB4515FABA4AD4"
+					item: "minecraft:charcoal"
+					type: "item"
+				}
+				{
+					id: "33668DE92E964535"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "59C55ECB92F818C1"
+					item: "botania:jaded_amaranthus"
+					type: "item"
+				}
+			]
+			title: "Jaded Amaranthus"
+			x: 8.8d
+			y: 3.9d
+		}
+		{
+			dependencies: ["5AF224410465D125"]
+			description: ["Turns sand into clay."]
+			id: "5540C93916085BB4"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "3B66A5876ED422B4"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "16D7218980A8E4A2"
+					item: "minecraft:blaze_powder"
+					type: "item"
+				}
+				{
+					id: "5962CEFF434EB16A"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "35F6BBDDCA6DED99"
+					item: "botania:clayconia"
+					type: "item"
+				}
+			]
+			title: "Clayconia"
+			x: 10.2d
+			y: 2.7d
+		}
+		{
+			dependencies: ["5AF224410465D125"]
+			description: ["Half a pool of mana in one flash."]
+			id: "72EA0BF42BC5BEB3"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "3C675591B4E8EA82"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "502EACFF64855454"
+					item: "thermal:apatite"
+					type: "item"
+				}
+				{
+					id: "5FCBC145732A0732"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "78DED478CBDF4F92"
+					item: "botania:terra_plate"
+					type: "item"
+				}
+			]
+			title: "Terrestrial Plate"
+			x: 6.0d
+			y: 6.3d
+		}
+		{
+			dependencies: ["72EA0BF42BC5BEB3"]
+			description: ["It takes a manasteel ingot, a pearl, a diamond and a lot of patience."]
+			id: "50DF7FD61BE010D7"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "7F0D6506FC2774AA"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "1F41363D40674CCA"
+					item: "mysticalagriculture:inferium_essence"
+					type: "item"
+				}
+				{
+					id: "5EA68DC0BEEC8BAF"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "3F58B9DB0BCCE9C5"
+					item: "botania:terrasteel_ingot"
+					type: "item"
+				}
+			]
+			title: "Terrasteel"
+			x: 7.75d
+			y: 6.3d
+		}
+		{
+			dependencies: ["50DF7FD61BE010D7"]
+			description: ["It has levels. Some of them are frightening."]
+			id: "7B72789C3DEE23A0"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "5FA0773F37FEAB3A"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "33434F0B3CFF916A"
+					item: "botania:fertilizer"
+					type: "item"
+				}
+				{
+					id: "170C1E2E703289CE"
+					type: "xp"
+					xp: 15
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "17BB672524E2D49C"
+					item: "botania:terra_pick"
+					type: "item"
+				}
+			]
+			title: "Terra Shatterer"
+			x: 7.75d
+			y: 5.0d
+		}
+		{
+			dependencies: ["50DF7FD61BE010D7"]
+			description: ["Eight living wood, three glimmering, two pylons and a door to Alfheim."]
+			id: "3EC01F205F15F4AF"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "18B6625CF32BD465"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "3ABFC18272434BE5"
+					item: "minecraft:obsidian"
+					type: "item"
+				}
+				{
+					id: "3722B92FE7AD167A"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "1CF11E8A079D0350"
+					item: "botania:alfheim_portal"
+					type: "item"
+				}
+			]
+			title: "Elven Portal"
+			x: 9.5d
+			y: 6.3d
+		}
+		{
+			dependencies: ["3EC01F205F15F4AF"]
+			description: ["Trade manasteel with the elves. Never give them bread."]
+			id: "7760A6F46041B95D"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "5B875B1684538AEE"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "1C2035770D9A42E3"
+					item: "minecraft:redstone"
+					type: "item"
+				}
+				{
+					id: "15F2B2757E94F4F2"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "13EEC85B8340E210"
+					item: "botania:elementium_ingot"
+					count: 2L
+					type: "item"
+				}
+			]
+			title: "Elementium"
+			x: 11.25d
+			y: 6.3d
+		}
+		{
+			dependencies: ["50A3DDD265BC8E6D"]
+			description: ["Botanical Machinery puts the pool in a box."]
+			id: "17452018022F33A0"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "548B4065E4956BB2"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "7B6869EB6A4539A5"
+					item: "thermal:phytogro"
+					type: "item"
+				}
+				{
+					id: "3B08619AC567D052"
+					type: "xp"
+					xp: 15
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "145342F53E4E7709"
+					item: "botanicalmachinery:mechanical_mana_pool"
+					type: "item"
+				}
+			]
+			title: "Mechanical Mana Pool"
+			x: 2.2d
+			y: -6.3d
+		}
+		{
+			dependencies: ["50A3DDD265BC8E6D"]
+			description: ["No more running in circles."]
+			id: "1A744E36C26EC4E7"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "7008E1BF2004E2F7"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "7AFBA3254517D489"
+					item: "minecraft:glowstone_dust"
+					type: "item"
+				}
+				{
+					id: "5EFEB974BA510F9F"
+					type: "xp"
+					xp: 15
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "751E82910E644FAB"
+					item: "botanicalmachinery:mechanical_daisy"
+					type: "item"
+				}
+			]
+			title: "Mechanical Daisy"
+			x: 2.2d
+			y: -5.1d
+		}
+		{
+			dependencies: [
+				"1001DABE7D4597EE"
+				"5AF224410465D125"
+			]
+			description: ["You understand flowers better than most people."]
+			id: "32F1FCED94C35964"
+			optional: true
+			rewards: [
+				{
+					count: 10
+					id: "100249AE36032DC8"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					id: "73518EB04ED9D948"
+					table_id: 1281286974177052916L
+					type: "choice"
+				}
+				{
+					id: "71FB8A423B3E6715"
+					type: "xp"
+					xp: 120
+				}
+			]
+			shape: "hexagon"
+			size: 1.75d
+			tasks: [
+				{
+					id: "59EAC0D40AEB9525"
+					item: "botania:manasteel_ingot"
+					count: 16L
+					type: "item"
+				}
+				{
+					id: "1EC83CE7670DF05E"
+					item: "botania:runic_altar"
+					type: "item"
+				}
+			]
+			title: "Botanist"
+			x: 13.85d
+			y: 0.3d
+		}
+	]
+	subtitle: ["Botany, but it hums."]
+	title: "Flowers of Power"
+}

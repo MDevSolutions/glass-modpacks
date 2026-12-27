@@ -1,0 +1,1755 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "draconic"
+	group: "12BFC7F7F9CAF45F"
+	icon: "draconicevolution:draconium_core"
+	id: "589E81E79D0803C8"
+	order_index: 49
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"186F2AE3B6E83EE0"
+				"71E80E96866838D3"
+				"38D4F8C2FFC43BF9"
+			]
+			description: ["Sift crushed end stone with a diamond mesh, or fire the laser at the End."]
+			id: "7F8E2A4F22B23176"
+			rewards: [
+				{
+					count: 3
+					id: "3DACCD86A2C66F1B"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "3374FF1673AD6273"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+				{
+					id: "35BD65E728C4E3D3"
+					type: "xp"
+					xp: 70
+				}
+			]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "5D930406764AB0C9"
+					item: "draconicevolution:draconium_dust"
+					count: 16L
+					type: "item"
+				}
+			]
+			title: "Draconium"
+			x: -13.45d
+			y: 0.05d
+		}
+		{
+			dependencies: ["7F8E2A4F22B23176"]
+			description: ["They need a hot furnace."]
+			id: "5871FB0D62B59B11"
+			rewards: [
+				{
+					count: 3
+					id: "50948CF9705513D9"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "15254A0D29295915"
+					item: "minecraft:netherite_scrap"
+					type: "item"
+				}
+				{
+					id: "1F776883570D55B2"
+					type: "xp"
+					xp: 70
+				}
+			]
+			size: 1.25d
+			tasks: [
+				{
+					id: "159875EA54BA95A2"
+					item: "draconicevolution:draconium_ingot"
+					count: 8L
+					type: "item"
+				}
+			]
+			title: "Draconium Ingots"
+			x: -11.7d
+			y: 0.05d
+		}
+		{
+			dependencies: ["5871FB0D62B59B11"]
+			description: ["The smallest of four."]
+			id: "304A33BA7031EAF1"
+			rewards: [
+				{
+					count: 3
+					id: "73C5A7E8A840EED5"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "389F4E837E4B8173"
+					item: "minecraft:emerald_block"
+					type: "item"
+				}
+				{
+					id: "53109F06F8CEC95F"
+					type: "xp"
+					xp: 70
+				}
+			]
+			size: 1.25d
+			tasks: [
+				{
+					id: "367AFA7122FF181C"
+					item: "draconicevolution:draconium_core"
+					count: 2L
+					type: "item"
+				}
+			]
+			title: "Draconium Core"
+			x: -9.95d
+			y: 0.05d
+		}
+		{
+			dependencies: ["304A33BA7031EAF1"]
+			description: ["Nether star inside."]
+			id: "7978758404EDD9C6"
+			rewards: [
+				{
+					count: 3
+					id: "79445E8BC32D810A"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					id: "19440C437A32A73B"
+					item: "minecraft:nether_star"
+					type: "item"
+				}
+				{
+					id: "5DA6FFC7A090D6FD"
+					type: "xp"
+					xp: 70
+				}
+			]
+			size: 1.25d
+			tasks: [
+				{
+					id: "5AEA3BCB96DFAA1D"
+					item: "draconicevolution:wyvern_core"
+					type: "item"
+				}
+			]
+			title: "Wyvern Core"
+			x: -8.2d
+			y: 0.05d
+		}
+		{
+			dependencies: ["7978758404EDD9C6"]
+			description: ["A chest with a furnace in its belly."]
+			id: "50C4BD4D806DF8CA"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "1A79DD713C667ABC"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					id: "51D0CD43F22A06BC"
+					item: "minecraft:enchanted_golden_apple"
+					type: "item"
+				}
+				{
+					id: "33C444C90FA5A44B"
+					type: "xp"
+					xp: 35
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "38812AA25B0F715E"
+					item: "draconicevolution:draconium_chest"
+					type: "item"
+				}
+			]
+			title: "Charged Chest"
+			x: -8.2d
+			y: -1.25d
+		}
+		{
+			dependencies: ["7978758404EDD9C6"]
+			description: ["Swings a sword forever."]
+			id: "159B1199FB5013AF"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "707B922F5B0E275E"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 32
+					id: "7E09B91DE50272B2"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+				{
+					id: "762D3116F8389B51"
+					type: "xp"
+					xp: 35
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "58E20EDA337D41C3"
+					item: "draconicevolution:grinder"
+					type: "item"
+				}
+			]
+			title: "Grinder"
+			x: -8.2d
+			y: 1.35d
+		}
+		{
+			dependencies: ["7978758404EDD9C6"]
+			description: ["Tiny but honest."]
+			id: "5289C39F7C769F25"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "19DA869C22EA1AEC"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "78DE3BBC6900B34E"
+					item: "minecraft:golden_apple"
+					type: "item"
+				}
+				{
+					id: "151BFC907313DEDF"
+					type: "xp"
+					xp: 70
+				}
+			]
+			tasks: [
+				{
+					id: "16A590477C092D56"
+					item: "draconicevolution:generator"
+					type: "item"
+				}
+			]
+			title: "Generator"
+			x: -6.45d
+			y: 0.05d
+		}
+		{
+			dependencies: ["5289C39F7C769F25"]
+			description: ["Teleport with a list."]
+			id: "13B1E0C8E1175669"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "313083E0C9DD025C"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "19FF9C8B4238DA60"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+				{
+					id: "17527B5BFE871725"
+					type: "xp"
+					xp: 70
+				}
+			]
+			tasks: [
+				{
+					id: "502446D9612EE278"
+					item: "draconicevolution:dislocator"
+					type: "item"
+				}
+			]
+			title: "Dislocator"
+			x: -4.7d
+			y: 0.05d
+		}
+		{
+			dependencies: ["7F8E2A4F22B23176"]
+			description: ["The Digital Core opened this recipe long ago. Now use it."]
+			id: "3B44F85FB9DFF213"
+			rewards: [
+				{
+					count: 3
+					id: "756B418C58629DE5"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5BDF4A61070240EB"
+					item: "minecraft:netherite_scrap"
+					type: "item"
+				}
+				{
+					id: "7511DCAEB000F105"
+					type: "xp"
+					xp: 70
+				}
+			]
+			size: 1.25d
+			tasks: [
+				{
+					id: "714EC2994A7FD088"
+					item: "minecraft:end_portal_frame"
+					count: 12L
+					type: "item"
+				}
+			]
+			title: "Portal Frame"
+			x: -11.55d
+			y: 2.45d
+		}
+		{
+			dependencies: ["3B44F85FB9DFF213"]
+			description: ["Build the ring from the inside, so all frames face the middle."]
+			id: "34C1CBE28297BBFD"
+			rewards: [
+				{
+					count: 3
+					id: "50B39922582C75DB"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "378B1D6942FF242A"
+					item: "minecraft:emerald_block"
+					type: "item"
+				}
+				{
+					id: "30A4DCB70F00F7A0"
+					type: "xp"
+					xp: 70
+				}
+			]
+			size: 1.25d
+			tasks: [
+				{
+					id: "55ED4BD7E37043DA"
+					item: "minecraft:ender_eye"
+					count: 12L
+					type: "item"
+				}
+			]
+			title: "Twelve Eyes"
+			x: -9.8d
+			y: 2.45d
+		}
+		{
+			dependencies: ["34C1CBE28297BBFD"]
+			description: ["You know what to do. Bring blocks, arrows and a way to fly."]
+			id: "5A8BAFF43C90517B"
+			rewards: [
+				{
+					count: 3
+					id: "1975DC2DDD9C479E"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					id: "5223259E5756D47E"
+					item: "minecraft:nether_star"
+					type: "item"
+				}
+				{
+					id: "78FD75FB46A4D822"
+					type: "xp"
+					xp: 70
+				}
+			]
+			size: 1.25d
+			tasks: [
+				{
+					id: "5464A1D19F584F14"
+					item: "minecraft:dragon_breath"
+					count: 4L
+					type: "item"
+				}
+			]
+			title: "The Dragon"
+			x: -8.05d
+			y: 2.45d
+		}
+		{
+			dependencies: ["5A8BAFF43C90517B"]
+			description: ["Every dragon has one."]
+			id: "7956BF51C51E42C5"
+			rewards: [
+				{
+					count: 3
+					id: "78DF1CA836CBE3B7"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					id: "7A19B214806C17E2"
+					item: "minecraft:enchanted_golden_apple"
+					type: "item"
+				}
+				{
+					id: "738D5D9B470AD9BC"
+					type: "xp"
+					xp: 70
+				}
+			]
+			size: 1.25d
+			tasks: [
+				{
+					id: "588FC26FC8BFE083"
+					item: "draconicevolution:dragon_heart"
+					type: "item"
+				}
+			]
+			title: "Dragon Heart"
+			x: -6.3d
+			y: 2.45d
+		}
+		{
+			dependencies: ["7956BF51C51E42C5"]
+			description: ["For the shelf."]
+			id: "7E41768691726D07"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "3DFD208F01BCB1B5"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 32
+					id: "53DA93134EAEDED5"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+				{
+					id: "3B5C7913F795DCF9"
+					type: "xp"
+					xp: 70
+				}
+			]
+			tasks: [
+				{
+					id: "7320DBDBE1D1DACD"
+					item: "minecraft:dragon_egg"
+					type: "item"
+				}
+			]
+			title: "Dragon Egg"
+			x: -4.55d
+			y: 2.45d
+		}
+		{
+			dependencies: ["7E41768691726D07"]
+			description: ["The End islands are empty here, so look at the sieve and the fabricator."]
+			id: "70AE5B5F1AA1AA4E"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "75C710DD95E9F62B"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "5988DEF97AA349C9"
+					item: "minecraft:golden_apple"
+					type: "item"
+				}
+				{
+					id: "7FA9C75F76D2E754"
+					type: "xp"
+					xp: 70
+				}
+			]
+			tasks: [
+				{
+					id: "3DF4548F3DD79557"
+					item: {
+						Count: 1b
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "minecraft:elytra"
+								}
+								{
+									Count: 1b
+									id: "minecraft:shulker_shell"
+								}
+							]
+						}
+					}
+					title: "Any of These"
+					count: 2L
+					type: "item"
+				}
+			]
+			title: "Elytra"
+			x: -2.8d
+			y: 2.45d
+		}
+		{
+			dependencies: ["7978758404EDD9C6"]
+			description: ["It needs the Synthesis Core. The middle of the fusion altar."]
+			id: "36B8B7919610A05B"
+			rewards: [
+				{
+					count: 3
+					id: "10CC34A2C7F2969C"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "389F88117EBC62D1"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+				{
+					id: "36360F372AB90EFD"
+					type: "xp"
+					xp: 70
+				}
+			]
+			size: 1.25d
+			tasks: [
+				{
+					id: "311D58598D915115"
+					item: "draconicevolution:crafting_core"
+					type: "item"
+				}
+			]
+			title: "Crafting Core"
+			x: -6.3d
+			y: -1.15d
+		}
+		{
+			dependencies: ["36B8B7919610A05B"]
+			description: ["All of them face the core, a few blocks away."]
+			id: "7550EE4551D94061"
+			rewards: [
+				{
+					count: 3
+					id: "3B9D5E2EAD962682"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "7859489848FBEBEA"
+					item: "minecraft:netherite_scrap"
+					type: "item"
+				}
+				{
+					id: "1BAA8447543659CB"
+					type: "xp"
+					xp: 70
+				}
+			]
+			size: 1.25d
+			tasks: [
+				{
+					id: "5428C7FBFBEA77E7"
+					item: "draconicevolution:basic_crafting_injector"
+					count: 8L
+					type: "item"
+				}
+			]
+			title: "Injectors"
+			x: -4.55d
+			y: -1.15d
+		}
+		{
+			dependencies: ["7550EE4551D94061"]
+			description: ["Second tier. Recipes ask for a minimum."]
+			id: "5FD75164CB487115"
+			rewards: [
+				{
+					count: 3
+					id: "31BCC944CEE78748"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "59E7533ABD227063"
+					item: "minecraft:emerald_block"
+					type: "item"
+				}
+				{
+					id: "14A670381C255A09"
+					type: "xp"
+					xp: 70
+				}
+			]
+			size: 1.25d
+			tasks: [
+				{
+					id: "5035ADBC42EFBEC1"
+					item: "draconicevolution:wyvern_crafting_injector"
+					count: 8L
+					type: "item"
+				}
+			]
+			title: "Wyvern Injectors"
+			x: -2.8d
+			y: -1.15d
+		}
+		{
+			dependencies: ["5FD75164CB487115"]
+			description: ["For storage and tools."]
+			id: "7F0A7AE2459368AC"
+			rewards: [
+				{
+					count: 3
+					id: "385C8E5F76FAEFE0"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					id: "53F234AEBB3DF04C"
+					item: "minecraft:nether_star"
+					type: "item"
+				}
+				{
+					id: "5379726DDEF29AD0"
+					type: "xp"
+					xp: 70
+				}
+			]
+			size: 1.25d
+			tasks: [
+				{
+					id: "1E1967721F1D59A4"
+					item: "draconicevolution:wyvern_energy_core"
+					type: "item"
+				}
+			]
+			title: "Wyvern Energy Core"
+			x: -1.05d
+			y: -1.15d
+		}
+		{
+			dependencies: ["7F0A7AE2459368AC"]
+			description: ["A dragon heart, wyvern cores and a lightshow."]
+			id: "3DFC13C8180408E0"
+			rewards: [
+				{
+					count: 3
+					id: "130D7A9312C7EF24"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					id: "3D9EB543605228A3"
+					item: "minecraft:enchanted_golden_apple"
+					type: "item"
+				}
+				{
+					id: "3F3AD47B93AFE3B5"
+					type: "xp"
+					xp: 70
+				}
+			]
+			size: 1.25d
+			tasks: [
+				{
+					id: "14D3389C528C7871"
+					item: "draconicevolution:awakened_draconium_ingot"
+					count: 4L
+					type: "item"
+				}
+			]
+			title: "Awakened Draconium"
+			x: 0.7d
+			y: -1.15d
+		}
+		{
+			dependencies: ["3DFC13C8180408E0"]
+			description: ["The third core of the mod. The Heart of the Void needs several."]
+			id: "721B177E8C8CF18E"
+			rewards: [
+				{
+					count: 3
+					id: "383CBC2275C30DC1"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 32
+					id: "1760D0801D279C0C"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+				{
+					id: "3E51EC2164FD0D49"
+					type: "xp"
+					xp: 70
+				}
+			]
+			size: 1.25d
+			tasks: [
+				{
+					id: "3AA07B3FA1348E01"
+					item: "draconicevolution:awakened_core"
+					type: "item"
+				}
+			]
+			title: "Awakened Core"
+			x: 2.45d
+			y: -1.15d
+		}
+		{
+			dependencies: ["721B177E8C8CF18E"]
+			description: ["Third tier."]
+			id: "5D9B21320D8D1A51"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "3BB7C44EC4A79C22"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "3B5BFCDAC7E4CC69"
+					item: "minecraft:golden_apple"
+					type: "item"
+				}
+				{
+					id: "54B8D507F3503120"
+					type: "xp"
+					xp: 70
+				}
+			]
+			tasks: [
+				{
+					id: "5A797E05A48196CD"
+					item: "draconicevolution:awakened_crafting_injector"
+					count: 4L
+					type: "item"
+				}
+			]
+			title: "Awakened Injectors"
+			x: 4.2d
+			y: -1.15d
+		}
+		{
+			dependencies: ["7978758404EDD9C6"]
+			description: ["A multiblock battery that starts huge and ends beyond numbers."]
+			id: "1024B0C9F654DAFB"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "1EDC6D6AAB64F913"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "72A3844C3CBCB357"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+				{
+					id: "303AB6BB2A58FD0E"
+					type: "xp"
+					xp: 70
+				}
+			]
+			tasks: [
+				{
+					id: "56F92A55587FEDCE"
+					item: "draconicevolution:energy_core"
+					type: "item"
+				}
+				{
+					id: "3447C18B5C126121"
+					item: "draconicevolution:energy_core_stabilizer"
+					count: 4L
+					type: "item"
+				}
+			]
+			title: "Energy Core"
+			x: -6.3d
+			y: -3.55d
+		}
+		{
+			dependencies: ["1024B0C9F654DAFB"]
+			description: ["One in, one out. Glass on top or below."]
+			id: "372B42FA6ABEE3ED"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "12881D57CD14E09F"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "17A7E030BD9EB7E4"
+					item: "minecraft:netherite_scrap"
+					type: "item"
+				}
+				{
+					id: "5E72AE49A349AD66"
+					type: "xp"
+					xp: 70
+				}
+			]
+			tasks: [
+				{
+					id: "7B05BB70C578FC2B"
+					item: "draconicevolution:energy_pylon"
+					count: 2L
+					type: "item"
+				}
+			]
+			title: "Energy Pylons"
+			x: -4.55d
+			y: -3.55d
+		}
+		{
+			dependencies: ["372B42FA6ABEE3ED"]
+			description: ["Limits the flow. You will respect this block soon."]
+			id: "16D6D9D04E159C01"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "1FABA19E1C8A55EA"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "1FE993CD55EC7743"
+					item: "minecraft:emerald_block"
+					type: "item"
+				}
+				{
+					id: "1CF2874534B03339"
+					type: "xp"
+					xp: 70
+				}
+			]
+			tasks: [
+				{
+					id: "5AB7BC8BE7314482"
+					item: "draconicevolution:flux_gate"
+					type: "item"
+				}
+			]
+			title: "Flux Gate"
+			x: -2.8d
+			y: -3.55d
+		}
+		{
+			dependencies: ["16D6D9D04E159C01"]
+			description: ["The same for liquids."]
+			id: "7F99E37DD285BAA2"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "131EA268B84BDCB9"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					id: "3724BA4E28AED8DF"
+					item: "minecraft:nether_star"
+					type: "item"
+				}
+				{
+					id: "3C4FDED3F88036C4"
+					type: "xp"
+					xp: 35
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "12F57E01ECE739BD"
+					item: "draconicevolution:fluid_gate"
+					type: "item"
+				}
+			]
+			title: "Fluid Gate"
+			x: -2.8d
+			y: -4.85d
+		}
+		{
+			dependencies: ["16D6D9D04E159C01"]
+			description: ["Draconic's own wireless power."]
+			id: "5A47BE774EABA815"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "38528271780A566B"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					id: "59A7023C19AB9542"
+					item: "minecraft:enchanted_golden_apple"
+					type: "item"
+				}
+				{
+					id: "7709CE5DD2D7358C"
+					type: "xp"
+					xp: 35
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "3EE90B502FF38771"
+					item: "draconicevolution:basic_io_crystal"
+					count: 2L
+					type: "item"
+				}
+				{
+					id: "535AABA66E06896E"
+					item: "draconicevolution:basic_relay_crystal"
+					type: "item"
+				}
+				{
+					id: "311D59B57CB34F84"
+					item: "draconicevolution:crystal_binder"
+					type: "item"
+				}
+			]
+			title: "Crystals"
+			x: -2.8d
+			y: -2.25d
+		}
+		{
+			dependencies: ["7F0A7AE2459368AC"]
+			description: ["Each module fits into a grid. Arrange your power."]
+			id: "7ACDD3C9E7FD4559"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "3EC84E41D61F2449"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 32
+					id: "1BDEDF107D443AEC"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+				{
+					id: "52DD1D4413B78683"
+					type: "xp"
+					xp: 70
+				}
+			]
+			tasks: [
+				{
+					id: "791BD53EC23CC606"
+					item: "draconicevolution:module_core"
+					count: 2L
+					type: "item"
+				}
+			]
+			title: "Module Core"
+			x: 0.85d
+			y: -2.35d
+		}
+		{
+			dependencies: ["7ACDD3C9E7FD4559"]
+			description: ["First tier."]
+			id: "7333E65FECDE957C"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "5360840667169A9D"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "39FE6CE15C9B09C0"
+					item: "minecraft:golden_apple"
+					type: "item"
+				}
+				{
+					id: "3767068CF381E9C0"
+					type: "xp"
+					xp: 70
+				}
+			]
+			tasks: [
+				{
+					id: "3075AF9B30870BAF"
+					item: {
+						Count: 1b
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "draconicevolution:wyvern_pickaxe"
+								}
+								{
+									Count: 1b
+									id: "draconicevolution:wyvern_sword"
+								}
+								{
+									Count: 1b
+									id: "draconicevolution:wyvern_bow"
+								}
+								{
+									Count: 1b
+									id: "draconicevolution:wyvern_axe"
+								}
+							]
+						}
+					}
+					title: "Any of These"
+					type: "item"
+				}
+			]
+			title: "Wyvern Tool"
+			x: 2.6d
+			y: -2.35d
+		}
+		{
+			dependencies: ["7333E65FECDE957C"]
+			description: ["Put shield modules in it first."]
+			id: "5FBEF74D80EFF5BD"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "3F0AFD89B16CAB67"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "38BE164680E49553"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+				{
+					id: "77090326E9F22BB0"
+					type: "xp"
+					xp: 70
+				}
+			]
+			tasks: [
+				{
+					id: "5978179E647527EC"
+					item: "draconicevolution:wyvern_chestpiece"
+					type: "item"
+				}
+			]
+			title: "Wyvern Chestpiece"
+			x: 4.35d
+			y: -2.35d
+		}
+		{
+			dependencies: ["5FBEF74D80EFF5BD"]
+			description: ["A shield above your health."]
+			id: "1632C9F521591F5D"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "163CB8F364C388EC"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "7E36E4D25A561828"
+					item: "minecraft:netherite_scrap"
+					type: "item"
+				}
+				{
+					id: "76E4E89F66CB472C"
+					type: "xp"
+					xp: 70
+				}
+			]
+			tasks: [
+				{
+					id: "525CACC2C0F9AB96"
+					item: "draconicevolution:item_wyvern_shield_control"
+					type: "item"
+				}
+				{
+					id: "351B8E43646B3AC6"
+					item: "draconicevolution:item_wyvern_shield_capacity"
+					type: "item"
+				}
+			]
+			title: "Shield Control"
+			x: 6.1d
+			y: -2.35d
+		}
+		{
+			dependencies: ["1632C9F521591F5D"]
+			description: ["Without it, nothing runs."]
+			id: "7FBED9AF8B2756FC"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "11A916B4D9E1E109"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "7E7B20F131ECE07A"
+					item: "minecraft:emerald_block"
+					type: "item"
+				}
+				{
+					id: "16A19D826FBA3B2E"
+					type: "xp"
+					xp: 35
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "1DFAAF267E0B499B"
+					item: "draconicevolution:item_wyvern_energy"
+					type: "item"
+				}
+			]
+			title: "Energy Module"
+			x: 6.1d
+			y: -3.65d
+		}
+		{
+			dependencies: ["1632C9F521591F5D"]
+			description: ["Faster."]
+			id: "1F0BDD4D4C031631"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "3DD2DFC3EF344D58"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					id: "3A59A464D3263062"
+					item: "minecraft:nether_star"
+					type: "item"
+				}
+				{
+					id: "729CF54E203F4643"
+					type: "xp"
+					xp: 35
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "59A515BF3E39B561"
+					item: {
+						Count: 1b
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "draconicevolution:item_wyvern_speed"
+								}
+								{
+									Count: 1b
+									id: "draconicevolution:item_draconium_speed"
+								}
+							]
+						}
+					}
+					title: "Any of These"
+					type: "item"
+				}
+			]
+			title: "Speed Module"
+			x: 6.1d
+			y: -1.05d
+		}
+		{
+			dependencies: ["1632C9F521591F5D"]
+			description: ["Up again."]
+			id: "55D5B190DBF51241"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "73575E8358B30949"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					id: "5F9586AD23FD44CC"
+					item: "minecraft:enchanted_golden_apple"
+					type: "item"
+				}
+				{
+					id: "5F791ABA5E899279"
+					type: "xp"
+					xp: 35
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "39F1A34290955798"
+					item: {
+						Count: 1b
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "draconicevolution:item_wyvern_flight"
+								}
+								{
+									Count: 1b
+									id: "draconicevolution:item_draconic_flight"
+								}
+							]
+						}
+					}
+					title: "Any of These"
+					type: "item"
+				}
+			]
+			title: "Flight Module"
+			x: 7.35d
+			y: -3.65d
+		}
+		{
+			dependencies: ["1632C9F521591F5D"]
+			description: ["Second tier."]
+			id: "5490A43F569D179D"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "1E157FC6DFB045D4"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 32
+					id: "3F70E7E26D8BC00A"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+				{
+					id: "50AD459B09D68BC7"
+					type: "xp"
+					xp: 70
+				}
+			]
+			tasks: [
+				{
+					id: "15176F8A119ED0AA"
+					item: {
+						Count: 1b
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "draconicevolution:draconic_pickaxe"
+								}
+								{
+									Count: 1b
+									id: "draconicevolution:draconic_sword"
+								}
+								{
+									Count: 1b
+									id: "draconicevolution:draconic_bow"
+								}
+								{
+									Count: 1b
+									id: "draconicevolution:draconic_staff"
+								}
+							]
+						}
+					}
+					title: "Any of These"
+					type: "item"
+				}
+			]
+			title: "Draconic Tool"
+			x: 9.1d
+			y: -2.35d
+		}
+		{
+			dependencies: ["5490A43F569D179D"]
+			description: ["You survive almost everything now."]
+			id: "76AA5C7BE11606BD"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "5A5DAF51A8852BD5"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "31F92A18F7FD2734"
+					item: "minecraft:golden_apple"
+					type: "item"
+				}
+				{
+					id: "771F53FE05AE2A3B"
+					type: "xp"
+					xp: 70
+				}
+			]
+			tasks: [
+				{
+					id: "1A5A014E1E6721E1"
+					item: "draconicevolution:draconic_chestpiece"
+					type: "item"
+				}
+			]
+			title: "Draconic Chestpiece"
+			x: 10.85d
+			y: -2.35d
+		}
+		{
+			dependencies: ["36B8B7919610A05B"]
+			description: ["PackagedDraconic lets the ME network craft in fusion."]
+			id: "743C0738453EE702"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "5C17D2361B7A1E98"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "7F4F9A31FFC992FD"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+				{
+					id: "30E50A8640E5A477"
+					type: "xp"
+					xp: 70
+				}
+			]
+			tasks: [
+				{
+					id: "76375305B8D60521"
+					item: "packageddraconic:fusion_crafter"
+					type: "item"
+				}
+			]
+			title: "Packaged Fusion"
+			x: -4.4d
+			y: 1.25d
+		}
+		{
+			dependencies: ["743C0738453EE702"]
+			description: ["The injectors for that."]
+			id: "17203372FB836AFA"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "38DEF1981FA3C223"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "1BAE53A912CBC13B"
+					item: "minecraft:netherite_scrap"
+					type: "item"
+				}
+				{
+					id: "55836AAC831BE03F"
+					type: "xp"
+					xp: 70
+				}
+			]
+			tasks: [
+				{
+					id: "3E2B3E00DBA436CB"
+					item: "packageddraconic:marked_draconium_injector"
+					count: 8L
+					type: "item"
+				}
+			]
+			title: "Marked Injectors"
+			x: -2.65d
+			y: 1.25d
+		}
+		{
+			dependencies: ["721B177E8C8CF18E"]
+			description: ["Four, all facing the core."]
+			id: "580D5CB937069270"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "5E327EF730C675A9"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "7DDE477E21F1EB75"
+					item: "minecraft:emerald_block"
+					type: "item"
+				}
+				{
+					id: "3D330875198728C5"
+					type: "xp"
+					xp: 70
+				}
+			]
+			tasks: [
+				{
+					id: "134961E57E597927"
+					item: "draconicevolution:reactor_stabilizer"
+					count: 4L
+					type: "item"
+				}
+			]
+			title: "Reactor Stabilizers"
+			x: 4.35d
+			y: 0.05d
+		}
+		{
+			dependencies: ["580D5CB937069270"]
+			description: ["One below."]
+			id: "37A066EEE1AFE564"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "31D1C7E0A183CD6E"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					id: "1C61017219197659"
+					item: "minecraft:nether_star"
+					type: "item"
+				}
+				{
+					id: "5F989502EDF9C8A7"
+					type: "xp"
+					xp: 70
+				}
+			]
+			tasks: [
+				{
+					id: "79D8239F72BCCAA6"
+					item: "draconicevolution:reactor_injector"
+					type: "item"
+				}
+			]
+			title: "Reactor Injector"
+			x: 6.1d
+			y: 0.05d
+		}
+		{
+			dependencies: ["37A066EEE1AFE564"]
+			description: ["It can destroy the island, the next island and your trust. The Heart does not need it."]
+			id: "700CC645CCEEC196"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "13F09BB3F4BD2246"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					id: "3DFFC5F9365372A5"
+					item: "minecraft:enchanted_golden_apple"
+					type: "item"
+				}
+				{
+					id: "3AF4E0174EDB1226"
+					type: "xp"
+					xp: 70
+				}
+			]
+			tasks: [
+				{
+					id: "7DE6B5D5B72FFA67"
+					item: "draconicevolution:reactor_core"
+					type: "item"
+				}
+			]
+			title: "Reactor Core"
+			x: 7.85d
+			y: 0.05d
+		}
+		{
+			dependencies: ["700CC645CCEEC196"]
+			description: ["The Chaos Guardian has it. Optional, in every sense."]
+			id: "1BBDE65B2396A984"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "577829E0B273F8AA"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 32
+					id: "1A4C181F6262B0D7"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+				{
+					id: "1861EA25CC98614A"
+					type: "xp"
+					xp: 35
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "5C58D7CBF5688535"
+					item: {
+						Count: 1b
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "draconicevolution:chaos_shard"
+								}
+								{
+									Count: 1b
+									id: "draconicevolution:small_chaos_frag"
+								}
+							]
+						}
+					}
+					title: "Any of These"
+					type: "item"
+				}
+			]
+			title: "Chaos Shard"
+			x: 7.85d
+			y: -1.25d
+		}
+		{
+			dependencies: ["304A33BA7031EAF1"]
+			description: ["Weather and time on a button."]
+			id: "165B9CA16EDFF056"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "5F06117754C3D00E"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "371BF2A1EBD668D2"
+					item: "minecraft:golden_apple"
+					type: "item"
+				}
+				{
+					id: "7BDE7DA3DE1AA77F"
+					type: "xp"
+					xp: 35
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "1C03F920C6EC0382"
+					item: "draconicevolution:celestial_manipulator"
+					type: "item"
+				}
+			]
+			title: "Celestial Manipulator"
+			x: -8.05d
+			y: 3.65d
+		}
+		{
+			dependencies: ["304A33BA7031EAF1"]
+			description: ["Four tiers, no conditions."]
+			id: "104D3295EE9AE06E"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "7F408B33568B6DE0"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "569B9258986D501B"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+				{
+					id: "125F22329FFE991D"
+					type: "xp"
+					xp: 35
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "1A1D2CAFDC5E17D0"
+					item: "draconicevolution:stabilized_spawner"
+					type: "item"
+				}
+			]
+			title: "Stabilized Spawner"
+			x: -8.05d
+			y: 4.85d
+		}
+		{
+			dependencies: ["304A33BA7031EAF1"]
+			description: ["You collect magnets by now."]
+			id: "71693FB116717E03"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "156623B770A58145"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "77245CFA6ED50A2B"
+					item: "minecraft:netherite_scrap"
+					type: "item"
+				}
+				{
+					id: "327B9397F45E8EE6"
+					type: "xp"
+					xp: 35
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "3F9F13F97FACE388"
+					item: "draconicevolution:magnet"
+					type: "item"
+				}
+			]
+			title: "Magnet"
+			x: -6.65d
+			y: 3.65d
+		}
+		{
+			dependencies: [
+				"721B177E8C8CF18E"
+				"7956BF51C51E42C5"
+			]
+			description: [
+				"You have everything a dragon could want, including the dragon."
+				""
+				"&7Opens: Heart of the Void&r"
+			]
+			id: "5C5EA300CF1204E0"
+			rewards: [
+				{
+					count: 10
+					id: "3ED0E5916F0B0311"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					id: "72AD6A625B2F3E37"
+					table_id: 4551144066032658267L
+					type: "choice"
+				}
+				{
+					id: "1FE462A01D235EA7"
+					type: "xp"
+					xp: 280
+				}
+			]
+			shape: "hexagon"
+			size: 1.75d
+			tasks: [
+				{
+					id: "50DC51477ADE1A3A"
+					item: "draconicevolution:awakened_core"
+					type: "item"
+				}
+				{
+					id: "3AC00B2F144B8763"
+					item: "draconicevolution:draconium_ingot"
+					count: 32L
+					type: "item"
+				}
+			]
+			title: "Awakened"
+			x: 13.45d
+			y: 0.65d
+		}
+	]
+	subtitle: ["The dragon had plans too."]
+	title: "★ Draconic Evolution"
+}

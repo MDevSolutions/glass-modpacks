@@ -1,0 +1,37 @@
+##[customization]
+
+B:advanced_customization_mode = 'false';
+B:show_customization_overlay = 'false';
+B:modpack_mode = 'true';
+
+
+##[window]
+
+B:show_custom_window_icon = 'true';
+S:custom_window_icon_16 = '/config/fancymenu/assets/icon16.png';
+S:custom_window_icon_32 = '/config/fancymenu/assets/icon32.png';
+S:custom_window_icon_macos = '/config/fancymenu/assets/icon.icns';
+S:custom_window_title = 'Thermosphere';
+
+
+##[global_customizations]
+
+S:global_button_background_normal = '[source:local]/config/fancymenu/assets/button.png';
+S:global_button_background_hover = '[source:local]/config/fancymenu/assets/button_hover.png';
+S:global_button_background_inactive = '[source:local]/config/fancymenu/assets/button_inactive.png';
+B:global_button_background_nine_slice = 'true';
+S:global_button_label_base_color = '#E8D3C0';
+S:global_button_label_hover_color = '#FFF6D8';
+S:global_slider_background = '[source:local]/config/fancymenu/assets/slider.png';
+B:global_slider_background_nine_slice = 'true';
+S:global_slider_handle_normal = '[source:local]/config/fancymenu/assets/handle.png';
+S:global_slider_handle_hover = '[source:local]/config/fancymenu/assets/handle_hover.png';
+S:global_menu_background_texture = '[source:local]/config/fancymenu/assets/menu.png';
+B:global_menu_background_preserve_aspect_ratio = 'true';
+
+
+##[tutorial]
+
+B:show_welcome_screen = 'false';
+
+

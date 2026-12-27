@@ -1,0 +1,1531 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "kitchen"
+	group: "7CAADF4AD9502F37"
+	icon: "farmersdelight:cooking_pot"
+	id: "180919A86ED885E2"
+	order_index: 11
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["31398D80A8C97B2A"]
+			description: [
+				"Light it and the kitchen is open."
+				""
+				"&7This chapter is optional.&r"
+			]
+			id: "3054749707BD94F5"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "1140A6A1DCEFC6A0"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "76D78051AA25CCAC"
+					item: "minecraft:cooked_beef"
+					type: "item"
+				}
+				{
+					id: "321FDD1E0EA3101F"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "7BD5610B60F7E0ED"
+					item: "farmersdelight:stove"
+					type: "item"
+				}
+			]
+			title: "Stove"
+			x: -7.5d
+			y: -3.9d
+		}
+		{
+			dependencies: ["3054749707BD94F5"]
+			description: ["Put something on it and use a knife."]
+			id: "39921D1D4E9A67D6"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "7033CFF32A56CCBC"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "11A997EB89987992"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+				{
+					id: "78E1A28A96402BEA"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "74310A30AF1CF4BE"
+					item: "farmersdelight:cutting_board"
+					type: "item"
+				}
+			]
+			title: "Cutting Board"
+			x: -5.75d
+			y: -3.9d
+		}
+		{
+			dependencies: ["39921D1D4E9A67D6"]
+			description: ["It needs heat below and patience above. You serve soup into bowls."]
+			id: "37C6CE198F4B2BE6"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "117776450E6C37C8"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "36D0649385B81BCE"
+					item: "minecraft:quartz"
+					type: "item"
+				}
+				{
+					id: "1EF5698EEC53173E"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "1EC837B8F0B9D002"
+					item: "farmersdelight:cooking_pot"
+					type: "item"
+				}
+			]
+			title: "Cooking Pot"
+			x: -4.0d
+			y: -3.9d
+		}
+		{
+			dependencies: ["37C6CE198F4B2BE6"]
+			description: ["Fry in your hand next to a fire, or hit something with it."]
+			id: "558342CB7C36BD67"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "308115DCD5AA672C"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "7F58928FC2394003"
+					item: "minecraft:bone_meal"
+					type: "item"
+				}
+				{
+					id: "7710C666C6FF04B1"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "1D18942D0F97902A"
+					item: "farmersdelight:skillet"
+					type: "item"
+				}
+			]
+			title: "Skillet"
+			x: -4.0d
+			y: -5.2d
+		}
+		{
+			dependencies: ["37C6CE198F4B2BE6"]
+			description: ["Any real dish counts. It keeps you full for days, and one meal can replace the magic part of the Mechanical Core."]
+			id: "15612BDD33383722"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "576E8F102015440F"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "5261E7614F2D0A64"
+					item: "minecraft:golden_carrot"
+					type: "item"
+				}
+				{
+					id: "7014271314F8BA17"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "186C2B1B935896FA"
+					item: {
+						Count: 1b
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "farmersdelight:beef_stew"
+								}
+								{
+									Count: 1b
+									id: "farmersdelight:chicken_soup"
+								}
+								{
+									Count: 1b
+									id: "farmersdelight:vegetable_soup"
+								}
+								{
+									Count: 1b
+									id: "farmersdelight:fish_stew"
+								}
+								{
+									Count: 1b
+									id: "farmersdelight:fried_rice"
+								}
+								{
+									Count: 1b
+									id: "farmersdelight:pumpkin_soup"
+								}
+								{
+									Count: 1b
+									id: "farmersdelight:baked_cod_stew"
+								}
+								{
+									Count: 1b
+									id: "farmersdelight:noodle_soup"
+								}
+								{
+									Count: 1b
+									id: "farmersdelight:bacon_and_eggs"
+								}
+								{
+									Count: 1b
+									id: "farmersdelight:pasta_with_meatballs"
+								}
+								{
+									Count: 1b
+									id: "farmersdelight:pasta_with_mutton_chop"
+								}
+								{
+									Count: 1b
+									id: "farmersdelight:mushroom_rice"
+								}
+								{
+									Count: 1b
+									id: "farmersdelight:roasted_mutton_chops"
+								}
+								{
+									Count: 1b
+									id: "farmersdelight:vegetable_noodles"
+								}
+								{
+									Count: 1b
+									id: "farmersdelight:steak_and_potatoes"
+								}
+								{
+									Count: 1b
+									id: "farmersdelight:ratatouille"
+								}
+								{
+									Count: 1b
+									id: "farmersdelight:squid_ink_pasta"
+								}
+								{
+									Count: 1b
+									id: "farmersdelight:grilled_salmon"
+								}
+							]
+						}
+					}
+					title: "Any of These"
+					type: "item"
+				}
+			]
+			title: "First Hot Meal"
+			x: -2.25d
+			y: -3.9d
+		}
+		{
+			dependencies: ["37C6CE198F4B2BE6"]
+			description: ["Easy, cheap and vegetarian."]
+			id: "7B278A5991658BE6"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "180B7523199FE22F"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "78B1C5FD6677877F"
+					item: "create:shaft"
+					type: "item"
+				}
+				{
+					id: "56A8E4A5901BCC47"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "3A50711CE0A25D8A"
+					item: "farmersdelight:vegetable_soup"
+					type: "item"
+				}
+			]
+			title: "Vegetable Soup"
+			x: -2.1d
+			y: -1.5d
+		}
+		{
+			dependencies: ["7B278A5991658BE6"]
+			description: ["Classic."]
+			id: "38E2CA79D3BE5DA4"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "56A7DD19EB3B4C17"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "3A1C67715976FE81"
+					item: "minecraft:paper"
+					type: "item"
+				}
+				{
+					id: "5654651F4E347566"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "7F4A6094F8A55DAD"
+					item: "farmersdelight:beef_stew"
+					type: "item"
+				}
+			]
+			title: "Beef Stew"
+			x: -2.1d
+			y: -2.8d
+		}
+		{
+			dependencies: ["7B278A5991658BE6"]
+			description: ["For a cold. Or for creepers."]
+			id: "39F577CF397D38FE"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "134B24ACDB94F9D4"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "12904145BECFF13A"
+					item: "minecraft:leather"
+					type: "item"
+				}
+				{
+					id: "164EFA4BEEDD1365"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "52A25E6E3369DF96"
+					item: "farmersdelight:chicken_soup"
+					type: "item"
+				}
+			]
+			title: "Chicken Soup"
+			x: -2.1d
+			y: -0.2d
+		}
+		{
+			dependencies: ["7B278A5991658BE6"]
+			description: ["The void has no fish, but your water farm does."]
+			id: "51D0D78C2225EC9A"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "1B3C087BA886B592"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "3D878A964B3CA54A"
+					item: "minecraft:charcoal"
+					type: "item"
+				}
+				{
+					id: "7F37F3726FDA57F4"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "1512B6F5EA0501A1"
+					item: "farmersdelight:fish_stew"
+					type: "item"
+				}
+			]
+			title: "Fish Stew"
+			x: -0.85d
+			y: -2.8d
+		}
+		{
+			dependencies: ["7B278A5991658BE6"]
+			description: ["Tastes like autumn."]
+			id: "1C6819422553E3A3"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "55B9CCD73087398D"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "5A78B1A80C80A293"
+					item: "minecraft:slime_ball"
+					type: "item"
+				}
+				{
+					id: "5480473264851BA8"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "5F6D0849608A3FF4"
+					item: "farmersdelight:pumpkin_soup"
+					type: "item"
+				}
+			]
+			title: "Pumpkin Soup"
+			x: -0.85d
+			y: -0.2d
+		}
+		{
+			dependencies: ["7B278A5991658BE6"]
+			description: ["Slurping is allowed."]
+			id: "7A95C1FB391D0A17"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "535FC3D8AC3F68A6"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 32
+					id: "10F64FD39784EFDE"
+					item: "minecraft:oak_planks"
+					type: "item"
+				}
+				{
+					id: "7C923835A57E641E"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "777C591897CC2E46"
+					item: "farmersdelight:noodle_soup"
+					type: "item"
+				}
+			]
+			title: "Noodle Soup"
+			x: 0.4d
+			y: -2.8d
+		}
+		{
+			dependencies: ["7B278A5991658BE6"]
+			description: ["Do not waste the bones."]
+			id: "5F007BC03EA32CC8"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "34FF1FB79330BB6B"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "1EDFC51B35F7ADAD"
+					item: "minecraft:lapis_lazuli"
+					type: "item"
+				}
+				{
+					id: "7FF3E90256233472"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "3660D64B7E4BC631"
+					item: "farmersdelight:bone_broth"
+					type: "item"
+				}
+			]
+			title: "Bone Broth"
+			x: 0.4d
+			y: -0.2d
+		}
+		{
+			dependencies: ["37C6CE198F4B2BE6"]
+			description: ["The side dish of everything."]
+			id: "738FEBCB38A1538C"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "1A9523CC994B2FB7"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "7B5B62B8F79553E0"
+					item: "minecraft:amethyst_shard"
+					type: "item"
+				}
+				{
+					id: "3FE4676CA9667B4F"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "365945D7044D544C"
+					item: "farmersdelight:cooked_rice"
+					count: 4L
+					type: "item"
+				}
+			]
+			title: "Cooked Rice"
+			x: -2.1d
+			y: -6.3d
+		}
+		{
+			dependencies: ["738FEBCB38A1538C"]
+			description: ["Yesterday's rice, today's lunch."]
+			id: "3828F9DFCFA2BB31"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "55A0337DDDB4D686"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "7AA4BB33ABE9A6D7"
+					item: "create:andesite_alloy"
+					type: "item"
+				}
+				{
+					id: "3056E22C70406948"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "772FCBB3D3239746"
+					item: "farmersdelight:fried_rice"
+					type: "item"
+				}
+			]
+			title: "Fried Rice"
+			x: -2.1d
+			y: -7.6d
+		}
+		{
+			dependencies: ["738FEBCB38A1538C"]
+			description: ["Goes well with tiny chefs."]
+			id: "1D71E99AA234EEEC"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "380E5600EC7A2622"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 18
+					id: "39B3173F9E71F9F2"
+					item: "minecraft:iron_nugget"
+					type: "item"
+				}
+				{
+					id: "70468CC89E605FFD"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "379BBC53995390BE"
+					item: "farmersdelight:ratatouille"
+					type: "item"
+				}
+			]
+			title: "Ratatouille"
+			x: -2.1d
+			y: -5.0d
+		}
+		{
+			dependencies: ["738FEBCB38A1538C"]
+			description: ["No sauce, no peace."]
+			id: "13A64658169F9934"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "1004782D89870E2E"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "56452EB936395045"
+					item: "minecraft:redstone"
+					type: "item"
+				}
+				{
+					id: "18C2D9D8E535C1C1"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "315BD45A85417DC6"
+					item: "farmersdelight:pasta_with_meatballs"
+					type: "item"
+				}
+			]
+			title: "Pasta With Meatballs"
+			x: -0.85d
+			y: -7.6d
+		}
+		{
+			dependencies: ["738FEBCB38A1538C"]
+			description: ["A complete meal for complete adventurers."]
+			id: "7770D619B4705322"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "5089155AD3353652"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "34BE2CD293B4B645"
+					item: "minecraft:dried_kelp"
+					type: "item"
+				}
+				{
+					id: "79DE5CA6074CC745"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "15D683247BF11CD6"
+					item: "farmersdelight:steak_and_potatoes"
+					type: "item"
+				}
+			]
+			title: "Steak and Potatoes"
+			x: -0.85d
+			y: -5.0d
+		}
+		{
+			dependencies: ["738FEBCB38A1538C"]
+			description: ["A potato inside out."]
+			id: "13AF0CE5BB9D3C4D"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "1A795BFDF8B8F59E"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "58B293A54CCD571C"
+					item: "minecraft:cooked_beef"
+					type: "item"
+				}
+				{
+					id: "5DDA0287402E5596"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "1E3BF00B583B7BEC"
+					item: "farmersdelight:stuffed_potato"
+					type: "item"
+				}
+			]
+			title: "Stuffed Potato"
+			x: 0.4d
+			y: -7.6d
+		}
+		{
+			dependencies: ["738FEBCB38A1538C"]
+			description: ["Fold, boil, repeat."]
+			id: "5CBB4FE161BDAFAC"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "3C19AF909D95BCAB"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "57D05189E8B98921"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+				{
+					id: "76CDCBD51971171E"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "387DAA6467E46059"
+					item: "farmersdelight:dumplings"
+					count: 4L
+					type: "item"
+				}
+			]
+			title: "Dumplings"
+			x: 0.4d
+			y: -5.0d
+		}
+		{
+			dependencies: ["738FEBCB38A1538C"]
+			description: ["Someone's grandmother is proud of you."]
+			id: "18D8CCDC005C28C2"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "71E31A675DC67275"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "174491A7715A5274"
+					item: "minecraft:quartz"
+					type: "item"
+				}
+				{
+					id: "30B1DD06A7B578F7"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "3DF69363BDE334A3"
+					item: "farmersdelight:cabbage_rolls"
+					type: "item"
+				}
+			]
+			title: "Cabbage Rolls"
+			x: 1.65d
+			y: -7.6d
+		}
+		{
+			dependencies: ["39921D1D4E9A67D6"]
+			description: ["Water, wheat, elbows."]
+			id: "711A330344D9A805"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "3CFA3C0B7FA427A2"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "3CF00BE7303BC695"
+					item: "minecraft:bone_meal"
+					type: "item"
+				}
+				{
+					id: "73507708225C4785"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "7B30D268600443E9"
+					item: "farmersdelight:wheat_dough"
+					count: 4L
+					type: "item"
+				}
+			]
+			title: "Wheat Dough"
+			x: -3.85d
+			y: 2.1d
+		}
+		{
+			dependencies: ["711A330344D9A805"]
+			description: ["Four hands required."]
+			id: "78AE7F4C0AB7A277"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "5B2A0D2710B0A721"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "30FB44669FD4B440"
+					item: "create:shaft"
+					type: "item"
+				}
+				{
+					id: "5D81D83883FE4026"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "1E3BE5047261BA89"
+					item: "farmersdelight:hamburger"
+					type: "item"
+				}
+			]
+			title: "Hamburger"
+			x: -3.85d
+			y: 0.8d
+		}
+		{
+			dependencies: ["711A330344D9A805"]
+			description: ["Lunch that fits in a pocket."]
+			id: "1A2509642CF4D82B"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "71AAF9104AAE6A99"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "14706739BBD0CBF7"
+					item: "minecraft:paper"
+					type: "item"
+				}
+				{
+					id: "1E27EACE1B9024FF"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "336D87774CC28EA6"
+					item: {
+						Count: 1b
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "farmersdelight:egg_sandwich"
+								}
+								{
+									Count: 1b
+									id: "farmersdelight:chicken_sandwich"
+								}
+								{
+									Count: 1b
+									id: "farmersdelight:bacon_sandwich"
+								}
+							]
+						}
+					}
+					title: "Any of These"
+					count: 4L
+					type: "item"
+				}
+			]
+			title: "Sandwiches"
+			x: -3.85d
+			y: 3.4d
+		}
+		{
+			dependencies: ["711A330344D9A805"]
+			description: ["Late night classic."]
+			id: "1EB384A3149C13BD"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "761677E5C8AC6682"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "7793AF98D6035B4D"
+					item: "minecraft:leather"
+					type: "item"
+				}
+				{
+					id: "1320EEA4BEFB37C3"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "3AF014E3E93148A3"
+					item: "farmersdelight:mutton_wrap"
+					type: "item"
+				}
+			]
+			title: "Mutton Wrap"
+			x: -2.6d
+			y: 0.8d
+		}
+		{
+			dependencies: ["711A330344D9A805"]
+			description: ["Eat it by the campfire."]
+			id: "15BDD3C0EFDEE2D7"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "51AC506A8A536510"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "7C5D29BA39E5EC84"
+					item: "minecraft:charcoal"
+					type: "item"
+				}
+				{
+					id: "1F3CDD8BB937C961"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "55932F40567205FE"
+					item: "farmersdelight:barbecue_stick"
+					count: 2L
+					type: "item"
+				}
+			]
+			title: "Barbecue Stick"
+			x: -2.6d
+			y: 3.4d
+		}
+		{
+			dependencies: ["711A330344D9A805"]
+			description: ["Sushi for beginners."]
+			id: "7EA2FB53B4384941"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "519F7E09016F14CB"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "5C50472691241883"
+					item: "minecraft:slime_ball"
+					type: "item"
+				}
+				{
+					id: "393D336892A0AAFD"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "1DB5D1A9BF710AF5"
+					item: "farmersdelight:kelp_roll"
+					type: "item"
+				}
+			]
+			title: "Kelp Rolls"
+			x: -1.35d
+			y: 0.8d
+		}
+		{
+			dependencies: ["711A330344D9A805"]
+			description: ["Slice it with a knife, or eat it all at once. Nobody is watching."]
+			id: "1CA6048170AF6184"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "71ABAC2993D1FE74"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 32
+					id: "51189649590C495C"
+					item: "minecraft:oak_planks"
+					type: "item"
+				}
+				{
+					id: "3D807E81F9FE0599"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "5B45E788F036FF7F"
+					item: "farmersdelight:apple_pie"
+					type: "item"
+				}
+			]
+			title: "Apple Pie"
+			x: -1.95d
+			y: 6.3d
+		}
+		{
+			dependencies: ["1CA6048170AF6184"]
+			description: ["Milk, berries, no regrets."]
+			id: "18968C8B7D313646"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "5D58E1C05D237D3F"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "549C12E756701AEE"
+					item: "minecraft:lapis_lazuli"
+					type: "item"
+				}
+				{
+					id: "18E22851EF143F86"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "55496B92C6351A8B"
+					item: "farmersdelight:sweet_berry_cheesecake"
+					type: "item"
+				}
+			]
+			title: "Sweet Berry Cheesecake"
+			x: -1.95d
+			y: 5.0d
+		}
+		{
+			dependencies: ["1CA6048170AF6184"]
+			description: ["Cocoa finally pays off."]
+			id: "1AE548418D1707A3"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "75303CB1909867DA"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "578717F3EB0490FD"
+					item: "minecraft:amethyst_shard"
+					type: "item"
+				}
+				{
+					id: "3987E44C9755D36D"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "11D4AB699FE1DFFA"
+					item: "farmersdelight:chocolate_pie"
+					type: "item"
+				}
+			]
+			title: "Chocolate Pie"
+			x: -1.95d
+			y: 7.6d
+		}
+		{
+			dependencies: ["1CA6048170AF6184"]
+			description: ["Made by bees. Indirectly."]
+			id: "7DE9AA8D4CD90E6B"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "51C17515BEF9F921"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "5A48EB326A447C28"
+					item: "create:andesite_alloy"
+					type: "item"
+				}
+				{
+					id: "3F37A06E99E4E610"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "34BADE93F5EF5063"
+					item: "farmersdelight:honey_cookie"
+					count: 8L
+					type: "item"
+				}
+			]
+			title: "Honey Cookies"
+			x: -0.7d
+			y: 5.0d
+		}
+		{
+			dependencies: ["1CA6048170AF6184"]
+			description: ["A hug in a mug."]
+			id: "1DE531DAE17FD1A8"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "3364D927650EC737"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 18
+					id: "7B0616BE70D5259E"
+					item: "minecraft:iron_nugget"
+					type: "item"
+				}
+				{
+					id: "11BFFDED26B1223D"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "52B57D7D6C56FB2C"
+					item: "farmersdelight:hot_cocoa"
+					type: "item"
+				}
+			]
+			title: "Hot Cocoa"
+			x: -0.7d
+			y: 7.6d
+		}
+		{
+			dependencies: ["15612BDD33383722"]
+			description: ["It shows what you can cook with what you have right now."]
+			id: "1DD2C565ADB31BEA"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "35B3893872C57229"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "15C2A7E00BCC29CE"
+					item: "minecraft:redstone"
+					type: "item"
+				}
+				{
+					id: "168E11C6CCFF4640"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "70259E200229F0AE"
+					item: "cookingforblockheads:recipe_book"
+					type: "item"
+				}
+			]
+			title: "Recipe Book"
+			x: -0.35d
+			y: -3.9d
+		}
+		{
+			dependencies: ["1DD2C565ADB31BEA"]
+			description: ["Connects the whole kitchen and cooks from its cabinets."]
+			id: "590126E1B4FD1144"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "75367B56FD4B179C"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "179C024ACB7FC645"
+					item: "minecraft:dried_kelp"
+					type: "item"
+				}
+				{
+					id: "7378A640335D8D52"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "5CD78E131181B93A"
+					item: "cookingforblockheads:cooking_table"
+					type: "item"
+				}
+			]
+			title: "Cooking Table"
+			x: 1.4d
+			y: -3.9d
+		}
+		{
+			dependencies: ["590126E1B4FD1144"]
+			description: ["Counts as storage for the cooking table."]
+			id: "53A77112F5064BBC"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "7AD1283936B64EDF"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "3E62933D91A6E565"
+					item: "minecraft:cooked_beef"
+					type: "item"
+				}
+				{
+					id: "1B69FB671B256D72"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "3779730EE86EBB98"
+					item: "cookingforblockheads:fridge"
+					type: "item"
+				}
+			]
+			title: "Fridge"
+			x: 3.15d
+			y: -3.9d
+		}
+		{
+			dependencies: ["53A77112F5064BBC"]
+			description: ["Endless water. No bucket."]
+			id: "12227DD979C7B09C"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "541945C1F7F58F8E"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "3CEDC6AF182B0DA2"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+				{
+					id: "3B795EF5E151C2DC"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "3ABD741E2B75019C"
+					item: "cookingforblockheads:sink"
+					type: "item"
+				}
+			]
+			title: "Sink"
+			x: 4.9d
+			y: -3.9d
+		}
+		{
+			dependencies: ["12227DD979C7B09C"]
+			description: ["Nine things at once."]
+			id: "1926C5C54C9BFEAF"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "3C48D53A9D630173"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "5C035A2E18FF58E9"
+					item: "minecraft:quartz"
+					type: "item"
+				}
+				{
+					id: "5893AB9D0A52EC58"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "7A72A3FA5D1939CD"
+					item: "cookingforblockheads:oven"
+					type: "item"
+				}
+			]
+			title: "Oven"
+			x: 4.9d
+			y: -5.2d
+		}
+		{
+			dependencies: [
+				"15612BDD33383722"
+				"7B278A5991658BE6"
+				"738FEBCB38A1538C"
+			]
+			description: ["From now on, food is a solved problem."]
+			id: "50F2FF91DC42A2C2"
+			optional: true
+			rewards: [
+				{
+					count: 10
+					id: "393FDF65A2F2F0B6"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					id: "7E3B7A00CC8ED2FB"
+					table_id: 3967165335198831980L
+					type: "choice"
+				}
+				{
+					id: "3DADD91A160E78E2"
+					type: "xp"
+					xp: 80
+				}
+			]
+			shape: "hexagon"
+			size: 1.75d
+			tasks: [
+				{
+					id: "57E545CF48CC9888"
+					item: {
+						Count: 1b
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "farmersdelight:beef_stew"
+								}
+								{
+									Count: 1b
+									id: "farmersdelight:chicken_soup"
+								}
+								{
+									Count: 1b
+									id: "farmersdelight:vegetable_soup"
+								}
+								{
+									Count: 1b
+									id: "farmersdelight:fish_stew"
+								}
+								{
+									Count: 1b
+									id: "farmersdelight:fried_rice"
+								}
+								{
+									Count: 1b
+									id: "farmersdelight:pumpkin_soup"
+								}
+								{
+									Count: 1b
+									id: "farmersdelight:baked_cod_stew"
+								}
+								{
+									Count: 1b
+									id: "farmersdelight:noodle_soup"
+								}
+								{
+									Count: 1b
+									id: "farmersdelight:bacon_and_eggs"
+								}
+								{
+									Count: 1b
+									id: "farmersdelight:pasta_with_meatballs"
+								}
+								{
+									Count: 1b
+									id: "farmersdelight:pasta_with_mutton_chop"
+								}
+								{
+									Count: 1b
+									id: "farmersdelight:mushroom_rice"
+								}
+								{
+									Count: 1b
+									id: "farmersdelight:roasted_mutton_chops"
+								}
+								{
+									Count: 1b
+									id: "farmersdelight:vegetable_noodles"
+								}
+								{
+									Count: 1b
+									id: "farmersdelight:steak_and_potatoes"
+								}
+								{
+									Count: 1b
+									id: "farmersdelight:ratatouille"
+								}
+								{
+									Count: 1b
+									id: "farmersdelight:squid_ink_pasta"
+								}
+								{
+									Count: 1b
+									id: "farmersdelight:grilled_salmon"
+								}
+							]
+						}
+					}
+					title: "Any of These"
+					count: 4L
+					type: "item"
+				}
+			]
+			title: "Chef"
+			x: 7.5d
+			y: -3.9d
+		}
+	]
+	subtitle: ["Meals that last longer than one fight."]
+	title: "Kitchen"
+}

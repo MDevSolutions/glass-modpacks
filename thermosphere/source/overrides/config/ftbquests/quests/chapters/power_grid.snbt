@@ -1,0 +1,1456 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "power_grid"
+	group: "1602DB952370651C"
+	icon: "fluxnetworks:flux_controller"
+	id: "3F596CB273FF8858"
+	order_index: 39
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["11D16D4C519B06A7"]
+			description: ["Made with the Digital Core, four at a time."]
+			id: "13394550CC3CDD9F"
+			rewards: [
+				{
+					count: 3
+					id: "55B0BE44FF26599C"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "378F5077F8B6F640"
+					item: "minecraft:blaze_rod"
+					type: "item"
+				}
+				{
+					id: "1375D4E35DA43A7C"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "5940AE40EC5A475B"
+					item: "fluxnetworks:flux_core"
+					count: 4L
+					type: "item"
+				}
+			]
+			title: "Flux Core"
+			x: -9.25d
+			y: -0.55d
+		}
+		{
+			dependencies: ["13394550CC3CDD9F"]
+			description: ["Compressed wireless."]
+			id: "719EBE4C0DC1185C"
+			rewards: [
+				{
+					count: 3
+					id: "12E43C3097C5105B"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "7DD53704AB65E77B"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+				{
+					id: "1689DE748C15A3F0"
+					type: "xp"
+					xp: 50
+				}
+			]
+			size: 1.25d
+			tasks: [
+				{
+					id: "5E631B060E59699E"
+					item: "fluxnetworks:flux_block"
+					count: 2L
+					type: "item"
+				}
+			]
+			title: "Flux Block"
+			x: -7.5d
+			y: -0.55d
+		}
+		{
+			dependencies: ["719EBE4C0DC1185C"]
+			description: ["Put it on a source."]
+			id: "3318B7983B456678"
+			rewards: [
+				{
+					count: 3
+					id: "5A12CAB3E77D020F"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "3BBD84CC0988C98A"
+					item: "minecraft:redstone_block"
+					type: "item"
+				}
+				{
+					id: "363165F85E646785"
+					type: "xp"
+					xp: 50
+				}
+			]
+			size: 1.25d
+			tasks: [
+				{
+					id: "512BDBBDE29354B9"
+					item: "fluxnetworks:flux_plug"
+					type: "item"
+				}
+			]
+			title: "Flux Plug"
+			x: -5.75d
+			y: -0.55d
+		}
+		{
+			dependencies: ["3318B7983B456678"]
+			description: ["Put it on whatever is hungry. Any distance, any dimension."]
+			id: "39EF4A1042FE028F"
+			rewards: [
+				{
+					count: 3
+					id: "7C0B76E36E5D9C21"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					id: "396E33F46026C293"
+					item: "minecraft:ghast_tear"
+					type: "item"
+				}
+				{
+					id: "36F681013D09F80D"
+					type: "xp"
+					xp: 50
+				}
+			]
+			size: 1.25d
+			tasks: [
+				{
+					id: "7180FA9FB9DF35F7"
+					item: "fluxnetworks:flux_point"
+					count: 2L
+					type: "item"
+				}
+			]
+			title: "Flux Point"
+			x: -4.0d
+			y: -0.55d
+		}
+		{
+			dependencies: ["39EF4A1042FE028F"]
+			description: ["Charges what you wear and shows the graphs."]
+			id: "5B14A33867758966"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "390BEE72724CAB52"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "7CBBCDB983D90CE3"
+					item: "minecraft:obsidian"
+					type: "item"
+				}
+				{
+					id: "304F67F39DC585F1"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "140EBEE99AE75ADC"
+					item: "fluxnetworks:flux_controller"
+					type: "item"
+				}
+			]
+			title: "Flux Controller"
+			x: -4.0d
+			y: -1.85d
+		}
+		{
+			dependencies: ["39EF4A1042FE028F"]
+			description: ["A battery that is part of the network."]
+			id: "77F5CA38E9EF9DD0"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "3F256659E75D5765"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "5B76BF2E3B31BB35"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+				{
+					id: "315398726FB3332B"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "7F23C318EACBCCC9"
+					item: "fluxnetworks:basic_flux_storage"
+					type: "item"
+				}
+			]
+			title: "Flux Storage"
+			x: -2.25d
+			y: -0.55d
+		}
+		{
+			dependencies: ["77F5CA38E9EF9DD0"]
+			description: ["A larger one."]
+			id: "1BDD5532B42F6018"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "73BF61092EA3AC17"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "5B729E759B193DBB"
+					item: "bigreactors:graphite_ingot"
+					type: "item"
+				}
+				{
+					id: "3F05055E3B8CB593"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "1E0DE1B2FD0E2AC0"
+					item: "fluxnetworks:herculean_flux_storage"
+					type: "item"
+				}
+			]
+			title: "Herculean Storage"
+			x: -2.25d
+			y: -1.85d
+		}
+		{
+			dependencies: ["77F5CA38E9EF9DD0"]
+			description: ["A silly one."]
+			id: "5719D9D69A07D7EE"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "173953F158449FE0"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					id: "36EB331F4C28B7F3"
+					item: "minecraft:golden_apple"
+					type: "item"
+				}
+				{
+					id: "397334FF205B4212"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "34033808A26573E9"
+					item: "fluxnetworks:gargantuan_flux_storage"
+					type: "item"
+				}
+			]
+			title: "Gargantuan Storage"
+			x: -2.25d
+			y: 0.75d
+		}
+		{
+			dependencies: ["77F5CA38E9EF9DD0"]
+			description: ["Copy settings between points."]
+			id: "14EC2537058C0C1E"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "189BA9BE747F1026"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "19653ED45746F7D4"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+				{
+					id: "1F993AA2683CA464"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "15969C47196C4991"
+					item: "fluxnetworks:flux_configurator"
+					type: "item"
+				}
+			]
+			title: "Configurator"
+			x: -1.0d
+			y: -1.85d
+		}
+		{
+			dependencies: ["13394550CC3CDD9F"]
+			description: ["Clay, coal and lava."]
+			id: "56FD7451F2818F0D"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "1D4AFCF0688501F9"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "1FBBDFDA6ADBA57A"
+					item: "minecraft:ender_pearl"
+					type: "item"
+				}
+				{
+					id: "387328D76F37E634"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "73D51F218E0AA10A"
+					item: "powah:dielectric_paste"
+					count: 8L
+					type: "item"
+				}
+			]
+			title: "Dielectric Paste"
+			x: -7.35d
+			y: 1.85d
+		}
+		{
+			dependencies: ["56FD7451F2818F0D"]
+			description: ["Things go in, flux from the rods goes in too, better things come out."]
+			id: "156665E6D893EAFF"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "5ADF011B4AADD7A4"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "3CF865A1CFAF15A7"
+					item: "mysticalagriculture:mystical_fertilizer"
+					type: "item"
+				}
+				{
+					id: "373C5EFB0FE904EC"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "38770B15D227D0EB"
+					item: "powah:energizing_orb"
+					type: "item"
+				}
+			]
+			title: "Energizing Orb"
+			x: -5.6d
+			y: 1.85d
+		}
+		{
+			dependencies: ["156665E6D893EAFF"]
+			description: ["More rods, less waiting."]
+			id: "5BB36C1278BF0D96"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "55C980569E9526E6"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "33E29FF5FA4549B0"
+					item: "thermal:rich_slag"
+					type: "item"
+				}
+				{
+					id: "3536E97E27CD357C"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "1DE468A7A684C193"
+					item: "powah:energizing_rod_basic"
+					count: 2L
+					type: "item"
+				}
+			]
+			title: "Energizing Rods"
+			x: -3.85d
+			y: 1.85d
+		}
+		{
+			dependencies: ["5BB36C1278BF0D96"]
+			description: ["Iron and gold that got lucky."]
+			id: "17D41D5276C735E5"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "17A2627D90B63BD1"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "7CC8FF54D40E9CAB"
+					item: "minecraft:blaze_rod"
+					type: "item"
+				}
+				{
+					id: "72C4896D22371D3D"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "3585CD6000A46811"
+					item: "powah:steel_energized"
+					count: 4L
+					type: "item"
+				}
+			]
+			title: "Energized Steel"
+			x: -2.1d
+			y: 1.85d
+		}
+		{
+			dependencies: ["17D41D5276C735E5"]
+			description: ["Second level."]
+			id: "33F22B90F3589EED"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "5319C897A6B70369"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "371CD9A6C0E58755"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+				{
+					id: "7A6ACC1E38AB13FD"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "3BA12B24F7C316F0"
+					item: {
+						Count: 1b
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "powah:energy_cell_hardened"
+								}
+								{
+									Count: 1b
+									id: "powah:energizing_rod_hardened"
+								}
+								{
+									Count: 1b
+									id: "powah:solar_panel_hardened"
+								}
+							]
+						}
+					}
+					title: "Any of These"
+					type: "item"
+				}
+			]
+			title: "Hardened Tier"
+			x: -0.35d
+			y: 1.85d
+		}
+		{
+			dependencies: ["33F22B90F3589EED"]
+			description: ["Third level. Warm to the touch."]
+			id: "529E75524AF48DFE"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "3263C0A973018135"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "7C430727DB950B2B"
+					item: "minecraft:redstone_block"
+					type: "item"
+				}
+				{
+					id: "526326538EB9A9DE"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "12E373135DF147DE"
+					item: "powah:crystal_blazing"
+					count: 2L
+					type: "item"
+				}
+			]
+			title: "Blazing Crystal"
+			x: 1.4d
+			y: 1.85d
+		}
+		{
+			dependencies: ["529E75524AF48DFE"]
+			description: ["Fourth level. A diamond with ambition."]
+			id: "731E54DB465F024F"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "1B367C4F89CBA285"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					id: "72E4DB1E00528BD1"
+					item: "minecraft:ghast_tear"
+					type: "item"
+				}
+				{
+					id: "79ED8CD2AE98BE53"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "3AD2984478B4488B"
+					item: "powah:crystal_niotic"
+					count: 2L
+					type: "item"
+				}
+			]
+			title: "Niotic Crystal"
+			x: 3.15d
+			y: 1.85d
+		}
+		{
+			dependencies: ["731E54DB465F024F"]
+			description: ["Fifth level. It looks back at you."]
+			id: "1FEA6583F5BB3B6E"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "7445A2E9AF216B2A"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "1CC42FB991C4E667"
+					item: "minecraft:obsidian"
+					type: "item"
+				}
+				{
+					id: "31315FD5D296DFBD"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "7D17F5DC7ADC4F67"
+					item: "powah:crystal_spirited"
+					count: 2L
+					type: "item"
+				}
+			]
+			title: "Spirited Crystal"
+			x: 4.9d
+			y: 1.85d
+		}
+		{
+			dependencies: ["1FEA6583F5BB3B6E"]
+			description: ["Every block here can be upgraded on a crafting table without losing its content."]
+			id: "11A47F46FB5258D7"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "7B2F856712815455"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "57B0C637105158B3"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+				{
+					id: "33645215782F0CCA"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "346B040BB9453CA4"
+					item: "powah:energy_cable_starter"
+					count: 8L
+					type: "item"
+				}
+			]
+			title: "Starting Over"
+			x: 6.65d
+			y: 1.85d
+		}
+		{
+			dependencies: ["17D41D5276C735E5"]
+			description: ["Burns fuel."]
+			id: "54F6DB5077EB259A"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "5906C17D0C345B94"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "568DD6CB39FA8E84"
+					item: "bigreactors:graphite_ingot"
+					type: "item"
+				}
+				{
+					id: "37DEA6534BDB79DD"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "7A69D74209E78C8B"
+					item: "powah:furnator_basic"
+					type: "item"
+				}
+			]
+			title: "Furnator"
+			x: -0.2d
+			y: -0.55d
+		}
+		{
+			dependencies: ["17D41D5276C735E5"]
+			description: ["Burns lava."]
+			id: "7BA7945CEB341272"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "51825677E40B98CB"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					id: "550CFE77207979AA"
+					item: "minecraft:golden_apple"
+					type: "item"
+				}
+				{
+					id: "5772E7840FE4E3D1"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "7E701E7FF69BA5BA"
+					item: "powah:magmator_basic"
+					type: "item"
+				}
+			]
+			title: "Magmator"
+			x: -0.2d
+			y: 0.65d
+		}
+		{
+			dependencies: ["17D41D5276C735E5"]
+			description: ["Hot below, water inside."]
+			id: "3AF37195D1AC3680"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "1E82B933841AAD58"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "3F35763B1CFDE150"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+				{
+					id: "13D0C6F42AA6E2A8"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "5E045D82C0B283F5"
+					item: "powah:thermo_generator_basic"
+					type: "item"
+				}
+			]
+			title: "Thermo Generator"
+			x: 1.2d
+			y: -0.55d
+		}
+		{
+			dependencies: ["17D41D5276C735E5"]
+			description: ["It does what it says."]
+			id: "3DC49860E7A1FC2F"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "7132489923BE5226"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "53850265C6C374B5"
+					item: "minecraft:ender_pearl"
+					type: "item"
+				}
+				{
+					id: "567974C1AF127135"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "71E4BD674B94F2FC"
+					item: "powah:solar_panel_basic"
+					type: "item"
+				}
+			]
+			title: "Solar Panel"
+			x: 1.2d
+			y: 0.65d
+		}
+		{
+			dependencies: ["17D41D5276C735E5"]
+			description: ["Uraninite, redstone, coal and dry ice. Thirty-six blocks per reactor."]
+			id: "5181FAF376D5AA82"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "34B576B188C3EE60"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "568418430021058C"
+					item: "mysticalagriculture:mystical_fertilizer"
+					type: "item"
+				}
+				{
+					id: "582288C4B379463E"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "5FC39428A4B380AC"
+					item: "powah:reactor_basic"
+					count: 36L
+					type: "item"
+				}
+			]
+			title: "Powah Reactor"
+			x: 2.6d
+			y: -0.55d
+		}
+		{
+			dependencies: ["17D41D5276C735E5"]
+			description: ["Power shared by colour and channel."]
+			id: "513A4FE641C57C6A"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "5627E31158316381"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "5F807A1D5059780F"
+					item: "thermal:rich_slag"
+					type: "item"
+				}
+				{
+					id: "3D4167F7BA21B379"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "53B33CEECAF08226"
+					item: "powah:ender_cell_basic"
+					type: "item"
+				}
+			]
+			title: "Ender Cell"
+			x: -0.2d
+			y: 3.05d
+		}
+		{
+			dependencies: ["17D41D5276C735E5"]
+			description: ["Charges you, wherever you stand."]
+			id: "3283CAD388ED3A6E"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "18F8989B874FAD03"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "3E890E1674F2239D"
+					item: "minecraft:blaze_rod"
+					type: "item"
+				}
+				{
+					id: "70DC2C7FF11C3E86"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "101077EFC763E2B0"
+					item: "powah:player_transmitter_basic"
+					type: "item"
+				}
+				{
+					id: "33C99C9B67721D5B"
+					item: "powah:binding_card"
+					type: "item"
+				}
+			]
+			title: "Player Transmitter"
+			x: -0.2d
+			y: 4.25d
+		}
+		{
+			dependencies: ["17D41D5276C735E5"]
+			description: ["Batteries in and batteries out."]
+			id: "121ED7AD1DF76CC3"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "5D2B366716A19F88"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "54481D694CD3E7E4"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+				{
+					id: "100548384120A77C"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "3A51AA72EAE7A7F3"
+					item: {
+						Count: 1b
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "powah:energy_hopper_basic"
+								}
+								{
+									Count: 1b
+									id: "powah:energy_discharger_basic"
+								}
+							]
+						}
+					}
+					title: "Any of These"
+					type: "item"
+				}
+			]
+			title: "Hopper and Discharger"
+			x: 1.2d
+			y: 3.05d
+		}
+		{
+			dependencies: ["17D41D5276C735E5"]
+			description: ["For moving other people. Politely."]
+			id: "3B88E1C64C81EFDB"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "58A2CACE7C67D885"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "7B23D31F769DF7F2"
+					item: "minecraft:redstone_block"
+					type: "item"
+				}
+				{
+					id: "7BF98B9C6CF9EDD5"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "3240D4EF5EF3923A"
+					item: "powah:aerial_pearl"
+					type: "item"
+				}
+			]
+			title: "Aerial Pearl"
+			x: 1.2d
+			y: 4.25d
+		}
+		{
+			dependencies: ["17D41D5276C735E5"]
+			description: ["Sift crushed deepslate with an iron mesh."]
+			id: "522B32BB9FB51EAB"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "11507A2FE13744D9"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					id: "5A86AF084A97D8DB"
+					item: "minecraft:ghast_tear"
+					type: "item"
+				}
+				{
+					id: "1F59DB75015EF270"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "1CF597654D56173D"
+					item: "powah:uraninite"
+					count: 8L
+					type: "item"
+				}
+			]
+			title: "Uraninite"
+			x: 2.6d
+			y: 3.05d
+		}
+		{
+			dependencies: ["17D41D5276C735E5"]
+			description: ["Sift sand with a golden mesh."]
+			id: "1350B2D9BED1F468"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "38FBD3EC111F9B07"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "77B4999C489C76CE"
+					item: "minecraft:obsidian"
+					type: "item"
+				}
+				{
+					id: "786589C1B2D6CA94"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "5F5C7BE19DBCDAF0"
+					item: "powah:dry_ice"
+					count: 4L
+					type: "item"
+				}
+			]
+			title: "Dry Ice"
+			x: 2.6d
+			y: 4.25d
+		}
+		{
+			dependencies: ["13394550CC3CDD9F"]
+			description: ["A Mekanism battery as big as a room."]
+			id: "349C7A47E8B0585A"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "5E938FDE23C741B9"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "5A9E479DCC948FFE"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+				{
+					id: "1A25E80E4754854E"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "781966B412945A8F"
+					item: "mekanism:induction_casing"
+					count: 24L
+					type: "item"
+				}
+				{
+					id: "758ADBD193E5A372"
+					item: "mekanism:induction_port"
+					count: 2L
+					type: "item"
+				}
+			]
+			title: "Induction Casing"
+			x: -7.35d
+			y: -1.75d
+		}
+		{
+			dependencies: ["349C7A47E8B0585A"]
+			description: ["Cells hold power, providers move it."]
+			id: "711E6FF7D54F83D6"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "5EB12397F9662664"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "3B2E8022F6409793"
+					item: "bigreactors:graphite_ingot"
+					type: "item"
+				}
+				{
+					id: "1EF6820198F50107"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "3177199D7B56C68D"
+					item: "mekanism:basic_induction_cell"
+					count: 4L
+					type: "item"
+				}
+				{
+					id: "1A75AE127C52EDBB"
+					item: "mekanism:basic_induction_provider"
+					type: "item"
+				}
+			]
+			title: "Induction Cells"
+			x: -5.6d
+			y: -1.75d
+		}
+		{
+			dependencies: ["711E6FF7D54F83D6"]
+			description: ["You can mix tiers."]
+			id: "7FFEFAB2C3B92CFA"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "555886A45D1EFFCD"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					id: "562C8780F14E77F7"
+					item: "minecraft:golden_apple"
+					type: "item"
+				}
+				{
+					id: "310111555BA90EB0"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "1415739433B86267"
+					item: "mekanism:advanced_induction_cell"
+					count: 4L
+					type: "item"
+				}
+			]
+			title: "Advanced Matrix"
+			x: -5.6d
+			y: -3.05d
+		}
+		{
+			dependencies: ["13394550CC3CDD9F"]
+			description: ["Follows the sun."]
+			id: "7EDB2692709CC444"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "1E0570FDF590BD75"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5BF3137B23A19485"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+				{
+					id: "754C75FAFD230E74"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "1BDEDDADF30F95C8"
+					item: "mekanismgenerators:advanced_solar_generator"
+					type: "item"
+				}
+			]
+			title: "Advanced Solar"
+			x: -7.35d
+			y: -4.15d
+		}
+		{
+			dependencies: ["13394550CC3CDD9F"]
+			description: ["Height matters, and you have plenty."]
+			id: "79E05525E4D3B83B"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "54B28E94B7415C17"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "54DC5093064AA94D"
+					item: "minecraft:ender_pearl"
+					type: "item"
+				}
+				{
+					id: "726D18D77253BC4E"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "132D2BF0D75FE69B"
+					item: "mekanismgenerators:wind_generator"
+					count: 4L
+					type: "item"
+				}
+			]
+			title: "Heavy Wind"
+			x: -7.35d
+			y: -2.95d
+		}
+		{
+			dependencies: ["13394550CC3CDD9F"]
+			description: ["Fits in your hand."]
+			id: "1202C2E910B46DF6"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "59CE0A78672B8431"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "1A8DEC172D28308C"
+					item: "mysticalagriculture:mystical_fertilizer"
+					type: "item"
+				}
+				{
+					id: "770AFFA7D4931511"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "180E6044683FDBBB"
+					item: "mekanism:ultimate_energy_cube"
+					type: "item"
+				}
+			]
+			title: "Biggest Cube"
+			x: -5.95d
+			y: -4.15d
+		}
+		{
+			dependencies: ["77F5CA38E9EF9DD0"]
+			description: ["Extreme Reactors has a battery too, and it is huge."]
+			id: "19C03B3C5BDB85B8"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "5DD3CBD4A391092C"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "5BBFAE348A723D73"
+					item: "thermal:rich_slag"
+					type: "item"
+				}
+				{
+					id: "54BCED2E7C04B666"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "71120CDAB31D4913"
+					item: "bigreactors:energizercontroller"
+					type: "item"
+				}
+				{
+					id: "7EE7C0734701D7E4"
+					item: "bigreactors:energizercasing"
+					count: 24L
+					type: "item"
+				}
+			]
+			title: "Energizer"
+			x: -0.35d
+			y: -2.95d
+		}
+		{
+			dependencies: [
+				"19C03B3C5BDB85B8"
+				"32D1C75FCB37D223"
+			]
+			description: [
+				"Fill the inside."
+				""
+				"&7Needs the Reactor Core.&r"
+			]
+			id: "72F4A511A4C4F768"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "7226BD5A7C62FA08"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "56D2147BD52B0D26"
+					item: "minecraft:blaze_rod"
+					type: "item"
+				}
+				{
+					id: "37344E5E4ABD91E6"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "5E53E3041DBB9050"
+					item: "bigreactors:energizercell"
+					count: 4L
+					type: "item"
+				}
+			]
+			title: "Energizer Cell"
+			x: -0.35d
+			y: -4.25d
+		}
+		{
+			dependencies: [
+				"3318B7983B456678"
+				"39EF4A1042FE028F"
+			]
+			description: [
+				"You can take the old cables down now. Or leave them, for the memories."
+				""
+				"&7Opens: Lasers \\& Simulations&r"
+			]
+			id: "342B86EDA6B4CDB7"
+			rewards: [
+				{
+					count: 10
+					id: "148E8AFAAE78A137"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					id: "54F42586A1C614E3"
+					table_id: 3803642281431384652L
+					type: "choice"
+				}
+				{
+					id: "5C1B5D27E12C484C"
+					type: "xp"
+					xp: 200
+				}
+			]
+			shape: "hexagon"
+			size: 1.75d
+			tasks: [
+				{
+					id: "157BFBE610231DC6"
+					item: "fluxnetworks:flux_plug"
+					count: 2L
+					type: "item"
+				}
+				{
+					id: "31A33160F8ADF560"
+					item: "fluxnetworks:flux_point"
+					count: 4L
+					type: "item"
+				}
+				{
+					id: "10315EEFB755BB17"
+					item: "fluxnetworks:basic_flux_storage"
+					type: "item"
+				}
+			]
+			title: "Lights On"
+			x: 9.25d
+			y: -0.55d
+		}
+	]
+	subtitle: ["Power everywhere, cables nowhere."]
+	title: "★ Power Grid"
+}

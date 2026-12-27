@@ -1,0 +1,1296 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "pipes_routers"
+	group: "1AAE8C5B183F9276"
+	icon: "modularrouters:modular_router"
+	id: "52B433B0B0D3771F"
+	order_index: 19
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["78820944175B6A1C"]
+			description: [
+				"Sneak-click an end with the wrench to make it pull."
+				""
+				"&7This chapter is optional.&r"
+			]
+			id: "347EF228576600F4"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "1F3275C981A5ED29"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "34DF4BA32CCCC1A7"
+					item: "thermal:niter"
+					type: "item"
+				}
+				{
+					id: "74FB8B520501C4BA"
+					type: "xp"
+					xp: 30
+				}
+			]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "757E0B69F53E7E09"
+					item: "pipez:item_pipe"
+					count: 8L
+					type: "item"
+				}
+			]
+			title: "Item Pipe"
+			x: -8.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["347EF228576600F4"]
+			description: ["Same idea, wet."]
+			id: "38F407A05AAC1627"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "54702305D89C5173"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "768E02144A33186F"
+					item: "minecraft:quartz"
+					type: "item"
+				}
+				{
+					id: "36E17390016F98B3"
+					type: "xp"
+					xp: 15
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "5AA8F7411E9F5132"
+					item: "pipez:fluid_pipe"
+					count: 8L
+					type: "item"
+				}
+			]
+			title: "Fluid Pipe"
+			x: -8.5d
+			y: -1.3d
+		}
+		{
+			dependencies: ["347EF228576600F4"]
+			description: ["Same idea, sparks."]
+			id: "7A3E0AC293EC232D"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "1906A95FF70AA34C"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5CDCE07FE657B28C"
+					item: "minecraft:ender_pearl"
+					type: "item"
+				}
+				{
+					id: "722CC47129807BC9"
+					type: "xp"
+					xp: 15
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "7BFE91EB74B3BFFC"
+					item: "pipez:energy_pipe"
+					count: 8L
+					type: "item"
+				}
+			]
+			title: "Energy Pipe"
+			x: -8.5d
+			y: 1.3d
+		}
+		{
+			dependencies: ["347EF228576600F4"]
+			description: ["You need this one to set the direction."]
+			id: "52DD288F984BDB04"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "3A28BE4138200CD8"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 32
+					id: "380E4C7202561E12"
+					item: "minecraft:charcoal"
+					type: "item"
+				}
+				{
+					id: "3DBB043B8B6A3BFB"
+					type: "xp"
+					xp: 15
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "7C4E0CA182E07085"
+					item: "pipez:wrench"
+					type: "item"
+				}
+			]
+			title: "Pipez Wrench"
+			x: -7.25d
+			y: -1.3d
+		}
+		{
+			dependencies: ["347EF228576600F4"]
+			description: ["Items, fluids and energy in one tube."]
+			id: "132247F62E3C2D29"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "3EC5172849FE1D49"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "7FCD9A30EBE29EBB"
+					item: "minecraft:blaze_powder"
+					type: "item"
+				}
+				{
+					id: "5E4934386A4597F2"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "7B3AAE6A3401CB40"
+					item: "pipez:universal_pipe"
+					count: 8L
+					type: "item"
+				}
+			]
+			title: "Universal Pipe"
+			x: -5.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["132247F62E3C2D29"]
+			description: ["More speed, filters, distribution modes."]
+			id: "5E012785D65FE20C"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "18E05E81438F7378"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "1E0A4D68A2831214"
+					item: "thermal:apatite"
+					type: "item"
+				}
+				{
+					id: "353197533A4C714D"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "50FD3FDA9877B9A4"
+					item: "pipez:basic_upgrade"
+					count: 2L
+					type: "item"
+				}
+			]
+			title: "Pipe Upgrades"
+			x: -3.75d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5E012785D65FE20C"]
+			description: ["Half a stack at a time."]
+			id: "18F2B5B250C976B5"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "13A2969D714559F2"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "11EFAE1772CD4EFF"
+					item: "mysticalagriculture:inferium_essence"
+					type: "item"
+				}
+				{
+					id: "7A58AF18D94897C2"
+					type: "xp"
+					xp: 15
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "39EC5B0F467F5A53"
+					item: "pipez:improved_upgrade"
+					type: "item"
+				}
+			]
+			title: "Improved Upgrade"
+			x: -3.75d
+			y: -1.3d
+		}
+		{
+			dependencies: ["5E012785D65FE20C"]
+			description: ["Whole stacks."]
+			id: "1FFA5302D357F671"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "1E7F23240B618A16"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "17891385147C93D7"
+					item: "botania:fertilizer"
+					type: "item"
+				}
+				{
+					id: "3170D913C71BE480"
+					type: "xp"
+					xp: 15
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "7F227FEF3D0F435E"
+					item: "pipez:advanced_upgrade"
+					type: "item"
+				}
+			]
+			title: "Advanced Upgrade"
+			x: -3.75d
+			y: 1.3d
+		}
+		{
+			dependencies: ["347EF228576600F4"]
+			description: ["Nine slots for modules. It does nothing at all until you tell it what to do."]
+			id: "710ABF5047A00F54"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "372D4D02628F3B6B"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "171872EF8ACCC956"
+					item: "minecraft:obsidian"
+					type: "item"
+				}
+				{
+					id: "785662C70F569A6D"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "5DC8909E0F12561F"
+					item: "modularrouters:modular_router"
+					count: 2L
+					type: "item"
+				}
+			]
+			title: "Modular Router"
+			x: -6.6d
+			y: 2.4d
+		}
+		{
+			dependencies: ["710ABF5047A00F54"]
+			description: ["Craft these in bulk."]
+			id: "3A1E63EA1D295100"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "14F01429388DF0F9"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "3992A1B88B1D80EF"
+					item: "minecraft:redstone"
+					type: "item"
+				}
+				{
+					id: "500FE8BE16BC29E3"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "12E68C2ECEDCCD9E"
+					item: "modularrouters:blank_module"
+					count: 4L
+					type: "item"
+				}
+			]
+			title: "Blank Module"
+			x: -4.85d
+			y: 2.4d
+		}
+		{
+			dependencies: ["3A1E63EA1D295100"]
+			description: ["Sends items in a straight line. Mark 2 goes to a chosen place, mark 3 to any place at all."]
+			id: "3FD99E1686A6DFDD"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "5F7ECA06A23D0434"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "1BA8FAF9D2F20D33"
+					item: "thermal:phytogro"
+					type: "item"
+				}
+				{
+					id: "5D3111155D35E1D7"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "5D4F10AEB63DEE73"
+					item: "modularrouters:sender_module_1"
+					type: "item"
+				}
+			]
+			title: "Sender"
+			x: -3.1d
+			y: 2.4d
+		}
+		{
+			dependencies: ["3FD99E1686A6DFDD"]
+			description: ["The opposite."]
+			id: "53A886F76C6FF6A3"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "1EE4304C3C928B3D"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "7304F6C013B22D1F"
+					item: "minecraft:glowstone_dust"
+					type: "item"
+				}
+				{
+					id: "72AD88F15314338D"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "36FD706467BCA5A5"
+					item: "modularrouters:puller_module_1"
+					type: "item"
+				}
+			]
+			title: "Puller"
+			x: -1.35d
+			y: 2.4d
+		}
+		{
+			dependencies: ["53A886F76C6FF6A3"]
+			description: ["Picks up the mess."]
+			id: "134724465CF4869A"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "1450EEFBBB256C14"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "34DF3681058CD823"
+					item: "minecraft:golden_carrot"
+					type: "item"
+				}
+				{
+					id: "516FF703B25958BB"
+					type: "xp"
+					xp: 15
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "505B1B300CCE5246"
+					item: "modularrouters:vacuum_module"
+					type: "item"
+				}
+			]
+			title: "Vacuum"
+			x: -1.35d
+			y: 1.1d
+		}
+		{
+			dependencies: ["53A886F76C6FF6A3"]
+			description: ["Point one at a cobblestone generator."]
+			id: "7C87ED529CB1AFFE"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "59A92FAA9BF5A070"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "1408BCA298E430C5"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+				{
+					id: "30ABC442F29CCEB3"
+					type: "xp"
+					xp: 15
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "1432368ECBF225D4"
+					item: "modularrouters:breaker_module"
+					type: "item"
+				}
+				{
+					id: "5708F54996A3FED8"
+					item: "modularrouters:placer_module"
+					type: "item"
+				}
+			]
+			title: "Breaker and Placer"
+			x: -1.35d
+			y: 3.7d
+		}
+		{
+			dependencies: ["53A886F76C6FF6A3"]
+			description: ["Right-clicks for you, even with a tool."]
+			id: "36C5EB215A4397CC"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "57A1275C2BAAA77E"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "1796339B0D9EFC22"
+					item: "thermal:sulfur"
+					type: "item"
+				}
+				{
+					id: "16F431424FFA4DA4"
+					type: "xp"
+					xp: 15
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "34E94AD3A1732817"
+					item: "modularrouters:activator_module"
+					type: "item"
+				}
+			]
+			title: "Activator"
+			x: -0.1d
+			y: 1.1d
+		}
+		{
+			dependencies: ["53A886F76C6FF6A3"]
+			description: ["Builds a wall while powered, takes it back when not."]
+			id: "373621902117D5FA"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "785175AFA500BFE7"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "129D7E3FA8DD265B"
+					item: "thermal:niter"
+					type: "item"
+				}
+				{
+					id: "36A01F7F1587A1CB"
+					type: "xp"
+					xp: 15
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "16C39082C7674EE9"
+					item: "modularrouters:extruder_module_1"
+					type: "item"
+				}
+			]
+			title: "Extruder"
+			x: -0.1d
+			y: 3.7d
+		}
+		{
+			dependencies: ["53A886F76C6FF6A3"]
+			description: ["Your inventory is just another chest."]
+			id: "5326A5951EBAF838"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "5E79356ECC99A301"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "5357EB188642A175"
+					item: "minecraft:quartz"
+					type: "item"
+				}
+				{
+					id: "70A98A9187C20A40"
+					type: "xp"
+					xp: 15
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "5E79B60EE92EEBB9"
+					item: "modularrouters:player_module"
+					type: "item"
+				}
+			]
+			title: "Player Module"
+			x: 1.15d
+			y: 1.1d
+		}
+		{
+			dependencies: ["53A886F76C6FF6A3"]
+			description: ["Destroys what you tell it to. Read the filter twice."]
+			id: "373703D32F1C9EF0"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "52961146CD0B2DAA"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "3CB8AE052D42488D"
+					item: "minecraft:ender_pearl"
+					type: "item"
+				}
+				{
+					id: "16D6D70A5C841773"
+					type: "xp"
+					xp: 15
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "391DAF5A8ECBF606"
+					item: "modularrouters:void_module"
+					type: "item"
+				}
+			]
+			title: "Void Module"
+			x: 1.15d
+			y: 3.7d
+		}
+		{
+			dependencies: ["53A886F76C6FF6A3"]
+			description: ["Holds dozens of items."]
+			id: "7572E0FE9364084B"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "723242CEA0744C94"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 32
+					id: "1865A9233A5D4383"
+					item: "minecraft:charcoal"
+					type: "item"
+				}
+				{
+					id: "33570DEF4EACC13A"
+					type: "xp"
+					xp: 15
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "310294DFCCB9F994"
+					item: "modularrouters:bulk_item_filter"
+					type: "item"
+				}
+			]
+			title: "Bulk Filter"
+			x: 2.4d
+			y: 1.1d
+		}
+		{
+			dependencies: ["53A886F76C6FF6A3"]
+			description: ["Speed and stack size. Every router wants both."]
+			id: "189F3C6059C47D87"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "3385029433216F27"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "3698E12A95374A2E"
+					item: "minecraft:blaze_powder"
+					type: "item"
+				}
+				{
+					id: "56ABD40F036CAE3D"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "31BA328F0FB7DBD8"
+					item: "modularrouters:speed_upgrade"
+					type: "item"
+				}
+				{
+					id: "1B57C3487723E78C"
+					item: "modularrouters:stack_upgrade"
+					type: "item"
+				}
+			]
+			title: "Router Upgrades"
+			x: 4.15d
+			y: 2.4d
+		}
+		{
+			dependencies: ["189F3C6059C47D87"]
+			description: ["Keeps exactly the amount you asked for."]
+			id: "3E29D5A8A81AD56A"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "741EE84E11A970D9"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "5546AABE07A3149E"
+					item: "thermal:apatite"
+					type: "item"
+				}
+				{
+					id: "1922E52AF650B5F1"
+					type: "xp"
+					xp: 15
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "599F1D8D7B771D3E"
+					item: "modularrouters:regulator_augment"
+					type: "item"
+				}
+			]
+			title: "Regulator"
+			x: 4.15d
+			y: 1.1d
+		}
+		{
+			dependencies: ["189F3C6059C47D87"]
+			description: ["Distance no longer exists."]
+			id: "1C2D62291F0211D1"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "7E5A4AE2F432D11F"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "1498EA22F9DF78CA"
+					item: "mysticalagriculture:inferium_essence"
+					type: "item"
+				}
+				{
+					id: "746DD655B10CAA36"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "31004C94D04F110B"
+					item: "modularrouters:sender_module_3"
+					type: "item"
+				}
+			]
+			title: "Mark Three"
+			x: 5.9d
+			y: 2.4d
+		}
+		{
+			dependencies: ["347EF228576600F4"]
+			description: ["Bake the raw ones."]
+			id: "5E630135C82A8BE4"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "7A343E833632C345"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "3D2F3356612A71A0"
+					item: "botania:fertilizer"
+					type: "item"
+				}
+				{
+					id: "7004AC0F9CC48EB5"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "1BD55D6F005C536F"
+					item: "laserio:logic_chip"
+					count: 4L
+					type: "item"
+				}
+			]
+			title: "Logic Chip"
+			x: -6.6d
+			y: -2.4d
+		}
+		{
+			dependencies: ["5E630135C82A8BE4"]
+			description: ["LaserIO: lots of transport inside one tiny block."]
+			id: "3A457DF42E96849E"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "7EB3462836B38B2A"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "11E465F6678C6059"
+					item: "minecraft:obsidian"
+					type: "item"
+				}
+				{
+					id: "1BDAD053646FD8D1"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "7E8F119B98A95C3D"
+					item: "laserio:laser_node"
+					count: 2L
+					type: "item"
+				}
+			]
+			title: "Laser Node"
+			x: -4.85d
+			y: -2.4d
+		}
+		{
+			dependencies: ["3A457DF42E96849E"]
+			description: ["Extends the laser network."]
+			id: "5E35029F1BF620A6"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "17DCC43C36C01437"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "3C3EE0285AFD9A74"
+					item: "minecraft:redstone"
+					type: "item"
+				}
+				{
+					id: "322E7E025A747CE6"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "56A5174698871330"
+					item: "laserio:laser_connector"
+					count: 4L
+					type: "item"
+				}
+			]
+			title: "Laser Connector"
+			x: -3.1d
+			y: -2.4d
+		}
+		{
+			dependencies: ["5E35029F1BF620A6"]
+			description: ["Links nodes."]
+			id: "51E41F43F4B5A720"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "31F780E4B5529323"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "7FB4CDED129A5F12"
+					item: "thermal:phytogro"
+					type: "item"
+				}
+				{
+					id: "14F61BC8B6A742AB"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "1FA65E778AD865FC"
+					item: "laserio:laser_wrench"
+					type: "item"
+				}
+			]
+			title: "Laser Wrench"
+			x: -1.35d
+			y: -2.4d
+		}
+		{
+			dependencies: ["51E41F43F4B5A720"]
+			description: ["One extracts, one inserts. Match the channel colour."]
+			id: "181BB68747979937"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "1AF6C845B68AEB5B"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "57F6F5A96683CAED"
+					item: "minecraft:glowstone_dust"
+					type: "item"
+				}
+				{
+					id: "328845B6C092640D"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "39BF061AC7E118C2"
+					item: "laserio:card_item"
+					count: 2L
+					type: "item"
+				}
+			]
+			title: "Item Card"
+			x: 0.4d
+			y: -2.4d
+		}
+		{
+			dependencies: ["181BB68747979937"]
+			description: ["For liquids."]
+			id: "578F63B4580BE36D"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "13C1B6CB22C67D1B"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "3DFB63267B3EA8E7"
+					item: "minecraft:golden_carrot"
+					type: "item"
+				}
+				{
+					id: "145AD313346B13E6"
+					type: "xp"
+					xp: 15
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "32048620B50067FF"
+					item: "laserio:card_fluid"
+					type: "item"
+				}
+			]
+			title: "Fluid Card"
+			x: 0.4d
+			y: -3.7d
+		}
+		{
+			dependencies: ["181BB68747979937"]
+			description: ["For power."]
+			id: "7E43CD72108620BC"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "348B15998A93FF60"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "7ACE417E90AA0EDB"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+				{
+					id: "32E3F33AAA7DFF04"
+					type: "xp"
+					xp: 15
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "37FCE6F66D7C3D1A"
+					item: "laserio:card_energy"
+					type: "item"
+				}
+			]
+			title: "Energy Card"
+			x: 0.4d
+			y: -1.1d
+		}
+		{
+			dependencies: ["181BB68747979937"]
+			description: ["For signals."]
+			id: "3D3A3ADF60B6D5B4"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "1908C2CB69EEDFD8"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "1A70412B644E57D5"
+					item: "thermal:sulfur"
+					type: "item"
+				}
+				{
+					id: "303B41D2B6ECF3FB"
+					type: "xp"
+					xp: 15
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "1BC41488D7B3DCDE"
+					item: "laserio:card_redstone"
+					type: "item"
+				}
+			]
+			title: "Redstone Card"
+			x: 1.65d
+			y: -3.7d
+		}
+		{
+			dependencies: ["181BB68747979937"]
+			description: ["Put them inside a card."]
+			id: "75D14A1588998E53"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "50B16C008A42F16E"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "1E4BBF12F3D3AB63"
+					item: "thermal:niter"
+					type: "item"
+				}
+				{
+					id: "39AA94BFEEA5C03C"
+					type: "xp"
+					xp: 15
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "3B0D26425BB2D486"
+					item: "laserio:filter_basic"
+					count: 2L
+					type: "item"
+				}
+			]
+			title: "Card Filters"
+			x: 1.65d
+			y: -1.1d
+		}
+		{
+			dependencies: ["181BB68747979937"]
+			description: ["Up to four in each card."]
+			id: "385938E613EA0D78"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "310FF31CE496E1A6"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "152EFCF852FC1CE1"
+					item: "minecraft:quartz"
+					type: "item"
+				}
+				{
+					id: "518EF4031D7A1B3D"
+					type: "xp"
+					xp: 15
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "1A90DF309E2A7BFE"
+					item: "laserio:overclocker_card"
+					count: 2L
+					type: "item"
+				}
+			]
+			title: "Overclockers"
+			x: 2.9d
+			y: -3.7d
+		}
+		{
+			dependencies: ["347EF228576600F4"]
+			description: ["Create is still the cheapest sorter you own."]
+			id: "7D68177525F4AB93"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "1F8F2CAB2E30F04A"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "7C91EAE9B4A8C1F3"
+					item: "minecraft:ender_pearl"
+					type: "item"
+				}
+				{
+					id: "52BA2CC9A8D5B2A8"
+					type: "xp"
+					xp: 15
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "342EEFDEC1D75703"
+					item: "create:brass_tunnel"
+					type: "item"
+				}
+			]
+			title: "Brass Tunnel Sorting"
+			x: -6.6d
+			y: 1.2d
+		}
+		{
+			dependencies: ["347EF228576600F4"]
+			description: ["Thermal Dynamics also pulls, neatly."]
+			id: "113763D2407B235D"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "3AC224BD50490245"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 32
+					id: "7E9461CAF147F38E"
+					item: "minecraft:charcoal"
+					type: "item"
+				}
+				{
+					id: "5E0A7D9A5BDFCA21"
+					type: "xp"
+					xp: 15
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "390B4B31A426C8AD"
+					item: "thermal:servo_attachment"
+					type: "item"
+				}
+			]
+			title: "Servo Attachment"
+			x: -6.6d
+			y: -3.6d
+		}
+		{
+			dependencies: ["132247F62E3C2D29"]
+			description: ["No machine needs your hands any more."]
+			id: "5A3AB6B5C8E7F704"
+			optional: true
+			rewards: [
+				{
+					count: 10
+					id: "3D614ADA2B822CDA"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					id: "142A9AF48305C5F6"
+					table_id: 1281286974177052916L
+					type: "choice"
+				}
+				{
+					id: "7A7941BB20291994"
+					type: "xp"
+					xp: 120
+				}
+			]
+			shape: "hexagon"
+			size: 1.75d
+			tasks: [
+				{
+					id: "5393DA5F851D2E16"
+					item: "pipez:item_pipe"
+					count: 16L
+					type: "item"
+				}
+				{
+					id: "1A0407ED6AFE0FAC"
+					item: "pipez:universal_pipe"
+					count: 8L
+					type: "item"
+				}
+			]
+			title: "Everything Flows"
+			x: 8.5d
+			y: 0.0d
+		}
+	]
+	subtitle: ["Four ways to move things from here to there."]
+	title: "Pipes \\& Routers"
+}

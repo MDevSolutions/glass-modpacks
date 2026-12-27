@@ -1,0 +1,1469 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "masters"
+	group: "7C5F48267AA29259"
+	icon: "botania:gaia_ingot"
+	id: "32F3C89C08CC5352"
+	order_index: 47
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["71E80E96866838D3"]
+			description: [
+				"Mana, elementium and a bad idea."
+				""
+				"&7This chapter is optional.&r"
+			]
+			id: "5E1794059303AD68"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "129B82EF27B7936F"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "777AD2E35D83EAF5"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+				{
+					id: "1C62CC17641036D4"
+					type: "xp"
+					xp: 60
+				}
+			]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "78D43270281FA338"
+					item: "botania:gaia_pylon"
+					count: 4L
+					type: "item"
+				}
+			]
+			title: "Gaia Pylons"
+			x: -9.25d
+			y: 1.8d
+		}
+		{
+			dependencies: ["5E1794059303AD68"]
+			description: ["A beacon, four pylons, one ingot of terrasteel. Be alone. Be ready."]
+			id: "789E23598671A6CA"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "1078E6DDF57234F5"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "7F2EDD55BFD8B7AA"
+					item: "mysticalagriculture:mystical_fertilizer"
+					type: "item"
+				}
+				{
+					id: "317F5E582A3E3E9D"
+					type: "xp"
+					xp: 60
+				}
+			]
+			tasks: [
+				{
+					id: "5E00A1FB6C5ABDA1"
+					item: "minecraft:beacon"
+					type: "item"
+				}
+				{
+					id: "55574324B304A64F"
+					item: "botania:terrasteel_ingot"
+					type: "item"
+				}
+			]
+			title: "The Ritual"
+			x: -7.5d
+			y: 1.8d
+		}
+		{
+			dependencies: ["789E23598671A6CA"]
+			description: ["She drops them. You keep them."]
+			id: "327D466C2E9D4625"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "14C3CC69F75CE142"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					id: "759AACDCBE385A26"
+					item: "minecraft:netherite_scrap"
+					type: "item"
+				}
+				{
+					id: "5B23C4906CA1EA8F"
+					type: "xp"
+					xp: 60
+				}
+			]
+			tasks: [
+				{
+					id: "343B7A0956C04B87"
+					item: "botania:life_essence"
+					count: 4L
+					type: "item"
+				}
+			]
+			title: "Gaia Spirits"
+			x: -5.75d
+			y: 1.8d
+		}
+		{
+			dependencies: ["327D466C2E9D4625"]
+			description: ["Terrasteel with a soul."]
+			id: "5059ACD14BE7BE8E"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "38FD166972C805E0"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "3AACE4FD5C39ED40"
+					item: "minecraft:ender_pearl"
+					type: "item"
+				}
+				{
+					id: "5CD1839B2AD700E2"
+					type: "xp"
+					xp: 60
+				}
+			]
+			tasks: [
+				{
+					id: "7B762DFDA225E7D8"
+					item: "botania:gaia_ingot"
+					type: "item"
+				}
+			]
+			title: "Gaia Ingot"
+			x: -4.0d
+			y: 1.8d
+		}
+		{
+			dependencies: ["5059ACD14BE7BE8E"]
+			description: ["The best spreader there is."]
+			id: "3B35DC35BAF87B05"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "36CC1958EBE8E65F"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "3C27D515354F5D80"
+					item: "minecraft:echo_shard"
+					type: "item"
+				}
+				{
+					id: "34B7EE8396411D6F"
+					type: "xp"
+					xp: 60
+				}
+			]
+			tasks: [
+				{
+					id: "5FA4A4206FDFA8F8"
+					item: "botania:gaia_spreader"
+					type: "item"
+				}
+			]
+			title: "Gaia Spreader"
+			x: -2.25d
+			y: 1.8d
+		}
+		{
+			dependencies: ["3B35DC35BAF87B05"]
+			description: ["Call her with a gaia ingot instead. She remembers you."]
+			id: "57B0B7275D3B0031"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "1B593BEB40660D8B"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "57B728AF5B26BD29"
+					item: "minecraft:glowstone"
+					type: "item"
+				}
+				{
+					id: "709DD3876392EB29"
+					type: "xp"
+					xp: 60
+				}
+			]
+			tasks: [
+				{
+					id: "304EDB11D857651C"
+					item: "botania:life_essence"
+					count: 16L
+					type: "item"
+				}
+			]
+			title: "Second Round"
+			x: -0.5d
+			y: 1.8d
+		}
+		{
+			dependencies: ["57B0B7275D3B0031"]
+			description: ["One of six relics. Which one? Roll."]
+			id: "1BCC1153E1405970"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "1F05B589E2272635"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "354816C8DD442A8C"
+					item: "minecraft:lapis_block"
+					type: "item"
+				}
+				{
+					id: "1F59BC01314C820B"
+					type: "xp"
+					xp: 60
+				}
+			]
+			tasks: [
+				{
+					id: "3C89C7C39A6C99E6"
+					item: "botania:dice"
+					type: "item"
+				}
+			]
+			title: "Dice of Fate"
+			x: 1.25d
+			y: 1.8d
+		}
+		{
+			dependencies: ["1BCC1153E1405970"]
+			description: ["Every one of them is unfair in its own way."]
+			id: "11B92200AC73C355"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "3ACEEED5B8328211"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "11224F16442D1289"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+				{
+					id: "5FB52DB13F5AB029"
+					type: "xp"
+					xp: 30
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "5052E8C10257DA18"
+					item: {
+						Count: 1b
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "botania:infinite_fruit"
+								}
+								{
+									Count: 1b
+									id: "botania:king_key"
+								}
+								{
+									Count: 1b
+									id: "botania:flugel_eye"
+								}
+								{
+									Count: 1b
+									id: "botania:thor_ring"
+								}
+								{
+									Count: 1b
+									id: "botania:odin_ring"
+								}
+								{
+									Count: 1b
+									id: "botania:loki_ring"
+								}
+							]
+						}
+					}
+					title: "Any of These"
+					type: "item"
+				}
+			]
+			title: "Relics"
+			x: 1.25d
+			y: 0.5d
+		}
+		{
+			dependencies: ["5059ACD14BE7BE8E"]
+			description: ["Seven more trinkets are waiting in the book."]
+			id: "5BDB030BAD308044"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "7DC405880811AEDD"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "3E2C534D4E0F0649"
+					item: "minecraft:golden_apple"
+					type: "item"
+				}
+				{
+					id: "712D9CBD3E4E75C4"
+					type: "xp"
+					xp: 60
+				}
+			]
+			tasks: [
+				{
+					id: "3F820E58FE1F6939"
+					item: {
+						Count: 1b
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "botania:third_eye"
+								}
+								{
+									Count: 1b
+									id: "botania:holy_cloak"
+								}
+								{
+									Count: 1b
+									id: "botania:unholy_cloak"
+								}
+							]
+						}
+					}
+					title: "Any of These"
+					type: "item"
+				}
+			]
+			title: "Third Eye"
+			x: -2.1d
+			y: 4.2d
+		}
+		{
+			dependencies: ["5BDB030BAD308044"]
+			description: ["Wings made of mana."]
+			id: "57021F8690758855"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "7BC067B99B504188"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "71D01849048620D5"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+				{
+					id: "5C4901F7A02BCE18"
+					type: "xp"
+					xp: 30
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "778DCF9939C6F8CA"
+					item: "botania:flight_tiara"
+					type: "item"
+				}
+			]
+			title: "Flugel Tiara"
+			x: -2.1d
+			y: 2.9d
+		}
+		{
+			dependencies: ["5BDB030BAD308044"]
+			description: ["Carry more, make more."]
+			id: "304B7E1B695E75BC"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "1B8CCBB620DE4A5D"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "361E04504F7C53DA"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+				{
+					id: "344C3797BBF71A73"
+					type: "xp"
+					xp: 30
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "7447B874642E54F4"
+					item: "botania:mana_ring_greater"
+					type: "item"
+				}
+				{
+					id: "103D9F1BF8AD6656"
+					item: "botania:aura_ring_greater"
+					type: "item"
+				}
+			]
+			title: "Greater Bands"
+			x: -2.1d
+			y: 5.5d
+		}
+		{
+			dependencies: ["5BDB030BAD308044"]
+			description: ["The strongest flowers need a small machine around them."]
+			id: "1D12DFCD61C3DF0B"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "7A96D85CDBFA5F48"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "5A6DC675C2F91080"
+					item: "mysticalagriculture:mystical_fertilizer"
+					type: "item"
+				}
+				{
+					id: "1F4C0AE96DA1B0DA"
+					type: "xp"
+					xp: 30
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "153081118B8ED73D"
+					item: {
+						Count: 1b
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "botania:spectrolus"
+								}
+								{
+									Count: 1b
+									id: "botania:dandelifeon"
+								}
+								{
+									Count: 1b
+									id: "botania:rafflowsia"
+								}
+								{
+									Count: 1b
+									id: "botania:shulk_me_not"
+								}
+							]
+						}
+					}
+					title: "Any of These"
+					type: "item"
+				}
+			]
+			title: "Spectrolus and Dandelifeon"
+			x: -0.85d
+			y: 2.9d
+		}
+		{
+			dependencies: ["5BDB030BAD308044"]
+			description: ["Ask for items by typing in chat. Botania had this first."]
+			id: "717E10E15F555023"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "7A25244839255A2E"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					id: "774737A33B563547"
+					item: "minecraft:netherite_scrap"
+					type: "item"
+				}
+				{
+					id: "714AA294234F36E9"
+					type: "xp"
+					xp: 60
+				}
+			]
+			tasks: [
+				{
+					id: "70FF9278F8164CE2"
+					item: "botania:corporea_index"
+					type: "item"
+				}
+			]
+			title: "Corporea"
+			x: 0.9d
+			y: 4.2d
+		}
+		{
+			dependencies: ["5059ACD14BE7BE8E"]
+			description: ["Mythic Botany goes to the northern gods."]
+			id: "5BDC968BF2E60B33"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "56BE2D03C50F1E0B"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "1ECE6A09684DDA82"
+					item: "minecraft:ender_pearl"
+					type: "item"
+				}
+				{
+					id: "3116526689C7E98E"
+					type: "xp"
+					xp: 60
+				}
+			]
+			tasks: [
+				{
+					id: "37BB508C5988E76A"
+					item: "mythicbotany:alfsteel_ingot"
+					count: 2L
+					type: "item"
+				}
+			]
+			title: "Alfsteel"
+			x: -2.1d
+			y: -0.6d
+		}
+		{
+			dependencies: ["5BDC968BF2E60B33"]
+			description: ["A second plate for a second metal."]
+			id: "587ADCA09F4D2412"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "739119CA737DB22B"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5F3EE323771A0399"
+					item: "minecraft:echo_shard"
+					type: "item"
+				}
+				{
+					id: "741C300CD64AD614"
+					type: "xp"
+					xp: 60
+				}
+			]
+			tasks: [
+				{
+					id: "57095ADA7AE100AF"
+					item: "mythicbotany:mana_infuser"
+					type: "item"
+				}
+			]
+			title: "Mana Infuser"
+			x: -0.35d
+			y: -0.6d
+		}
+		{
+			dependencies: ["587ADCA09F4D2412"]
+			description: ["Nine of them."]
+			id: "1F4F504DD8554674"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "1575146ADD6D6D38"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "31236604D6303AEF"
+					item: "minecraft:glowstone"
+					type: "item"
+				}
+				{
+					id: "5E001945A9FDC2CA"
+					type: "xp"
+					xp: 60
+				}
+			]
+			tasks: [
+				{
+					id: "7D835A7639240102"
+					item: {
+						Count: 1b
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "mythicbotany:midgard_rune"
+								}
+								{
+									Count: 1b
+									id: "mythicbotany:asgard_rune"
+								}
+								{
+									Count: 1b
+									id: "mythicbotany:alfheim_rune"
+								}
+							]
+						}
+					}
+					title: "Any of These"
+					type: "item"
+				}
+			]
+			title: "Runes of the Nine Worlds"
+			x: 1.4d
+			y: -0.6d
+		}
+		{
+			dependencies: ["1F4F504DD8554674"]
+			description: ["You must be worthy. Or patient."]
+			id: "774D18C0BC89553B"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "167E71386E433C05"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "756FD8790296692D"
+					item: "minecraft:lapis_block"
+					type: "item"
+				}
+				{
+					id: "56EBEE6C82F6B409"
+					type: "xp"
+					xp: 60
+				}
+			]
+			tasks: [
+				{
+					id: "5D47C0EB03A5293D"
+					item: "mythicbotany:mjoellnir"
+					type: "item"
+				}
+			]
+			title: "Mjoellnir"
+			x: 3.15d
+			y: -0.6d
+		}
+		{
+			dependencies: ["774D18C0BC89553B"]
+			description: ["One from Muspelheim, one from Niflheim."]
+			id: "31A8C57AA94E168C"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "348C4E76D76287F4"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "3CF76FC4702495B8"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+				{
+					id: "3B53278E6C3FA17F"
+					type: "xp"
+					xp: 60
+				}
+			]
+			tasks: [
+				{
+					id: "336DC198E16A1032"
+					item: {
+						Count: 1b
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "mythicbotany:fire_ring"
+								}
+								{
+									Count: 1b
+									id: "mythicbotany:ice_ring"
+								}
+							]
+						}
+					}
+					title: "Any of These"
+					type: "item"
+				}
+			]
+			title: "Rings of Fire and Ice"
+			x: 4.9d
+			y: -0.6d
+		}
+		{
+			dependencies: ["31A8C57AA94E168C"]
+			description: ["Yes, there is one more step."]
+			id: "77C3EBAA55182F54"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "3FF453DF748EF138"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "1A3AE30E7CF07D65"
+					item: "minecraft:golden_apple"
+					type: "item"
+				}
+				{
+					id: "737B0FF17CEF9587"
+					type: "xp"
+					xp: 60
+				}
+			]
+			tasks: [
+				{
+					id: "1A1BB976F2952B44"
+					item: {
+						Count: 1b
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "mythicbotany:mana_ring_greatest"
+								}
+								{
+									Count: 1b
+									id: "mythicbotany:aura_ring_greatest"
+								}
+							]
+						}
+					}
+					title: "Any of These"
+					type: "item"
+				}
+			]
+			title: "Greatest Bands"
+			x: 6.65d
+			y: -0.6d
+		}
+		{
+			dependencies: ["5059ACD14BE7BE8E"]
+			description: ["Extra Botany, for even longer nights."]
+			id: "1B83AA90122CF4BA"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "104E0B7B68F7391E"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "5794AF05C6562DDD"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+				{
+					id: "1C0334DC5776749B"
+					type: "xp"
+					xp: 60
+				}
+			]
+			tasks: [
+				{
+					id: "3141DE06302885CC"
+					item: "extrabotany:aerialite_ingot"
+					type: "item"
+				}
+			]
+			title: "Aerialite"
+			x: -2.1d
+			y: -1.8d
+		}
+		{
+			dependencies: ["1B83AA90122CF4BA"]
+			description: ["Night and day."]
+			id: "7E46014BB6752014"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "5D799EF06FC514AC"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "7B83A5165DCE5EA2"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+				{
+					id: "33CF738AA6206655"
+					type: "xp"
+					xp: 60
+				}
+			]
+			tasks: [
+				{
+					id: "74A735FF52FE782D"
+					item: "extrabotany:shadowium_ingot"
+					type: "item"
+				}
+				{
+					id: "3BB957DA43ABD2CE"
+					item: "extrabotany:photonium_ingot"
+					type: "item"
+				}
+			]
+			title: "Shadowium and Photonium"
+			x: -0.35d
+			y: -1.8d
+		}
+		{
+			dependencies: ["7E46014BB6752014"]
+			description: ["The final metal. The Heart of the Void accepts it."]
+			id: "3669D8125C75D21F"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "359409EF14EFA37D"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "77C8ADA858A12175"
+					item: "mysticalagriculture:mystical_fertilizer"
+					type: "item"
+				}
+				{
+					id: "12D7EFFE2F0F7179"
+					type: "xp"
+					xp: 60
+				}
+			]
+			tasks: [
+				{
+					id: "74E74BEA83A90252"
+					item: "extrabotany:orichalcos_ingot"
+					type: "item"
+				}
+			]
+			title: "Orichalcos"
+			x: 1.4d
+			y: -1.8d
+		}
+		{
+			dependencies: ["3669D8125C75D21F"]
+			description: ["Legends from a flower shop."]
+			id: "5A278184FD1E735F"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "1C9A885319D37A22"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					id: "72615B647F7520B2"
+					item: "minecraft:netherite_scrap"
+					type: "item"
+				}
+				{
+					id: "3DECB138BB1A953D"
+					type: "xp"
+					xp: 30
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "764C94335C997BBD"
+					item: {
+						Count: 1b
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "extrabotany:excalibur"
+								}
+								{
+									Count: 1b
+									id: "extrabotany:failnaught"
+								}
+							]
+						}
+					}
+					title: "Any of These"
+					type: "item"
+				}
+			]
+			title: "Excalibur"
+			x: 1.4d
+			y: -3.1d
+		}
+		{
+			dependencies: ["5E1794059303AD68"]
+			description: ["The last spell book. Bring a totem and a nether star."]
+			id: "37006599B41D5DF1"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "312F9A068ED42136"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "727A0BFDAA927067"
+					item: "minecraft:ender_pearl"
+					type: "item"
+				}
+				{
+					id: "1D44E22DBA493332"
+					type: "xp"
+					xp: 60
+				}
+			]
+			tasks: [
+				{
+					id: "53190E24DCC4401F"
+					item: "ars_nouveau:archmage_spell_book"
+					type: "item"
+				}
+			]
+			title: "Archmage"
+			x: -7.35d
+			y: -4.2d
+		}
+		{
+			dependencies: ["37006599B41D5DF1"]
+			description: ["They hunt, stalk and guard."]
+			id: "7FFA14C71B7260ED"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "319042A0C3D029F8"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "1625C66718536EF1"
+					item: "minecraft:echo_shard"
+					type: "item"
+				}
+				{
+					id: "1B86D3F465F12696"
+					type: "xp"
+					xp: 60
+				}
+			]
+			tasks: [
+				{
+					id: "35AA597E073398CD"
+					item: "ars_nouveau:ritual_wilden_summon"
+					type: "item"
+				}
+			]
+			title: "Wilden"
+			x: -5.6d
+			y: -4.2d
+		}
+		{
+			dependencies: ["7FFA14C71B7260ED"]
+			description: ["One from each."]
+			id: "5F35EF91A8E5BB8A"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "3402668417F71DDD"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "5565EB6313229FD7"
+					item: "minecraft:glowstone"
+					type: "item"
+				}
+				{
+					id: "5ECCEEA0B0331401"
+					type: "xp"
+					xp: 60
+				}
+			]
+			tasks: [
+				{
+					id: "33974D2496D389CE"
+					item: "ars_nouveau:wilden_horn"
+					type: "item"
+				}
+				{
+					id: "77E90126E2400173"
+					item: "ars_nouveau:wilden_spike"
+					type: "item"
+				}
+				{
+					id: "50CDD576059CF842"
+					item: "ars_nouveau:wilden_wing"
+					type: "item"
+				}
+			]
+			title: "Wilden Parts"
+			x: -3.85d
+			y: -4.2d
+		}
+		{
+			dependencies: ["5F35EF91A8E5BB8A"]
+			description: ["Drops from the Chimera. Four of these also open the Synthesis Core."]
+			id: "7A5A07C4B072DAB4"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "7A5F42F039DC95B6"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "1956490A9F01832B"
+					item: "minecraft:lapis_block"
+					type: "item"
+				}
+				{
+					id: "17EC3BE482B0974B"
+					type: "xp"
+					xp: 60
+				}
+			]
+			tasks: [
+				{
+					id: "15A547FAF4601BB8"
+					item: "ars_nouveau:wilden_tribute"
+					count: 4L
+					type: "item"
+				}
+			]
+			title: "Wilden Tribute"
+			x: -2.1d
+			y: -4.2d
+		}
+		{
+			dependencies: ["7A5A07C4B072DAB4"]
+			description: ["Write something loud."]
+			id: "722EF034939923D4"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "331FD2813A078F89"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "7C252775F106AA98"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+				{
+					id: "3E47AAD0C692F03A"
+					type: "xp"
+					xp: 30
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "38BE91F7FE14C574"
+					item: {
+						Count: 1b
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "ars_nouveau:glyph_linger"
+								}
+								{
+									Count: 1b
+									id: "ars_nouveau:glyph_wall"
+								}
+								{
+									Count: 1b
+									id: "ars_nouveau:glyph_lightning"
+								}
+								{
+									Count: 1b
+									id: "ars_nouveau:glyph_glide"
+								}
+							]
+						}
+					}
+					title: "Any of These"
+					type: "item"
+				}
+			]
+			title: "Archmage Glyphs"
+			x: -2.1d
+			y: -5.5d
+		}
+		{
+			dependencies: ["7A5A07C4B072DAB4"]
+			description: ["A totem that recharges."]
+			id: "5AA677C0F701663C"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "701D1C80414E8F64"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5757808BDED73F30"
+					item: "minecraft:golden_apple"
+					type: "item"
+				}
+				{
+					id: "37EB95CB208064A8"
+					type: "xp"
+					xp: 30
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "550467CB62447FE3"
+					item: "ars_additions:undying_charm"
+					type: "item"
+				}
+			]
+			title: "Undying Charm"
+			x: -2.1d
+			y: -2.9d
+		}
+		{
+			dependencies: ["7A5A07C4B072DAB4"]
+			description: ["Made for this pack, one could think."]
+			id: "72AFC0190CC1FFAE"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "53A138CCDE65C302"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "76B26DD69EBF65A8"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+				{
+					id: "3406B5FC03A52670"
+					type: "xp"
+					xp: 30
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "1A59445043A134EA"
+					item: "ars_additions:void_protection_charm"
+					type: "item"
+				}
+			]
+			title: "Void Charm"
+			x: -0.85d
+			y: -5.5d
+		}
+		{
+			dependencies: ["37006599B41D5DF1"]
+			description: ["Choose a school. It shapes every spell you cast."]
+			id: "30785CE6357E0325"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "1BA0FB5468AB2076"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "107546471FE58344"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+				{
+					id: "11C53E03A45EA655"
+					type: "xp"
+					xp: 60
+				}
+			]
+			tasks: [
+				{
+					id: "16950FCF57A07EBA"
+					item: {
+						Count: 1b
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "ars_elemental:fire_focus"
+								}
+								{
+									Count: 1b
+									id: "ars_elemental:water_focus"
+								}
+								{
+									Count: 1b
+									id: "ars_elemental:air_focus"
+								}
+								{
+									Count: 1b
+									id: "ars_elemental:earth_focus"
+								}
+							]
+						}
+					}
+					title: "Any of These"
+					type: "item"
+				}
+			]
+			title: "Elemental Focus"
+			x: -5.45d
+			y: -1.8d
+		}
+		{
+			dependencies: ["30785CE6357E0325"]
+			description: ["Jewellery with side effects."]
+			id: "32E8FA7ED9E96A5D"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "7471524D2E13039D"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "7D05E78543FAC400"
+					item: "mysticalagriculture:mystical_fertilizer"
+					type: "item"
+				}
+				{
+					id: "1157CA3B5B181F80"
+					type: "xp"
+					xp: 30
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "52FA5EA4BFFAFE3E"
+					item: {
+						Count: 1b
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "ars_elemental:fire_bangle"
+								}
+								{
+									Count: 1b
+									id: "ars_elemental:water_bangle"
+								}
+								{
+									Count: 1b
+									id: "ars_elemental:air_bangle"
+								}
+								{
+									Count: 1b
+									id: "ars_elemental:earth_bangle"
+								}
+							]
+						}
+					}
+					title: "Any of These"
+					type: "item"
+				}
+			]
+			title: "Bangles"
+			x: -5.45d
+			y: -3.1d
+		}
+		{
+			dependencies: ["30785CE6357E0325"]
+			description: ["Curves, homing, rainbows."]
+			id: "1D62F1482F37B85B"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "73498899A60635BA"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					id: "147FD888437442CA"
+					item: "minecraft:netherite_scrap"
+					type: "item"
+				}
+				{
+					id: "306FAD61E94D06AC"
+					type: "xp"
+					xp: 30
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "7A4D0DC7395EF3F3"
+					item: "ars_elemental:advanced_prism"
+					type: "item"
+				}
+			]
+			title: "Advanced Prism"
+			x: -5.45d
+			y: -0.5d
+		}
+		{
+			dependencies: ["327D466C2E9D4625"]
+			description: ["There is nothing left in magic that scares you. Except the bill."]
+			id: "5D0FB594A3D8E16B"
+			optional: true
+			rewards: [
+				{
+					count: 10
+					id: "10E024957FAC6B8A"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					id: "1FDA7491E497BE93"
+					table_id: 6544962787385443454L
+					type: "choice"
+				}
+				{
+					id: "363719839705B636"
+					type: "xp"
+					xp: 240
+				}
+			]
+			shape: "hexagon"
+			size: 1.75d
+			tasks: [
+				{
+					id: "736CABE33A6DE62F"
+					item: "botania:life_essence"
+					count: 8L
+					type: "item"
+				}
+				{
+					id: "3D0B28C2B93230FB"
+					item: "botania:gaia_ingot"
+					type: "item"
+				}
+			]
+			title: "Archmage"
+			x: 9.25d
+			y: 1.8d
+		}
+	]
+	subtitle: ["Gaia, the Wilden and other people who want to hurt you."]
+	title: "Masters of Magic"
+}

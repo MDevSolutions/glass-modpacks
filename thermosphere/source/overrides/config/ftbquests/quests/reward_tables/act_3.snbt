@@ -1,0 +1,35 @@
+{
+	icon: "kubejs:thermo_coin"
+	id: "11C80BB6E72888F4"
+	loot_size: 1
+	order_index: 2
+	rewards: [
+		{
+			count: 4
+			item: "minecraft:diamond"
+		}
+		{
+			item: "thermal:machine_speed_augment"
+		}
+		{
+			count: 2
+			item: "minecraft:golden_apple"
+		}
+		{
+			count: 8
+			item: "minecraft:ender_pearl"
+		}
+		{
+			count: 4
+			item: "thermal:rf_coil"
+		}
+		{
+			count: 16
+			item: "minecraft:experience_bottle"
+		}
+		{
+			item: "sophisticatedstorage:stack_upgrade_tier_1"
+		}
+	]
+	title: "Act III Supplies"
+}

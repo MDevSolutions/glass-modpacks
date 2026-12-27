@@ -1,0 +1,942 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "arena"
+	group: "39C8BB1E3CC54F30"
+	icon: "gateways:gate_pearl"
+	id: "77F8FDA176A1C777"
+	order_index: 36
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["70DA8CCDC0BC7069"]
+			description: [
+				"A wide floor, walls, light. Do not build it over your storage."
+				""
+				"&7This chapter is optional.&r"
+			]
+			id: "733214DB90145C6D"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "336AABCD4238800A"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "5792DB19BEFDE8C9"
+					item: "minecraft:golden_carrot"
+					type: "item"
+				}
+				{
+					id: "134A2979D32D4FC7"
+					type: "xp"
+					xp: 40
+				}
+			]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "73CB1DACC205F7F9"
+					item: "minecraft:iron_bars"
+					count: 16L
+					type: "item"
+				}
+				{
+					id: "3DE2BF97A5AACBB0"
+					item: "minecraft:stone_bricks"
+					count: 64L
+					type: "item"
+				}
+			]
+			title: "A Place to Fight"
+			x: -6.62d
+			y: 1.25d
+		}
+		{
+			dependencies: ["733214DB90145C6D"]
+			description: ["Everything below hits hard."]
+			id: "3CA74B39322DB366"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "5EEEEF92196F3166"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "5DE7F7238D28F4BA"
+					item: "mysticalagriculture:inferium_essence"
+					type: "item"
+				}
+				{
+					id: "563890B4BD886BCF"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "75508DAEBC933F51"
+					item: "minecraft:diamond_chestplate"
+					type: "item"
+				}
+				{
+					id: "74EB3544F57869F3"
+					item: {
+						Count: 1b
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "minecraft:diamond_sword"
+								}
+								{
+									Count: 1b
+									id: "mysticalagriculture:inferium_chestplate"
+								}
+							]
+						}
+					}
+					title: "Any of These"
+					type: "item"
+				}
+				{
+					id: "579E963CE3CE5E8F"
+					item: "minecraft:diamond_sword"
+					type: "item"
+				}
+			]
+			title: "Dressed For It"
+			x: -4.88d
+			y: 1.25d
+		}
+		{
+			dependencies: ["3CA74B39322DB366"]
+			description: ["Bring more than you think you need."]
+			id: "3E150BBEBFBBBED5"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "51360B053565EFA8"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "145B7249E3A21FD3"
+					item: "minecraft:redstone_block"
+					type: "item"
+				}
+				{
+					id: "59B1A9B5858E7C52"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "1BBB7D77283C5AD9"
+					item: "minecraft:golden_apple"
+					count: 4L
+					type: "item"
+				}
+			]
+			title: "First Aid"
+			x: -3.12d
+			y: 1.25d
+		}
+		{
+			dependencies: ["3E150BBEBFBBBED5"]
+			description: ["Throw it and step back. Waves arrive, and each one has a time limit."]
+			id: "162D534B7E401F3B"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "78F83A2D4B0C462A"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "1933A8E285968B7E"
+					item: "minecraft:glowstone"
+					type: "item"
+				}
+				{
+					id: "3FA57863C59A15B6"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "35380BFE86D41F15"
+					item: "gateways:gate_pearl"
+					type: "item"
+				}
+			]
+			title: "Gate Pearl"
+			x: -1.38d
+			y: 1.25d
+		}
+		{
+			dependencies: ["162D534B7E401F3B"]
+			description: ["Bouncy beginners."]
+			id: "1C0A073C3969D204"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "104D49EB27075DB5"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "5A25FAE66E4E5E5B"
+					item: "thermal:cinnabar"
+					type: "item"
+				}
+				{
+					id: "189014F60043ADCD"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "5F3CA88AC96B527A"
+					item: "minecraft:slime_ball"
+					count: 32L
+					type: "item"
+				}
+			]
+			title: "Slime Gate"
+			x: 0.53d
+			y: 0.65d
+		}
+		{
+			dependencies: ["162D534B7E401F3B"]
+			description: ["Bring fire resistance."]
+			id: "71C946210D6CB1FC"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "392B2FA30E52D924"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 32
+					id: "33BACE58B9E3F964"
+					item: "minecraft:quartz"
+					type: "item"
+				}
+				{
+					id: "75EED0948F00C8A2"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "14CE915518DFB8D5"
+					item: "minecraft:blaze_rod"
+					count: 16L
+					type: "item"
+				}
+			]
+			title: "Blaze Gate"
+			x: 0.53d
+			y: 1.85d
+		}
+		{
+			dependencies: ["162D534B7E401F3B"]
+			description: ["Do not look at all of them at once."]
+			id: "74A81728EDDE2C9D"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "5BD2863825DD7700"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "3F52C97B6283AB62"
+					item: "ae2:sky_stone_block"
+					type: "item"
+				}
+				{
+					id: "1C49FB4640CC5E9D"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "385D1DA95766F6BA"
+					item: "minecraft:ender_pearl"
+					count: 16L
+					type: "item"
+				}
+			]
+			title: "Enderman Gate"
+			x: 1.93d
+			y: 0.65d
+		}
+		{
+			dependencies: ["162D534B7E401F3B"]
+			description: ["Illagers with a budget."]
+			id: "5AA1D387888034CA"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "561CDFF5476F327F"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "7DB0D33D7F1724CA"
+					item: "mysticalagriculture:mystical_fertilizer"
+					type: "item"
+				}
+				{
+					id: "592AA15ACB4DE6E0"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "55F7555E88A98DDF"
+					item: "minecraft:emerald"
+					count: 8L
+					type: "item"
+				}
+			]
+			title: "Emerald Grove"
+			x: 1.93d
+			y: 1.85d
+		}
+		{
+			dependencies: ["162D534B7E401F3B"]
+			description: ["A whole night in five minutes."]
+			id: "77F691BF68BC3DE8"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "5FFCC7AAA2B5C8A3"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "1C98E7FDCFEDB0DF"
+					item: "minecraft:slime_ball"
+					type: "item"
+				}
+				{
+					id: "1CECAFA480E5B53A"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "757025B12AC0A0FA"
+					item: "minecraft:experience_bottle"
+					count: 8L
+					type: "item"
+				}
+			]
+			title: "Overworldian Nights"
+			x: 3.32d
+			y: 0.65d
+		}
+		{
+			dependencies: ["162D534B7E401F3B"]
+			description: ["The Nether comes to visit."]
+			id: "7DF200CA5FF2606D"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "5B04DEA63CA1702F"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "7F0A373DF3AE3485"
+					item: "minecraft:lapis_block"
+					type: "item"
+				}
+				{
+					id: "3C93076C211D37A6"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "3CB551A49B81562D"
+					item: "minecraft:wither_skeleton_skull"
+					count: 3L
+					type: "item"
+				}
+			]
+			title: "Hellish Fortress"
+			x: 3.32d
+			y: 1.85d
+		}
+		{
+			dependencies: ["3CA74B39322DB366"]
+			description: ["Now and then a boss finds your island by itself."]
+			id: "3B2DCC3A4E100A4C"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "7E8062A4AC30569A"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "77432CFE76A7F5D8"
+					item: "ae2:certus_quartz_crystal"
+					type: "item"
+				}
+				{
+					id: "72006D4BD777A420"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "7BB2071FCE4BC5F1"
+					item: "apotheosis:rare_material"
+					count: 2L
+					type: "item"
+				}
+			]
+			title: "Invader"
+			x: -2.98d
+			y: -0.55d
+		}
+		{
+			dependencies: ["3B2DCC3A4E100A4C"]
+			description: ["You know how this goes."]
+			id: "38AD92DDBD3A5527"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "72EF162F896C4E85"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "18765859BAEB1D10"
+					item: "minecraft:ender_pearl"
+					type: "item"
+				}
+				{
+					id: "72D214945B79E078"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "33E95ED54022A9CE"
+					item: "minecraft:nether_star"
+					count: 2L
+					type: "item"
+				}
+			]
+			title: "Wither, Again"
+			x: -1.22d
+			y: -0.55d
+		}
+		{
+			dependencies: ["38AD92DDBD3A5527"]
+			description: ["You will need more of them than you think."]
+			id: "5AA68830A2BF6D12"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "19B542A900B82A6F"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "3F8D900758BFFDF1"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+				{
+					id: "31F1FCC7193CCCF2"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "5CD9A1FF2B1F185A"
+					item: "minecraft:nether_star"
+					count: 4L
+					type: "item"
+				}
+			]
+			title: "Star Bank"
+			x: 0.53d
+			y: -0.55d
+		}
+		{
+			dependencies: ["5AA68830A2BF6D12"]
+			description: ["Evokers carry them. One is worth a hundred deaths."]
+			id: "1697C014C07DE910"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "74C708F3C7A36CE9"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "1EC72F269710569E"
+					item: "minecraft:golden_carrot"
+					type: "item"
+				}
+				{
+					id: "5533DC03F5793447"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "38B7F6A2A4B7073A"
+					item: "minecraft:totem_of_undying"
+					type: "item"
+				}
+			]
+			title: "Totem"
+			x: 2.28d
+			y: -0.55d
+		}
+		{
+			dependencies: ["1697C014C07DE910"]
+			description: ["The deep dark is one sieve away, luckily without its owner."]
+			id: "3BF892DDD5C767C7"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "3499CA66BF8E4F75"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "7D5E260D905BA4DD"
+					item: "mysticalagriculture:inferium_essence"
+					type: "item"
+				}
+				{
+					id: "53B9B22F131E78B6"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "7FF0DF7C07DE53A4"
+					item: "minecraft:echo_shard"
+					count: 4L
+					type: "item"
+				}
+			]
+			title: "Echoes"
+			x: 4.03d
+			y: -0.55d
+		}
+		{
+			dependencies: ["733214DB90145C6D"]
+			description: ["Taste is personal."]
+			id: "5D22C956DF5783A0"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "1E4D426C46408A02"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "7445794D3FE8F3A8"
+					item: "minecraft:redstone_block"
+					type: "item"
+				}
+				{
+					id: "763DE15CCC30C576"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "534B6B1C6C111288"
+					item: {
+						Count: 1b
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "minecraft:zombie_head"
+								}
+								{
+									Count: 1b
+									id: "minecraft:skeleton_skull"
+								}
+								{
+									Count: 1b
+									id: "minecraft:creeper_head"
+								}
+								{
+									Count: 1b
+									id: "minecraft:wither_skeleton_skull"
+								}
+							]
+						}
+					}
+					title: "Any of These"
+					count: 3L
+					type: "item"
+				}
+			]
+			title: "Trophy Wall"
+			x: -4.72d
+			y: 3.05d
+		}
+		{
+			dependencies: ["5D22C956DF5783A0"]
+			description: ["Drowned carry them, sometimes."]
+			id: "5C087195E50285C6"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "3EEACB85E5E884EC"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "3DE8BC0BB9B8A904"
+					item: "minecraft:glowstone"
+					type: "item"
+				}
+				{
+					id: "7C18AE8003FA1311"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "36F3BFB01C95014A"
+					item: "minecraft:trident"
+					type: "item"
+				}
+			]
+			title: "Trident"
+			x: -2.98d
+			y: 3.05d
+		}
+		{
+			dependencies: [
+				"5C087195E50285C6"
+				"70678459954065DE"
+			]
+			description: [
+				"A creeper, a skeleton and good aim."
+				""
+				"&7Needs the Thermal Core.&r"
+			]
+			id: "355F8ADEE9C4D70C"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "591E2989491C48E5"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "5C7C1E9EE78A13A5"
+					item: "thermal:cinnabar"
+					type: "item"
+				}
+				{
+					id: "792D02A84008C2ED"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "1E7E6A668019B0FB"
+					item: {
+						Count: 1b
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "minecraft:music_disc_13"
+								}
+								{
+									Count: 1b
+									id: "minecraft:music_disc_cat"
+								}
+								{
+									Count: 1b
+									id: "minecraft:music_disc_blocks"
+								}
+								{
+									Count: 1b
+									id: "minecraft:music_disc_chirp"
+								}
+								{
+									Count: 1b
+									id: "minecraft:music_disc_far"
+								}
+								{
+									Count: 1b
+									id: "minecraft:music_disc_mall"
+								}
+								{
+									Count: 1b
+									id: "minecraft:music_disc_mellohi"
+								}
+								{
+									Count: 1b
+									id: "minecraft:music_disc_stal"
+								}
+								{
+									Count: 1b
+									id: "minecraft:music_disc_strad"
+								}
+								{
+									Count: 1b
+									id: "minecraft:music_disc_ward"
+								}
+								{
+									Count: 1b
+									id: "minecraft:music_disc_wait"
+								}
+							]
+						}
+					}
+					title: "Any of These"
+					type: "item"
+				}
+			]
+			title: "Soundtrack"
+			x: -1.22d
+			y: 3.05d
+		}
+		{
+			dependencies: ["355F8ADEE9C4D70C"]
+			description: ["You can ride in circles. Large circles."]
+			id: "128BD0A12646F79A"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "1C97A8B18779AF23"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "52EBB2D3E82CDF75"
+					item: "minecraft:blaze_rod"
+					type: "item"
+				}
+				{
+					id: "521C32CE8A29F1E4"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "57B706E91BB8681D"
+					item: "minecraft:saddle"
+					type: "item"
+				}
+			]
+			title: "Horse and Lead"
+			x: 0.53d
+			y: 3.05d
+		}
+		{
+			dependencies: [
+				"3E150BBEBFBBBED5"
+				"70678459954065DE"
+			]
+			description: [
+				"Found, not made. Loot is loot."
+				""
+				"&7Needs the Thermal Core.&r"
+			]
+			id: "1C4E0C957FE464E6"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "14B825BA8B87C6C7"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 32
+					id: "361E25A9FD54C0C0"
+					item: "minecraft:quartz"
+					type: "item"
+				}
+				{
+					id: "369B2D300629C857"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "5FD9C2BDA933A4FC"
+					item: "minecraft:enchanted_golden_apple"
+					type: "item"
+				}
+			]
+			title: "Enchanted Apple"
+			x: -1.22d
+			y: -1.75d
+		}
+		{
+			dependencies: ["1C4E0C957FE464E6"]
+			description: ["Strength, speed, healing. In that order."]
+			id: "7504FDA8F9547BD0"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "34BA76CA163636BD"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "14483E241B75EF35"
+					item: "ae2:sky_stone_block"
+					type: "item"
+				}
+				{
+					id: "3CBD4FDF72017ADB"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "5BA9C63EC64A02D4"
+					item: "minecraft:potion"
+					count: 3L
+					type: "item"
+				}
+			]
+			title: "Potions"
+			x: -1.22d
+			y: -3.05d
+		}
+		{
+			dependencies: [
+				"162D534B7E401F3B"
+				"38AD92DDBD3A5527"
+			]
+			description: ["They tell stories about you in the Nether. Mostly about the noise."]
+			id: "3EFE70D4E56B3128"
+			optional: true
+			rewards: [
+				{
+					count: 10
+					id: "3DC829354D8FB09B"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					id: "3A5E5EF51B5E180E"
+					table_id: 3806638009867032530L
+					type: "choice"
+				}
+				{
+					id: "1BC495FD864B0580"
+					type: "xp"
+					xp: 160
+				}
+			]
+			shape: "hexagon"
+			size: 1.75d
+			tasks: [
+				{
+					id: "33E776C777EF6801"
+					item: "gateways:gate_pearl"
+					type: "item"
+				}
+				{
+					id: "522141BCAF82B146"
+					item: "minecraft:nether_star"
+					type: "item"
+				}
+			]
+			title: "Champion"
+			x: 6.62d
+			y: 0.35d
+		}
+	]
+	subtitle: ["Waves of trouble in exchange for loot."]
+	title: "The Arena"
+}

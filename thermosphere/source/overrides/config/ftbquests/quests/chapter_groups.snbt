@@ -1,0 +1,36 @@
+{
+	chapter_groups: [
+		{
+			id: "3248A3B0BDB9E4F3"
+			title: "Act I: Dust"
+		}
+		{
+			id: "7CAADF4AD9502F37"
+			title: "Act II: Mechanical"
+		}
+		{
+			id: "1AAE8C5B183F9276"
+			title: "Act III: Thermal"
+		}
+		{
+			id: "39C8BB1E3CC54F30"
+			title: "Act IV: Network"
+		}
+		{
+			id: "1602DB952370651C"
+			title: "Act V: Reactor"
+		}
+		{
+			id: "7C5F48267AA29259"
+			title: "Act VI: Synthesis"
+		}
+		{
+			id: "12BFC7F7F9CAF45F"
+			title: "Act VII: Singularity"
+		}
+		{
+			id: "35935F719EAFB30C"
+			title: "Trading Post"
+		}
+	]
+}

@@ -1,0 +1,850 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "full_steam"
+	group: "1AAE8C5B183F9276"
+	icon: "systeams:steam_dynamo"
+	id: "326DB6EAFC46F34C"
+	order_index: 17
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["78820944175B6A1C"]
+			description: [
+				"Systeams splits a dynamo in two: a boiler that makes steam and a dynamo that uses it."
+				""
+				"&7This chapter is optional.&r"
+			]
+			id: "51DFD80DEDF7AEE1"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "37FFAA41CC01154C"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "33D5F0D4A3928742"
+					item: "minecraft:glowstone_dust"
+					type: "item"
+				}
+				{
+					id: "1DC3AD016C3BBE37"
+					type: "xp"
+					xp: 30
+				}
+			]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "1B5942F3D617D51D"
+					item: "systeams:stirling_boiler"
+					type: "item"
+				}
+			]
+			title: "Boiling Point"
+			x: -4.38d
+			y: -0.3d
+		}
+		{
+			dependencies: ["51DFD80DEDF7AEE1"]
+			description: ["Moves steam from one to the other. Fluiducts work as well."]
+			id: "1D5B464EED2F95EE"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "778A0368AF856421"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "5B9605990BDBBC2F"
+					item: "minecraft:golden_carrot"
+					type: "item"
+				}
+				{
+					id: "1A70FD43C5BB9354"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "17266E3BB5C2ED64"
+					item: "systeams:boiler_pipe"
+					count: 4L
+					type: "item"
+				}
+			]
+			title: "Boiler Pipe"
+			x: -2.62d
+			y: -0.3d
+		}
+		{
+			dependencies: ["1D5B464EED2F95EE"]
+			description: ["More flux from the same coal. Water is free, so why not."]
+			id: "5599BB9C8B2C0DFE"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "751CAE6A10119DBB"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "3A0BF9610706EBC1"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+				{
+					id: "510C2D2270A33820"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "3DE98154B10F9167"
+					item: "systeams:steam_dynamo"
+					type: "item"
+				}
+			]
+			title: "Steam Dynamo"
+			x: -0.88d
+			y: -0.3d
+		}
+		{
+			dependencies: ["5599BB9C8B2C0DFE"]
+			description: ["Dynamos take the same kits as machines."]
+			id: "5116627EFEEEEC0A"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "5D8653005A3F1C7D"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "3765F2C83B6611A5"
+					item: "thermal:sulfur"
+					type: "item"
+				}
+				{
+					id: "5EE26056B4EA5441"
+					type: "xp"
+					xp: 15
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "5378516C17A91869"
+					item: "thermal:upgrade_augment_1"
+					count: 2L
+					type: "item"
+				}
+			]
+			title: "Upgraded Dynamos"
+			x: -0.88d
+			y: -1.6d
+		}
+		{
+			dependencies: ["51DFD80DEDF7AEE1"]
+			description: ["Lava and water, separated by thin metal."]
+			id: "3D1B7F97281A0BAB"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "56B84215DDF60C29"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "5AEBBB961EBAEA2D"
+					item: "thermal:niter"
+					type: "item"
+				}
+				{
+					id: "34FBED7F1D9C13F3"
+					type: "xp"
+					xp: 15
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "3B6BDA5721396F10"
+					item: "systeams:magmatic_boiler"
+					type: "item"
+				}
+			]
+			title: "Magmatic Boiler"
+			x: -2.48d
+			y: 0.9d
+		}
+		{
+			dependencies: ["51DFD80DEDF7AEE1"]
+			description: ["For liquid fuels."]
+			id: "121C938749C66A74"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "170328DCB503509A"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "555726A37DC6CA1F"
+					item: "minecraft:quartz"
+					type: "item"
+				}
+				{
+					id: "171D5FAC025363E9"
+					type: "xp"
+					xp: 15
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "398E4799EA71D6C9"
+					item: "systeams:compression_boiler"
+					type: "item"
+				}
+			]
+			title: "Compression Boiler"
+			x: -2.48d
+			y: 2.1d
+		}
+		{
+			dependencies: ["51DFD80DEDF7AEE1"]
+			description: ["Coins to steam. Economists hate it."]
+			id: "3C4F18DD4C2E2278"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "3BD55E9670B80CB5"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "747F5243F397A30A"
+					item: "minecraft:ender_pearl"
+					type: "item"
+				}
+				{
+					id: "199FF4D32A493274"
+					type: "xp"
+					xp: 15
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "1B9D93DEF3186135"
+					item: "systeams:numismatic_boiler"
+					type: "item"
+				}
+			]
+			title: "Numismatic Boiler"
+			x: -1.08d
+			y: 0.9d
+		}
+		{
+			dependencies: ["51DFD80DEDF7AEE1"]
+			description: ["Gems to steam. Everyone hates it."]
+			id: "3467E52987D96A78"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "1A61C5A24C40B0A8"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 32
+					id: "1C3B425F91052141"
+					item: "minecraft:charcoal"
+					type: "item"
+				}
+				{
+					id: "39CD17AD1BE03B19"
+					type: "xp"
+					xp: 15
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "77EAA3B76006B70F"
+					item: "systeams:lapidary_boiler"
+					type: "item"
+				}
+			]
+			title: "Lapidary Boiler"
+			x: -1.08d
+			y: 2.1d
+		}
+		{
+			dependencies: ["51DFD80DEDF7AEE1"]
+			description: ["Leftovers to steam."]
+			id: "757671C568FCA34E"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "7FD8ED05941AE7C3"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "55D5435990A48B0D"
+					item: "minecraft:blaze_powder"
+					type: "item"
+				}
+				{
+					id: "782E1599C4906159"
+					type: "xp"
+					xp: 15
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "5607AF48CAA027DD"
+					item: "systeams:gourmand_boiler"
+					type: "item"
+				}
+			]
+			title: "Gourmand Boiler"
+			x: 0.33d
+			y: 0.9d
+		}
+		{
+			dependencies: ["51DFD80DEDF7AEE1"]
+			description: ["Finally a use for Bane of Arthropods."]
+			id: "7CE32DB67B233DF6"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "3FD114B4E7825CC4"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "5E91957F378F18FC"
+					item: "thermal:apatite"
+					type: "item"
+				}
+				{
+					id: "7C3CD1CEBAAF817B"
+					type: "xp"
+					xp: 15
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "100C46698A91106B"
+					item: "systeams:disenchantment_boiler"
+					type: "item"
+				}
+			]
+			title: "Disenchantment Boiler"
+			x: 0.33d
+			y: 2.1d
+		}
+		{
+			dependencies: ["51DFD80DEDF7AEE1"]
+			description: ["A plain block that burns things. The upgrades are where it gets interesting."]
+			id: "5B43BC8D87AE21DA"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "30E7B887F85A9F08"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "5EFD7D5B1BABC6D0"
+					item: "mysticalagriculture:inferium_essence"
+					type: "item"
+				}
+				{
+					id: "74FB37B8CFB594EA"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "5CC8DBBB801A113C"
+					item: "generatorgalore:copper_generator"
+					type: "item"
+				}
+			]
+			title: "Copper Generator"
+			x: -2.48d
+			y: -4.5d
+		}
+		{
+			dependencies: ["5B43BC8D87AE21DA"]
+			description: ["Upgrade it in place."]
+			id: "70CA75B5F2CEDD07"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "3DF113FFC12BD41A"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "3137996876DAE22B"
+					item: "botania:fertilizer"
+					type: "item"
+				}
+				{
+					id: "79E3FF8C3220B277"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "139995E2F987BB78"
+					item: "generatorgalore:iron_generator"
+					type: "item"
+				}
+			]
+			title: "Iron Generator"
+			x: -0.73d
+			y: -4.5d
+		}
+		{
+			dependencies: ["70CA75B5F2CEDD07"]
+			description: ["Faster burn, bigger output."]
+			id: "34F29F1A24710703"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "511083E50E31CCCE"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "3FDF9C37CD2DE890"
+					item: "minecraft:obsidian"
+					type: "item"
+				}
+				{
+					id: "37129E64BC7D04FE"
+					type: "xp"
+					xp: 15
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "3765908E4B24D9D8"
+					item: "generatorgalore:gold_generator"
+					type: "item"
+				}
+			]
+			title: "Golden Generator"
+			x: -0.73d
+			y: -5.8d
+		}
+		{
+			dependencies: ["70CA75B5F2CEDD07"]
+			description: ["You are basically rich."]
+			id: "13AD78BF27C1A8C6"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "5B269FFFE5EB733A"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "37F0B8ABB1B8F960"
+					item: "minecraft:redstone"
+					type: "item"
+				}
+				{
+					id: "11DE8E5BAD28C3A6"
+					type: "xp"
+					xp: 15
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "7C6BFE6924DCFC7A"
+					item: "generatorgalore:diamond_generator"
+					type: "item"
+				}
+			]
+			title: "Diamond Generator"
+			x: -0.73d
+			y: -3.2d
+		}
+		{
+			dependencies: ["70CA75B5F2CEDD07"]
+			description: ["It runs on food."]
+			id: "32D5C00E807C7DA8"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "727185674AB3D2B4"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "543C3233C96D94AF"
+					item: "thermal:phytogro"
+					type: "item"
+				}
+				{
+					id: "3EB99202DC4541B5"
+					type: "xp"
+					xp: 15
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "368FB88375418367"
+					item: "generatorgalore:culinary_generator"
+					type: "item"
+				}
+			]
+			title: "Culinary Generator"
+			x: 0.53d
+			y: -5.8d
+		}
+		{
+			dependencies: ["70CA75B5F2CEDD07"]
+			description: ["It runs on ender pearls."]
+			id: "7C9CFC506BF300CC"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "5E1B1CEB7EB30B4A"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "173243A08B542726"
+					item: "minecraft:glowstone_dust"
+					type: "item"
+				}
+				{
+					id: "16D56F19905678E9"
+					type: "xp"
+					xp: 15
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "7C8BAB8289D59FB2"
+					item: "generatorgalore:ender_generator"
+					type: "item"
+				}
+			]
+			title: "Ender Generator"
+			x: 0.53d
+			y: -3.2d
+		}
+		{
+			dependencies: ["70CA75B5F2CEDD07"]
+			description: ["It runs on enchanted books."]
+			id: "5604D02F9AA216CC"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "7F9FF8BF2E9CD7D3"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "17A72C6760DCA157"
+					item: "minecraft:golden_carrot"
+					type: "item"
+				}
+				{
+					id: "785841B590FF6529"
+					type: "xp"
+					xp: 15
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "7F0F27182F99F903"
+					item: "generatorgalore:enchantment_generator"
+					type: "item"
+				}
+			]
+			title: "Enchantment Generator"
+			x: 1.78d
+			y: -5.8d
+		}
+		{
+			dependencies: ["70CA75B5F2CEDD07"]
+			description: ["It runs on dragon breath. Late, smelly, powerful."]
+			id: "35AD24BFD5562E9A"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "10B95AC590DA00A0"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "347F3F2D921A7CE3"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+				{
+					id: "77F39B3CF3C9F123"
+					type: "xp"
+					xp: 15
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "1DEABB5EE23F0F59"
+					item: "generatorgalore:halitosis_generator"
+					type: "item"
+				}
+			]
+			title: "Halitosis Generator"
+			x: 1.78d
+			y: -3.2d
+		}
+		{
+			dependencies: ["51DFD80DEDF7AEE1"]
+			description: ["Iron Furnaces: the same furnace, only quicker."]
+			id: "3B34B9508FF82A30"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "1809F1437DAB6110"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "3F11B2D7621A38B2"
+					item: "thermal:sulfur"
+					type: "item"
+				}
+				{
+					id: "701BDE133BFFF003"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "53E4D3DCAA5D0750"
+					item: "ironfurnaces:iron_furnace"
+					type: "item"
+				}
+			]
+			title: "Iron Furnace"
+			x: -2.48d
+			y: 4.5d
+		}
+		{
+			dependencies: ["3B34B9508FF82A30"]
+			description: ["Even quicker."]
+			id: "3670441BE665A23B"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "7E90E5B3EDBDFF01"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "166A85D49389B56F"
+					item: "thermal:niter"
+					type: "item"
+				}
+				{
+					id: "3430ED5066CD94DB"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "7CA27DDE00E86AAF"
+					item: "ironfurnaces:gold_furnace"
+					type: "item"
+				}
+			]
+			title: "Golden Furnace"
+			x: -0.73d
+			y: 4.5d
+		}
+		{
+			dependencies: ["3670441BE665A23B"]
+			description: ["For impatient people."]
+			id: "1FB24B8E61AC1330"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "1E090021A73F2741"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "1E0CE4A2BA3589F2"
+					item: "minecraft:quartz"
+					type: "item"
+				}
+				{
+					id: "7E93061C37D26914"
+					type: "xp"
+					xp: 15
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "3D4F7BC25B33D5E4"
+					item: "ironfurnaces:diamond_furnace"
+					type: "item"
+				}
+			]
+			title: "Diamond Furnace"
+			x: -0.73d
+			y: 3.2d
+		}
+		{
+			dependencies: ["3670441BE665A23B"]
+			description: ["Turns one furnace into six."]
+			id: "14AF2FBC76B5B2C0"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "56354B4CB0163898"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "7895716308B62ED3"
+					item: "minecraft:ender_pearl"
+					type: "item"
+				}
+				{
+					id: "36710174E98EE227"
+					type: "xp"
+					xp: 15
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "506C1D505246B21A"
+					item: "ironfurnaces:augment_factory"
+					type: "item"
+				}
+			]
+			title: "Factory Augment"
+			x: -0.73d
+			y: 5.8d
+		}
+		{
+			dependencies: ["5599BB9C8B2C0DFE"]
+			description: ["A small steam plant can carry you to the first reactor."]
+			id: "37446D209546302A"
+			optional: true
+			rewards: [
+				{
+					count: 10
+					id: "3EBD878C63D60D80"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					id: "1A25E120390548D3"
+					table_id: 1281286974177052916L
+					type: "choice"
+				}
+				{
+					id: "3ED7DA3C1C4491E4"
+					type: "xp"
+					xp: 120
+				}
+			]
+			shape: "hexagon"
+			size: 1.75d
+			tasks: [
+				{
+					id: "10C581AA06DC74F9"
+					item: "systeams:steam_dynamo"
+					count: 2L
+					type: "item"
+				}
+				{
+					id: "3AF60D6C8C8C0A07"
+					item: "systeams:boiler_pipe"
+					count: 4L
+					type: "item"
+				}
+			]
+			title: "Steam Age"
+			x: 4.38d
+			y: -0.3d
+		}
+	]
+	subtitle: ["Water in, a lot more flux out."]
+	title: "Full Steam"
+}

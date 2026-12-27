@@ -1,0 +1,1052 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "reinforced"
+	group: "39C8BB1E3CC54F30"
+	icon: "thermal:upgrade_augment_2"
+	id: "1974DB5A1315C674"
+	order_index: 31
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["70678459954065DE"]
+			description: ["Electrum gears, signalum and hardened glass. Third augment slot included."]
+			id: "3B1AA6F225664BF3"
+			rewards: [
+				{
+					count: 3
+					id: "704D45E045E3FC54"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "1F531DA36DA29CC0"
+					item: "minecraft:slime_ball"
+					type: "item"
+				}
+				{
+					id: "5F9ABE37F47678BA"
+					type: "xp"
+					xp: 40
+				}
+			]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "3ECFB0DE2E6F4AC3"
+					item: "thermal:upgrade_augment_2"
+					count: 2L
+					type: "item"
+				}
+			]
+			title: "Reinforced Kit"
+			x: -7.25d
+			y: 0.6d
+		}
+		{
+			dependencies: ["3B1AA6F225664BF3"]
+			description: ["Pipe liquid redstone into a smelter line and let it run."]
+			id: "372B0AC86EAD6F61"
+			rewards: [
+				{
+					count: 3
+					id: "70B7AC0D354EEF58"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5EB255FF4261B12D"
+					item: "minecraft:lapis_block"
+					type: "item"
+				}
+				{
+					id: "33D7E50908358F70"
+					type: "xp"
+					xp: 40
+				}
+			]
+			size: 1.25d
+			tasks: [
+				{
+					id: "10583289F02E1315"
+					item: "thermal:signalum_ingot"
+					count: 16L
+					type: "item"
+				}
+			]
+			title: "Signalum in Bulk"
+			x: -5.5d
+			y: 0.6d
+		}
+		{
+			dependencies: ["372B0AC86EAD6F61"]
+			description: ["They hum."]
+			id: "529E71014180C87C"
+			rewards: [
+				{
+					count: 3
+					id: "12B7C184D304FA6E"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "1E2875D847F0DB1E"
+					item: "ae2:certus_quartz_crystal"
+					type: "item"
+				}
+				{
+					id: "5098353B6D763CC2"
+					type: "xp"
+					xp: 40
+				}
+			]
+			size: 1.25d
+			tasks: [
+				{
+					id: "54B3AB6B27FDA14B"
+					item: "thermal:signalum_gear"
+					count: 2L
+					type: "item"
+				}
+			]
+			title: "Signalum Gears"
+			x: -3.75d
+			y: 0.6d
+		}
+		{
+			dependencies: ["529E71014180C87C"]
+			description: ["They glow."]
+			id: "333E2DE733D4B1EE"
+			rewards: [
+				{
+					count: 3
+					id: "1862CC9C8C042AB1"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "120F6E207309692B"
+					item: "minecraft:ender_pearl"
+					type: "item"
+				}
+				{
+					id: "38D4596F6A2BE7DD"
+					type: "xp"
+					xp: 40
+				}
+			]
+			size: 1.25d
+			tasks: [
+				{
+					id: "572D96A4C58AA69B"
+					item: "thermal:lumium_gear"
+					count: 2L
+					type: "item"
+				}
+			]
+			title: "Lumium Gears"
+			x: -2.0d
+			y: 0.6d
+		}
+		{
+			dependencies: ["333E2DE733D4B1EE"]
+			description: ["For cables, coils and armour."]
+			id: "7BF4A407AA03DEC6"
+			rewards: [
+				{
+					count: 3
+					id: "1C41885C10ED7685"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "1885E41272780F44"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+				{
+					id: "524B2B368E1218F2"
+					type: "xp"
+					xp: 40
+				}
+			]
+			size: 1.25d
+			tasks: [
+				{
+					id: "7B455E5C17D2A8FF"
+					item: "thermal:signalum_plate"
+					count: 4L
+					type: "item"
+				}
+				{
+					id: "3129B085EF7759CD"
+					item: "thermal:lumium_plate"
+					count: 4L
+					type: "item"
+				}
+			]
+			title: "Heavy Plates"
+			x: -0.25d
+			y: 0.6d
+		}
+		{
+			dependencies: ["7BF4A407AA03DEC6"]
+			description: ["Put a pulverizer, a smelter and a furnace in a row and upgrade all of them."]
+			id: "5E2CBFABCAE604EC"
+			rewards: [
+				{
+					count: 3
+					id: "7D388FF9B7EAA588"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "5AC7150A2E458D0E"
+					item: "minecraft:golden_carrot"
+					type: "item"
+				}
+				{
+					id: "39F2AF88EE24CDE6"
+					type: "xp"
+					xp: 40
+				}
+			]
+			size: 1.25d
+			tasks: [
+				{
+					id: "1F5F0E61185BEEA5"
+					item: "thermal:upgrade_augment_2"
+					count: 4L
+					type: "item"
+				}
+			]
+			title: "Reinforced Line"
+			x: 1.5d
+			y: 0.6d
+		}
+		{
+			dependencies: ["3B1AA6F225664BF3"]
+			description: ["They stack. So does the power bill."]
+			id: "34F20D0EAD66D704"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "7F4403CB1D71DF1C"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "5E0229E92DCECB49"
+					item: "mysticalagriculture:inferium_essence"
+					type: "item"
+				}
+				{
+					id: "19E4671EDB53D291"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "530F57ECAE44DEDF"
+					item: "thermal:machine_speed_augment"
+					count: 2L
+					type: "item"
+				}
+			]
+			title: "Two Speeds"
+			x: -5.35d
+			y: 1.8d
+		}
+		{
+			dependencies: ["3B1AA6F225664BF3"]
+			description: ["Pulverizers love this."]
+			id: "76ADA0A750EDB1CC"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "7FDC20BCA8425BD1"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "3A7FB02C67D8F86A"
+					item: "minecraft:redstone_block"
+					type: "item"
+				}
+				{
+					id: "3FA67D24751CF11B"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "1DA3345B1CBE3ABE"
+					item: "thermal:machine_output_augment"
+					count: 2L
+					type: "item"
+				}
+			]
+			title: "Two Outputs"
+			x: -5.35d
+			y: 3.0d
+		}
+		{
+			dependencies: ["3B1AA6F225664BF3"]
+			description: ["More items for every operation."]
+			id: "767E84134095B550"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "784C23644006BED7"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "7AF5948E107C4B4E"
+					item: "minecraft:glowstone"
+					type: "item"
+				}
+				{
+					id: "3E707B0995189F58"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "74920AC6F1EDB970"
+					item: "thermal_parallel:argument_parallel_2"
+					type: "item"
+				}
+			]
+			title: "Parallel Two"
+			x: -3.95d
+			y: 1.8d
+		}
+		{
+			dependencies: ["3B1AA6F225664BF3"]
+			description: ["A side path of upgrades that ends far above resonant."]
+			id: "727626E3E99590AF"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "7D737BF3C18EE71A"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "3CEDABBABFF3BFA5"
+					item: "thermal:cinnabar"
+					type: "item"
+				}
+				{
+					id: "135EEE66B37E695F"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "7C563E02785ABA07"
+					item: "thermalendergy:endergy_upgrade_1"
+					type: "item"
+				}
+			]
+			title: "Endergy Kit"
+			x: -3.95d
+			y: 3.0d
+		}
+		{
+			dependencies: ["3B1AA6F225664BF3"]
+			description: ["The heart of the endergy path."]
+			id: "3254E491C8860DF1"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "585789A05A3A6ECF"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5946AED4AFB65B03"
+					item: "minecraft:blaze_rod"
+					type: "item"
+				}
+				{
+					id: "5622558D565C2B45"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "11B36FA96925EF2C"
+					item: "thermalendergy:vibrating_core"
+					type: "item"
+				}
+			]
+			title: "Vibrating Core"
+			x: -2.55d
+			y: 1.8d
+		}
+		{
+			dependencies: ["3B1AA6F225664BF3"]
+			description: ["Devices reach further."]
+			id: "135CE661D644E4AD"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "1E864748736C66FD"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 32
+					id: "7E7B35B691C8C3DB"
+					item: "minecraft:quartz"
+					type: "item"
+				}
+				{
+					id: "3BA6550B6FCD3FE2"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "111A66788F329B0E"
+					item: "thermal:area_radius_augment"
+					type: "item"
+				}
+			]
+			title: "Range Augment"
+			x: -2.55d
+			y: 3.0d
+		}
+		{
+			dependencies: ["372B0AC86EAD6F61"]
+			description: ["Thermal Extra adds its own line of alloys. This is the first."]
+			id: "319B43694C6FA797"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "530264457AE1166C"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "70D26E6AA3838C1F"
+					item: "ae2:sky_stone_block"
+					type: "item"
+				}
+				{
+					id: "13D0AC2F0A2897BC"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "75402BC354D68521"
+					item: "thermal_extra:soul_infused_ingot"
+					count: 4L
+					type: "item"
+				}
+			]
+			title: "Soul Infused Metal"
+			x: -3.6d
+			y: -0.6d
+		}
+		{
+			dependencies: ["319B43694C6FA797"]
+			description: ["The second. Shells were harmed."]
+			id: "3EAB957264C8AC3C"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "3F07D94623DEFFEF"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5AEF384046D1EB9E"
+					item: "mysticalagriculture:mystical_fertilizer"
+					type: "item"
+				}
+				{
+					id: "32A3EB6DF56F0339"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "38D1047ADDA083D5"
+					item: "thermal_extra:shellite_ingot"
+					count: 2L
+					type: "item"
+				}
+			]
+			title: "Shellite"
+			x: -1.85d
+			y: -0.6d
+		}
+		{
+			dependencies: ["3EAB957264C8AC3C"]
+			description: ["The third. It wants both."]
+			id: "70B83EB5E128ABB8"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "59A77F4125D00604"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "76D331381DDA2333"
+					item: "minecraft:slime_ball"
+					type: "item"
+				}
+				{
+					id: "3B627122E362DE72"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "7A7C8C8213B11A6A"
+					item: "thermal_extra:twinite_ingot"
+					count: 2L
+					type: "item"
+				}
+			]
+			title: "Twinite"
+			x: -0.1d
+			y: -0.6d
+		}
+		{
+			dependencies: ["70B83EB5E128ABB8"]
+			description: ["Every alloy comes with its own augments."]
+			id: "34DC358737B93870"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "7946452705FAA162"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5BD55F08A6CEC848"
+					item: "minecraft:lapis_block"
+					type: "item"
+				}
+				{
+					id: "12706BCFE83D7E01"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "7EE2C4F1C39D0AEC"
+					item: "thermal_extra:soul_infused_rf_coil_augment"
+					type: "item"
+				}
+			]
+			title: "Soul Coil"
+			x: -0.1d
+			y: -1.9d
+		}
+		{
+			dependencies: ["7BF4A407AA03DEC6"]
+			description: ["Electrum that remembers being charged. Fill it with liquid redstone."]
+			id: "320EDB346CEABEB5"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "16B124F8D3CF78AC"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "798FD49EAAF3B50F"
+					item: "ae2:certus_quartz_crystal"
+					type: "item"
+				}
+				{
+					id: "7636976FA0ECC1B5"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "3470DEEB90909B68"
+					item: "redstone_arsenal:flux_ingot"
+					count: 4L
+					type: "item"
+				}
+			]
+			title: "Flux-Infused Metal"
+			x: 1.65d
+			y: 1.8d
+		}
+		{
+			dependencies: ["320EDB346CEABEB5"]
+			description: ["A diamond with the same idea."]
+			id: "3B8426CEC5FA7D9B"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "74D4D88B59E87EF1"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "583BE83D53EB6DC6"
+					item: "minecraft:ender_pearl"
+					type: "item"
+				}
+				{
+					id: "1C1BCBC2B079CC44"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "560C418BDE254D73"
+					item: "redstone_arsenal:flux_gem"
+					count: 2L
+					type: "item"
+				}
+			]
+			title: "Flux Crystal"
+			x: 3.4d
+			y: 1.8d
+		}
+		{
+			dependencies: ["3B8426CEC5FA7D9B"]
+			description: ["It has an empowered mode. Try it on a wall you do not need."]
+			id: "113C62244E925D24"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "32EB1A4C2E3E8225"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "7E5FEA9DDF3C0AF5"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+				{
+					id: "1A34146C1B56BCA0"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "77BC9BD33516215A"
+					item: {
+						Count: 1b
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "redstone_arsenal:flux_pickaxe"
+								}
+								{
+									Count: 1b
+									id: "redstone_arsenal:flux_hammer"
+								}
+							]
+						}
+					}
+					title: "Any of These"
+					type: "item"
+				}
+			]
+			title: "Fluxed Pickaxe"
+			x: 3.4d
+			y: 0.5d
+		}
+		{
+			dependencies: ["3B8426CEC5FA7D9B"]
+			description: ["A sword with a battery."]
+			id: "798078FF283B033C"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "1E531E0890745791"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "37C2DB7670549272"
+					item: "minecraft:golden_carrot"
+					type: "item"
+				}
+				{
+					id: "3400A5A8053ABE95"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "705205B189EA39D4"
+					item: "redstone_arsenal:flux_sword"
+					type: "item"
+				}
+			]
+			title: "Fluxed Sword"
+			x: 3.4d
+			y: 3.1d
+		}
+		{
+			dependencies: ["3B8426CEC5FA7D9B"]
+			description: ["It eats flux instead of durability."]
+			id: "3819F8872009D748"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "37458104E3A16249"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "51DBEBCACE7E7ACC"
+					item: "mysticalagriculture:inferium_essence"
+					type: "item"
+				}
+				{
+					id: "531362500745D786"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "712E7376E75BED4F"
+					item: {
+						Count: 1b
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "redstone_arsenal:flux_chestplate"
+								}
+								{
+									Count: 1b
+									id: "redstone_arsenal:flux_helmet"
+								}
+								{
+									Count: 1b
+									id: "redstone_arsenal:flux_leggings"
+								}
+								{
+									Count: 1b
+									id: "redstone_arsenal:flux_boots"
+								}
+							]
+						}
+					}
+					title: "Any of These"
+					type: "item"
+				}
+			]
+			title: "Fluxed Armour"
+			x: 4.65d
+			y: 0.5d
+		}
+		{
+			dependencies: ["3B8426CEC5FA7D9B"]
+			description: ["Fly on electricity."]
+			id: "5FBE3A7672688C9A"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "34793B80BCC6B9B2"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5768B21289461A42"
+					item: "minecraft:redstone_block"
+					type: "item"
+				}
+				{
+					id: "375AD6FB3EDC33FE"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "549241E50CCF5432"
+					item: "redstone_arsenal:flux_elytra"
+					type: "item"
+				}
+			]
+			title: "Fluxed Elytra"
+			x: 4.65d
+			y: 3.1d
+		}
+		{
+			dependencies: ["3B1AA6F225664BF3"]
+			description: ["Ex Machinis. The sieve you started with, now on electricity."]
+			id: "7F05F9A7FFD96E93"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "703F3467AC798311"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "7086FBB31CFD1EEB"
+					item: "minecraft:glowstone"
+					type: "item"
+				}
+				{
+					id: "55B0986C88BBFD92"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "7A560D01D85640F8"
+					item: "exmachinis:flux_sieve"
+					type: "item"
+				}
+			]
+			title: "Flux Sieve"
+			x: -5.35d
+			y: -1.8d
+		}
+		{
+			dependencies: ["7F05F9A7FFD96E93"]
+			description: ["Cobble to dust without a stop."]
+			id: "322245F2F36F9A18"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "3CD90A81D2A55F44"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "1DEDD3A292BD2B8B"
+					item: "thermal:cinnabar"
+					type: "item"
+				}
+				{
+					id: "5D54B7E7AF5EA1DE"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "5F28247129A10331"
+					item: "redstone_arsenal:flux_hammer"
+					type: "item"
+				}
+			]
+			title: "Flux Hammer"
+			x: -3.6d
+			y: -1.8d
+		}
+		{
+			dependencies: ["322245F2F36F9A18"]
+			description: ["Chunks into ore blocks."]
+			id: "1137D95685837845"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "3CF15D2E054CBFC8"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "39F80C8A3350CCD7"
+					item: "minecraft:blaze_rod"
+					type: "item"
+				}
+				{
+					id: "12467002970A2355"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "5DB351C71972B78C"
+					item: "exmachinis:flux_compactor"
+					type: "item"
+				}
+			]
+			title: "Flux Compactor"
+			x: -1.85d
+			y: -1.8d
+		}
+		{
+			dependencies: ["1137D95685837845"]
+			description: ["Efficiency, speed and bulk."]
+			id: "1069EC7D89251232"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "3C0E33B0C90324F2"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 32
+					id: "510F6EA8B5975B42"
+					item: "minecraft:quartz"
+					type: "item"
+				}
+				{
+					id: "51AB31C3810B2768"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "3EFEE968D762B7F2"
+					item: "exmachinis:gold_upgrade"
+					count: 2L
+					type: "item"
+				}
+			]
+			title: "Sieve Upgrades"
+			x: -1.85d
+			y: -3.1d
+		}
+		{
+			dependencies: [
+				"5E2CBFABCAE604EC"
+				"7BF4A407AA03DEC6"
+			]
+			description: [
+				"Signalum is the metal of the Digital Core."
+				""
+				"&7Opens: First Reactor&r"
+			]
+			id: "395507C7BEBA901F"
+			rewards: [
+				{
+					count: 10
+					id: "18DF26E5886CAF1E"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					id: "73BAABD3247D753F"
+					table_id: 3806638009867032530L
+					type: "choice"
+				}
+				{
+					id: "594A7AE3FB8A612C"
+					type: "xp"
+					xp: 160
+				}
+			]
+			shape: "hexagon"
+			size: 1.75d
+			tasks: [
+				{
+					id: "37DDBC98C095A889"
+					item: "thermal:upgrade_augment_2"
+					count: 4L
+					type: "item"
+				}
+				{
+					id: "7AF20E10CC640315"
+					item: "thermal:signalum_ingot"
+					count: 16L
+					type: "item"
+				}
+				{
+					id: "73421D5BEEC134FF"
+					item: "thermal:lumium_ingot"
+					count: 8L
+					type: "item"
+				}
+			]
+			title: "Well Armed"
+			x: 7.25d
+			y: 0.6d
+		}
+	]
+	subtitle: ["The same machines, twice as good."]
+	title: "★ Reinforced"
+}

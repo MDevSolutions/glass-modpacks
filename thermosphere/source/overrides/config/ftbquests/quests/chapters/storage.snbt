@@ -1,0 +1,1303 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "storage"
+	group: "7CAADF4AD9502F37"
+	icon: "sophisticatedstorage:controller"
+	id: "536506238C8DB822"
+	order_index: 9
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["1B274BFF71B65137"]
+			description: [
+				"Sorting early saves hours later."
+				""
+				"&7This chapter is optional.&r"
+			]
+			id: "1C308A62657F5548"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "585A91FC945DE4DE"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "31FAC25518D5D51E"
+					item: "minecraft:cooked_beef"
+					type: "item"
+				}
+				{
+					id: "728C300B3E67F197"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "3A35C64438E34F17"
+					item: "sophisticatedstorage:chest"
+					count: 2L
+					type: "item"
+				}
+			]
+			title: "Chest Number One"
+			x: -5.67d
+			y: -1.2d
+		}
+		{
+			dependencies: ["1C308A62657F5548"]
+			description: ["Upgradeable, stackable and they show what is inside."]
+			id: "5D71623A98A661FB"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "1AB46D00FE67AD12"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "194F365B3499CD79"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+				{
+					id: "536BEC308446BF15"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "3A1BA95FA11A8972"
+					item: "sophisticatedstorage:barrel"
+					type: "item"
+				}
+			]
+			title: "Better Barrels"
+			x: -3.92d
+			y: -1.2d
+		}
+		{
+			dependencies: ["5D71623A98A661FB"]
+			description: ["You can upgrade in place. Nothing falls out."]
+			id: "3B1F993CBD221FBC"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "3BE5646FE707A453"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "7088E97721AF93F7"
+					item: "minecraft:quartz"
+					type: "item"
+				}
+				{
+					id: "1973207C67694C8D"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "3DD28E582EB024C3"
+					item: {
+						Count: 1b
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "sophisticatedstorage:iron_barrel"
+								}
+								{
+									Count: 1b
+									id: "sophisticatedstorage:iron_chest"
+								}
+							]
+						}
+					}
+					title: "Any of These"
+					type: "item"
+				}
+			]
+			title: "Iron Storage"
+			x: -2.17d
+			y: -1.2d
+		}
+		{
+			dependencies: ["3B1F993CBD221FBC"]
+			description: ["More rows, more upgrade slots."]
+			id: "3FD1A3CB8CA6A5A9"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "5174AA0122077DA3"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "51F5675AE6686BAB"
+					item: "minecraft:bone_meal"
+					type: "item"
+				}
+				{
+					id: "349BF671BADE4BFA"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "3834DBF342EE2177"
+					item: {
+						Count: 1b
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "sophisticatedstorage:gold_barrel"
+								}
+								{
+									Count: 1b
+									id: "sophisticatedstorage:gold_chest"
+								}
+							]
+						}
+					}
+					title: "Any of These"
+					type: "item"
+				}
+			]
+			title: "Golden Storage"
+			x: -0.42d
+			y: -1.2d
+		}
+		{
+			dependencies: ["3FD1A3CB8CA6A5A9"]
+			description: ["At this point it holds a small country."]
+			id: "76D9CEFA2A35DA1E"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "5D401858452D50C9"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "3F7ED76DD6B45669"
+					item: "create:shaft"
+					type: "item"
+				}
+				{
+					id: "1132D86679C9D686"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "37D39D0605499E7B"
+					item: {
+						Count: 1b
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "sophisticatedstorage:diamond_barrel"
+								}
+								{
+									Count: 1b
+									id: "sophisticatedstorage:diamond_chest"
+								}
+							]
+						}
+					}
+					title: "Any of These"
+					type: "item"
+				}
+			]
+			title: "Diamond Storage"
+			x: 1.33d
+			y: -1.2d
+		}
+		{
+			dependencies: ["76D9CEFA2A35DA1E"]
+			description: ["Connects everything it touches. Double-click to dump your whole inventory."]
+			id: "5B104F7260FE7C79"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "38EF9618304AAB7C"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "16FF17D9F2977EC7"
+					item: "minecraft:paper"
+					type: "item"
+				}
+				{
+					id: "1EEF91643E2930AB"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "14EC98B7F905C488"
+					item: "sophisticatedstorage:controller"
+					type: "item"
+				}
+			]
+			title: "Storage Controller"
+			x: 3.08d
+			y: -1.2d
+		}
+		{
+			dependencies: ["5B104F7260FE7C79"]
+			description: ["Link distant storage to the controller."]
+			id: "53BD0E1124F620BF"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "52C6C09D5678C878"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "330B5C7FDC1584D9"
+					item: "minecraft:leather"
+					type: "item"
+				}
+				{
+					id: "530A64B6F8508075"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "7531F279FF925ECA"
+					item: "sophisticatedstorage:storage_link"
+					count: 2L
+					type: "item"
+				}
+			]
+			title: "Labels"
+			x: 3.08d
+			y: -2.5d
+		}
+		{
+			dependencies: ["5B104F7260FE7C79"]
+			description: ["Match the barrels to your walls."]
+			id: "73E3E50CFCA81988"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "7902D70AEE556454"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "1C8A9DE60A03CD2E"
+					item: "minecraft:charcoal"
+					type: "item"
+				}
+				{
+					id: "1759C6C96B0DBBAF"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "7D321D6EAC28F9DF"
+					item: "sophisticatedstorage:paintbrush"
+					type: "item"
+				}
+			]
+			title: "Paint Job"
+			x: 3.08d
+			y: 0.1d
+		}
+		{
+			dependencies: ["5D71623A98A661FB"]
+			description: ["Every upgrade starts here."]
+			id: "52484DC8D946DEE6"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "3BBA306B8D1D0D8E"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "598390EA037D6105"
+					item: "minecraft:slime_ball"
+					type: "item"
+				}
+				{
+					id: "53D74BA72F12965B"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "31F5A4CD58B1D135"
+					item: "sophisticatedstorage:upgrade_base"
+					type: "item"
+				}
+			]
+			title: "Upgrade Base"
+			x: -2.02d
+			y: 1.2d
+		}
+		{
+			dependencies: ["52484DC8D946DEE6"]
+			description: ["Doubles every slot. There are more tiers."]
+			id: "398F556CD301BF98"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "56578F7B435FC47F"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 32
+					id: "7997DC30ADD4958E"
+					item: "minecraft:oak_planks"
+					type: "item"
+				}
+				{
+					id: "352C03894B64BC5E"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "37FEC2F534FBD12D"
+					item: "sophisticatedstorage:stack_upgrade_tier_1"
+					type: "item"
+				}
+			]
+			title: "Stack Upgrade"
+			x: -2.02d
+			y: -0.1d
+		}
+		{
+			dependencies: ["52484DC8D946DEE6"]
+			description: ["Set it to void the overflow only. Trust me."]
+			id: "7E07F2E41A77E180"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "36FF547C698A72C3"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "7C20DF78F46DFBE0"
+					item: "minecraft:lapis_lazuli"
+					type: "item"
+				}
+				{
+					id: "72E893CD9603ED23"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "3BBA0DD4D94B0335"
+					item: "sophisticatedstorage:void_upgrade"
+					type: "item"
+				}
+			]
+			title: "Void Upgrade"
+			x: -2.02d
+			y: 2.5d
+		}
+		{
+			dependencies: ["52484DC8D946DEE6"]
+			description: ["Nuggets to ingots to blocks, without you."]
+			id: "74A670EA761677D8"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "7F3893A135909766"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "797CC3BEC8D4AF8A"
+					item: "minecraft:amethyst_shard"
+					type: "item"
+				}
+				{
+					id: "5A0380F72895B4DB"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "17EB905739972A82"
+					item: "sophisticatedstorage:compacting_upgrade"
+					type: "item"
+				}
+			]
+			title: "Compacting"
+			x: -0.77d
+			y: -0.1d
+		}
+		{
+			dependencies: ["52484DC8D946DEE6"]
+			description: ["It pulls and pushes to its neighbours."]
+			id: "1369BB323B9136C6"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "709898E0E230656B"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "1CEA539E065B4F4C"
+					item: "create:andesite_alloy"
+					type: "item"
+				}
+				{
+					id: "756B9F44AA0D787F"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "7A4F91510032E18A"
+					item: "sophisticatedstorage:hopper_upgrade"
+					type: "item"
+				}
+			]
+			title: "Hopper Upgrade"
+			x: -0.77d
+			y: 2.5d
+		}
+		{
+			dependencies: ["52484DC8D946DEE6"]
+			description: ["Place it next to a farm."]
+			id: "51EC6A7BC7F7AAAD"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "79DCC3C573CE8996"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 18
+					id: "5CEECF81576D9064"
+					item: "minecraft:iron_nugget"
+					type: "item"
+				}
+				{
+					id: "75FE15E9DEFCFB4A"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "34095B5D20D15A4D"
+					item: "sophisticatedstorage:magnet_upgrade"
+					type: "item"
+				}
+			]
+			title: "Pickup and Magnet"
+			x: 0.48d
+			y: -0.1d
+		}
+		{
+			dependencies: ["1C308A62657F5548"]
+			description: ["You will never leave the island without it."]
+			id: "798C424496E54990"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "7A06F9BA7F804742"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "18FBAAD96213D640"
+					item: "minecraft:redstone"
+					type: "item"
+				}
+				{
+					id: "14A1F84FD5CC6502"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "7630305645B8A7C1"
+					item: "sophisticatedbackpacks:backpack"
+					type: "item"
+				}
+			]
+			title: "Backpack"
+			x: -3.77d
+			y: -3.6d
+		}
+		{
+			dependencies: ["798C424496E54990"]
+			description: ["Keep upgrading the same one. It keeps its content."]
+			id: "7E68CC090D1F890B"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "7424415899210F21"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "3A738515484EAC4B"
+					item: "minecraft:dried_kelp"
+					type: "item"
+				}
+				{
+					id: "566DFC2397CAEB59"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "1134FDFDFEB9762F"
+					item: "sophisticatedbackpacks:iron_backpack"
+					type: "item"
+				}
+			]
+			title: "Iron Backpack"
+			x: -2.02d
+			y: -3.6d
+		}
+		{
+			dependencies: ["7E68CC090D1F890B"]
+			description: ["Room for bad decisions."]
+			id: "720834EFEE3AA577"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "58F3D005963EBD0B"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "38AA7B65667F03EE"
+					item: "minecraft:cooked_beef"
+					type: "item"
+				}
+				{
+					id: "77C2C422CBF67577"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "1A5D264AA9FB0584"
+					item: "sophisticatedbackpacks:gold_backpack"
+					type: "item"
+				}
+			]
+			title: "Golden Backpack"
+			x: -0.27d
+			y: -3.6d
+		}
+		{
+			dependencies: ["720834EFEE3AA577"]
+			description: ["Stop walking over things."]
+			id: "55CF86B5C6B22438"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "1123730800D2E0FA"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5922BD4436D2E551"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+				{
+					id: "1AD661CC094D4690"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "52CFB9A14754AD29"
+					item: "sophisticatedbackpacks:magnet_upgrade"
+					type: "item"
+				}
+			]
+			title: "Magnet"
+			x: -0.27d
+			y: -4.9d
+		}
+		{
+			dependencies: ["720834EFEE3AA577"]
+			description: ["The backpack feeds you. Let that sink in."]
+			id: "1A0A4B7E63FA301D"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "1F6211C0C00FC772"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "59469DD60933124A"
+					item: "minecraft:quartz"
+					type: "item"
+				}
+				{
+					id: "3DAC52C91071BA14"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "7CE852C2C87CD3A6"
+					item: "sophisticatedbackpacks:feeding_upgrade"
+					type: "item"
+				}
+			]
+			title: "Feeding"
+			x: -0.27d
+			y: -2.3d
+		}
+		{
+			dependencies: ["720834EFEE3AA577"]
+			description: ["Sneak-click a chest to refill your blocks."]
+			id: "16C5B75903CDF823"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "1CA4EA0E080B5FA2"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "7BE4B6529280572A"
+					item: "minecraft:bone_meal"
+					type: "item"
+				}
+				{
+					id: "18B83124EFA7820B"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "3912A4ECD092C2A9"
+					item: "sophisticatedbackpacks:restock_upgrade"
+					type: "item"
+				}
+			]
+			title: "Restock"
+			x: 0.98d
+			y: -4.9d
+		}
+		{
+			dependencies: ["720834EFEE3AA577"]
+			description: ["A workbench in your bag."]
+			id: "10B486FEBDC4C97D"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "55D5CB2DCEA2C6BF"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "75D45CFDA02B0D4B"
+					item: "create:shaft"
+					type: "item"
+				}
+				{
+					id: "1EE4D9FF00A6A101"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "17B7E4D8CA0F7B8B"
+					item: "sophisticatedbackpacks:crafting_upgrade"
+					type: "item"
+				}
+			]
+			title: "Crafting"
+			x: 0.98d
+			y: -2.3d
+		}
+		{
+			dependencies: ["720834EFEE3AA577"]
+			description: ["A bucket on your back, but better."]
+			id: "13FE8B0FE2CF3EEE"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "398424C6982AA796"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "74244D30A649405F"
+					item: "minecraft:paper"
+					type: "item"
+				}
+				{
+					id: "5D05482BAFBEBC4A"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "1E0E59633F97FAC1"
+					item: "sophisticatedbackpacks:tank_upgrade"
+					type: "item"
+				}
+			]
+			title: "Backpack Tank"
+			x: 2.23d
+			y: -4.9d
+		}
+		{
+			dependencies: ["1C308A62657F5548"]
+			description: ["One item type, a lot of it. Perfect for cobblestone."]
+			id: "3DAB9EF74986AFEA"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "1D853F496ECF1682"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "31A7B43882DFFF1E"
+					item: "minecraft:leather"
+					type: "item"
+				}
+				{
+					id: "3871583258F15F97"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "7541EC8474CD6643"
+					item: {
+						Count: 1b
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "functionalstorage:oak_1"
+								}
+								{
+									Count: 1b
+									id: "functionalstorage:oak_2"
+								}
+								{
+									Count: 1b
+									id: "functionalstorage:oak_4"
+								}
+							]
+						}
+					}
+					title: "Any of These"
+					type: "item"
+				}
+			]
+			title: "Drawers"
+			x: -3.77d
+			y: 4.8d
+		}
+		{
+			dependencies: ["3DAB9EF74986AFEA"]
+			description: ["Shows the same metal in three forms."]
+			id: "5C768DBBD7CE4938"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "3C72E32CA6DF82C5"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "5D5AFA251B942A6D"
+					item: "minecraft:charcoal"
+					type: "item"
+				}
+				{
+					id: "72318BBA7BAAB150"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "16188BF7A2F954AF"
+					item: "functionalstorage:compacting_drawer"
+					type: "item"
+				}
+			]
+			title: "Compacting Drawer"
+			x: -2.02d
+			y: 4.8d
+		}
+		{
+			dependencies: ["5C768DBBD7CE4938"]
+			description: ["One block that reaches every drawer nearby."]
+			id: "51A21969581F84CA"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "7E6EE578CF51D069"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "18AC727E8614AB01"
+					item: "minecraft:slime_ball"
+					type: "item"
+				}
+				{
+					id: "379E1325E5B8F8AA"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "7BDCC20EC7FB6A73"
+					item: "functionalstorage:storage_controller"
+					type: "item"
+				}
+			]
+			title: "Drawer Controller"
+			x: -0.27d
+			y: 4.8d
+		}
+		{
+			dependencies: ["51A21969581F84CA"]
+			description: ["Same idea, for liquids."]
+			id: "5016D8374F77D642"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "5BA0B6749F4B1ECF"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 32
+					id: "7E45D389E6F9A527"
+					item: "minecraft:oak_planks"
+					type: "item"
+				}
+				{
+					id: "712ED735A7A96C6E"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "7832CEAE7150A58F"
+					item: "functionalstorage:fluid_1"
+					type: "item"
+				}
+			]
+			title: "Fluid Drawer"
+			x: -0.27d
+			y: 3.5d
+		}
+		{
+			dependencies: ["51A21969581F84CA"]
+			description: ["Picks up items in front of the drawer."]
+			id: "525E65B4D593830D"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "3D9B498E04716498"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "55510785A486C7F9"
+					item: "minecraft:lapis_lazuli"
+					type: "item"
+				}
+				{
+					id: "1DDE114EFACC4609"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "1EC8F5638BDBB25F"
+					item: "functionalstorage:collector_upgrade"
+					type: "item"
+				}
+			]
+			title: "Collector"
+			x: -0.27d
+			y: 6.1d
+		}
+		{
+			dependencies: ["1C308A62657F5548"]
+			description: ["Place one on every island. Teleporting costs a little experience."]
+			id: "13D882A61D0C55E8"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "76AAA0ED74846166"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "3F175A9F02AF17F1"
+					item: "minecraft:amethyst_shard"
+					type: "item"
+				}
+				{
+					id: "76DF822E2E3A52CE"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "364FDD544701EBF7"
+					item: "waystones:waystone"
+					type: "item"
+				}
+			]
+			title: "Waystone"
+			x: -3.77d
+			y: -4.8d
+		}
+		{
+			dependencies: ["13D882A61D0C55E8"]
+			description: ["One read and you are home."]
+			id: "3D82A1FB65223D83"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "59F46D5857DA8C36"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "13359BC8EE3CF5FB"
+					item: "create:andesite_alloy"
+					type: "item"
+				}
+				{
+					id: "74625F8DEFA70F51"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "324B2F7479556568"
+					item: "waystones:return_scroll"
+					type: "item"
+				}
+			]
+			title: "Return Scroll"
+			x: -3.77d
+			y: -6.1d
+		}
+		{
+			dependencies: ["13D882A61D0C55E8"]
+			description: ["Colour coded and shared. The best early item transport there is."]
+			id: "54E2CB66A2C6CA30"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "1D833E122ECA28B9"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 18
+					id: "3EE5552EBCE89233"
+					item: "minecraft:iron_nugget"
+					type: "item"
+				}
+				{
+					id: "306C375B20807222"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "5010F2C54985784A"
+					item: "enderchests:ender_chest"
+					type: "item"
+				}
+			]
+			title: "Ender Chest"
+			x: -2.02d
+			y: -4.8d
+		}
+		{
+			dependencies: ["54E2CB66A2C6CA30"]
+			description: ["The same trick for fluids."]
+			id: "1AFA5101AE2417EA"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "5A61F446D47329C0"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "3119DC5CBC80C546"
+					item: "minecraft:redstone"
+					type: "item"
+				}
+				{
+					id: "36DB1B3D8A2AECF1"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "5704EAAA531D0D86"
+					item: "endertanks:ender_tank"
+					type: "item"
+				}
+			]
+			title: "Ender Tank"
+			x: -2.02d
+			y: -6.1d
+		}
+		{
+			dependencies: ["1C308A62657F5548"]
+			description: ["For the hundredth stack of seeds."]
+			id: "3E5FB5C7B872F0C1"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "37742CFBA9D12166"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "3759A8C2FFF1F666"
+					item: "minecraft:dried_kelp"
+					type: "item"
+				}
+				{
+					id: "34B9D63744624DFD"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "5DC0B24304AA8B9A"
+					item: "trashcans:item_trash_can"
+					type: "item"
+				}
+			]
+			title: "Trash Can"
+			x: -3.77d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1C308A62657F5548"]
+			description: ["Extends any surface. Platforms take seconds."]
+			id: "3D5B0E13250DCE16"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "3BF3D569B45BB387"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "7195C6726957F295"
+					item: "minecraft:cooked_beef"
+					type: "item"
+				}
+				{
+					id: "782A32FAAF7731F7"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "796B40E49C0319DA"
+					item: "constructionwand:stone_wand"
+					type: "item"
+				}
+			]
+			title: "Building Wand"
+			x: -3.77d
+			y: 1.2d
+		}
+		{
+			dependencies: [
+				"3B1F993CBD221FBC"
+				"7E68CC090D1F890B"
+			]
+			description: ["You know where things are. That puts you ahead of most players."]
+			id: "3BA55C3CFC824847"
+			optional: true
+			rewards: [
+				{
+					count: 10
+					id: "707EF06BA59CBC72"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					id: "7C564261FB206A2F"
+					table_id: 3967165335198831980L
+					type: "choice"
+				}
+				{
+					id: "59B7D605AC3F34F1"
+					type: "xp"
+					xp: 80
+				}
+			]
+			shape: "hexagon"
+			size: 1.75d
+			tasks: [
+				{
+					id: "37CF8E30A740BC93"
+					item: "minecraft:iron_ingot"
+					count: 16L
+					type: "item"
+				}
+			]
+			title: "Organised"
+			x: 5.67d
+			y: -2.4d
+		}
+	]
+	subtitle: ["A place for sixteen kinds of cobblestone."]
+	title: "Everything in Its Place"
+}

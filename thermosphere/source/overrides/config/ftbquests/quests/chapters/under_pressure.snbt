@@ -1,0 +1,1794 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "under_pressure"
+	group: "39C8BB1E3CC54F30"
+	icon: "pneumaticcraft:pressure_chamber_wall"
+	id: "35491D6A5F948BB0"
+	order_index: 30
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["70678459954065DE"]
+			description: [
+				"Blow up some iron. Put the ingots on the ground, add TNT, move back."
+				""
+				"&7This chapter is optional.&r"
+			]
+			id: "1878A1A88C33A3FB"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "7B1A62A3504D087C"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "5C3C41461BD90F04"
+					item: "minecraft:slime_ball"
+					type: "item"
+				}
+				{
+					id: "1518D284B511FA8E"
+					type: "xp"
+					xp: 40
+				}
+			]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "7EBB0FBDD5C142F3"
+					item: "pneumaticcraft:ingot_iron_compressed"
+					count: 16L
+					type: "item"
+				}
+			]
+			title: "Compressed Iron"
+			x: -12.03d
+			y: -1.2d
+		}
+		{
+			dependencies: ["1878A1A88C33A3FB"]
+			description: ["Burns furnace fuel and makes pressure. Goes to five bar, then it leaks, then it explodes."]
+			id: "5475DC3E355BDEFE"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "7B5F890D8BDC4897"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "31C4DB9CC0E9BBC1"
+					item: "minecraft:lapis_block"
+					type: "item"
+				}
+				{
+					id: "105F2600E2074087"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "1E430ED62C899343"
+					item: "pneumaticcraft:air_compressor"
+					type: "item"
+				}
+			]
+			title: "Air Compressor"
+			x: -10.28d
+			y: -1.2d
+		}
+		{
+			dependencies: ["5475DC3E355BDEFE"]
+			description: ["An open end hisses."]
+			id: "752009FE8332C8E9"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "13EE8BC237EE982D"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "5FFDD4E863D2429F"
+					item: "ae2:certus_quartz_crystal"
+					type: "item"
+				}
+				{
+					id: "14FB1EB1B8EB4E52"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "33E53F9A4C38C16B"
+					item: "pneumaticcraft:pressure_tube"
+					count: 8L
+					type: "item"
+				}
+			]
+			title: "Pressure Tubes"
+			x: -8.53d
+			y: -1.2d
+		}
+		{
+			dependencies: ["752009FE8332C8E9"]
+			description: ["Look at pressure before pressure looks at you."]
+			id: "7BDD0E188E387766"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "122FA02CD7C86995"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "1B6F918F498C5702"
+					item: "minecraft:ender_pearl"
+					type: "item"
+				}
+				{
+					id: "161F91C16993491A"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "59BCF9FED865C2A9"
+					item: "pneumaticcraft:manometer"
+					type: "item"
+				}
+			]
+			title: "Manometer"
+			x: -6.78d
+			y: -1.2d
+		}
+		{
+			dependencies: ["7BDD0E188E387766"]
+			description: ["One in every system. This is not a suggestion."]
+			id: "1A5AC76E742B05FC"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "7F98AF13380EA1C4"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "18211A7619F3A319"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+				{
+					id: "7AD0893A142C6FCA"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "7292E1CBFF848A5C"
+					item: "pneumaticcraft:safety_tube_module"
+					type: "item"
+				}
+			]
+			title: "Safety Valve"
+			x: -5.03d
+			y: -1.2d
+		}
+		{
+			dependencies: ["1A5AC76E742B05FC"]
+			description: ["More room for air."]
+			id: "1335B54C75718FA7"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "7CA29287698F0BB4"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "10A2195F42AD0FE6"
+					item: "minecraft:golden_carrot"
+					type: "item"
+				}
+				{
+					id: "73DF305E8656A269"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "7202E237FABC1259"
+					item: "pneumaticcraft:volume_upgrade"
+					count: 2L
+					type: "item"
+				}
+			]
+			title: "Volume Upgrade"
+			x: -3.28d
+			y: -1.2d
+		}
+		{
+			dependencies: ["1335B54C75718FA7"]
+			description: ["Also prevents loud surprises."]
+			id: "5197DD2247D9797D"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "5D11CB4A326463F0"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "302F45F1F9209D67"
+					item: "mysticalagriculture:inferium_essence"
+					type: "item"
+				}
+				{
+					id: "1724517B5606B312"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "5CB4632DFB1A108D"
+					item: "pneumaticcraft:security_upgrade"
+					type: "item"
+				}
+			]
+			title: "Security Upgrade"
+			x: -1.53d
+			y: -1.2d
+		}
+		{
+			dependencies: ["752009FE8332C8E9"]
+			description: ["Three by three by three, hollow inside."]
+			id: "5D04B631190FBA58"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "38710CE963AE4FA3"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "73EDA5F35F56BE34"
+					item: "minecraft:redstone_block"
+					type: "item"
+				}
+				{
+					id: "191F77B068CC99FD"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "76373DA04C7122A0"
+					item: "pneumaticcraft:pressure_chamber_wall"
+					count: 24L
+					type: "item"
+				}
+				{
+					id: "7CB4D9DFA636D267"
+					item: "pneumaticcraft:pressure_chamber_valve"
+					type: "item"
+				}
+			]
+			title: "Pressure Chamber"
+			x: -6.62d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5D04B631190FBA58"]
+			description: ["One in, one out."]
+			id: "3607789DDDCED172"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "1608515651BE0CC2"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "5ADBD9B7D6F094E0"
+					item: "minecraft:glowstone"
+					type: "item"
+				}
+				{
+					id: "3183586F01724F28"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "188C2297473F1C85"
+					item: "pneumaticcraft:pressure_chamber_interface"
+					count: 2L
+					type: "item"
+				}
+			]
+			title: "Interfaces"
+			x: -4.88d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3607789DDDCED172"]
+			description: ["Watching iron get squeezed is better than television."]
+			id: "303BC6EBEE1E513D"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "1154F532A8A309D6"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "5EE715AD9BA93F8F"
+					item: "thermal:cinnabar"
+					type: "item"
+				}
+				{
+					id: "17F896533FDB8A8F"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "7EAE625BAAF8929E"
+					item: "pneumaticcraft:pressure_chamber_glass"
+					count: 4L
+					type: "item"
+				}
+			]
+			title: "Look Inside"
+			x: -3.12d
+			y: 0.0d
+		}
+		{
+			dependencies: ["303BC6EBEE1E513D"]
+			description: ["Fills tools, and installs upgrades."]
+			id: "3E7DE4EBAF0C6186"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "5917EFA410CDEA05"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "34D8548629EA6736"
+					item: "minecraft:blaze_rod"
+					type: "item"
+				}
+				{
+					id: "72A7270F001CD56B"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "18E2FD1D0C960284"
+					item: "pneumaticcraft:charging_station"
+					type: "item"
+				}
+			]
+			title: "Charging Station"
+			x: -1.38d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5475DC3E355BDEFE"]
+			description: ["Your crude oil works here too."]
+			id: "12985E4D996AE46A"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "330858DBAB5C29C5"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 32
+					id: "15E3AABFF2885754"
+					item: "minecraft:quartz"
+					type: "item"
+				}
+				{
+					id: "50A7391005F1B0E5"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "7878DD0DC12C5F33"
+					item: {
+						Count: 1b
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "pneumaticcraft:oil_bucket"
+								}
+								{
+									Count: 1b
+									id: "thermal:crude_oil_bucket"
+								}
+							]
+						}
+					}
+					title: "Any of These"
+					type: "item"
+				}
+			]
+			title: "Oil"
+			x: -8.38d
+			y: -2.4d
+		}
+		{
+			dependencies: ["12985E4D996AE46A"]
+			description: ["One side hot, one side cold."]
+			id: "164F8041C8F95A59"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "721229E1A7405366"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "1A3E838FF5AC61FC"
+					item: "ae2:sky_stone_block"
+					type: "item"
+				}
+				{
+					id: "36FCC0816D7D01DC"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "1897AD70164E3108"
+					item: "pneumaticcraft:vortex_tube"
+					type: "item"
+				}
+			]
+			title: "Vortex Tube"
+			x: -6.62d
+			y: -2.4d
+		}
+		{
+			dependencies: ["164F8041C8F95A59"]
+			description: ["Stack two to four outputs on the controller."]
+			id: "135886B3B14D1816"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "57D1CD05085060B9"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5841815E814AC7D7"
+					item: "mysticalagriculture:mystical_fertilizer"
+					type: "item"
+				}
+				{
+					id: "16EF040161A55CFA"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "1401A7D81C9623C8"
+					item: "pneumaticcraft:refinery"
+					type: "item"
+				}
+				{
+					id: "7EB4043E24A1076E"
+					item: "pneumaticcraft:refinery_output"
+					count: 2L
+					type: "item"
+				}
+			]
+			title: "Refinery"
+			x: -4.88d
+			y: -2.4d
+		}
+		{
+			dependencies: ["135886B3B14D1816"]
+			description: ["Heat, pressure and chemistry in one box."]
+			id: "1E96CA1DBB334576"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "1DDF7DA5252D4015"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "1DD307A350C689D1"
+					item: "minecraft:slime_ball"
+					type: "item"
+				}
+				{
+					id: "1D871C493B4060F5"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "163314F49E423354"
+					item: "pneumaticcraft:thermopneumatic_processing_plant"
+					type: "item"
+				}
+			]
+			title: "Processing Plant"
+			x: -3.12d
+			y: -2.4d
+		}
+		{
+			dependencies: ["1E96CA1DBB334576"]
+			description: ["From heavy to light."]
+			id: "3B729999FFB4382E"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "17CB19FCAB78F51E"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5BC852EA2312B57C"
+					item: "minecraft:lapis_block"
+					type: "item"
+				}
+				{
+					id: "7BDD1A230EFBADE3"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "306B8CE229A57AFC"
+					item: {
+						Count: 1b
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "pneumaticcraft:lpg_bucket"
+								}
+								{
+									Count: 1b
+									id: "pneumaticcraft:kerosene_bucket"
+								}
+								{
+									Count: 1b
+									id: "pneumaticcraft:gasoline_bucket"
+								}
+							]
+						}
+					}
+					title: "Any of These"
+					type: "item"
+				}
+			]
+			title: "Fuels"
+			x: -1.38d
+			y: -2.4d
+		}
+		{
+			dependencies: ["3B729999FFB4382E"]
+			description: ["For drills and speed upgrades."]
+			id: "549C553DDC56C5B3"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "13D17CF801AB06EB"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "1C0BEA4EEE83EB32"
+					item: "ae2:certus_quartz_crystal"
+					type: "item"
+				}
+				{
+					id: "37D187CCD8BCE623"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "351770747006E134"
+					item: "pneumaticcraft:lubricant_bucket"
+					type: "item"
+				}
+			]
+			title: "Lubricant"
+			x: 0.38d
+			y: -2.4d
+		}
+		{
+			dependencies: ["549C553DDC56C5B3"]
+			description: ["Made from LPG and coal. Moulds not included."]
+			id: "1C8957624144B3BC"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "10A566588FA17BAF"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "541824C82C1C3D56"
+					item: "minecraft:ender_pearl"
+					type: "item"
+				}
+				{
+					id: "72075D6076B5E17D"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "73503A446931D73D"
+					item: "pneumaticcraft:plastic"
+					count: 8L
+					type: "item"
+				}
+			]
+			title: "Plastic"
+			x: 2.12d
+			y: -2.4d
+		}
+		{
+			dependencies: ["1C8957624144B3BC"]
+			description: ["Machines get hot. This helps."]
+			id: "19738982D379C6AA"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "3F640A5E41B76593"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "725140ABFDE3A954"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+				{
+					id: "5FBFA9E1BFE16075"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "774B5C77DE0453EF"
+					item: "pneumaticcraft:heat_sink"
+					count: 4L
+					type: "item"
+				}
+			]
+			title: "Heat Sink"
+			x: 3.88d
+			y: -2.4d
+		}
+		{
+			dependencies: ["5D04B631190FBA58"]
+			description: ["Made in the pressure chamber."]
+			id: "774E62AF3F81B817"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "5B0B79FDB5BBF55C"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "3BE9AD29C3D55DA4"
+					item: "minecraft:golden_carrot"
+					type: "item"
+				}
+				{
+					id: "7A4B0A9FCA86AAE7"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "528241B47F7CA545"
+					item: "pneumaticcraft:empty_pcb"
+					count: 2L
+					type: "item"
+				}
+			]
+			title: "Empty PCB"
+			x: -4.73d
+			y: 1.2d
+		}
+		{
+			dependencies: ["774E62AF3F81B817"]
+			description: ["Expose it until it is almost done. Almost."]
+			id: "7B32E7B66F2775AF"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "79C8C2C188C82F78"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "7C4A912A6BAE0612"
+					item: "mysticalagriculture:inferium_essence"
+					type: "item"
+				}
+				{
+					id: "766995FB23472D62"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "33CCAE7AF8F740BE"
+					item: "pneumaticcraft:uv_light_box"
+					type: "item"
+				}
+			]
+			title: "UV Light Box"
+			x: -2.97d
+			y: 1.2d
+		}
+		{
+			dependencies: ["7B32E7B66F2775AF"]
+			description: ["An acid bath for circuits."]
+			id: "5AD7156A3B03FDC9"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "371A6FC4C406B648"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "1910AF5E19E96186"
+					item: "minecraft:redstone_block"
+					type: "item"
+				}
+				{
+					id: "1B9AA9A8E0F4C911"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "7A3895AA5B197B7C"
+					item: "pneumaticcraft:etching_tank"
+					type: "item"
+				}
+			]
+			title: "Etching"
+			x: -1.22d
+			y: 1.2d
+		}
+		{
+			dependencies: ["5AD7156A3B03FDC9"]
+			description: ["Small legs, big plans."]
+			id: "1FDDBFE92265242B"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "551133C6B9756531"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "3FB0B7A583360151"
+					item: "minecraft:glowstone"
+					type: "item"
+				}
+				{
+					id: "3BFAA46EE9463F3A"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "5A35B91ECFEC318E"
+					item: "pneumaticcraft:transistor"
+					count: 4L
+					type: "item"
+				}
+				{
+					id: "7AA395B249E6C8F8"
+					item: "pneumaticcraft:capacitor"
+					count: 4L
+					type: "item"
+				}
+			]
+			title: "Transistors and Capacitors"
+			x: 0.53d
+			y: 1.2d
+		}
+		{
+			dependencies: ["1FDDBFE92265242B"]
+			description: ["The best component in the mod."]
+			id: "5FF25F5972D07DA6"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "159B5521E2FAF9EF"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "34FA7F28BA6E7092"
+					item: "thermal:cinnabar"
+					type: "item"
+				}
+				{
+					id: "1417A70D266650EB"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "5089988BC53C4ED2"
+					item: "pneumaticcraft:printed_circuit_board"
+					type: "item"
+				}
+			]
+			title: "Printed Circuit"
+			x: 2.28d
+			y: 1.2d
+		}
+		{
+			dependencies: ["5FF25F5972D07DA6"]
+			description: ["The boss."]
+			id: "31E945F04E49A917"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "729F82075CA396FA"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5887AADB75C4B166"
+					item: "minecraft:blaze_rod"
+					type: "item"
+				}
+				{
+					id: "558BFD453B7537F9"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "51B81A973966AF6E"
+					item: "pneumaticcraft:assembly_controller"
+					type: "item"
+				}
+			]
+			title: "Assembly Controller"
+			x: 4.17d
+			y: 1.2d
+		}
+		{
+			dependencies: ["31E945F04E49A917"]
+			description: ["Arms that move things."]
+			id: "3A1C4EBF14D4F76A"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "1F15BBE7F8B137E5"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 32
+					id: "1BF41F70515442E3"
+					item: "minecraft:quartz"
+					type: "item"
+				}
+				{
+					id: "7AA889C68E665F50"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "128AE2899D01BC6A"
+					item: "pneumaticcraft:assembly_platform"
+					type: "item"
+				}
+				{
+					id: "54B8D0448612161F"
+					item: "pneumaticcraft:assembly_io_unit_import"
+					type: "item"
+				}
+				{
+					id: "738BC5E535FEA249"
+					item: "pneumaticcraft:assembly_io_unit_export"
+					type: "item"
+				}
+			]
+			title: "Assembly Platform"
+			x: 5.92d
+			y: 1.2d
+		}
+		{
+			dependencies: ["3A1C4EBF14D4F76A"]
+			description: ["Arms that change things."]
+			id: "79167723DEBB3EDC"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "796D9B11F0351FE9"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "5A5421C43121DAFB"
+					item: "ae2:sky_stone_block"
+					type: "item"
+				}
+				{
+					id: "7DA3CB5115B95997"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "7F838B0927C7CC62"
+					item: "pneumaticcraft:assembly_drill"
+					type: "item"
+				}
+				{
+					id: "1D2D145E2F4B590C"
+					item: "pneumaticcraft:assembly_laser"
+					type: "item"
+				}
+			]
+			title: "Drill and Laser"
+			x: 7.67d
+			y: 1.2d
+		}
+		{
+			dependencies: ["79167723DEBB3EDC"]
+			description: ["Tells the arms what to do. PCBs never fail this way."]
+			id: "12FC1BD47E40E132"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "39240CD1B2C7C28B"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "527E9708655FE5D8"
+					item: "mysticalagriculture:mystical_fertilizer"
+					type: "item"
+				}
+				{
+					id: "7585433207910571"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "78B013334F2A038F"
+					item: "pneumaticcraft:assembly_program_drill_laser"
+					type: "item"
+				}
+			]
+			title: "Assembly Program"
+			x: 9.42d
+			y: 1.2d
+		}
+		{
+			dependencies: ["3E7DE4EBAF0C6186"]
+			description: ["Turns blocks with a satisfying sound."]
+			id: "7148F4BEA822E81B"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "70CD1D3CE6E7AC4B"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "3E0BA47FD405EEBC"
+					item: "minecraft:slime_ball"
+					type: "item"
+				}
+				{
+					id: "363C45ABC2DFCAE0"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "79838C33D7245E4E"
+					item: "pneumaticcraft:pneumatic_wrench"
+					type: "item"
+				}
+			]
+			title: "Pneumatic Wrench"
+			x: 0.53d
+			y: 3.6d
+		}
+		{
+			dependencies: ["7148F4BEA822E81B"]
+			description: ["With drill bits up to netherite."]
+			id: "76A4677FDA48D48D"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "5770930A1E3A10F7"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "1BE1815696689CEA"
+					item: "minecraft:lapis_block"
+					type: "item"
+				}
+				{
+					id: "1F19381AD1884E6B"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "72B0FBF99953D336"
+					item: "pneumaticcraft:jackhammer"
+					type: "item"
+				}
+			]
+			title: "Jackhammer"
+			x: 0.53d
+			y: 2.3d
+		}
+		{
+			dependencies: ["7148F4BEA822E81B"]
+			description: ["It spins up. You have time to reconsider."]
+			id: "7167B3CCABA814E8"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "391390BFD36C422E"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "3517ECCEC2A8DFA2"
+					item: "ae2:certus_quartz_crystal"
+					type: "item"
+				}
+				{
+					id: "1B57CDDACA3020D0"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "1701B32BE881E0A4"
+					item: "pneumaticcraft:minigun"
+					type: "item"
+				}
+			]
+			title: "Minigun"
+			x: 0.53d
+			y: 4.9d
+		}
+		{
+			dependencies: ["7148F4BEA822E81B"]
+			description: ["Clears leaves and small enemies."]
+			id: "36D524DC1A04E4B2"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "784AA736E5127948"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "3F90DCA3596D8EE1"
+					item: "minecraft:ender_pearl"
+					type: "item"
+				}
+				{
+					id: "7A79C6ADEFAD5F6B"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "5009EB65C71A201B"
+					item: "pneumaticcraft:vortex_cannon"
+					type: "item"
+				}
+			]
+			title: "Vortex Cannon"
+			x: 1.78d
+			y: 2.3d
+		}
+		{
+			dependencies: ["7148F4BEA822E81B"]
+			description: ["Shoots items, or friends, across islands."]
+			id: "5A916758061462B6"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "7AACCC58F79E1652"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "1E56289CF193680E"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+				{
+					id: "37162B8550C97E52"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "330A3EB928DC9C6E"
+					item: "pneumaticcraft:air_cannon"
+					type: "item"
+				}
+			]
+			title: "Air Cannon"
+			x: 1.78d
+			y: 4.9d
+		}
+		{
+			dependencies: ["5FF25F5972D07DA6"]
+			description: ["Draw the brain of a drone with puzzle pieces."]
+			id: "3DFA614BB6D6204C"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "73E43870FF378130"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "7A46772C529DDF5F"
+					item: "minecraft:golden_carrot"
+					type: "item"
+				}
+				{
+					id: "7F02C2C65965DF55"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "58042E667E01CF72"
+					item: "pneumaticcraft:programmer"
+					type: "item"
+				}
+			]
+			title: "Programmer"
+			x: 4.17d
+			y: -1.2d
+		}
+		{
+			dependencies: ["3DFA614BB6D6204C"]
+			description: ["Does what you drew. Not always what you meant."]
+			id: "13DF021D1D7A642D"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "3BF8D68BC98CF27B"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "53AA56B2BB510B0A"
+					item: "mysticalagriculture:inferium_essence"
+					type: "item"
+				}
+				{
+					id: "5A8C6C5AB6AAB15F"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "54737345B3E488C5"
+					item: "pneumaticcraft:drone"
+					type: "item"
+				}
+			]
+			title: "Drone"
+			x: 5.92d
+			y: -1.2d
+		}
+		{
+			dependencies: ["13DF021D1D7A642D"]
+			description: ["It works with logistics frames. No programming needed."]
+			id: "1DC8E8CD205FF1B9"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "7F127F2618C5C68F"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "3ACE9D201BAA39CC"
+					item: "minecraft:redstone_block"
+					type: "item"
+				}
+				{
+					id: "7649BB2CAE2E7CE9"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "766FDAA3D322BDA4"
+					item: "pneumaticcraft:logistics_drone"
+					type: "item"
+				}
+			]
+			title: "Logistics Drone"
+			x: 5.92d
+			y: -2.5d
+		}
+		{
+			dependencies: ["13DF021D1D7A642D"]
+			description: ["It loves wheat."]
+			id: "12F5A3B326939294"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "1D5F729708C312E2"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "12B677DDD4A259C7"
+					item: "minecraft:glowstone"
+					type: "item"
+				}
+				{
+					id: "5C3A9D5ECA7BC903"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "3B39BF368D62E134"
+					item: "pneumaticcraft:harvesting_drone"
+					type: "item"
+				}
+			]
+			title: "Harvesting Drone"
+			x: 5.92d
+			y: 0.1d
+		}
+		{
+			dependencies: ["13DF021D1D7A642D"]
+			description: ["Online shopping with drone delivery."]
+			id: "5A7E8EFC2F55E430"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "5F4BECEA9509CE89"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "38FA146BDAE9FBB4"
+					item: "thermal:cinnabar"
+					type: "item"
+				}
+				{
+					id: "7A43FC8E7A369A49"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "7F31F48F3D56966B"
+					item: "pneumaticcraft:amadron_tablet"
+					type: "item"
+				}
+			]
+			title: "Amadron"
+			x: 7.67d
+			y: -1.2d
+		}
+		{
+			dependencies: ["5FF25F5972D07DA6"]
+			description: ["A computer you can wear."]
+			id: "51B02BAF66F1DBDF"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "530EB1CB9852FFFE"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "31CE9F9869A9CB1D"
+					item: "minecraft:blaze_rod"
+					type: "item"
+				}
+				{
+					id: "5ED0C42F85405EDB"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "1EEEF98D0812C6C9"
+					item: {
+						Count: 1b
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "pneumaticcraft:pneumatic_helmet"
+								}
+								{
+									Count: 1b
+									id: "pneumaticcraft:pneumatic_chestplate"
+								}
+								{
+									Count: 1b
+									id: "pneumaticcraft:pneumatic_leggings"
+								}
+								{
+									Count: 1b
+									id: "pneumaticcraft:pneumatic_boots"
+								}
+							]
+						}
+					}
+					title: "Any of These"
+					type: "item"
+				}
+			]
+			title: "Pneumatic Armour"
+			x: 4.17d
+			y: 3.6d
+		}
+		{
+			dependencies: ["51B02BAF66F1DBDF"]
+			description: ["Up."]
+			id: "356450A22B35D54B"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "331125AB04041707"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 32
+					id: "102410D09D4AFDA3"
+					item: "minecraft:quartz"
+					type: "item"
+				}
+				{
+					id: "747E7BB573BB9B63"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "36BF4A5F0A31D1C4"
+					item: "pneumaticcraft:jet_boots_upgrade_1"
+					type: "item"
+				}
+			]
+			title: "Jet Boots"
+			x: 4.17d
+			y: 2.3d
+		}
+		{
+			dependencies: ["51B02BAF66F1DBDF"]
+			description: ["Up, but dignified."]
+			id: "12317DB217237076"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "5D518973BBB16E6F"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "3ECF5A8AB312890A"
+					item: "ae2:sky_stone_block"
+					type: "item"
+				}
+				{
+					id: "51F708F9EFBF2E55"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "538BB2A540B66A51"
+					item: "pneumaticcraft:elevator_base"
+					count: 2L
+					type: "item"
+				}
+				{
+					id: "75E56A57542FB40B"
+					item: "pneumaticcraft:elevator_frame"
+					count: 2L
+					type: "item"
+				}
+			]
+			title: "Elevator"
+			x: 4.17d
+			y: 4.9d
+		}
+		{
+			dependencies: ["5475DC3E355BDEFE"]
+			description: ["It waits for lightning. It is an optimist."]
+			id: "3BCEEB51E1CCD175"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "32D8BFF68A38D20D"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "760E5620F93F3BE2"
+					item: "mysticalagriculture:mystical_fertilizer"
+					type: "item"
+				}
+				{
+					id: "73117751BD3DF7E8"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "57AFA79EB99F2E72"
+					item: "pneumaticcraft:electrostatic_compressor"
+					type: "item"
+				}
+			]
+			title: "Electrostatic Compressor"
+			x: -8.38d
+			y: -3.6d
+		}
+		{
+			dependencies: ["5475DC3E355BDEFE"]
+			description: ["Electricity to air."]
+			id: "513B907DF668F04A"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "3BAA0734E6CFDAB2"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "11EECF5C34A9C6FC"
+					item: "minecraft:slime_ball"
+					type: "item"
+				}
+				{
+					id: "3A951545B52875B8"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "33442737B454BBD2"
+					item: "pneumaticcraft:flux_compressor"
+					type: "item"
+				}
+			]
+			title: "Flux Compressor"
+			x: -6.62d
+			y: -3.6d
+		}
+		{
+			dependencies: ["5475DC3E355BDEFE"]
+			description: ["Air to electricity."]
+			id: "51CA111A12DF57B5"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "52AA02077829AD9D"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "3D1D84881845E4CF"
+					item: "minecraft:lapis_block"
+					type: "item"
+				}
+				{
+					id: "373EE3A81EBECB09"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "3C2A336B8B261890"
+					item: "pneumaticcraft:pneumatic_dynamo"
+					type: "item"
+				}
+			]
+			title: "Pneumatic Dynamo"
+			x: -4.88d
+			y: -3.6d
+		}
+		{
+			dependencies: ["5475DC3E355BDEFE"]
+			description: ["Rotation to air. From Compressed Creativity."]
+			id: "312559EFD8EC1D79"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "38419F785A405A18"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "547CE80842381265"
+					item: "ae2:certus_quartz_crystal"
+					type: "item"
+				}
+				{
+					id: "53D4D9D8702180E3"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "114416B64083772A"
+					item: "compressedcreativity:rotational_compressor"
+					type: "item"
+				}
+			]
+			title: "Rotational Compressor"
+			x: -3.12d
+			y: -3.6d
+		}
+		{
+			dependencies: ["312559EFD8EC1D79"]
+			description: ["A fan without the fan."]
+			id: "553C576DA0DC9EC1"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "37D195AD4564CCC5"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "394F456EA5166231"
+					item: "minecraft:ender_pearl"
+					type: "item"
+				}
+				{
+					id: "320BC724174A6B79"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "30F7032B228983F8"
+					item: "compressedcreativity:air_blower"
+					type: "item"
+				}
+			]
+			title: "Air Blower"
+			x: -3.12d
+			y: -4.9d
+		}
+		{
+			dependencies: [
+				"1C8957624144B3BC"
+				"5FF25F5972D07DA6"
+			]
+			description: ["You did not explode. At least not often."]
+			id: "5E4276D2AC92A83B"
+			optional: true
+			rewards: [
+				{
+					count: 10
+					id: "7F5880E3B2016E74"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					id: "5B36A832537ADDF4"
+					table_id: 3806638009867032530L
+					type: "choice"
+				}
+				{
+					id: "3CBAC1568C6C8867"
+					type: "xp"
+					xp: 160
+				}
+			]
+			shape: "hexagon"
+			size: 1.75d
+			tasks: [
+				{
+					id: "150DAB6A4CF1B436"
+					item: "pneumaticcraft:printed_circuit_board"
+					count: 2L
+					type: "item"
+				}
+				{
+					id: "58DA004AA2365ED6"
+					item: "pneumaticcraft:plastic"
+					count: 16L
+					type: "item"
+				}
+			]
+			title: "Handle With Care"
+			x: 12.03d
+			y: -0.6d
+		}
+	]
+	subtitle: ["Air is just a spring you cannot see."]
+	title: "Under Pressure"
+}

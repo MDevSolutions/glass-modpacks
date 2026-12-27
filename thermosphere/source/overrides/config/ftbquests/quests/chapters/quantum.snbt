@@ -1,0 +1,1373 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "quantum"
+	group: "7C5F48267AA29259"
+	icon: "advanced_ae:quantum_core"
+	id: "30BD5BCAAB6DBC0C"
+	order_index: 46
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["380F6AA6281BC645"]
+			description: [
+				"The reaction chamber is part of Advanced AE. Start small."
+				""
+				"&7This chapter is optional.&r"
+			]
+			id: "10828D4C82487EE2"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "5420ABEB7B3BF32D"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "5E5DF7E8B45B3EA4"
+					item: "mysticalagriculture:mystical_fertilizer"
+					type: "item"
+				}
+				{
+					id: "714EAF805887553F"
+					type: "xp"
+					xp: 60
+				}
+			]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "7544400B9DBECD5D"
+					item: "advanced_ae:quantum_infused_dust"
+					count: 8L
+					type: "item"
+				}
+			]
+			title: "Quantum Infused Dust"
+			x: -7.5d
+			y: -0.65d
+		}
+		{
+			dependencies: ["10828D4C82487EE2"]
+			description: ["A cauldron for networks."]
+			id: "17674D97B797FC26"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "5E7D4581EC72D03D"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					id: "79BAA5B3640C703C"
+					item: "minecraft:netherite_scrap"
+					type: "item"
+				}
+				{
+					id: "724BDA7BEFB0BDDD"
+					type: "xp"
+					xp: 60
+				}
+			]
+			tasks: [
+				{
+					id: "3D1E44D13F60301D"
+					item: "advanced_ae:reaction_chamber"
+					type: "item"
+				}
+			]
+			title: "Reaction Chamber"
+			x: -5.75d
+			y: -0.65d
+		}
+		{
+			dependencies: ["17674D97B797FC26"]
+			description: ["It is both finished and not."]
+			id: "120C07D819A46219"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "1807E3F0FC4A3B2B"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "5058ADE4C2362D15"
+					item: "minecraft:ender_pearl"
+					type: "item"
+				}
+				{
+					id: "77E5F5E3B824F673"
+					type: "xp"
+					xp: 60
+				}
+			]
+			tasks: [
+				{
+					id: "1A83C32537D4690D"
+					item: "advanced_ae:quantum_processor"
+					count: 4L
+					type: "item"
+				}
+			]
+			title: "Quantum Processor"
+			x: -4.0d
+			y: -0.65d
+		}
+		{
+			dependencies: ["120C07D819A46219"]
+			description: ["Feed the condenser, break the result."]
+			id: "709BF06C1345FAD6"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "7A1026F7381DEB69"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "7AA871D351E0E823"
+					item: "minecraft:echo_shard"
+					type: "item"
+				}
+				{
+					id: "185B2349A6B7BF10"
+					type: "xp"
+					xp: 30
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "70E552DCBB500FEC"
+					item: "advanced_ae:shattered_singularity"
+					count: 4L
+					type: "item"
+				}
+			]
+			title: "Shattered Singularity"
+			x: -4.0d
+			y: -1.95d
+		}
+		{
+			dependencies: ["120C07D819A46219"]
+			description: ["Heavy, but only if you look."]
+			id: "160D2669549BBC21"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "370B45B8E9C1F7C8"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "72CFE7D8A567093D"
+					item: "minecraft:glowstone"
+					type: "item"
+				}
+				{
+					id: "75DC7E3C6CAA3D57"
+					type: "xp"
+					xp: 60
+				}
+			]
+			tasks: [
+				{
+					id: "100A5E9509FDFB5A"
+					item: "advanced_ae:quantum_alloy"
+					count: 4L
+					type: "item"
+				}
+			]
+			title: "Quantum Alloy"
+			x: -2.25d
+			y: -0.65d
+		}
+		{
+			dependencies: ["160D2669549BBC21"]
+			description: ["For the armour and the best machines."]
+			id: "35BE0A8F5EC704A2"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "54F7D8145E076830"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "5438D6906770C4F3"
+					item: "minecraft:lapis_block"
+					type: "item"
+				}
+				{
+					id: "5A08F013C5C35758"
+					type: "xp"
+					xp: 60
+				}
+			]
+			tasks: [
+				{
+					id: "701F13B1341E49BE"
+					item: "advanced_ae:quantum_alloy_plate"
+					count: 2L
+					type: "item"
+				}
+			]
+			title: "Alloy Plate"
+			x: -0.5d
+			y: -0.65d
+		}
+		{
+			dependencies: ["120C07D819A46219"]
+			description: ["Chooses the side each ingredient goes to. One provider can now feed a whole multiblock."]
+			id: "1F794CA874EDDB71"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "3C312B585FED8D1D"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "580AB3CDBA534168"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+				{
+					id: "125B9B95CA20193C"
+					type: "xp"
+					xp: 60
+				}
+			]
+			tasks: [
+				{
+					id: "1E3DA8A8C60042AB"
+					item: {
+						Count: 1b
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "advanced_ae:adv_pattern_provider"
+								}
+								{
+									Count: 1b
+									id: "advanced_ae:small_adv_pattern_provider"
+								}
+							]
+						}
+					}
+					title: "Any of These"
+					type: "item"
+				}
+			]
+			title: "Advanced Provider"
+			x: -2.1d
+			y: 1.75d
+		}
+		{
+			dependencies: ["1F794CA874EDDB71"]
+			description: ["Where you choose those sides."]
+			id: "75591CF1ED7E5954"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "134A89607232736A"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "7FF8150D47C1EE23"
+					item: "minecraft:golden_apple"
+					type: "item"
+				}
+				{
+					id: "7257D6F4DC43BB58"
+					type: "xp"
+					xp: 60
+				}
+			]
+			tasks: [
+				{
+					id: "554C7ABEA12E6241"
+					item: "advanced_ae:adv_pattern_encoder"
+					type: "item"
+				}
+			]
+			title: "Advanced Encoder"
+			x: -0.35d
+			y: 1.75d
+		}
+		{
+			dependencies: ["75591CF1ED7E5954"]
+			description: ["Both. At once."]
+			id: "1B5838BB66247576"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "54E6CD6D6304F454"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "54DD5FA656F98A65"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+				{
+					id: "39FD8CA932188071"
+					type: "xp"
+					xp: 30
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "7B09ABBEFC2EFBC7"
+					item: "advanced_ae:import_export_bus_part"
+					type: "item"
+				}
+			]
+			title: "Import Export Bus"
+			x: -0.35d
+			y: 0.45d
+		}
+		{
+			dependencies: ["75591CF1ED7E5954"]
+			description: ["Keeps a number, not a flood."]
+			id: "1DABC911CABD9FBD"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "5CDCDA58E594203D"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "7D02681DAE96901C"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+				{
+					id: "7F6D09D3843243CF"
+					type: "xp"
+					xp: 30
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "790C6ABF26610159"
+					item: "advanced_ae:stock_export_bus_part"
+					type: "item"
+				}
+			]
+			title: "Stock Export Bus"
+			x: -0.35d
+			y: 3.05d
+		}
+		{
+			dependencies: ["75591CF1ED7E5954"]
+			description: ["How much per second? This much per second."]
+			id: "171C26C66726DB7B"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "3DEE755AEDD7D0AF"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "33ED4425F075ED74"
+					item: "mysticalagriculture:mystical_fertilizer"
+					type: "item"
+				}
+				{
+					id: "39EB4FC92146E41C"
+					type: "xp"
+					xp: 30
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "7165D6AB023EAC20"
+					item: "advanced_ae:throughput_monitor"
+					type: "item"
+				}
+			]
+			title: "Throughput Monitor"
+			x: 0.9d
+			y: 0.45d
+		}
+		{
+			dependencies: ["120C07D819A46219"]
+			description: ["A crafting processor that runs many jobs in one block."]
+			id: "37873585F8753768"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "1AB506CCBC9E8D4B"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					id: "78D67822AFF09B72"
+					item: "minecraft:netherite_scrap"
+					type: "item"
+				}
+				{
+					id: "3DFE425677B38359"
+					type: "xp"
+					xp: 60
+				}
+			]
+			tasks: [
+				{
+					id: "1F52779C3C800A2B"
+					item: "advanced_ae:quantum_unit"
+					count: 4L
+					type: "item"
+				}
+				{
+					id: "12A13668C635BE54"
+					item: "advanced_ae:quantum_structure"
+					count: 8L
+					type: "item"
+				}
+			]
+			title: "Quantum Unit"
+			x: -2.1d
+			y: -1.85d
+		}
+		{
+			dependencies: ["37873585F8753768"]
+			description: ["The smallest version is only this block."]
+			id: "7CCDCD4F1C40A251"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "102A88ED6F975575"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "769229310EC074EB"
+					item: "minecraft:ender_pearl"
+					type: "item"
+				}
+				{
+					id: "36080061AEC647A7"
+					type: "xp"
+					xp: 60
+				}
+			]
+			tasks: [
+				{
+					id: "1974AAF8FAA028C5"
+					item: "advanced_ae:quantum_core"
+					type: "item"
+				}
+			]
+			title: "Quantum Core"
+			x: -0.35d
+			y: -1.85d
+		}
+		{
+			dependencies: ["7CCDCD4F1C40A251"]
+			description: ["More memory inside."]
+			id: "31C5B12CC11D9DA7"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "1C219095EDED6D1D"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "1ED83950E0CBC708"
+					item: "minecraft:echo_shard"
+					type: "item"
+				}
+				{
+					id: "143E3EA266EADA2C"
+					type: "xp"
+					xp: 60
+				}
+			]
+			tasks: [
+				{
+					id: "543EC1BDB89E7F04"
+					item: "advanced_ae:quantum_storage_128"
+					type: "item"
+				}
+			]
+			title: "Quantum Storage"
+			x: 1.4d
+			y: -1.85d
+		}
+		{
+			dependencies: ["31C5B12CC11D9DA7"]
+			description: ["More threads."]
+			id: "72549E056847DE2C"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "18E0EC313BBBD738"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "331A710EEA1A324B"
+					item: "minecraft:glowstone"
+					type: "item"
+				}
+				{
+					id: "3C2F6B19C51EC893"
+					type: "xp"
+					xp: 60
+				}
+			]
+			tasks: [
+				{
+					id: "39DA7EADBC18DF9E"
+					item: "advanced_ae:quantum_accelerator"
+					count: 2L
+					type: "item"
+				}
+			]
+			title: "Quantum Accelerator"
+			x: 3.15d
+			y: -1.85d
+		}
+		{
+			dependencies: ["72549E056847DE2C"]
+			description: ["Multiplies the accelerators."]
+			id: "756BA16C3C05FBC0"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "7B9A0BD3FE89C34B"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "16558A73CB0DF445"
+					item: "minecraft:lapis_block"
+					type: "item"
+				}
+				{
+					id: "5700E22652C98CD7"
+					type: "xp"
+					xp: 30
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "1150E5691F1DEAE4"
+					item: "advanced_ae:quantum_multi_threader"
+					type: "item"
+				}
+			]
+			title: "Multithreader"
+			x: 3.15d
+			y: -3.15d
+		}
+		{
+			dependencies: ["72549E056847DE2C"]
+			description: ["Multiplies the storage."]
+			id: "7E0ACD0BED049F7D"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "3A90074856212FE8"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "5DC807E665137DA3"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+				{
+					id: "76489E1B67AFE24E"
+					type: "xp"
+					xp: 30
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "5FD62FF2A110F399"
+					item: "advanced_ae:data_entangler"
+					type: "item"
+				}
+			]
+			title: "Entangler"
+			x: 3.15d
+			y: -0.55d
+		}
+		{
+			dependencies: ["72549E056847DE2C"]
+			description: ["You are ordering whole acts at once now."]
+			id: "161C46DFD7DF181D"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "3E7A036C8BB64246"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "14C96F7D76F2F154"
+					item: "minecraft:golden_apple"
+					type: "item"
+				}
+				{
+					id: "143573848B8D556A"
+					type: "xp"
+					xp: 60
+				}
+			]
+			tasks: [
+				{
+					id: "32317122E1EBDA40"
+					item: "advanced_ae:quantum_storage_256"
+					type: "item"
+				}
+			]
+			title: "Bigger Memory"
+			x: 4.9d
+			y: -1.85d
+		}
+		{
+			dependencies: ["7CCDCD4F1C40A251"]
+			description: ["Crafts without being asked, in huge batches."]
+			id: "537990987DA5F7C9"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "3BC19A8FDC8BE0F9"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "7AE74A01CBD55539"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+				{
+					id: "36AC7021CD27D558"
+					type: "xp"
+					xp: 60
+				}
+			]
+			tasks: [
+				{
+					id: "3454C53F2ECFA9A4"
+					item: "advanced_ae:quantum_crafter"
+					type: "item"
+				}
+			]
+			title: "Quantum Crafter"
+			x: 1.55d
+			y: -3.05d
+		}
+		{
+			dependencies: ["537990987DA5F7C9"]
+			description: ["All crafters in one list."]
+			id: "1BD1A9A97FB8FF07"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "192D9D7DE4382516"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "16590C8994342501"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+				{
+					id: "789DEE55523181B6"
+					type: "xp"
+					xp: 30
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "11A383519D2025A2"
+					item: "advanced_ae:quantum_crafter_terminal"
+					type: "item"
+				}
+			]
+			title: "Quantum Terminal"
+			x: 1.55d
+			y: -4.35d
+		}
+		{
+			dependencies: ["160D2669549BBC21"]
+			description: ["Cards for the suit."]
+			id: "319C3BA006A7ED3D"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "5943C8BD7C4D5A90"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "7682503F269A2CF0"
+					item: "mysticalagriculture:mystical_fertilizer"
+					type: "item"
+				}
+				{
+					id: "154ABA7994EA0518"
+					type: "xp"
+					xp: 60
+				}
+			]
+			tasks: [
+				{
+					id: "3C31B8181370A24D"
+					item: "advanced_ae:quantum_upgrade_base"
+					count: 2L
+					type: "item"
+				}
+			]
+			title: "Upgrade Base"
+			x: -0.35d
+			y: 4.15d
+		}
+		{
+			dependencies: ["319C3BA006A7ED3D"]
+			description: ["Armour as a network device."]
+			id: "57A629D091A556DC"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "58DCE44E245570F5"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					id: "7EB1E4A92FE5DB9C"
+					item: "minecraft:netherite_scrap"
+					type: "item"
+				}
+				{
+					id: "7EBFB9D299C8D611"
+					type: "xp"
+					xp: 60
+				}
+			]
+			tasks: [
+				{
+					id: "34A85FC19F63C673"
+					item: {
+						Count: 1b
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "advanced_ae:quantum_chestplate"
+								}
+								{
+									Count: 1b
+									id: "advanced_ae:quantum_helmet"
+								}
+								{
+									Count: 1b
+									id: "advanced_ae:quantum_leggings"
+								}
+								{
+									Count: 1b
+									id: "advanced_ae:quantum_boots"
+								}
+							]
+						}
+					}
+					title: "Any of These"
+					type: "item"
+				}
+			]
+			title: "Quantum Armour"
+			x: 1.4d
+			y: 4.15d
+		}
+		{
+			dependencies: ["57A629D091A556DC"]
+			description: ["Speed first."]
+			id: "70D7BB14CC834BB0"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "5E5E11702CACC6C1"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "7FDB846C71007013"
+					item: "minecraft:ender_pearl"
+					type: "item"
+				}
+				{
+					id: "366E6ACDA93176F4"
+					type: "xp"
+					xp: 30
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "3A36E11176E08014"
+					item: {
+						Count: 1b
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "advanced_ae:sprint_speed_card"
+								}
+								{
+									Count: 1b
+									id: "advanced_ae:walk_speed_card"
+								}
+								{
+									Count: 1b
+									id: "advanced_ae:jump_height_card"
+								}
+							]
+						}
+					}
+					title: "Any of These"
+					type: "item"
+				}
+			]
+			title: "Flight"
+			x: 1.4d
+			y: 2.85d
+		}
+		{
+			dependencies: ["57A629D091A556DC"]
+			description: ["The network cooks for you."]
+			id: "1555291D9FD38CD6"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "72DFF47D1CCAB592"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "1DA4D9008FFC0CF9"
+					item: "minecraft:echo_shard"
+					type: "item"
+				}
+				{
+					id: "7CB7A04EB39FF829"
+					type: "xp"
+					xp: 30
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "1ABB6D24C6DA6E35"
+					item: "advanced_ae:auto_feeding_card"
+					type: "item"
+				}
+			]
+			title: "Auto Feeding"
+			x: 1.4d
+			y: 5.45d
+		}
+		{
+			dependencies: ["57A629D091A556DC"]
+			description: ["A bath in magma."]
+			id: "59B8BDCE9BC521A4"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "3F0D84ABD563371A"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "562CBE68023CDE3C"
+					item: "minecraft:glowstone"
+					type: "item"
+				}
+				{
+					id: "52A0C6EA21DB674F"
+					type: "xp"
+					xp: 30
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "75D672D42D232035"
+					item: "advanced_ae:lava_immunity_card"
+					type: "item"
+				}
+			]
+			title: "Lava Immunity"
+			x: 2.65d
+			y: 2.85d
+		}
+		{
+			dependencies: ["57A629D091A556DC"]
+			description: ["Your inventory refills itself."]
+			id: "7FACD904BF6BD3D6"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "79ABBA7DB417CAC9"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "1804A9B2A4F328A8"
+					item: "minecraft:lapis_block"
+					type: "item"
+				}
+				{
+					id: "18BFED18AC20D262"
+					type: "xp"
+					xp: 30
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "1A5DCD19DCB537D8"
+					item: "advanced_ae:auto_stock_card"
+					type: "item"
+				}
+			]
+			title: "Auto Stock"
+			x: 2.65d
+			y: 5.45d
+		}
+		{
+			dependencies: ["10828D4C82487EE2"]
+			description: ["Sixteen."]
+			id: "50C28D186FF348F1"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "77489FC482679B59"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "3511A3934CF9B619"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+				{
+					id: "5F0745425458F286"
+					type: "xp"
+					xp: 60
+				}
+			]
+			tasks: [
+				{
+					id: "166294F7248FAEB6"
+					item: {
+						Count: 1b
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "extendedae_plus:16x_crafting_accelerator"
+								}
+								{
+									Count: 1b
+									id: "mae2:16x_crafting_accelerator"
+								}
+							]
+						}
+					}
+					title: "Any of These"
+					type: "item"
+				}
+			]
+			title: "Many Co-Processors"
+			x: -5.6d
+			y: 1.75d
+		}
+		{
+			dependencies: ["50C28D186FF348F1"]
+			description: ["Sixty-four."]
+			id: "7938614DDD7B49A2"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "7112A27C448203D9"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "38158A2B7C75120E"
+					item: "minecraft:golden_apple"
+					type: "item"
+				}
+				{
+					id: "14B5C47C5D597FC5"
+					type: "xp"
+					xp: 30
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "7F9DE175E3074865"
+					item: {
+						Count: 1b
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "extendedae_plus:64x_crafting_accelerator"
+								}
+								{
+									Count: 1b
+									id: "mae2:64x_crafting_accelerator"
+								}
+							]
+						}
+					}
+					title: "Any of These"
+					type: "item"
+				}
+			]
+			title: "Even More"
+			x: -5.6d
+			y: 0.45d
+		}
+		{
+			dependencies: ["50C28D186FF348F1"]
+			description: ["The assembler matrix, but for people without limits."]
+			id: "32402D627840C10A"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "7E9CBCB82C9BE9D0"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "5F195EF89F2E48A0"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+				{
+					id: "5D2B4AB6D30D05E9"
+					type: "xp"
+					xp: 30
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "7F074C96297D1919"
+					item: "extendedae_plus:super_assembler_matrix_frame"
+					count: 4L
+					type: "item"
+				}
+			]
+			title: "Super Matrix"
+			x: -5.6d
+			y: 3.05d
+		}
+		{
+			dependencies: ["10828D4C82487EE2"]
+			description: ["Second ECO alloy."]
+			id: "7BB60170C03D910B"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "77B075F8DF7B1797"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "14E04E4B5FBBC5BF"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+				{
+					id: "568D07975D33252D"
+					type: "xp"
+					xp: 60
+				}
+			]
+			tasks: [
+				{
+					id: "1BBC2AEEFF26A00A"
+					item: "neoecoae:black_tungsten_alloy_ingot"
+					count: 2L
+					type: "item"
+				}
+			]
+			title: "Tungsten"
+			x: -5.6d
+			y: -5.45d
+		}
+		{
+			dependencies: ["7BB60170C03D910B"]
+			description: ["As cold as it sounds."]
+			id: "1A71D1D6E0EB1363"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "145900A21D8879C6"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "11965A989615A74D"
+					item: "mysticalagriculture:mystical_fertilizer"
+					type: "item"
+				}
+				{
+					id: "33C964C98AA4301E"
+					type: "xp"
+					xp: 60
+				}
+			]
+			tasks: [
+				{
+					id: "1E087DBDDE3DFFCD"
+					item: "neoecoae:superconducting_processor"
+					count: 2L
+					type: "item"
+				}
+			]
+			title: "Superconducting Processor"
+			x: -3.85d
+			y: -5.45d
+		}
+		{
+			dependencies: ["1A71D1D6E0EB1363"]
+			description: ["For the giant cells."]
+			id: "777D6FF6C27D0234"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "7BC32E7FCA7CDAC0"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					id: "7F762E8DA340D1A7"
+					item: "minecraft:netherite_scrap"
+					type: "item"
+				}
+				{
+					id: "70985C0286FA77B0"
+					type: "xp"
+					xp: 60
+				}
+			]
+			tasks: [
+				{
+					id: "5B4C7C6D24B2AEEA"
+					item: "neoecoae:eco_drive"
+					type: "item"
+				}
+			]
+			title: "ECO Drive"
+			x: -2.1d
+			y: -5.45d
+		}
+		{
+			dependencies: ["777D6FF6C27D0234"]
+			description: ["A crafting computer the size of a bus."]
+			id: "15019F4E0B471CA8"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "3D2E672F7CE3443B"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "723D359EF75091EB"
+					item: "minecraft:ender_pearl"
+					type: "item"
+				}
+				{
+					id: "3FB8B07FF20C930D"
+					type: "xp"
+					xp: 60
+				}
+			]
+			tasks: [
+				{
+					id: "5E908FEA1C0F8604"
+					item: "neoecoae:computation_system_l4"
+					type: "item"
+				}
+			]
+			title: "Computation System"
+			x: -0.35d
+			y: -5.45d
+		}
+		{
+			dependencies: ["15019F4E0B471CA8"]
+			description: ["A factory that lives inside a network."]
+			id: "3C7CA6957A1AC122"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "558A889813230B28"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "58FA094572210EFE"
+					item: "minecraft:echo_shard"
+					type: "item"
+				}
+				{
+					id: "786DCFB1A7473300"
+					type: "xp"
+					xp: 60
+				}
+			]
+			tasks: [
+				{
+					id: "34A11DB2B1FB2C98"
+					item: "neoecoae:crafting_system_l4"
+					type: "item"
+				}
+			]
+			title: "Crafting System"
+			x: 1.4d
+			y: -5.45d
+		}
+		{
+			dependencies: [
+				"7CCDCD4F1C40A251"
+				"1F794CA874EDDB71"
+			]
+			description: ["Orders take seconds. You take longer to read them."]
+			id: "3410DB40E7122517"
+			optional: true
+			rewards: [
+				{
+					count: 10
+					id: "383FBACDDE39A3FE"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					id: "3FE4B2A5FE63DB0A"
+					table_id: 6544962787385443454L
+					type: "choice"
+				}
+				{
+					id: "75AB57C824A69C25"
+					type: "xp"
+					xp: 240
+				}
+			]
+			shape: "hexagon"
+			size: 1.75d
+			tasks: [
+				{
+					id: "730790C8091C13E8"
+					item: "advanced_ae:quantum_core"
+					type: "item"
+				}
+				{
+					id: "79203853E040325E"
+					item: "advanced_ae:quantum_processor"
+					count: 8L
+					type: "item"
+				}
+			]
+			title: "Observed"
+			x: 7.5d
+			y: -0.05d
+		}
+	]
+	subtitle: ["Computers that finish before you ask."]
+	title: "Quantum Logic"
+}

@@ -1,0 +1,1560 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "extended_network"
+	group: "1602DB952370651C"
+	icon: "megacells:cell_component_1m"
+	id: "1F2CF87C62E83BAF"
+	order_index: 41
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["11D16D4C519B06A7"]
+			description: ["MEGA Cells begins where 256k ends."]
+			id: "156AD734473F3EC6"
+			rewards: [
+				{
+					count: 3
+					id: "1E0504BF8DCF41D5"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "1662B5FDE234FE2A"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+				{
+					id: "301893512C2CE37D"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "30D7B6AC6C23B084"
+					item: "megacells:mega_item_cell_housing"
+					type: "item"
+				}
+			]
+			title: "MEGA Housing"
+			x: -6.55d
+			y: -0.65d
+		}
+		{
+			dependencies: ["156AD734473F3EC6"]
+			description: ["A new processor and a new press."]
+			id: "786684C6C838EB75"
+			rewards: [
+				{
+					count: 3
+					id: "53C978F378464577"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "73E2283C05247DCD"
+					item: "minecraft:redstone_block"
+					type: "item"
+				}
+				{
+					id: "7560DA46855C38D0"
+					type: "xp"
+					xp: 50
+				}
+			]
+			size: 1.25d
+			tasks: [
+				{
+					id: "31BB92211997D9FB"
+					item: "megacells:accumulation_processor"
+					count: 2L
+					type: "item"
+				}
+			]
+			title: "Accumulation Processor"
+			x: -4.8d
+			y: -0.65d
+		}
+		{
+			dependencies: ["786684C6C838EB75"]
+			description: ["One million bytes."]
+			id: "1FA192E68A8C13CC"
+			rewards: [
+				{
+					count: 3
+					id: "7FCD6DAAA2537A32"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					id: "3BB947C1233CC7E6"
+					item: "minecraft:ghast_tear"
+					type: "item"
+				}
+				{
+					id: "1A9D997A697147F1"
+					type: "xp"
+					xp: 50
+				}
+			]
+			size: 1.25d
+			tasks: [
+				{
+					id: "31249DC688093B0A"
+					item: "megacells:item_storage_cell_1m"
+					type: "item"
+				}
+			]
+			title: "1M Cell"
+			x: -3.05d
+			y: -0.65d
+		}
+		{
+			dependencies: ["1FA192E68A8C13CC"]
+			description: ["Four."]
+			id: "7BB0784DC6EB243A"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "39428C2E6A203BC6"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "39645049113C7C54"
+					item: "minecraft:obsidian"
+					type: "item"
+				}
+				{
+					id: "7A2C61E46171CC30"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "1A409DDA2E6061E0"
+					item: "megacells:item_storage_cell_4m"
+					type: "item"
+				}
+			]
+			title: "4M Cell"
+			x: -1.3d
+			y: -0.65d
+		}
+		{
+			dependencies: ["7BB0784DC6EB243A"]
+			description: ["Sixteen."]
+			id: "3D682A38A85E3535"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "33EBE50B7AC6F61F"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "1955E04721A0723D"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+				{
+					id: "76C4DE28DD7B13D0"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "3685FBD88568AF3B"
+					item: "megacells:item_storage_cell_16m"
+					type: "item"
+				}
+			]
+			title: "16M Cell"
+			x: 0.45d
+			y: -0.65d
+		}
+		{
+			dependencies: ["3D682A38A85E3535"]
+			description: ["Sixty-four."]
+			id: "315CD0133BC01B6D"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "1839D299F210A71C"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "7FD7D521AAAB4A09"
+					item: "bigreactors:graphite_ingot"
+					type: "item"
+				}
+				{
+					id: "595E763C86C45B62"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "366ACE0761D0DAAD"
+					item: "megacells:item_storage_cell_64m"
+					type: "item"
+				}
+			]
+			title: "64M Cell"
+			x: 2.2d
+			y: -0.65d
+		}
+		{
+			dependencies: ["315CD0133BC01B6D"]
+			description: ["More than you will ever own. Challenge accepted."]
+			id: "140BFC35187D3DBF"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "775AB17708425668"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					id: "7D702B4F35C0202F"
+					item: "minecraft:golden_apple"
+					type: "item"
+				}
+				{
+					id: "32AF51B1533D9420"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "7E459900C44CDA34"
+					item: "megacells:item_storage_cell_256m"
+					type: "item"
+				}
+			]
+			title: "256M Cell"
+			x: 3.95d
+			y: -0.65d
+		}
+		{
+			dependencies: ["140BFC35187D3DBF"]
+			description: ["One type, no limit. Perfect for cobblestone, again."]
+			id: "7E83142ED4EA106C"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "5CDD0CD5A7E95871"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "3AEEC9766B0BE67A"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+				{
+					id: "3F24EA6D601DBC5F"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "3CDDE31127408CB2"
+					item: "megacells:bulk_item_cell"
+					type: "item"
+				}
+			]
+			title: "Bulk Cell"
+			x: 3.95d
+			y: -1.95d
+		}
+		{
+			dependencies: ["140BFC35187D3DBF"]
+			description: ["Moves whole mountains."]
+			id: "7B65749AB0B25D86"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "7EE4EAA9CECC71F0"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "1C7545D348F197F8"
+					item: "minecraft:ender_pearl"
+					type: "item"
+				}
+				{
+					id: "1B2BB4C8623FBC2D"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "522B675451442177"
+					item: "megacells:mega_interface"
+					type: "item"
+				}
+			]
+			title: "MEGA Interface"
+			x: 3.95d
+			y: 0.65d
+		}
+		{
+			dependencies: ["786684C6C838EB75"]
+			description: ["Compatible with the small ones, but not in the same block."]
+			id: "1A50AD89AD3CDF3D"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "5022D3E8E000E9F1"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "5D95DADDE1E52A08"
+					item: "mysticalagriculture:mystical_fertilizer"
+					type: "item"
+				}
+				{
+					id: "75BBE249FB961D83"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "5999D5FDB553FF48"
+					item: "megacells:mega_crafting_unit"
+					count: 4L
+					type: "item"
+				}
+			]
+			title: "MEGA Crafting Units"
+			x: -2.9d
+			y: 0.55d
+		}
+		{
+			dependencies: ["1A50AD89AD3CDF3D"]
+			description: ["Big jobs."]
+			id: "3726DFB6F1D8AEE3"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "1411D135A1E815DD"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "349C4AD12BE2EB37"
+					item: "thermal:rich_slag"
+					type: "item"
+				}
+				{
+					id: "377EB7CD983B703E"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "58C9E8699FCB4331"
+					item: "megacells:1m_crafting_storage"
+					type: "item"
+				}
+			]
+			title: "MEGA Storage"
+			x: -1.15d
+			y: 0.55d
+		}
+		{
+			dependencies: ["3726DFB6F1D8AEE3"]
+			description: ["Four threads each."]
+			id: "7B43C392C5240F1D"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "5D03F00E3E98DBA4"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "34989EEDB0AB3F9A"
+					item: "minecraft:blaze_rod"
+					type: "item"
+				}
+				{
+					id: "32303706FD166B3A"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "5A33CEA33C74416B"
+					item: "megacells:mega_crafting_accelerator"
+					count: 2L
+					type: "item"
+				}
+			]
+			title: "MEGA Co-Processor"
+			x: 0.6d
+			y: 0.55d
+		}
+		{
+			dependencies: ["7B43C392C5240F1D"]
+			description: ["Eighteen patterns, big batches."]
+			id: "5F05A6D04BF06C09"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "103877CEA218E6B5"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "1B0AC811B4BFF005"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+				{
+					id: "50F2AFCE89C5473C"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "7D1486C2231D9530"
+					item: "megacells:mega_pattern_provider"
+					type: "item"
+				}
+			]
+			title: "MEGA Provider"
+			x: 2.35d
+			y: 0.55d
+		}
+		{
+			dependencies: ["786684C6C838EB75"]
+			description: ["A multiblock that replaces a room of assemblers."]
+			id: "3895E9CDB7BDC0D9"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "7FBE4E1B2490F1E5"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "13D9148CEB1272F9"
+					item: "minecraft:redstone_block"
+					type: "item"
+				}
+				{
+					id: "794B092BC75AA212"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "5A86D270208B61BB"
+					item: "expatternprovider:assembler_matrix_frame"
+					count: 8L
+					type: "item"
+				}
+				{
+					id: "1B42C3D4BE9556AB"
+					item: "expatternprovider:assembler_matrix_wall"
+					count: 8L
+					type: "item"
+				}
+			]
+			title: "Matrix Frame"
+			x: -2.9d
+			y: -1.85d
+		}
+		{
+			dependencies: ["3895E9CDB7BDC0D9"]
+			description: ["Crafters, patterns, speed."]
+			id: "103468EE2D642C56"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "785BDA6809B9BA38"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					id: "3CB0FB17C388E17B"
+					item: "minecraft:ghast_tear"
+					type: "item"
+				}
+				{
+					id: "5485B499619BA087"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "569CFAA34A622531"
+					item: "expatternprovider:assembler_matrix_crafter"
+					type: "item"
+				}
+				{
+					id: "14B7AE1A9104AFA7"
+					item: "expatternprovider:assembler_matrix_pattern"
+					type: "item"
+				}
+				{
+					id: "32F1B3928F23FE5B"
+					item: "expatternprovider:assembler_matrix_speed"
+					type: "item"
+				}
+			]
+			title: "Matrix Core"
+			x: -1.15d
+			y: -1.85d
+		}
+		{
+			dependencies: ["103468EE2D642C56"]
+			description: ["All three. From Extended AE Plus."]
+			id: "30F7261E64EBABBF"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "7D6D7A41D0DB7D55"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "120E4059048B5EB8"
+					item: "minecraft:obsidian"
+					type: "item"
+				}
+				{
+					id: "3E20A6B0D19B543B"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "39F6F85769FE9DD9"
+					item: "extendedae_plus:assembler_matrix_hybrid_plus"
+					type: "item"
+				}
+			]
+			title: "Hybrid Core"
+			x: -1.15d
+			y: -3.15d
+		}
+		{
+			dependencies: ["156AD734473F3EC6"]
+			description: ["Applied Flux stores power as if it was an item."]
+			id: "1924CE84F606B3A3"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "5FF5E03BAC1E6243"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "7ABF699C8F80767E"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+				{
+					id: "1E48A23A99FB22E4"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "1ECB1C70186DD245"
+					item: "appflux:fe_1k_cell"
+					type: "item"
+				}
+			]
+			title: "Flux Cells"
+			x: -4.65d
+			y: 1.75d
+		}
+		{
+			dependencies: ["156AD734473F3EC6"]
+			description: ["Powers everything beside the network."]
+			id: "7AB2F7DA405AF828"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "5D47934615EC971D"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "107F8E1D247EAE62"
+					item: "bigreactors:graphite_ingot"
+					type: "item"
+				}
+				{
+					id: "318F9CBB4E2A2B0B"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "70D2F450A5AB6ED2"
+					item: "appflux:flux_accessor"
+					type: "item"
+				}
+			]
+			title: "Flux Accessor"
+			x: -4.65d
+			y: 2.95d
+		}
+		{
+			dependencies: ["156AD734473F3EC6"]
+			description: ["Providers that also send flux."]
+			id: "55CF9345B951745C"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "749947A20B37515C"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					id: "516AB22AB7CB9ACB"
+					item: "minecraft:golden_apple"
+					type: "item"
+				}
+				{
+					id: "5717C98C1FE8185A"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "37E22AD92B168E2E"
+					item: "appflux:induction_card"
+					type: "item"
+				}
+			]
+			title: "Induction Card"
+			x: -3.25d
+			y: 1.75d
+		}
+		{
+			dependencies: ["156AD734473F3EC6"]
+			description: ["Mekanism gases in your terminal."]
+			id: "5972B50FEB29A196"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "10DB68DE408A6536"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "3A02F67E3E6AB21B"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+				{
+					id: "394F45D437E724C6"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "389BAC3EE34895A7"
+					item: "appmek:chemical_storage_cell_1k"
+					type: "item"
+				}
+			]
+			title: "Chemical Cells"
+			x: -3.25d
+			y: 2.95d
+		}
+		{
+			dependencies: ["156AD734473F3EC6"]
+			description: ["Ars source in your terminal."]
+			id: "7D3470A9F28A3D2E"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "1C781EF3267B68F2"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "338429963BBE00B5"
+					item: "minecraft:ender_pearl"
+					type: "item"
+				}
+				{
+					id: "79F778375449254B"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "1524056AF6956936"
+					item: "arseng:source_storage_cell_1k"
+					type: "item"
+				}
+			]
+			title: "Source Cells"
+			x: -1.85d
+			y: 1.75d
+		}
+		{
+			dependencies: ["156AD734473F3EC6"]
+			description: ["Mana in your terminal. Botania pretends not to notice."]
+			id: "7EEE4809BD16C32C"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "1BE0CEDA70077D4B"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "7DFBB8003998A181"
+					item: "mysticalagriculture:mystical_fertilizer"
+					type: "item"
+				}
+				{
+					id: "174D2EC062B4C16A"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "7C105608974C0A67"
+					item: "appbot:mana_storage_cell_1k"
+					type: "item"
+				}
+			]
+			title: "Mana Cells"
+			x: -1.85d
+			y: 2.95d
+		}
+		{
+			dependencies: ["156AD734473F3EC6"]
+			description: ["A pool that is part of the network."]
+			id: "1AAF1C357D78E4A8"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "563B958C6F8D391A"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "518D3DDA11A4DDF5"
+					item: "thermal:rich_slag"
+					type: "item"
+				}
+				{
+					id: "318BC5BB4616936B"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "3CDF5748B13687E2"
+					item: "appbot:fluix_mana_pool"
+					type: "item"
+				}
+			]
+			title: "Fluix Mana Pool"
+			x: -0.45d
+			y: 1.75d
+		}
+		{
+			dependencies: ["156AD734473F3EC6"]
+			description: ["Even blood. BM Addon."]
+			id: "746504BBDB56B452"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "5D7A5BB6A7194810"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "1A3C362B58E74B72"
+					item: "minecraft:blaze_rod"
+					type: "item"
+				}
+				{
+					id: "7640152F28B201CD"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "5E3F4E5A648A5B18"
+					item: "bmaddon:life_essence_cell_component_1m"
+					type: "item"
+				}
+			]
+			title: "Life Essence Cell"
+			x: -0.45d
+			y: 2.95d
+		}
+		{
+			dependencies: ["156AD734473F3EC6"]
+			description: ["Eight times quicker."]
+			id: "577103005186DD44"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "7DC8C92812666EED"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "3537E0FC2BFFC178"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+				{
+					id: "177554CFCE7363CF"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "3C5C27134E607FA6"
+					item: "expatternprovider:ex_export_bus_part"
+					type: "item"
+				}
+				{
+					id: "13E3444C8BB43D71"
+					item: "expatternprovider:ex_import_bus_part"
+					type: "item"
+				}
+			]
+			title: "Extended Buses"
+			x: -4.65d
+			y: -4.25d
+		}
+		{
+			dependencies: ["577103005186DD44"]
+			description: ["Everything with that tag."]
+			id: "53C10244DF0589C0"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "5A08C3D23C8DD0E2"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "7925EE38827FB726"
+					item: "minecraft:redstone_block"
+					type: "item"
+				}
+				{
+					id: "7539CD6AB68EAD4E"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "76141AB11A75261A"
+					item: "expatternprovider:tag_export_bus"
+					type: "item"
+				}
+			]
+			title: "Tag Export"
+			x: -4.65d
+			y: -5.55d
+		}
+		{
+			dependencies: ["577103005186DD44"]
+			description: ["Exactly this many."]
+			id: "5898A882B880D6F2"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "78BDA2309F2C57D8"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					id: "7FE543D1B278AC15"
+					item: "minecraft:ghast_tear"
+					type: "item"
+				}
+				{
+					id: "171F9E5CD76A3B71"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "127B6C02B1EF43CA"
+					item: "expatternprovider:precise_export_bus"
+					type: "item"
+				}
+			]
+			title: "Precise Export"
+			x: -4.65d
+			y: -2.95d
+		}
+		{
+			dependencies: ["577103005186DD44"]
+			description: ["Twenty cells in one block."]
+			id: "36AAEBEFB4EF8D2C"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "5A54E7A2C4307050"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "5B0F836205476D78"
+					item: "minecraft:obsidian"
+					type: "item"
+				}
+				{
+					id: "1003603DD30D123E"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "1DDA70372B85D644"
+					item: "expatternprovider:ex_drive"
+					type: "item"
+				}
+			]
+			title: "Extended Drive"
+			x: -2.9d
+			y: -4.25d
+		}
+		{
+			dependencies: ["36AAEBEFB4EF8D2C"]
+			description: ["Large stacks."]
+			id: "575ED5241AE67073"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "7D7798E26DA4D56D"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "572D8F160987F80F"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+				{
+					id: "702077B6F3ADBBF6"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "73E298B105BB7183"
+					item: "expatternprovider:oversize_interface"
+					type: "item"
+				}
+			]
+			title: "Oversize Interface"
+			x: -2.9d
+			y: -5.55d
+		}
+		{
+			dependencies: ["36AAEBEFB4EF8D2C"]
+			description: ["Channels by radio."]
+			id: "1B321BFC7DAB6546"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "55BB694F3C1B0834"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "109C35639BB8FF07"
+					item: "bigreactors:graphite_ingot"
+					type: "item"
+				}
+				{
+					id: "5F12D7891F07EB0C"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "72358A908C660DD4"
+					item: "extendedae_plus:wireless_transceiver"
+					count: 2L
+					type: "item"
+				}
+			]
+			title: "Wireless Transceiver"
+			x: -2.9d
+			y: -2.95d
+		}
+		{
+			dependencies: ["36AAEBEFB4EF8D2C"]
+			description: ["Puts liquids and gases into cans, for recipes."]
+			id: "759D44F8AC5E1C6F"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "386704BB6BA4F415"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					id: "79AC932BB100C23C"
+					item: "minecraft:golden_apple"
+					type: "item"
+				}
+				{
+					id: "1F6E8D5EF79123FB"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "531F1E3E3F92AB86"
+					item: "expatternprovider:caner"
+					type: "item"
+				}
+			]
+			title: "Caner"
+			x: -1.65d
+			y: -5.55d
+		}
+		{
+			dependencies: ["156AD734473F3EC6"]
+			description: ["A second network with radioactive ideas."]
+			id: "33705A1EE4BCD0E4"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "353933C9B2BAF430"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "3A0EDE171EBF0987"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+				{
+					id: "1CA7697E1AC0D154"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "724A1AFFFD1AA168"
+					item: "mekanism:qio_drive_array"
+					type: "item"
+				}
+			]
+			title: "QIO Array"
+			x: -4.65d
+			y: 5.35d
+		}
+		{
+			dependencies: ["33705A1EE4BCD0E4"]
+			description: ["More room for the same chunk."]
+			id: "759E4F5C91BE8D5C"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "5E4069DED37B1EB8"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "3EF318EC61EDD7BE"
+					item: "minecraft:ender_pearl"
+					type: "item"
+				}
+				{
+					id: "1B3D733362F09AA4"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "372AF03F00C5E642"
+					item: "mekanism:qio_drive_hyper_dense"
+					type: "item"
+				}
+			]
+			title: "Hyper Dense Drive"
+			x: -4.65d
+			y: 4.05d
+		}
+		{
+			dependencies: ["33705A1EE4BCD0E4"]
+			description: ["Its terminal."]
+			id: "75A91D0407C8D432"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "1EC49DAF1C96D913"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "570152D0768C8FEE"
+					item: "mysticalagriculture:mystical_fertilizer"
+					type: "item"
+				}
+				{
+					id: "5B125F0315141E2B"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "36B18D8A0F25E374"
+					item: {
+						Count: 1b
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "mekanism:qio_dashboard"
+								}
+								{
+									Count: 1b
+									id: "mekanism:portable_qio_dashboard"
+								}
+							]
+						}
+					}
+					title: "Any of These"
+					type: "item"
+				}
+			]
+			title: "Dashboard"
+			x: -4.65d
+			y: 6.65d
+		}
+		{
+			dependencies: ["156AD734473F3EC6"]
+			description: ["Sends the ingredients of large recipes in packages. You will be grateful in Act VII."]
+			id: "5A03FB7CB98918F1"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "5D30282F84E0C222"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "5B80738670DEE12F"
+					item: "thermal:rich_slag"
+					type: "item"
+				}
+				{
+					id: "345F497365CB29ED"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "5508EEFF000073A6"
+					item: "packagedauto:packager"
+					type: "item"
+				}
+				{
+					id: "3A7EF8319F464C95"
+					item: "packagedauto:unpackager"
+					type: "item"
+				}
+			]
+			title: "Packager"
+			x: -4.65d
+			y: -6.65d
+		}
+		{
+			dependencies: ["5A03FB7CB98918F1"]
+			description: ["Writes them down."]
+			id: "3B72E57714DEE820"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "3017140D1DCCDF51"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "101D410392EE5153"
+					item: "minecraft:blaze_rod"
+					type: "item"
+				}
+				{
+					id: "7B3A597F43532E5C"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "7145B2B0018FA964"
+					item: "packagedauto:encoder"
+					type: "item"
+				}
+				{
+					id: "70ECDEBECC420AAC"
+					item: "packagedauto:recipe_holder"
+					type: "item"
+				}
+			]
+			title: "Recipe Encoder"
+			x: -2.9d
+			y: -6.65d
+		}
+		{
+			dependencies: ["156AD734473F3EC6"]
+			description: ["Create packages, straight from the ME network."]
+			id: "70ED8F7E9AA8D9E8"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "3086FF4EDC27A987"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "19DAF86F6228CBC1"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+				{
+					id: "3F2D19EBF897250F"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "5A6DEF3351570650"
+					item: "createstockbridge:ae_bridge"
+					type: "item"
+				}
+			]
+			title: "Stock Bridge"
+			x: -4.65d
+			y: 0.55d
+		}
+		{
+			dependencies: ["786684C6C838EB75"]
+			description: ["Neo ECO AE builds very large, very cold computers."]
+			id: "34C49AD07CC205CE"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "745B9B5146B0D7FF"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "7B6386D8CF0184C6"
+					item: "minecraft:redstone_block"
+					type: "item"
+				}
+				{
+					id: "5C4451B31F4CCE6F"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "7C36DD3842952965"
+					item: "neoecoae:aluminum_alloy_ingot"
+					count: 4L
+					type: "item"
+				}
+			]
+			title: "Aluminum Alloy"
+			x: -2.9d
+			y: 4.15d
+		}
+		{
+			dependencies: ["34C49AD07CC205CE"]
+			description: ["Grown and charged."]
+			id: "75D17A52491DCE48"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "3FF574F1E7A8153B"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					id: "75D6CB948A304A55"
+					item: "minecraft:ghast_tear"
+					type: "item"
+				}
+				{
+					id: "3571EE0B7FBD9C1D"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "7253AFD52C0686DF"
+					item: "neoecoae:energized_crystal"
+					count: 4L
+					type: "item"
+				}
+			]
+			title: "Energized Crystal"
+			x: -1.15d
+			y: 4.15d
+		}
+		{
+			dependencies: ["75D17A52491DCE48"]
+			description: ["Makes the parts for all of it."]
+			id: "768922B3FC86CA85"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "15C81CFFFDDC56F6"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "19B7318F72F8DC73"
+					item: "minecraft:obsidian"
+					type: "item"
+				}
+				{
+					id: "5835DE7C6C52C2C2"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "1E290076C6848987"
+					item: "neoecoae:integrated_working_station"
+					type: "item"
+				}
+			]
+			title: "Integrated Station"
+			x: 0.6d
+			y: 4.15d
+		}
+		{
+			dependencies: ["768922B3FC86CA85"]
+			description: ["For the ECO storage multiblock."]
+			id: "16221D54BB1799F6"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "357853A06D05723C"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "5CE470C289E35C29"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+				{
+					id: "73E07D916622A159"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "1A809A4ACDB8D3B7"
+					item: "neoecoae:eco_item_storage_cell_16m"
+					type: "item"
+				}
+			]
+			title: "16M ECO Cell"
+			x: 2.35d
+			y: 4.15d
+		}
+		{
+			dependencies: [
+				"1FA192E68A8C13CC"
+				"786684C6C838EB75"
+			]
+			description: [
+				"Your server room has weather."
+				""
+				"&7Opens: Fusion, Quantum Logic&r"
+			]
+			id: "380F6AA6281BC645"
+			rewards: [
+				{
+					count: 10
+					id: "35190237B210C605"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					id: "3E206595CABE1134"
+					table_id: 3803642281431384652L
+					type: "choice"
+				}
+				{
+					id: "757A7DE03ACD407B"
+					type: "xp"
+					xp: 200
+				}
+			]
+			shape: "hexagon"
+			size: 1.75d
+			tasks: [
+				{
+					id: "76A1E3C988AAD67F"
+					item: "megacells:item_storage_cell_1m"
+					type: "item"
+				}
+				{
+					id: "581AF4464A7DA98D"
+					item: "megacells:accumulation_processor"
+					count: 4L
+					type: "item"
+				}
+			]
+			title: "Data Centre"
+			x: 6.55d
+			y: -0.65d
+		}
+	]
+	subtitle: ["When a drawer full of cells is not enough."]
+	title: "★ Extended Network"
+}

@@ -1,0 +1,1204 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "gems"
+	group: "39C8BB1E3CC54F30"
+	icon: "apotheosis:gem"
+	id: "3EBFAC2A630D0DC0"
+	order_index: 35
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["5EFAEAC8E02763D5"]
+			description: [
+				"Apotheosis rewrites enchanting. There is no level thirty any more. There is Eterna, Quanta and Arcana."
+				""
+				"&7This chapter is optional.&r"
+			]
+			id: "3A0E2F726FB85803"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "7FAF99848C9CA76C"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 32
+					id: "5C96B7396D4CEE85"
+					item: "minecraft:quartz"
+					type: "item"
+				}
+				{
+					id: "7ABF400EBE572062"
+					type: "xp"
+					xp: 40
+				}
+			]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "1FCE2A3A89F041EB"
+					item: "minecraft:bookshelf"
+					count: 15L
+					type: "item"
+				}
+				{
+					id: "18AE66E73E64B98A"
+					item: "minecraft:enchanting_table"
+					type: "item"
+				}
+			]
+			title: "Bookshelves"
+			x: -7.5d
+			y: -2.4d
+		}
+		{
+			dependencies: ["3A0E2F726FB85803"]
+			description: ["More Eterna, and a warm feeling."]
+			id: "56F974EAC84D5298"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "10BAA70A12D7272D"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "1DEB4E7516A1CB4F"
+					item: "ae2:sky_stone_block"
+					type: "item"
+				}
+				{
+					id: "79F6D6C37E11C4BB"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "3F3175FECBADC112"
+					item: "apotheosis:hellshelf"
+					count: 4L
+					type: "item"
+				}
+			]
+			title: "Hellshelf"
+			x: -5.75d
+			y: -2.4d
+		}
+		{
+			dependencies: ["56F974EAC84D5298"]
+			description: ["The cool version."]
+			id: "55A610838E9CC3B6"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "570A9725E14B0DF8"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "3362752CD275349C"
+					item: "mysticalagriculture:mystical_fertilizer"
+					type: "item"
+				}
+				{
+					id: "56B540FA9A0A2EC7"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "3A5FFD470C4137CE"
+					item: "apotheosis:seashelf"
+					count: 4L
+					type: "item"
+				}
+			]
+			title: "Seashelf"
+			x: -4.0d
+			y: -2.4d
+		}
+		{
+			dependencies: ["55A610838E9CC3B6"]
+			description: ["You can infuse a shelf on the table itself."]
+			id: "3742C19052A697AF"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "37E38C8893250EEC"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "54FD8E6B97B832E7"
+					item: "minecraft:slime_ball"
+					type: "item"
+				}
+				{
+					id: "7FC3E57B2BBF8354"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "5C36317B327A8D56"
+					item: {
+						Count: 1b
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "apotheosis:infused_hellshelf"
+								}
+								{
+									Count: 1b
+									id: "apotheosis:infused_seashelf"
+								}
+							]
+						}
+					}
+					title: "Any of These"
+					type: "item"
+				}
+			]
+			title: "Infused Shelves"
+			x: -2.25d
+			y: -2.4d
+		}
+		{
+			dependencies: ["3742C19052A697AF"]
+			description: ["More of everything."]
+			id: "190828FE837001F4"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "7E7D5C0D8F1B002E"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "1D8CA03687195A4B"
+					item: "minecraft:lapis_block"
+					type: "item"
+				}
+				{
+					id: "70A3A21DD520E01A"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "3025445F3BAE963D"
+					item: "apotheosis:blazing_hellshelf"
+					type: "item"
+				}
+			]
+			title: "Blazing Shelf"
+			x: -2.25d
+			y: -3.7d
+		}
+		{
+			dependencies: ["3742C19052A697AF"]
+			description: ["Needs echo shards. Bring a hammer and a sieve."]
+			id: "79E268DC90F5B1F4"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "5F40C48A323F1815"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "180C72E46752E332"
+					item: "ae2:certus_quartz_crystal"
+					type: "item"
+				}
+				{
+					id: "14A146B1D29E3D4F"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "7AA077E1019F3FB9"
+					item: {
+						Count: 1b
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "apotheosis:deepshelf"
+								}
+								{
+									Count: 1b
+									id: "apotheosis:dormant_deepshelf"
+								}
+							]
+						}
+					}
+					title: "Any of These"
+					type: "item"
+				}
+			]
+			title: "Deepshelf"
+			x: -0.5d
+			y: -2.4d
+		}
+		{
+			dependencies: ["79E268DC90F5B1F4"]
+			description: ["Makes the results less random."]
+			id: "1587A7BC512192C9"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "381A11E7D16F14CE"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "1E2BA5D63DCC9494"
+					item: "minecraft:ender_pearl"
+					type: "item"
+				}
+				{
+					id: "183421C74E4A1101"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "59E5960550FEEC46"
+					item: "apotheosis:rectifier"
+					type: "item"
+				}
+			]
+			title: "Rectifier"
+			x: -0.5d
+			y: -3.7d
+		}
+		{
+			dependencies: ["79E268DC90F5B1F4"]
+			description: ["Shows you more of the outcome."]
+			id: "53985882893B5F41"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "1824D686E31070AE"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "33FBB035BF7ED4E6"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+				{
+					id: "18679AFA52ADC2DE"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "7281FD12E53F4EFA"
+					item: "apotheosis:sightshelf"
+					type: "item"
+				}
+			]
+			title: "Sightshelf"
+			x: -0.5d
+			y: -1.1d
+		}
+		{
+			dependencies: ["79E268DC90F5B1F4"]
+			description: ["The strongest normal shelf."]
+			id: "777F25A56D3B3CF2"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "7BA6F38FFEC9467E"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "5CA0C21CE381F842"
+					item: "minecraft:golden_carrot"
+					type: "item"
+				}
+				{
+					id: "191B8A7E5FDC36EF"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "5E7C750154B2E167"
+					item: "apotheosis:endshelf"
+					type: "item"
+				}
+			]
+			title: "Endshelf"
+			x: 1.25d
+			y: -2.4d
+		}
+		{
+			dependencies: ["56F974EAC84D5298"]
+			description: ["Eats enchanted books and gives back exactly the one you want."]
+			id: "387ACB46724DFBD6"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "3A146FF31858A161"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "32F5D82BE18364C6"
+					item: "mysticalagriculture:inferium_essence"
+					type: "item"
+				}
+				{
+					id: "305C7A729A46EB04"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "33003C29E6DEB92E"
+					item: "apotheosis:library"
+					type: "item"
+				}
+			]
+			title: "Library"
+			x: -3.85d
+			y: -4.8d
+		}
+		{
+			dependencies: ["387ACB46724DFBD6"]
+			description: ["Higher levels."]
+			id: "5ACDE5B6C9AB8D86"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "5FB794FE6428A446"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "18359E08BA9126F3"
+					item: "minecraft:redstone_block"
+					type: "item"
+				}
+				{
+					id: "18BC50B9987E6E52"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "1522C8918148A687"
+					item: "apotheosis:ender_library"
+					type: "item"
+				}
+			]
+			title: "Better Library"
+			x: -3.85d
+			y: -6.1d
+		}
+		{
+			dependencies: ["387ACB46724DFBD6"]
+			description: ["Enchant a tome instead of the thing itself."]
+			id: "10889E51B4181C5A"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "34582B739035142E"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "102604CA0AC6AFF3"
+					item: "minecraft:glowstone"
+					type: "item"
+				}
+				{
+					id: "554C6AFCFDE8E34D"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "55F3B7B80A3BA5C0"
+					item: {
+						Count: 1b
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "apotheosis:weapon_tome"
+								}
+								{
+									Count: 1b
+									id: "apotheosis:pickaxe_tome"
+								}
+								{
+									Count: 1b
+									id: "apotheosis:helmet_tome"
+								}
+								{
+									Count: 1b
+									id: "apotheosis:other_tome"
+								}
+							]
+						}
+					}
+					title: "Any of These"
+					type: "item"
+				}
+			]
+			title: "Tomes"
+			x: -2.1d
+			y: -4.8d
+		}
+		{
+			dependencies: ["10889E51B4181C5A"]
+			description: ["Saves one enchantment from an item."]
+			id: "76131BC6AC1B0F79"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "53C611B908DE3620"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "53419341F4297AFA"
+					item: "thermal:cinnabar"
+					type: "item"
+				}
+				{
+					id: "7DBC38ECFECEED31"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "191ADE0A2F730375"
+					item: "apotheosis:scrap_tome"
+					type: "item"
+				}
+			]
+			title: "Scrapping"
+			x: -0.35d
+			y: -4.8d
+		}
+		{
+			dependencies: ["76131BC6AC1B0F79"]
+			description: ["Saves all of them."]
+			id: "7EC63ED758FE8FE2"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "702F749FB1AE32E8"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "10342E45690E2D02"
+					item: "minecraft:blaze_rod"
+					type: "item"
+				}
+				{
+					id: "5FFA506CC353C4A4"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "7FB5B212F373054C"
+					item: "apotheosis:extraction_tome"
+					type: "item"
+				}
+			]
+			title: "Extraction"
+			x: -0.35d
+			y: -6.1d
+		}
+		{
+			dependencies: ["3A0E2F726FB85803"]
+			description: ["Found gear becomes material."]
+			id: "7964BF07991106BD"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "7F1FD69F76776DB6"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 32
+					id: "1FE4EB9F4514B4E2"
+					item: "minecraft:quartz"
+					type: "item"
+				}
+				{
+					id: "589A0321C3B1B1AD"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "7E8F25C22E2CA35A"
+					item: "apotheosis:salvaging_table"
+					type: "item"
+				}
+			]
+			title: "Salvaging Table"
+			x: -5.6d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7964BF07991106BD"]
+			description: ["The first level."]
+			id: "1C8AC9A8BA9B6986"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "72844DD185340FCC"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "5E8927C8C56415E9"
+					item: "ae2:sky_stone_block"
+					type: "item"
+				}
+				{
+					id: "35A8D66D0571DF1F"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "71C5084739DF0413"
+					item: "apotheosis:common_material"
+					count: 4L
+					type: "item"
+				}
+			]
+			title: "Common Material"
+			x: -3.85d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1C8AC9A8BA9B6986"]
+			description: ["Gives an item new abilities."]
+			id: "121F9411526DA129"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "167640C7B7846D21"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "513C2FCF0C873568"
+					item: "mysticalagriculture:mystical_fertilizer"
+					type: "item"
+				}
+				{
+					id: "796BD907E49D09A5"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "79C2A59928449AF8"
+					item: "apotheosis:simple_reforging_table"
+					type: "item"
+				}
+			]
+			title: "Simple Reforging"
+			x: -2.1d
+			y: 0.0d
+		}
+		{
+			dependencies: ["121F9411526DA129"]
+			description: ["Keep salvaging."]
+			id: "1696F90CF2D53DAD"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "5E553F81E56D09A5"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "19D2FC22A6499BF3"
+					item: "minecraft:slime_ball"
+					type: "item"
+				}
+				{
+					id: "711A64BEC526BB4B"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "3AFF8404F98B713D"
+					item: "apotheosis:uncommon_material"
+					count: 2L
+					type: "item"
+				}
+				{
+					id: "51599824CC503C1D"
+					item: "apotheosis:rare_material"
+					count: 2L
+					type: "item"
+				}
+			]
+			title: "Uncommon and Rare"
+			x: -0.35d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1696F90CF2D53DAD"]
+			description: ["Up to mythic."]
+			id: "71703F7DA1767488"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "7E27EBE0B9F6BF40"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "196D6044D71B77FD"
+					item: "minecraft:lapis_block"
+					type: "item"
+				}
+				{
+					id: "35FCBA3DE8EB6971"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "19E950BEDBB4A0EB"
+					item: "apotheosis:reforging_table"
+					type: "item"
+				}
+			]
+			title: "Reforging Table"
+			x: 1.4d
+			y: 0.0d
+		}
+		{
+			dependencies: ["71703F7DA1767488"]
+			description: ["Purple is a good sign."]
+			id: "308925189BB10FEA"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "7CCDEAEA1B3F2D8C"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "57632E263ACEF3AA"
+					item: "ae2:certus_quartz_crystal"
+					type: "item"
+				}
+				{
+					id: "5CAC9F94F035B486"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "7C877D3397E0C126"
+					item: "apotheosis:epic_material"
+					type: "item"
+				}
+			]
+			title: "Epic Material"
+			x: 3.15d
+			y: 0.0d
+		}
+		{
+			dependencies: ["308925189BB10FEA"]
+			description: ["Orange is a very good sign."]
+			id: "567C48926D50C54C"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "13A366F3AFB4D13B"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "16CA48272D3734D2"
+					item: "minecraft:ender_pearl"
+					type: "item"
+				}
+				{
+					id: "13BACB326C7955D7"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "1755A7E5C9D72D50"
+					item: "apotheosis:mythic_material"
+					type: "item"
+				}
+			]
+			title: "Mythic Material"
+			x: 4.9d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7964BF07991106BD"]
+			description: ["Drops from monsters. Each one does something else in each item."]
+			id: "78FE1E95D9E45D91"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "700152CE3ED69C10"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "7C1EC30791BE176B"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+				{
+					id: "705447345539C689"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "78F62A3C044E6ACB"
+					item: "apotheosis:gem"
+					type: "item"
+				}
+			]
+			title: "Gem"
+			x: -3.7d
+			y: 2.4d
+		}
+		{
+			dependencies: ["78FE1E95D9E45D91"]
+			description: ["Crush the ugly ones."]
+			id: "17019AC5CFE5DEC5"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "769E11A6FF268A52"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "339D7B42AED3CC13"
+					item: "minecraft:golden_carrot"
+					type: "item"
+				}
+				{
+					id: "569E1DFA5C09DCA3"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "3B819DCFAF87D4BD"
+					item: "apotheosis:gem_dust"
+					count: 4L
+					type: "item"
+				}
+			]
+			title: "Gem Dust"
+			x: -1.95d
+			y: 2.4d
+		}
+		{
+			dependencies: ["17019AC5CFE5DEC5"]
+			description: ["Two equal gems make a better one."]
+			id: "3C60F7D661EDEA4D"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "18B3E357D5934A0B"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "589B58D9067A0087"
+					item: "mysticalagriculture:inferium_essence"
+					type: "item"
+				}
+				{
+					id: "7E9880F8CA8F2626"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "5DFA2A5A87E862D6"
+					item: "apotheosis:gem_cutting_table"
+					type: "item"
+				}
+			]
+			title: "Gem Cutting"
+			x: -0.2d
+			y: 2.4d
+		}
+		{
+			dependencies: ["3C60F7D661EDEA4D"]
+			description: ["Opens a new slot."]
+			id: "5821761CA12CCB51"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "5CC012CA7F56722F"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "3485A93E4F21C390"
+					item: "minecraft:redstone_block"
+					type: "item"
+				}
+				{
+					id: "1BA1B320CF5D3F5F"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "5E6BCB28F66750D4"
+					item: "apotheosis:sigil_of_socketing"
+					type: "item"
+				}
+			]
+			title: "Socketing"
+			x: 1.55d
+			y: 2.4d
+		}
+		{
+			dependencies: ["5821761CA12CCB51"]
+			description: ["Gets the gem back out."]
+			id: "5A9AE7C0B9D44EA2"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "740BC6C4C2D6C764"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "11EE3A63AD87A76A"
+					item: "minecraft:glowstone"
+					type: "item"
+				}
+				{
+					id: "7486647E4BAAC1CE"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "3455ED62591375DE"
+					item: "apotheosis:sigil_of_withdrawal"
+					type: "item"
+				}
+			]
+			title: "Withdrawal"
+			x: 1.55d
+			y: 1.1d
+		}
+		{
+			dependencies: ["5821761CA12CCB51"]
+			description: ["Change one affix at a time."]
+			id: "1C74CCD2FB0BE66C"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "5515BCCD079E0908"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "1B50446FC7275A3B"
+					item: "thermal:cinnabar"
+					type: "item"
+				}
+				{
+					id: "14C8891FB9196455"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "5BE3ACFE676F4FAC"
+					item: "apotheosis:augmenting_table"
+					type: "item"
+				}
+			]
+			title: "Augmenting Table"
+			x: 3.3d
+			y: 2.4d
+		}
+		{
+			dependencies: ["78FE1E95D9E45D91"]
+			description: ["Bigger monster, bigger prize."]
+			id: "1B2C13721C71E237"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "360747961C40D282"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5C15395BE124E1E8"
+					item: "minecraft:blaze_rod"
+					type: "item"
+				}
+				{
+					id: "50A0FAEA22D4F52C"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "3268ECE1A759D458"
+					item: "apotheosis:boss_summoner"
+					type: "item"
+				}
+			]
+			title: "Boss Summoner"
+			x: -1.8d
+			y: 4.8d
+		}
+		{
+			dependencies: ["1B2C13721C71E237"]
+			description: ["A potion that stays on."]
+			id: "5B71959081EF5399"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "531F1016BFDD2682"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 32
+					id: "76CE7D4984B322F0"
+					item: "minecraft:quartz"
+					type: "item"
+				}
+				{
+					id: "393348C3E3B15867"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "50C3ADF8AEA20CF1"
+					item: "apotheosis:potion_charm"
+					type: "item"
+				}
+			]
+			title: "Potion Charm"
+			x: -1.8d
+			y: 3.5d
+		}
+		{
+			dependencies: ["1B2C13721C71E237"]
+			description: ["Silk touch picks them up. Modify them with ordinary items."]
+			id: "3BBD0F476B51291B"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "3E855B09368FF4CB"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "1622C98DEF62A366"
+					item: "ae2:sky_stone_block"
+					type: "item"
+				}
+				{
+					id: "334882C17C7ABCE3"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "3144EBD70B87625C"
+					item: "minecraft:spawner"
+					type: "item"
+				}
+			]
+			title: "Spawner"
+			x: -1.8d
+			y: 6.1d
+		}
+		{
+			dependencies: [
+				"1C8AC9A8BA9B6986"
+				"387ACB46724DFBD6"
+			]
+			description: [
+				"Your sword has a name now."
+				""
+				"&7Opens: The Arena&r"
+			]
+			id: "70DA8CCDC0BC7069"
+			optional: true
+			rewards: [
+				{
+					count: 10
+					id: "16F9F195BBF045D1"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					id: "37220A62FA3FB53D"
+					table_id: 3806638009867032530L
+					type: "choice"
+				}
+				{
+					id: "1BA6F8D8DC0FA366"
+					type: "xp"
+					xp: 160
+				}
+			]
+			shape: "hexagon"
+			size: 1.75d
+			tasks: [
+				{
+					id: "1DABF09C2EBE28DB"
+					item: "apotheosis:simple_reforging_table"
+					type: "item"
+				}
+				{
+					id: "5EF7B90FAE5323F1"
+					item: "apotheosis:salvaging_table"
+					type: "item"
+				}
+				{
+					id: "747AB65120CA7AE9"
+					item: "apotheosis:library"
+					type: "item"
+				}
+			]
+			title: "Forged"
+			x: 7.5d
+			y: -2.4d
+		}
+	]
+	subtitle: ["Better loot, better books, better spawners."]
+	title: "Gems \\& Affixes"
+}

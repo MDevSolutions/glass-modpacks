@@ -1,0 +1,1307 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "sieve_hammer"
+	group: "3248A3B0BDB9E4F3"
+	icon: "exdeorum:oak_sieve"
+	id: "54BA5BDDEAA2D21E"
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["56B2F196B0001D0E"]
+			description: ["Breaking a block with a hammer turns it into a finer one. This is where metal comes from."]
+			id: "3910B7A82D798697"
+			rewards: [
+				{
+					count: 3
+					id: "7C7806B93A0AC652"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "3EE8769C3A4C086B"
+					item: "minecraft:torch"
+					type: "item"
+				}
+				{
+					id: "3E11BF90B49E6016"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "539C0546983887B2"
+					item: "exdeorum:stone_hammer"
+					type: "item"
+				}
+			]
+			title: "Hammer Time"
+			x: -9.4d
+			y: -0.6d
+		}
+		{
+			dependencies: ["3910B7A82D798697"]
+			description: ["Cobblestone becomes gravel."]
+			id: "70F07E0E4EB698D0"
+			rewards: [
+				{
+					count: 3
+					id: "150E4DC4810F58FD"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "7B66C9558C5040C4"
+					item: "minecraft:string"
+					type: "item"
+				}
+				{
+					id: "3C4D817C26BD889A"
+					type: "xp"
+					xp: 10
+				}
+			]
+			size: 1.25d
+			tasks: [
+				{
+					id: "77613DA5FA88385A"
+					item: "minecraft:gravel"
+					count: 16L
+					type: "item"
+				}
+			]
+			title: "Gravel"
+			x: -7.65d
+			y: -0.6d
+		}
+		{
+			dependencies: ["70F07E0E4EB698D0"]
+			description: ["Gravel becomes sand. Smelt some of it, you will want glass."]
+			id: "338BAC122C8256FD"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "3A0339FD0D7A4EFB"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "340F678EAB23FD61"
+					item: "minecraft:apple"
+					type: "item"
+				}
+				{
+					id: "1086AFCFA90B20CF"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "5CC46E07CAD74F94"
+					item: "minecraft:sand"
+					count: 16L
+					type: "item"
+				}
+			]
+			title: "Sand"
+			x: -5.9d
+			y: -0.6d
+		}
+		{
+			dependencies: ["338BAC122C8256FD"]
+			description: ["Sand becomes dust. It hides redstone, glowstone and bone meal."]
+			id: "5B9252E65F04D945"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "50D41AEA7EE624FB"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "5FA1B68DD03FCA85"
+					item: "exdeorum:grass_seeds"
+					type: "item"
+				}
+				{
+					id: "72EF02ABF10C3DA4"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "3ED081EAFB531005"
+					item: "exdeorum:dust"
+					count: 16L
+					type: "item"
+				}
+			]
+			title: "Dust"
+			x: -4.15d
+			y: -0.6d
+		}
+		{
+			dependencies: ["5B9252E65F04D945"]
+			description: ["Logs work too. A quick way to feed a barrel."]
+			id: "74DECABFDEF6AE6E"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "55770BBFA300C06F"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "1DA69D1763A653E1"
+					item: "minecraft:clay_ball"
+					type: "item"
+				}
+				{
+					id: "51CFFBB342AC7407"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "5988394FC62A6424"
+					item: "exdeorum:wood_chippings"
+					count: 8L
+					type: "item"
+				}
+			]
+			title: "Wood Chippings"
+			x: -4.15d
+			y: -1.9d
+		}
+		{
+			dependencies: ["70F07E0E4EB698D0"]
+			description: ["Sift gravel, or break it the old way."]
+			id: "50B05EABB90D6543"
+			rewards: [
+				{
+					count: 3
+					id: "5306D09D82DD802E"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "13E43EF62CFB4932"
+					item: "minecraft:coal"
+					type: "item"
+				}
+				{
+					id: "385025D44D42E440"
+					type: "xp"
+					xp: 10
+				}
+			]
+			size: 1.25d
+			tasks: [
+				{
+					id: "73B7D5D584FB70C1"
+					item: "minecraft:flint"
+					count: 4L
+					type: "item"
+				}
+			]
+			title: "Flint"
+			x: -5.75d
+			y: 0.6d
+		}
+		{
+			dependencies: ["50B05EABB90D6543"]
+			description: ["Better mesh, better odds. It also catches andesite pebbles, and you will need plenty of those."]
+			id: "3992BF5F3B0B7B2F"
+			rewards: [
+				{
+					count: 3
+					id: "767F3D00AB6F1E80"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "3D3A97EC07085F77"
+					item: "minecraft:gravel"
+					type: "item"
+				}
+				{
+					id: "70E5385945B3D517"
+					type: "xp"
+					xp: 10
+				}
+			]
+			size: 1.25d
+			tasks: [
+				{
+					id: "7E738DF5B4C90C10"
+					item: "exdeorum:flint_mesh"
+					type: "item"
+				}
+			]
+			title: "Finer Holes"
+			x: -4.0d
+			y: 0.6d
+		}
+		{
+			dependencies: ["3992BF5F3B0B7B2F"]
+			description: ["Four chunks make an ore block. Smelt it like any other."]
+			id: "5F75E789203EE74D"
+			rewards: [
+				{
+					count: 3
+					id: "1A20F9E403A087D4"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "356CD8218387D22D"
+					item: "minecraft:bone"
+					type: "item"
+				}
+				{
+					id: "5F7FDFA9E04A6564"
+					type: "xp"
+					xp: 10
+				}
+			]
+			size: 1.25d
+			tasks: [
+				{
+					id: "3E5870DB9696A305"
+					item: "exdeorum:iron_ore_chunk"
+					count: 4L
+					type: "item"
+				}
+			]
+			title: "Iron at Last"
+			x: -2.25d
+			y: 0.6d
+		}
+		{
+			dependencies: ["5F75E789203EE74D"]
+			description: ["Enough for a bucket, a mesh and a decent start."]
+			id: "55E21B6BEFC06E4E"
+			rewards: [
+				{
+					count: 3
+					id: "5FDBECF6B569307B"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "742771EC779340CA"
+					item: "minecraft:glass"
+					type: "item"
+				}
+				{
+					id: "5A68935B3BCA3AC5"
+					type: "xp"
+					xp: 10
+				}
+			]
+			size: 1.25d
+			tasks: [
+				{
+					id: "172C63433F7468DA"
+					item: "minecraft:iron_ingot"
+					count: 8L
+					type: "item"
+				}
+			]
+			title: "Eight Ingots"
+			x: -0.5d
+			y: 0.6d
+		}
+		{
+			dependencies: ["55E21B6BEFC06E4E"]
+			description: ["Soft, orange and used by almost every machine you will ever build."]
+			id: "307384F65A0D9385"
+			rewards: [
+				{
+					count: 3
+					id: "5AE315F409D9094C"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "72F200D362A236B2"
+					item: "minecraft:bone_meal"
+					type: "item"
+				}
+				{
+					id: "5869EF5CA6B0715B"
+					type: "xp"
+					xp: 10
+				}
+			]
+			size: 1.25d
+			tasks: [
+				{
+					id: "13ECC5BE0A19E3C6"
+					item: "minecraft:copper_ingot"
+					count: 8L
+					type: "item"
+				}
+			]
+			title: "Copper"
+			x: 1.25d
+			y: 0.6d
+		}
+		{
+			dependencies: ["307384F65A0D9385"]
+			description: ["Rare for now. Do not waste it on tools."]
+			id: "3D655890D7379A2B"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "13892F5324274219"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "1DF0C066A3E7E849"
+					item: "minecraft:oak_sapling"
+					type: "item"
+				}
+				{
+					id: "5F571A785A9B8B99"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "707B94CEC5650FA8"
+					item: "minecraft:gold_ingot"
+					count: 4L
+					type: "item"
+				}
+			]
+			title: "Gold"
+			x: 3.0d
+			y: 0.6d
+		}
+		{
+			dependencies: ["55E21B6BEFC06E4E"]
+			description: ["From now on sand can drop kelp and deeper materials show up."]
+			id: "3258DE27B1D8652B"
+			rewards: [
+				{
+					count: 3
+					id: "7ED2BD3BD9165CD1"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "154128BE3112EEBA"
+					item: "minecraft:dirt"
+					type: "item"
+				}
+				{
+					id: "1723DA8AEDEB76A3"
+					type: "xp"
+					xp: 10
+				}
+			]
+			size: 1.25d
+			tasks: [
+				{
+					id: "7FC52073505E9E51"
+					item: "exdeorum:iron_mesh"
+					type: "item"
+				}
+			]
+			title: "Iron Mesh"
+			x: 1.4d
+			y: -0.6d
+		}
+		{
+			dependencies: ["3258DE27B1D8652B"]
+			description: ["Gems start falling out here."]
+			id: "3AF708DDC9F3E50D"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "7726FA3D7E3A8D21"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "7F9897D31DDEF432"
+					item: "minecraft:bread"
+					type: "item"
+				}
+				{
+					id: "719393684A2F9C36"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "7D4B58094363BB0F"
+					item: "exdeorum:golden_mesh"
+					type: "item"
+				}
+			]
+			title: "Golden Mesh"
+			x: 3.15d
+			y: -0.6d
+		}
+		{
+			dependencies: ["3AF708DDC9F3E50D"]
+			description: ["Expensive, but every sift counts for much more."]
+			id: "5B6AC254C90CEF32"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "3F9F9D0096181B6E"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "760307C78FC31850"
+					item: "exdeorum:stone_pebble"
+					type: "item"
+				}
+				{
+					id: "322290ABF40A6D24"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "16BD1E7AA7FF9EA0"
+					item: "exdeorum:diamond_mesh"
+					type: "item"
+				}
+			]
+			title: "Diamond Mesh"
+			x: 4.9d
+			y: -0.6d
+		}
+		{
+			dependencies: ["5B6AC254C90CEF32"]
+			description: ["The last mesh you will ever need. Come back for it later."]
+			id: "52E0B96B6B3519CC"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "51BFCC8C0E9C3B07"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "515FC86FB1D481B0"
+					item: "minecraft:torch"
+					type: "item"
+				}
+				{
+					id: "36CD85B4E31A9A2C"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "1BA466AF9F8215AB"
+					item: "exdeorum:netherite_mesh"
+					type: "item"
+				}
+			]
+			title: "Netherite Mesh"
+			x: 4.9d
+			y: -1.9d
+		}
+		{
+			dependencies: ["55E21B6BEFC06E4E"]
+			description: ["Faster, and it does not fall apart after lunch."]
+			id: "5F87DA0F46DB08F8"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "1A5A00D0E56C8787"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "1E74984EBB8EC623"
+					item: "minecraft:string"
+					type: "item"
+				}
+				{
+					id: "5CDC7BB556E217CA"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "3248405DCE0CB28D"
+					item: "exdeorum:iron_hammer"
+					type: "item"
+				}
+			]
+			title: "Iron Hammer"
+			x: 1.4d
+			y: 3.0d
+		}
+		{
+			dependencies: ["5F87DA0F46DB08F8"]
+			description: ["For those who still enjoy doing it by hand."]
+			id: "5502D2157F0B2048"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "5C4FCA614C1626E8"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "77BD5676A984DAD0"
+					item: "minecraft:apple"
+					type: "item"
+				}
+				{
+					id: "39A8A7F1A33BAFA9"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "721C2F98FA788743"
+					item: "exdeorum:diamond_hammer"
+					type: "item"
+				}
+			]
+			title: "Diamond Hammer"
+			x: 1.4d
+			y: 1.7d
+		}
+		{
+			dependencies: ["5F87DA0F46DB08F8"]
+			description: ["Place nine sieves in a square and one click works on all of them."]
+			id: "1A61B5D33418D2C0"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "3B2118EE1721B350"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "735C607C374C66E4"
+					item: "exdeorum:grass_seeds"
+					type: "item"
+				}
+				{
+					id: "1499337695843E45"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "72574CB10F873370"
+					item: "exdeorum:oak_sieve"
+					count: 9L
+					type: "item"
+				}
+			]
+			title: "Bigger Grid"
+			x: 1.4d
+			y: 4.3d
+		}
+		{
+			dependencies: ["5F87DA0F46DB08F8"]
+			description: ["Compressed blocks go in, nine times the loot comes out."]
+			id: "30F51659D96ED2A4"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "7B3C6F606EC2EA92"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "1DE2F401FF2DEF93"
+					item: "minecraft:clay_ball"
+					type: "item"
+				}
+				{
+					id: "301F4B8EE3CB0D18"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "5CD071DFBF33761F"
+					item: "exdeorum:oak_compressed_sieve"
+					type: "item"
+				}
+			]
+			title: "Lucky Dip"
+			x: 2.65d
+			y: 1.7d
+		}
+		{
+			dependencies: ["5F87DA0F46DB08F8"]
+			description: ["It crushes compressed blocks in a single hit."]
+			id: "165892AA4CCE1316"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "7852A732C203BC1E"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "3DC1FF7E9F9A8EAC"
+					item: "minecraft:coal"
+					type: "item"
+				}
+				{
+					id: "710017968862BF0C"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "333AEABDE9DCF49E"
+					item: "exdeorum:compressed_iron_hammer"
+					type: "item"
+				}
+			]
+			title: "Pressed Hammer"
+			x: 2.65d
+			y: 4.3d
+		}
+		{
+			dependencies: ["3992BF5F3B0B7B2F"]
+			description: ["The heart of every Thermal machine frame."]
+			id: "5927C5E944AF79B0"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "30998F510362E4C3"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "3C2ACED346F23956"
+					item: "minecraft:gravel"
+					type: "item"
+				}
+				{
+					id: "3D0C3B05967E3C82"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "332F1D7DBE6CA802"
+					item: {
+						Count: 1b
+						id: "itemfilters:tag"
+						tag: {
+							value: "forge:ingots/tin"
+						}
+					}
+					title: "Any Tin Ingot"
+					count: 4L
+					type: "item"
+				}
+			]
+			title: "Tin"
+			x: -2.1d
+			y: -3.0d
+		}
+		{
+			dependencies: ["3992BF5F3B0B7B2F"]
+			description: ["Together with copper it makes brass. Remember this one."]
+			id: "5BE884FA3CCE0FC6"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "1BC7107321B87E46"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "16EAB070FE282029"
+					item: "minecraft:bone"
+					type: "item"
+				}
+				{
+					id: "3A0F809E7FD076B6"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "7B9D7307C75B14DF"
+					item: {
+						Count: 1b
+						id: "itemfilters:tag"
+						tag: {
+							value: "forge:ingots/zinc"
+						}
+					}
+					title: "Any Zinc Ingot"
+					count: 4L
+					type: "item"
+				}
+			]
+			title: "Zinc"
+			x: -2.1d
+			y: -1.8d
+		}
+		{
+			dependencies: ["3992BF5F3B0B7B2F"]
+			description: ["Heavy, dull and perfect for storing energy."]
+			id: "300FA094DB981A7E"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "36B935A685AF2C4A"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "799FE183A5EF6787"
+					item: "minecraft:glass"
+					type: "item"
+				}
+				{
+					id: "7DA49902F16AE0CD"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "1678AFBC58F33594"
+					item: {
+						Count: 1b
+						id: "itemfilters:tag"
+						tag: {
+							value: "forge:ingots/lead"
+						}
+					}
+					title: "Any Lead Ingot"
+					count: 4L
+					type: "item"
+				}
+			]
+			title: "Lead"
+			x: -0.7d
+			y: -3.0d
+		}
+		{
+			dependencies: ["3992BF5F3B0B7B2F"]
+			description: ["Half of electrum."]
+			id: "128902EC2628CCEA"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "7EC01FB481CE4174"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "51C9198A57C698ED"
+					item: "minecraft:bone_meal"
+					type: "item"
+				}
+				{
+					id: "3D2D43E0CC4AC06F"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "1316F77FB8D264B3"
+					item: {
+						Count: 1b
+						id: "itemfilters:tag"
+						tag: {
+							value: "forge:ingots/silver"
+						}
+					}
+					title: "Any Silver Ingot"
+					count: 4L
+					type: "item"
+				}
+			]
+			title: "Silver"
+			x: -0.7d
+			y: -1.8d
+		}
+		{
+			dependencies: ["3992BF5F3B0B7B2F"]
+			description: ["Half of invar, and the reason pulverizers are fun."]
+			id: "388BDEBBCDFD07C1"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "354CEC712058DB2B"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "1363ED096FAC35C1"
+					item: "minecraft:oak_sapling"
+					type: "item"
+				}
+				{
+					id: "1C6B9AE2A2FD6FA2"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "15AEDD09DBD64808"
+					item: {
+						Count: 1b
+						id: "itemfilters:tag"
+						tag: {
+							value: "forge:ingots/nickel"
+						}
+					}
+					title: "Any Nickel Ingot"
+					count: 4L
+					type: "item"
+				}
+			]
+			title: "Nickel"
+			x: 0.7d
+			y: -3.0d
+		}
+		{
+			dependencies: ["3992BF5F3B0B7B2F"]
+			description: ["Light wires and light frames."]
+			id: "75F52E60E6FFA3D1"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "52FE525993BD7382"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "3045F8584CC206E9"
+					item: "minecraft:dirt"
+					type: "item"
+				}
+				{
+					id: "3C8BE45BA3F5A34D"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "1CC201AE5FEB6C3A"
+					item: {
+						Count: 1b
+						id: "itemfilters:tag"
+						tag: {
+							value: "forge:ingots/aluminum"
+						}
+					}
+					title: "Any Aluminum Ingot"
+					count: 4L
+					type: "item"
+				}
+			]
+			title: "Aluminum"
+			x: 0.7d
+			y: -1.8d
+		}
+		{
+			dependencies: ["3992BF5F3B0B7B2F"]
+			description: ["Strange blue metal. Mekanism will ask for it."]
+			id: "1ED716BF4EFA7607"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "524A430937DD49EE"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "1A771A814A5774A9"
+					item: "minecraft:bread"
+					type: "item"
+				}
+				{
+					id: "381E950A29FF2E4F"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "37C580B70307B707"
+					item: {
+						Count: 1b
+						id: "itemfilters:tag"
+						tag: {
+							value: "forge:ingots/osmium"
+						}
+					}
+					title: "Any Osmium Ingot"
+					count: 4L
+					type: "item"
+				}
+			]
+			title: "Osmium"
+			x: 2.1d
+			y: -3.0d
+		}
+		{
+			dependencies: ["3992BF5F3B0B7B2F"]
+			description: ["It glows. Put it in a chest and forget about it until you have a reactor."]
+			id: "3095697767A78A10"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "7937551950A34726"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "3AA4565E17F4C153"
+					item: "exdeorum:stone_pebble"
+					type: "item"
+				}
+				{
+					id: "3A9254D33E227448"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "10F472B52E9314B2"
+					item: {
+						Count: 1b
+						id: "itemfilters:tag"
+						tag: {
+							value: "forge:ingots/uranium"
+						}
+					}
+					title: "Any Uranium Ingot"
+					count: 2L
+					type: "item"
+				}
+			]
+			title: "Uranium"
+			x: 2.1d
+			y: -1.8d
+		}
+		{
+			dependencies: ["3258DE27B1D8652B"]
+			description: ["Sift dust. The nervous system of everything ahead."]
+			id: "5B528F2E95C2F506"
+			rewards: [
+				{
+					count: 3
+					id: "36F528E3B8955F9B"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "7E81975564115517"
+					item: "minecraft:torch"
+					type: "item"
+				}
+				{
+					id: "72E87D7D437DBF79"
+					type: "xp"
+					xp: 10
+				}
+			]
+			size: 1.25d
+			tasks: [
+				{
+					id: "1D0F902CFAB5D87C"
+					item: "minecraft:redstone"
+					count: 16L
+					type: "item"
+				}
+			]
+			title: "Redstone"
+			x: 3.3d
+			y: -3.0d
+		}
+		{
+			dependencies: ["5B528F2E95C2F506"]
+			description: ["Blue powder for enchanting and magic."]
+			id: "5E0F74C1D86E8595"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "3B800AFFFA1F4F10"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "7DC3290C46BE8C98"
+					item: "minecraft:string"
+					type: "item"
+				}
+				{
+					id: "3C0800B90BA4413E"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "7B89DAFFA0B18D4A"
+					item: "minecraft:lapis_lazuli"
+					count: 8L
+					type: "item"
+				}
+			]
+			title: "Lapis"
+			x: 5.05d
+			y: -3.0d
+		}
+		{
+			dependencies: ["5E0F74C1D86E8595"]
+			description: ["Gravel drops it. Charcoal works too."]
+			id: "5676E5B619A50B18"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "5B36C7A809268ECE"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "786371AD6EFB4122"
+					item: "minecraft:apple"
+					type: "item"
+				}
+				{
+					id: "18FF4AB7BD90BD19"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "5202BB888A2BDAA1"
+					item: "minecraft:coal"
+					count: 16L
+					type: "item"
+				}
+			]
+			title: "Coal"
+			x: 5.05d
+			y: -4.3d
+		}
+		{
+			dependencies: ["5E0F74C1D86E8595"]
+			description: ["Rare in gravel, but it is there."]
+			id: "55EC5FCFD6251E11"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "76A1C8FD38127C71"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "195BB468AA0B6FAA"
+					item: "exdeorum:grass_seeds"
+					type: "item"
+				}
+				{
+					id: "7CB79CB3D192A3AC"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "3B37938171E23339"
+					item: "minecraft:diamond"
+					count: 2L
+					type: "item"
+				}
+			]
+			title: "Shine"
+			x: 6.8d
+			y: -3.0d
+		}
+		{
+			dependencies: ["55EC5FCFD6251E11"]
+			description: ["Purple and musical. Ars Nouveau loves it."]
+			id: "72DEEDF6D8897ABE"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "1C242B73AF5BC0AB"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "1C01D35A627FD48A"
+					item: "minecraft:clay_ball"
+					type: "item"
+				}
+				{
+					id: "79007F2F46FCB778"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "1CDEA08A84A027E5"
+					item: "minecraft:amethyst_shard"
+					count: 2L
+					type: "item"
+				}
+			]
+			title: "Amethyst"
+			x: 6.8d
+			y: -4.3d
+		}
+		{
+			dependencies: [
+				"55E21B6BEFC06E4E"
+				"307384F65A0D9385"
+				"5B528F2E95C2F506"
+			]
+			description: [
+				"You could keep clicking forever. Or you could build something that does it for you."
+				""
+				"&7Opens: Rotation, Everything in Its Place&r"
+			]
+			id: "1B274BFF71B65137"
+			rewards: [
+				{
+					count: 10
+					id: "186400101791EA2C"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					id: "79529C3EC91C3E1A"
+					table_id: 9069394377884102190L
+					type: "choice"
+				}
+				{
+					id: "3C004A662FFE9905"
+					type: "xp"
+					xp: 40
+				}
+			]
+			shape: "hexagon"
+			size: 1.75d
+			tasks: [
+				{
+					id: "3A7E5BCB6CBB96AF"
+					item: "minecraft:iron_ingot"
+					count: 32L
+					type: "item"
+				}
+				{
+					id: "1345D17DE5C2E1DC"
+					item: "minecraft:andesite"
+					count: 16L
+					type: "item"
+				}
+			]
+			title: "Enough by Hand"
+			x: 9.4d
+			y: -0.6d
+		}
+	]
+	subtitle: ["Every ore in the game, one click at a time."]
+	title: "★ Sieve \\& Hammer"
+}

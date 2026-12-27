@@ -1,0 +1,1155 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "alloys"
+	group: "1AAE8C5B183F9276"
+	icon: "thermal:signalum_ingot"
+	id: "3A5B721B301BBEF4"
+	order_index: 16
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"17B6708D603F72B1"
+				"52FE1DA168B4741D"
+			]
+			description: ["Three copper, one tin. The smelter is happy with dust as well."]
+			id: "38E3F48752EF680D"
+			rewards: [
+				{
+					count: 3
+					id: "1B2E390F5F4373B2"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5418D9EF7E25BE3B"
+					item: "minecraft:ender_pearl"
+					type: "item"
+				}
+				{
+					id: "14485D8C6ABD7BAA"
+					type: "xp"
+					xp: 30
+				}
+			]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "300E128578BAD04D"
+					item: "thermal:bronze_ingot"
+					count: 8L
+					type: "item"
+				}
+			]
+			title: "Bronze"
+			x: -6.62d
+			y: -1.75d
+		}
+		{
+			dependencies: ["38E3F48752EF680D"]
+			description: ["Gold and silver. It carries current better than either."]
+			id: "14E5719F8A39C2EE"
+			rewards: [
+				{
+					count: 3
+					id: "14BB3BD7C7768978"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 32
+					id: "169E044930E18687"
+					item: "minecraft:charcoal"
+					type: "item"
+				}
+				{
+					id: "55922944BBD99606"
+					type: "xp"
+					xp: 30
+				}
+			]
+			size: 1.25d
+			tasks: [
+				{
+					id: "3AA0034B0128B80B"
+					item: "thermal:electrum_ingot"
+					count: 8L
+					type: "item"
+				}
+			]
+			title: "Electrum"
+			x: -4.88d
+			y: -1.75d
+		}
+		{
+			dependencies: ["14E5719F8A39C2EE"]
+			description: ["Two iron, one nickel. Frames of better machines."]
+			id: "527AE19BE0A566E7"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "5D1B431E4F6F38F8"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "367E19999F08AEC1"
+					item: "minecraft:blaze_powder"
+					type: "item"
+				}
+				{
+					id: "7BA9BDB674471EDE"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "74EFC47D85EC2DE0"
+					item: "thermal:invar_ingot"
+					count: 8L
+					type: "item"
+				}
+			]
+			title: "Invar"
+			x: -3.12d
+			y: -1.75d
+		}
+		{
+			dependencies: ["527AE19BE0A566E7"]
+			description: ["Copper and nickel. Heat and coils."]
+			id: "7FD6BFAE6A568A70"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "15F50502EA009366"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "30982BC648F96942"
+					item: "thermal:apatite"
+					type: "item"
+				}
+				{
+					id: "11879E480814965E"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "713A0F991D6E6C08"
+					item: "thermal:constantan_ingot"
+					count: 8L
+					type: "item"
+				}
+			]
+			title: "Constantan"
+			x: -1.38d
+			y: -1.75d
+		}
+		{
+			dependencies: ["7FD6BFAE6A568A70"]
+			description: ["Pretty. Also useful for a few recipes."]
+			id: "56AA2EAA499FACC9"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "5D730B58FEDB44F3"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "72626B2309BCBF57"
+					item: "mysticalagriculture:inferium_essence"
+					type: "item"
+				}
+				{
+					id: "1CC498A656B12D2A"
+					type: "xp"
+					xp: 15
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "1ED6D76B5631F094"
+					item: "thermal:rose_gold_ingot"
+					count: 4L
+					type: "item"
+				}
+			]
+			title: "Rose Gold"
+			x: -1.38d
+			y: -3.05d
+		}
+		{
+			dependencies: ["7FD6BFAE6A568A70"]
+			description: ["Tin, silver and glowstone. It shines in the dark."]
+			id: "35C1FE829DF13EDF"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "1B43D1D1F15EABCE"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "5E182B422400FD3B"
+					item: "botania:fertilizer"
+					type: "item"
+				}
+				{
+					id: "397753D3E81DA9BD"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "1DAECAF91D4DEE97"
+					item: "thermal:lumium_ingot"
+					count: 4L
+					type: "item"
+				}
+			]
+			title: "Lumium"
+			x: 0.38d
+			y: -1.75d
+		}
+		{
+			dependencies: ["35C1FE829DF13EDF"]
+			description: ["Copper, silver and liquid redstone. You will need it in Act III, and the smelter is the only way to get it."]
+			id: "1EC00D4B88399E23"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "1A83A05F16325709"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "76A9D0F7C136F9BD"
+					item: "minecraft:obsidian"
+					type: "item"
+				}
+				{
+					id: "5E24BBE0F29678C9"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "79F025A5E98C38E6"
+					item: "thermal:signalum_ingot"
+					count: 4L
+					type: "item"
+				}
+			]
+			title: "Signalum"
+			x: 2.12d
+			y: -1.75d
+		}
+		{
+			dependencies: ["1EC00D4B88399E23"]
+			description: ["Lead, diamond and ender. Very late, very strong."]
+			id: "76354053CABEA958"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "35169D7935111C5B"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "14D16755BC18C8BB"
+					item: "minecraft:redstone"
+					type: "item"
+				}
+				{
+					id: "793BC372F48858CA"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "781FCE2B2A52B4AB"
+					item: "thermal:enderium_ingot"
+					count: 2L
+					type: "item"
+				}
+			]
+			title: "Enderium"
+			x: 3.88d
+			y: -1.75d
+		}
+		{
+			dependencies: ["14E5719F8A39C2EE"]
+			description: ["Put one in every machine you use daily."]
+			id: "7AB8CCC0743C9777"
+			rewards: [
+				{
+					count: 3
+					id: "7376EB569D0A2E56"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "16A841F3B85782AF"
+					item: "thermal:phytogro"
+					type: "item"
+				}
+				{
+					id: "5DB0393627EFBE8B"
+					type: "xp"
+					xp: 30
+				}
+			]
+			size: 1.25d
+			tasks: [
+				{
+					id: "7B478246CE8A2748"
+					item: "thermal:upgrade_augment_1"
+					count: 2L
+					type: "item"
+				}
+			]
+			title: "Hardened Kits"
+			x: -2.98d
+			y: 0.65d
+		}
+		{
+			dependencies: ["7AB8CCC0743C9777"]
+			description: ["Electrum gears and signalum. A clear step up."]
+			id: "7227B72CC2DE960F"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "52C1E4FB3F5149E1"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "5AD5AE49E4957B0C"
+					item: "minecraft:glowstone_dust"
+					type: "item"
+				}
+				{
+					id: "516825DC5C2E4476"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "75E72CD4D0609082"
+					item: "thermal:upgrade_augment_2"
+					type: "item"
+				}
+			]
+			title: "Reinforced Kits"
+			x: -1.22d
+			y: 0.65d
+		}
+		{
+			dependencies: ["7227B72CC2DE960F"]
+			description: ["The highest normal tier. It has a chapter of its own later."]
+			id: "339BD6F5135F6D00"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "58DEAF697BC22A7B"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "39EECAC2AD59BC3C"
+					item: "minecraft:golden_carrot"
+					type: "item"
+				}
+				{
+					id: "54CF5AC74085F49B"
+					type: "xp"
+					xp: 15
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "5C4359174640C817"
+					item: "thermal:upgrade_augment_3"
+					type: "item"
+				}
+			]
+			title: "Resonant Kits"
+			x: -1.22d
+			y: -0.65d
+		}
+		{
+			dependencies: ["7AB8CCC0743C9777"]
+			description: ["More speed for more power. Usually the right choice."]
+			id: "1FAA326245DC9027"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "1F264A38B2CF1FAD"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "322F1A5E6A1DE8C5"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+				{
+					id: "78AC590FB686112B"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "3A52C1EF1F518E0B"
+					item: "thermal:machine_speed_augment"
+					type: "item"
+				}
+			]
+			title: "Faster"
+			x: -1.08d
+			y: 1.85d
+		}
+		{
+			dependencies: ["7AB8CCC0743C9777"]
+			description: ["Better odds for bonus outputs. Best in a pulverizer."]
+			id: "35E1BDB8887B6A9B"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "120CB74B10380AB2"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "7EDC8C78E9A06F93"
+					item: "thermal:sulfur"
+					type: "item"
+				}
+				{
+					id: "1B163DB22875B1D8"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "5D1B8951D1FF7486"
+					item: "thermal:machine_output_augment"
+					type: "item"
+				}
+			]
+			title: "Luckier"
+			x: -1.08d
+			y: 3.05d
+		}
+		{
+			dependencies: ["7AB8CCC0743C9777"]
+			description: ["Same work, less power."]
+			id: "7CC47AF82D804576"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "1BC9294E27E0C4CC"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "54D317B50BCCF976"
+					item: "thermal:niter"
+					type: "item"
+				}
+				{
+					id: "772D08441560EA79"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "3CCAE04D0EF8204B"
+					item: "thermal:machine_efficiency_augment"
+					type: "item"
+				}
+			]
+			title: "Thriftier"
+			x: -1.08d
+			y: 4.25d
+		}
+		{
+			dependencies: ["7AB8CCC0743C9777"]
+			description: ["Catalysts such as rich slag last longer."]
+			id: "131DF5C44620BF8D"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "7224A2817E3706EF"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "16E9A89F759201D9"
+					item: "minecraft:quartz"
+					type: "item"
+				}
+				{
+					id: "702AA8439C503F17"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "7FC9FD0A85F65401"
+					item: "thermal:machine_catalyst_augment"
+					type: "item"
+				}
+			]
+			title: "Gentler"
+			x: 0.33d
+			y: 1.85d
+		}
+		{
+			dependencies: ["7AB8CCC0743C9777"]
+			description: ["Better for long recipes."]
+			id: "597AEE2CBD5BD2BC"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "37333EDA824301FE"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "76779529EA43427C"
+					item: "minecraft:ender_pearl"
+					type: "item"
+				}
+				{
+					id: "3872C7CF2D97FCF4"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "186CDD48CD97C74C"
+					item: "thermal:machine_cycle_augment"
+					type: "item"
+				}
+			]
+			title: "Cyclic Processing"
+			x: 0.33d
+			y: 3.05d
+		}
+		{
+			dependencies: ["7AB8CCC0743C9777"]
+			description: ["More power per tick."]
+			id: "3C7F1233F1A15FF8"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "599CF11AC46C3B10"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 32
+					id: "7D1A332BE152FE1A"
+					item: "minecraft:charcoal"
+					type: "item"
+				}
+				{
+					id: "572674BD7B8E5CE9"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "5BBF4BEB332B1CF7"
+					item: "thermal:dynamo_output_augment"
+					type: "item"
+				}
+			]
+			title: "Overclocked Dynamo"
+			x: 0.33d
+			y: 4.25d
+		}
+		{
+			dependencies: ["7AB8CCC0743C9777"]
+			description: ["More power per coal."]
+			id: "145EFCDE7DC78F48"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "58A774506C77E472"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "5BC450787207326D"
+					item: "minecraft:blaze_powder"
+					type: "item"
+				}
+				{
+					id: "3D1726BDCB5A3B3D"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "729E030C53789F7A"
+					item: "thermal:dynamo_fuel_augment"
+					type: "item"
+				}
+			]
+			title: "Lean Dynamo"
+			x: 1.72d
+			y: 1.85d
+		}
+		{
+			dependencies: ["7AB8CCC0743C9777"]
+			description: ["Holds more flux."]
+			id: "1C9852944878B1E6"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "7016652175839946"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "1D13B127121CEED8"
+					item: "thermal:apatite"
+					type: "item"
+				}
+				{
+					id: "5E396AD2CF9D873A"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "7FA5CF4ADB20BF88"
+					item: "thermal:rf_coil_augment"
+					type: "item"
+				}
+			]
+			title: "Bigger Buffer"
+			x: 1.72d
+			y: 3.05d
+		}
+		{
+			dependencies: ["7AB8CCC0743C9777"]
+			description: ["Lets a device ignore what you do not want."]
+			id: "5D930BFA1B1FBD72"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "3DFADFD023C27488"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "360983964FEBAD55"
+					item: "mysticalagriculture:inferium_essence"
+					type: "item"
+				}
+				{
+					id: "7073C63472E52E99"
+					type: "xp"
+					xp: 15
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "16F913F16FE31A60"
+					item: "thermal:item_filter_augment"
+					type: "item"
+				}
+			]
+			title: "Item Filter"
+			x: 1.72d
+			y: 4.25d
+		}
+		{
+			dependencies: ["7AB8CCC0743C9777"]
+			description: ["Several items per operation. From Thermal Parallel."]
+			id: "1BA967DB957B164C"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "1CF29A1889E8C9C9"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "5C5DBDA230096FEE"
+					item: "botania:fertilizer"
+					type: "item"
+				}
+				{
+					id: "3246141308B560A1"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "380B9A09D2CF9ABB"
+					item: "thermal_parallel:argument_parallel"
+					type: "item"
+				}
+			]
+			title: "In Parallel"
+			x: 3.12d
+			y: 1.85d
+		}
+		{
+			dependencies: ["7AB8CCC0743C9777"]
+			description: ["Lets you decide which side does what."]
+			id: "752ACFEE9A47CA88"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "3A7E7E1F934475F5"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "352F5645488A4C83"
+					item: "minecraft:obsidian"
+					type: "item"
+				}
+				{
+					id: "37A10B0C51A30948"
+					type: "xp"
+					xp: 15
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "527A69BB107402C5"
+					item: "thermal:side_config_augment"
+					type: "item"
+				}
+			]
+			title: "Control Side"
+			x: 3.12d
+			y: 3.05d
+		}
+		{
+			dependencies: ["38E3F48752EF680D"]
+			description: ["Overkill, except where it is required."]
+			id: "32A947F4E9B22AD2"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "762DAE54F6BA5B27"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "7A69903A61FBFAD8"
+					item: "minecraft:redstone"
+					type: "item"
+				}
+				{
+					id: "75A51DE2BF830ED7"
+					type: "xp"
+					xp: 15
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "165E6C200C97D452"
+					item: "thermal:diamond_gear"
+					count: 2L
+					type: "item"
+				}
+			]
+			title: "Diamond Gears"
+			x: -4.72d
+			y: -4.15d
+		}
+		{
+			dependencies: ["38E3F48752EF680D"]
+			description: ["Your blast furnace pays off."]
+			id: "1E9925A77F210B37"
+			rewards: [
+				{
+					count: 3
+					id: "1631B4A8079414E4"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "1002FED78E8A14E4"
+					item: "thermal:phytogro"
+					type: "item"
+				}
+				{
+					id: "72EAF11A798C2001"
+					type: "xp"
+					xp: 30
+				}
+			]
+			size: 1.25d
+			tasks: [
+				{
+					id: "5A1696C15AF01B6E"
+					item: "thermal:steel_gear"
+					count: 2L
+					type: "item"
+				}
+			]
+			title: "Steel Gears"
+			x: -3.33d
+			y: -4.15d
+		}
+		{
+			dependencies: ["1E9925A77F210B37"]
+			description: ["For the day you open that uranium chest."]
+			id: "3D20607F958EAE23"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "5E445B185911BE9D"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "7BBCF0C3BC3AD237"
+					item: "minecraft:glowstone_dust"
+					type: "item"
+				}
+				{
+					id: "5FD1516FBCD079BD"
+					type: "xp"
+					xp: 15
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "505E26FBB02E88CA"
+					item: {
+						Count: 1b
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "thermal:hazmat_chestplate"
+								}
+								{
+									Count: 1b
+									id: "thermal:hazmat_fabric"
+								}
+							]
+						}
+					}
+					title: "Any of These"
+					type: "item"
+				}
+			]
+			title: "Hazmat Suit"
+			x: -3.33d
+			y: -5.45d
+		}
+		{
+			dependencies: ["1E9925A77F210B37"]
+			description: ["Under the clouds, over the water."]
+			id: "1A79CAE3B87D2F65"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "778D7EC91F9B4179"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "5A5F502A7692B4A3"
+					item: "minecraft:golden_carrot"
+					type: "item"
+				}
+				{
+					id: "5585D0E7BAE22CE3"
+					type: "xp"
+					xp: 15
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "508DD88867215523"
+					item: {
+						Count: 1b
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "thermal:diving_chestplate"
+								}
+								{
+									Count: 1b
+									id: "thermal:diving_fabric"
+								}
+							]
+						}
+					}
+					title: "Any of These"
+					type: "item"
+				}
+			]
+			title: "Diving Suit"
+			x: -3.33d
+			y: -2.85d
+		}
+		{
+			dependencies: ["1EC00D4B88399E23"]
+			description: ["Special explosives. Not near the base, please."]
+			id: "3ED7E538C0FC83B2"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "5DDA032F30638067"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "1C50E78AE9F54B46"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+				{
+					id: "72DC28CEF283BD23"
+					type: "xp"
+					xp: 15
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "1B61B002E334AD3E"
+					item: {
+						Count: 1b
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "thermal:slime_tnt"
+								}
+								{
+									Count: 1b
+									id: "thermal:redstone_tnt"
+								}
+								{
+									Count: 1b
+									id: "thermal:ice_tnt"
+								}
+							]
+						}
+					}
+					title: "Any of These"
+					type: "item"
+				}
+			]
+			title: "Shock Absorption"
+			x: 4.03d
+			y: -4.15d
+		}
+		{
+			dependencies: ["1EC00D4B88399E23"]
+			description: ["A small, fast pocket."]
+			id: "5621B44C6E884BEB"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "72CD745A9B944C2C"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "7448FB4F25293809"
+					item: "thermal:sulfur"
+					type: "item"
+				}
+				{
+					id: "5AFE9AC4F8A6DC01"
+					type: "xp"
+					xp: 15
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "114F82228615E4F7"
+					item: "thermal:satchel"
+					type: "item"
+				}
+			]
+			title: "Satchel"
+			x: 4.03d
+			y: -2.95d
+		}
+		{
+			dependencies: [
+				"7AB8CCC0743C9777"
+				"1001DABE7D4597EE"
+				"5BE3B900B2A8EEE8"
+			]
+			description: ["The Thermal Core also wants four of something from outside the workshop: Manasteel (Flowers of Power) or Prudentium Essence (First Harvest). One of them is enough."]
+			id: "7D26162A7C67B9E1"
+			min_required_dependencies: 2
+			rewards: [
+				{
+					count: 3
+					id: "367AEFA1601E3533"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					id: "114DBCC91FA352CE"
+					type: "xp"
+					xp: 30
+				}
+			]
+			shape: "diamond"
+			size: 1.5d
+			tasks: [
+				{
+					id: "777201785CFF6752"
+					type: "checkmark"
+					title: "Ready"
+				}
+			]
+			title: "Pick a Path"
+			x: -1.08d
+			y: 5.45d
+		}
+		{
+			dependencies: [
+				"7D26162A7C67B9E1"
+				"1E9925A77F210B37"
+			]
+			description: [
+				"Hardened kit, steel, electrum gears and a little life. The door to Act III is open: Applied Energistics and Mekanism are waiting."
+				""
+				"&6Inscribers, AE2 presses, the Metallurgic Infuser and the Prudentium Crystal need this core.&r"
+				"It stays in the grid when you craft with it. One is enough."
+				""
+				"&7Opens: Certus \\& Fluix, Mekanism, Under Pressure, Reinforced, Resource Crops, Circles \\& Spirits&r"
+			]
+			id: "70678459954065DE"
+			rewards: [
+				{
+					count: 10
+					id: "52A565FD40A7C301"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					id: "3A20C78FFCE758FE"
+					item: "sophisticatedbackpacks:gold_backpack"
+					type: "item"
+				}
+				{
+					id: "17A1B9D1308D59AB"
+					table_id: 1281286974177052916L
+					type: "choice"
+				}
+				{
+					id: "31E59184783F765B"
+					type: "xp"
+					xp: 120
+				}
+			]
+			shape: "gear"
+			size: 2.25d
+			tasks: [
+				{
+					id: "5300C53E3E7FF5C6"
+					item: "kubejs:thermal_core"
+					type: "item"
+				}
+			]
+			title: "Thermal Core"
+			x: 6.62d
+			y: 0.65d
+		}
+	]
+	subtitle: ["Better metals, faster machines, second core."]
+	title: "★ Alloys \\& Augments"
+}

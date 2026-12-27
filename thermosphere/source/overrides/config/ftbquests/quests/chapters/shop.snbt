@@ -1,0 +1,1735 @@
+{
+	default_hide_dependency_lines: true
+	default_quest_shape: ""
+	filename: "shop"
+	group: "35935F719EAFB30C"
+	icon: "kubejs:thermo_coin"
+	id: "3B70304945B212EC"
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			description: ["Welcome Shelf is open."]
+			icon: "minecraft:chest"
+			id: "3A91FBBFB7151E5C"
+			optional: true
+			shape: "octagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "7FDAE77119AD7BFE"
+					type: "checkmark"
+					title: "Look around"
+				}
+			]
+			title: "Welcome Shelf"
+			x: -7.5d
+			y: -5.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["3A91FBBFB7151E5C"]
+			description: ["Costs 2 Thermo Coins. You can buy it as often as you like."]
+			hide_dependency_lines: true
+			icon: "minecraft:oak_sapling"
+			id: "749A0558EFC4FE38"
+			optional: true
+			rewards: [
+				{
+					count: 8
+					id: "7CBF18110446F9B1"
+					item: "minecraft:oak_sapling"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "78DC348117D1F457"
+					item: "minecraft:birch_sapling"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "72A8CAEC0EEC2668"
+					item: "minecraft:spruce_sapling"
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "14A6422D8FCE06E6"
+					item: "kubejs:thermo_coin"
+					count: 2L
+					consume_items: true
+					type: "item"
+				}
+			]
+			x: -5.5d
+			y: -5.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["3A91FBBFB7151E5C"]
+			description: ["Costs 4 Thermo Coins. You can buy it as often as you like."]
+			hide_dependency_lines: true
+			icon: "minecraft:jungle_sapling"
+			id: "123BF6578C5C5895"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "3F9CD5765F35285B"
+					item: "minecraft:jungle_sapling"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "1B6080032A6601B3"
+					item: "minecraft:acacia_sapling"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "1B8F868DA3FC542F"
+					item: "minecraft:dark_oak_sapling"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "30FF11229E8AEAA6"
+					item: "minecraft:cherry_sapling"
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "34C83711D66F70A4"
+					item: "kubejs:thermo_coin"
+					count: 4L
+					consume_items: true
+					type: "item"
+				}
+			]
+			x: -4.0d
+			y: -5.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["3A91FBBFB7151E5C"]
+			description: ["Costs 3 Thermo Coins. You can buy it as often as you like."]
+			hide_dependency_lines: true
+			icon: "minecraft:dirt"
+			id: "524C206D2C955296"
+			optional: true
+			rewards: [
+				{
+					count: 64
+					id: "57113F53962B204E"
+					item: "minecraft:dirt"
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "504973AB8392A39B"
+					item: "kubejs:thermo_coin"
+					count: 3L
+					consume_items: true
+					type: "item"
+				}
+			]
+			x: -2.5d
+			y: -5.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["3A91FBBFB7151E5C"]
+			description: ["Costs 3 Thermo Coins. You can buy it as often as you like."]
+			hide_dependency_lines: true
+			icon: "minecraft:grass_block"
+			id: "5C9A2FF451065C44"
+			optional: true
+			rewards: [
+				{
+					count: 8
+					id: "705B33FFF12A7ADA"
+					item: "minecraft:grass_block"
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "33F83D871EA8F2DF"
+					item: "kubejs:thermo_coin"
+					count: 3L
+					consume_items: true
+					type: "item"
+				}
+			]
+			x: -1.0d
+			y: -5.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["3A91FBBFB7151E5C"]
+			description: ["Costs 3 Thermo Coins. You can buy it as often as you like."]
+			hide_dependency_lines: true
+			icon: "minecraft:sand"
+			id: "34C1A390345E44BF"
+			optional: true
+			rewards: [
+				{
+					count: 64
+					id: "500C1E6162D0EC72"
+					item: "minecraft:sand"
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "7F71334EB1FC226F"
+					item: "kubejs:thermo_coin"
+					count: 3L
+					consume_items: true
+					type: "item"
+				}
+			]
+			x: 0.5d
+			y: -5.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["3A91FBBFB7151E5C"]
+			description: ["Costs 4 Thermo Coins. You can buy it as often as you like."]
+			hide_dependency_lines: true
+			icon: "minecraft:clay_ball"
+			id: "5A1EAD6CD41BFD35"
+			optional: true
+			rewards: [
+				{
+					count: 64
+					id: "16F02B3CD376340D"
+					item: "minecraft:clay_ball"
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "367BCD55B00C44B6"
+					item: "kubejs:thermo_coin"
+					count: 4L
+					consume_items: true
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: -5.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["3A91FBBFB7151E5C"]
+			description: ["Costs 2 Thermo Coins. You can buy it as often as you like."]
+			hide_dependency_lines: true
+			icon: "exdeorum:silk_worm"
+			id: "7515C1794C8AE41D"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "545108C6C1745CB1"
+					item: "exdeorum:silk_worm"
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "5A15E68B1FF82642"
+					item: "kubejs:thermo_coin"
+					count: 2L
+					consume_items: true
+					type: "item"
+				}
+			]
+			x: 3.5d
+			y: -5.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["3A91FBBFB7151E5C"]
+			description: ["Costs 3 Thermo Coins. You can buy it as often as you like."]
+			hide_dependency_lines: true
+			icon: "minecraft:bamboo"
+			id: "1B331A6B433ECB30"
+			optional: true
+			rewards: [
+				{
+					count: 8
+					id: "76596216F7760097"
+					item: "minecraft:bamboo"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "3675FB5D06D175F2"
+					item: "minecraft:sugar_cane"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "5CA70B42CED78D68"
+					item: "minecraft:cactus"
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "34FC0AAB76AEEDA6"
+					item: "kubejs:thermo_coin"
+					count: 3L
+					consume_items: true
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: -5.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["3A91FBBFB7151E5C"]
+			description: ["Costs 3 Thermo Coins. You can buy it as often as you like."]
+			hide_dependency_lines: true
+			icon: "minecraft:ice"
+			id: "580618565A19C332"
+			optional: true
+			rewards: [
+				{
+					count: 8
+					id: "377C810BF635F604"
+					item: "minecraft:ice"
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "390F71BCDF76D994"
+					item: "kubejs:thermo_coin"
+					count: 3L
+					consume_items: true
+					type: "item"
+				}
+			]
+			x: 6.5d
+			y: -5.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["3A91FBBFB7151E5C"]
+			description: ["Costs 5 Thermo Coins. You can buy it as often as you like."]
+			hide_dependency_lines: true
+			icon: "minecraft:lava_bucket"
+			id: "1055AEAF5B01634D"
+			optional: true
+			rewards: [
+				{
+					id: "73E2D3C6B83A3BF7"
+					item: "minecraft:lava_bucket"
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "7F8EA78A8406574E"
+					item: "kubejs:thermo_coin"
+					count: 5L
+					consume_items: true
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: -5.0d
+		}
+		{
+			description: ["Animals is open."]
+			icon: "minecraft:cow_spawn_egg"
+			id: "301699988C1A3326"
+			optional: true
+			shape: "octagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "386E7BE871DE1A03"
+					type: "checkmark"
+					title: "Look around"
+				}
+			]
+			title: "Animals"
+			x: -7.5d
+			y: -3.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["301699988C1A3326"]
+			description: ["Costs 6 Thermo Coins. You can buy it as often as you like."]
+			hide_dependency_lines: true
+			icon: "minecraft:cow_spawn_egg"
+			id: "325C18202D8636D9"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "185D60E7CE908A13"
+					item: "minecraft:cow_spawn_egg"
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "1CC7393A7BE458AE"
+					item: "kubejs:thermo_coin"
+					count: 6L
+					consume_items: true
+					type: "item"
+				}
+			]
+			x: -5.5d
+			y: -3.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["301699988C1A3326"]
+			description: ["Costs 6 Thermo Coins. You can buy it as often as you like."]
+			hide_dependency_lines: true
+			icon: "minecraft:sheep_spawn_egg"
+			id: "5A69BE9914BD8656"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "3A60D72B6C2C5559"
+					item: "minecraft:sheep_spawn_egg"
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "30E7DE29AB531C4D"
+					item: "kubejs:thermo_coin"
+					count: 6L
+					consume_items: true
+					type: "item"
+				}
+			]
+			x: -4.0d
+			y: -3.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["301699988C1A3326"]
+			description: ["Costs 6 Thermo Coins. You can buy it as often as you like."]
+			hide_dependency_lines: true
+			icon: "minecraft:pig_spawn_egg"
+			id: "77A3A8CCB6948C5D"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "1546E740533142A9"
+					item: "minecraft:pig_spawn_egg"
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "3AFAADDD31EE1F0D"
+					item: "kubejs:thermo_coin"
+					count: 6L
+					consume_items: true
+					type: "item"
+				}
+			]
+			x: -2.5d
+			y: -3.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["301699988C1A3326"]
+			description: ["Costs 5 Thermo Coins. You can buy it as often as you like."]
+			hide_dependency_lines: true
+			icon: "minecraft:chicken_spawn_egg"
+			id: "59D97811D6F1AA8B"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "7A49C8B66C2ED52B"
+					item: "minecraft:chicken_spawn_egg"
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "70917EB207B9AA70"
+					item: "kubejs:thermo_coin"
+					count: 5L
+					consume_items: true
+					type: "item"
+				}
+			]
+			x: -1.0d
+			y: -3.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["301699988C1A3326"]
+			description: ["Costs 8 Thermo Coins. You can buy it as often as you like."]
+			hide_dependency_lines: true
+			icon: "minecraft:bee_spawn_egg"
+			id: "5F061B1B09F4770F"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "7ED193629DBA06D2"
+					item: "minecraft:bee_spawn_egg"
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "1337444D6826E235"
+					item: "kubejs:thermo_coin"
+					count: 8L
+					consume_items: true
+					type: "item"
+				}
+			]
+			x: 0.5d
+			y: -3.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["301699988C1A3326"]
+			description: ["Costs 10 Thermo Coins. You can buy it as often as you like."]
+			hide_dependency_lines: true
+			icon: "minecraft:horse_spawn_egg"
+			id: "388ACF1C361C3848"
+			optional: true
+			rewards: [
+				{
+					id: "18F8C0DF1BB68981"
+					item: "minecraft:horse_spawn_egg"
+					type: "item"
+				}
+				{
+					id: "58F8DA1DA79AF72A"
+					item: "minecraft:saddle"
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "37D816D0EDA0C083"
+					item: "kubejs:thermo_coin"
+					count: 10L
+					consume_items: true
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: -3.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["301699988C1A3326"]
+			description: ["Costs 8 Thermo Coins. You can buy it as often as you like."]
+			hide_dependency_lines: true
+			icon: "minecraft:wolf_spawn_egg"
+			id: "7BABF24E40B4377C"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "3DF1E45E1A82C560"
+					item: "minecraft:wolf_spawn_egg"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "7235FE7D9F3BA043"
+					item: "minecraft:bone"
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "5A859767ADC07122"
+					item: "kubejs:thermo_coin"
+					count: 8L
+					consume_items: true
+					type: "item"
+				}
+			]
+			x: 3.5d
+			y: -3.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["301699988C1A3326"]
+			description: ["Costs 8 Thermo Coins. You can buy it as often as you like."]
+			hide_dependency_lines: true
+			icon: "minecraft:cat_spawn_egg"
+			id: "1D2997167E9C50AB"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "58513A0F91FD2808"
+					item: "minecraft:cat_spawn_egg"
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "34C580E0EDC70F38"
+					item: "kubejs:thermo_coin"
+					count: 8L
+					consume_items: true
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: -3.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["301699988C1A3326"]
+			description: ["Costs 10 Thermo Coins. You can buy it as often as you like."]
+			hide_dependency_lines: true
+			icon: "minecraft:axolotl_spawn_egg"
+			id: "563896EFD3F202F5"
+			optional: true
+			rewards: [
+				{
+					id: "50A880BA3BED0E73"
+					item: "minecraft:axolotl_spawn_egg"
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "3D749387DC6AF829"
+					item: "kubejs:thermo_coin"
+					count: 10L
+					consume_items: true
+					type: "item"
+				}
+			]
+			x: 6.5d
+			y: -3.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["301699988C1A3326"]
+			description: ["Costs 40 Thermo Coins. You can buy it as often as you like."]
+			hide_dependency_lines: true
+			icon: "minecraft:villager_spawn_egg"
+			id: "7A59E2DBFFDF83CC"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "772A045AD51DB7A2"
+					item: "minecraft:villager_spawn_egg"
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "16467F7AC8BE47C6"
+					item: "kubejs:thermo_coin"
+					count: 40L
+					consume_items: true
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["32C7D36DFFE0FBD5"]
+			description: ["Opens with the Mechanical Core."]
+			icon: "minecraft:iron_pickaxe"
+			id: "5CF8068ADC285A66"
+			optional: true
+			shape: "octagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "3EF8F543DF6B9919"
+					type: "checkmark"
+					title: "Look around"
+				}
+			]
+			title: "Workshop"
+			x: -7.5d
+			y: -1.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["5CF8068ADC285A66"]
+			description: ["Costs 6 Thermo Coins. You can buy it as often as you like."]
+			hide_dependency_lines: true
+			icon: "minecraft:experience_bottle"
+			id: "78075D747D4AEBEA"
+			optional: true
+			rewards: [
+				{
+					count: 16
+					id: "3E815DD611608D71"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "3638EF481E4780D9"
+					item: "kubejs:thermo_coin"
+					count: 6L
+					consume_items: true
+					type: "item"
+				}
+			]
+			x: -5.5d
+			y: -1.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["5CF8068ADC285A66"]
+			description: ["Costs 6 Thermo Coins. You can buy it as often as you like."]
+			hide_dependency_lines: true
+			icon: "minecraft:name_tag"
+			id: "5CAEFB9FA125B66A"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "5F9B7CCDE30791BB"
+					item: "minecraft:name_tag"
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "7A370561400931FD"
+					item: "kubejs:thermo_coin"
+					count: 6L
+					consume_items: true
+					type: "item"
+				}
+			]
+			x: -4.0d
+			y: -1.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["5CF8068ADC285A66"]
+			description: ["Costs 6 Thermo Coins. You can buy it as often as you like."]
+			hide_dependency_lines: true
+			icon: "minecraft:slime_ball"
+			id: "7F975ACFD14AD8A1"
+			optional: true
+			rewards: [
+				{
+					count: 16
+					id: "34C5FFE8F48E9B67"
+					item: "minecraft:slime_ball"
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "1BD55EB8D39DF090"
+					item: "kubejs:thermo_coin"
+					count: 6L
+					consume_items: true
+					type: "item"
+				}
+			]
+			x: -2.5d
+			y: -1.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["5CF8068ADC285A66"]
+			description: ["Costs 10 Thermo Coins. You can buy it as often as you like."]
+			hide_dependency_lines: true
+			icon: "minecraft:ender_pearl"
+			id: "319A0566610F5A41"
+			optional: true
+			rewards: [
+				{
+					count: 8
+					id: "547CCEE4FBE0AB3F"
+					item: "minecraft:ender_pearl"
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "5B0362B6B330CC5A"
+					item: "kubejs:thermo_coin"
+					count: 10L
+					consume_items: true
+					type: "item"
+				}
+			]
+			x: -1.0d
+			y: -1.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["5CF8068ADC285A66"]
+			description: ["Costs 12 Thermo Coins. You can buy it as often as you like."]
+			hide_dependency_lines: true
+			icon: "minecraft:blaze_rod"
+			id: "31E2F1F6D6FF35A6"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "32BEDE6A8CA66FFF"
+					item: "minecraft:blaze_rod"
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "546BE34A84D39DFD"
+					item: "kubejs:thermo_coin"
+					count: 12L
+					consume_items: true
+					type: "item"
+				}
+			]
+			x: 0.5d
+			y: -1.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["5CF8068ADC285A66"]
+			description: ["Costs 6 Thermo Coins. You can buy it as often as you like."]
+			hide_dependency_lines: true
+			icon: "minecraft:obsidian"
+			id: "3D2C9EACD07706A2"
+			optional: true
+			rewards: [
+				{
+					count: 16
+					id: "18E4DEB2B8138CD3"
+					item: "minecraft:obsidian"
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "5C682D1C03684626"
+					item: "kubejs:thermo_coin"
+					count: 6L
+					consume_items: true
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: -1.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["5CF8068ADC285A66"]
+			description: ["Costs 12 Thermo Coins. You can buy it as often as you like."]
+			hide_dependency_lines: true
+			icon: "minecraft:sponge"
+			id: "587B902D7797F438"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "3512C1C08D423328"
+					item: "minecraft:sponge"
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "588464F6D4C1B9AD"
+					item: "kubejs:thermo_coin"
+					count: 12L
+					consume_items: true
+					type: "item"
+				}
+			]
+			x: 3.5d
+			y: -1.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["5CF8068ADC285A66"]
+			description: ["Costs 15 Thermo Coins. You can buy it as often as you like."]
+			hide_dependency_lines: true
+			icon: "waystones:waystone"
+			id: "7AC43168C63176BE"
+			optional: true
+			rewards: [
+				{
+					id: "5CE126217D0CBA43"
+					item: "waystones:waystone"
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "1D4207FE9759F29E"
+					item: "kubejs:thermo_coin"
+					count: 15L
+					consume_items: true
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: -1.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["5CF8068ADC285A66"]
+			description: ["Costs 80 Thermo Coins. You can buy it as often as you like."]
+			hide_dependency_lines: true
+			icon: "tiab:time_in_a_bottle"
+			id: "3B6805A79E864D7E"
+			optional: true
+			rewards: [
+				{
+					id: "7DFAF58E473F7A3D"
+					item: "tiab:time_in_a_bottle"
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "7E5D7196FAC10A23"
+					item: "kubejs:thermo_coin"
+					count: 80L
+					consume_items: true
+					type: "item"
+				}
+			]
+			x: 6.5d
+			y: -1.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["5CF8068ADC285A66"]
+			description: ["Costs 12 Thermo Coins. You can buy it as often as you like."]
+			hide_dependency_lines: true
+			icon: "minecraft:golden_apple"
+			id: "7CDA20E88C12DD68"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "55897080F4FC1079"
+					item: "minecraft:golden_apple"
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "52E334623CF8B358"
+					item: "kubejs:thermo_coin"
+					count: 12L
+					consume_items: true
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["70678459954065DE"]
+			description: ["Opens with the Thermal Core."]
+			icon: "minecraft:compass"
+			id: "3253B999D979B4FF"
+			optional: true
+			shape: "octagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "781D0B1E083B7600"
+					type: "checkmark"
+					title: "Look around"
+				}
+			]
+			title: "Expedition"
+			x: -7.5d
+			y: 1.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["3253B999D979B4FF"]
+			description: ["Costs 35 Thermo Coins. You can buy it as often as you like."]
+			hide_dependency_lines: true
+			icon: "minecraft:wither_skeleton_skull"
+			id: "7AD4E7840B550925"
+			optional: true
+			rewards: [
+				{
+					id: "55089081A4BC46BA"
+					item: "minecraft:wither_skeleton_skull"
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "5795DEF8471A4521"
+					item: "kubejs:thermo_coin"
+					count: 35L
+					consume_items: true
+					type: "item"
+				}
+			]
+			x: -5.5d
+			y: 1.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["3253B999D979B4FF"]
+			description: ["Costs 15 Thermo Coins. You can buy it as often as you like."]
+			hide_dependency_lines: true
+			icon: "minecraft:ghast_tear"
+			id: "79FB158CC779BBAA"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "7E024D1F069D3C50"
+					item: "minecraft:ghast_tear"
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "7616202993944475"
+					item: "kubejs:thermo_coin"
+					count: 15L
+					consume_items: true
+					type: "item"
+				}
+			]
+			x: -4.0d
+			y: 1.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["3253B999D979B4FF"]
+			description: ["Costs 30 Thermo Coins. You can buy it as often as you like."]
+			hide_dependency_lines: true
+			icon: "minecraft:netherite_upgrade_smithing_template"
+			id: "7E32341D557B675A"
+			optional: true
+			rewards: [
+				{
+					id: "1F8305FBC4EDA505"
+					item: "minecraft:netherite_upgrade_smithing_template"
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "7FE60D954C262D41"
+					item: "kubejs:thermo_coin"
+					count: 30L
+					consume_items: true
+					type: "item"
+				}
+			]
+			x: -2.5d
+			y: 1.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["3253B999D979B4FF"]
+			description: ["Costs 30 Thermo Coins. You can buy it as often as you like."]
+			hide_dependency_lines: true
+			icon: "minecraft:totem_of_undying"
+			id: "333ED016B74C87FE"
+			optional: true
+			rewards: [
+				{
+					id: "7EB11B4AC0CB8254"
+					item: "minecraft:totem_of_undying"
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "7238BD0F7A6D1F33"
+					item: "kubejs:thermo_coin"
+					count: 30L
+					consume_items: true
+					type: "item"
+				}
+			]
+			x: -1.0d
+			y: 1.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["3253B999D979B4FF"]
+			description: ["Costs 30 Thermo Coins. You can buy it as often as you like."]
+			hide_dependency_lines: true
+			icon: "minecraft:echo_shard"
+			id: "59C71CC801298A85"
+			optional: true
+			rewards: [
+				{
+					count: 8
+					id: "50E186881E91D195"
+					item: "minecraft:echo_shard"
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "1BAC4EBFF49D766E"
+					item: "kubejs:thermo_coin"
+					count: 30L
+					consume_items: true
+					type: "item"
+				}
+			]
+			x: 0.5d
+			y: 1.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["3253B999D979B4FF"]
+			description: ["Costs 30 Thermo Coins. You can buy it as often as you like."]
+			hide_dependency_lines: true
+			icon: "minecraft:heart_of_the_sea"
+			id: "3882FBF7D935D50F"
+			optional: true
+			rewards: [
+				{
+					id: "170D3838C57A2F1D"
+					item: "minecraft:heart_of_the_sea"
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "7E7416492DABEDE6"
+					item: "kubejs:thermo_coin"
+					count: 30L
+					consume_items: true
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 1.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["3253B999D979B4FF"]
+			description: ["Costs 15 Thermo Coins. You can buy it as often as you like."]
+			hide_dependency_lines: true
+			icon: "minecraft:nautilus_shell"
+			id: "73C20FAB29EAF8FC"
+			optional: true
+			rewards: [
+				{
+					count: 8
+					id: "544493A6793E5418"
+					item: "minecraft:nautilus_shell"
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "75E3714C4517D413"
+					item: "kubejs:thermo_coin"
+					count: 15L
+					consume_items: true
+					type: "item"
+				}
+			]
+			x: 3.5d
+			y: 1.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["3253B999D979B4FF"]
+			description: ["Costs 20 Thermo Coins. You can buy it as often as you like."]
+			hide_dependency_lines: true
+			icon: "minecraft:music_disc_otherside"
+			id: "1792402B0306B61A"
+			optional: true
+			rewards: [
+				{
+					id: "37D0792311F438D9"
+					item: "minecraft:music_disc_otherside"
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "3AD50E6AA91C1678"
+					item: "kubejs:thermo_coin"
+					count: 20L
+					consume_items: true
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: 1.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["3253B999D979B4FF"]
+			description: ["Costs 35 Thermo Coins. You can buy it as often as you like."]
+			hide_dependency_lines: true
+			icon: "minecraft:trident"
+			id: "3AE817534400D8E7"
+			optional: true
+			rewards: [
+				{
+					id: "70AFECA584D2EABB"
+					item: "minecraft:trident"
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "52A8D07CF3A10F37"
+					item: "kubejs:thermo_coin"
+					count: 35L
+					consume_items: true
+					type: "item"
+				}
+			]
+			x: 6.5d
+			y: 1.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["3253B999D979B4FF"]
+			description: ["Costs 40 Thermo Coins. You can buy it as often as you like."]
+			hide_dependency_lines: true
+			icon: "minecraft:ancient_debris"
+			id: "35C85C4EEB3A9868"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "5631E077A1081604"
+					item: "minecraft:ancient_debris"
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "35CE440A81199368"
+					item: "kubejs:thermo_coin"
+					count: 40L
+					consume_items: true
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["1113A940869C58D5"]
+			description: ["Opens with the Digital Core."]
+			icon: "minecraft:emerald"
+			id: "5AC5FD563A3F8C3C"
+			optional: true
+			shape: "octagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "5582CDBED94D4C8A"
+					type: "checkmark"
+					title: "Look around"
+				}
+			]
+			title: "Luxury"
+			x: -7.5d
+			y: 3.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["5AC5FD563A3F8C3C"]
+			description: ["Costs 120 Thermo Coins. You can buy it as often as you like."]
+			hide_dependency_lines: true
+			icon: "minecraft:elytra"
+			id: "1F09331CD829088E"
+			optional: true
+			rewards: [
+				{
+					id: "17AF8C22E23688FD"
+					item: "minecraft:elytra"
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "570C114671AC9407"
+					item: "kubejs:thermo_coin"
+					count: 120L
+					consume_items: true
+					type: "item"
+				}
+			]
+			x: -5.5d
+			y: 3.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["5AC5FD563A3F8C3C"]
+			description: ["Costs 30 Thermo Coins. You can buy it as often as you like."]
+			hide_dependency_lines: true
+			icon: "minecraft:shulker_shell"
+			id: "340D8E463C68AE70"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "57618B0948A2C10F"
+					item: "minecraft:shulker_shell"
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "7379E1262EBF8875"
+					item: "kubejs:thermo_coin"
+					count: 30L
+					consume_items: true
+					type: "item"
+				}
+			]
+			x: -4.0d
+			y: 3.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["5AC5FD563A3F8C3C"]
+			description: ["Costs 60 Thermo Coins. You can buy it as often as you like."]
+			hide_dependency_lines: true
+			icon: "minecraft:nether_star"
+			id: "12CCCAC294435B93"
+			optional: true
+			rewards: [
+				{
+					id: "553E3E8D3E00BED9"
+					item: "minecraft:nether_star"
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "1CA20D8B0F66420E"
+					item: "kubejs:thermo_coin"
+					count: 60L
+					consume_items: true
+					type: "item"
+				}
+			]
+			x: -2.5d
+			y: 3.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["5AC5FD563A3F8C3C"]
+			description: ["Costs 50 Thermo Coins. You can buy it as often as you like."]
+			hide_dependency_lines: true
+			icon: "minecraft:enchanted_golden_apple"
+			id: "75B1CBAEBBD1673A"
+			optional: true
+			rewards: [
+				{
+					id: "13A4F1CEC979C10B"
+					item: "minecraft:enchanted_golden_apple"
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "535277C6FA54ABB0"
+					item: "kubejs:thermo_coin"
+					count: 50L
+					consume_items: true
+					type: "item"
+				}
+			]
+			x: -1.0d
+			y: 3.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["5AC5FD563A3F8C3C"]
+			description: ["Costs 90 Thermo Coins. You can buy it as often as you like."]
+			hide_dependency_lines: true
+			icon: "minecraft:beacon"
+			id: "3EF3979534C7326E"
+			optional: true
+			rewards: [
+				{
+					id: "36ECABC417286834"
+					item: "minecraft:beacon"
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "3C735B62D5073113"
+					item: "kubejs:thermo_coin"
+					count: 90L
+					consume_items: true
+					type: "item"
+				}
+			]
+			x: 0.5d
+			y: 3.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["5AC5FD563A3F8C3C"]
+			description: ["Costs 30 Thermo Coins. You can buy it as often as you like."]
+			hide_dependency_lines: true
+			icon: "minecraft:emerald_block"
+			id: "7A7D846774772DB2"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "3DECE8DB37FF3ACC"
+					item: "minecraft:emerald_block"
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "7808E7AE379F2A05"
+					item: "kubejs:thermo_coin"
+					count: 30L
+					consume_items: true
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 3.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["5AC5FD563A3F8C3C"]
+			description: ["Costs 20 Thermo Coins. You can buy it as often as you like."]
+			hide_dependency_lines: true
+			icon: "mysticalagriculture:mystical_fertilizer"
+			id: "7E2854AA21E491D6"
+			optional: true
+			rewards: [
+				{
+					count: 32
+					id: "7C64A5D233D55B7D"
+					item: "mysticalagriculture:mystical_fertilizer"
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "19CD5FF2B8513C15"
+					item: "kubejs:thermo_coin"
+					count: 20L
+					consume_items: true
+					type: "item"
+				}
+			]
+			x: 3.5d
+			y: 3.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["5AC5FD563A3F8C3C"]
+			description: ["Costs 20 Thermo Coins. You can buy it as often as you like."]
+			hide_dependency_lines: true
+			icon: "minecraft:experience_bottle"
+			id: "7FD9DAF558703E10"
+			optional: true
+			rewards: [
+				{
+					count: 64
+					id: "726723C1905BEEF2"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "103A7B1FCA2DBF0A"
+					item: "kubejs:thermo_coin"
+					count: 20L
+					consume_items: true
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["32D1C75FCB37D223"]
+			description: ["Opens with the Reactor Core."]
+			icon: "minecraft:dragon_head"
+			id: "5E9DA4C58AF50BFF"
+			optional: true
+			shape: "octagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "5B30043EBA3C7503"
+					type: "checkmark"
+					title: "Look around"
+				}
+			]
+			title: "Void Dealer"
+			x: -7.5d
+			y: 5.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["5E9DA4C58AF50BFF"]
+			description: ["Costs 30 Thermo Coins. You can buy it as often as you like."]
+			hide_dependency_lines: true
+			icon: "minecraft:dragon_breath"
+			id: "5CCE95C600B6AD08"
+			optional: true
+			rewards: [
+				{
+					count: 16
+					id: "13AABA8756C0EBA0"
+					item: "minecraft:dragon_breath"
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "3F49C2226C673562"
+					item: "kubejs:thermo_coin"
+					count: 30L
+					consume_items: true
+					type: "item"
+				}
+			]
+			x: -5.5d
+			y: 5.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["5E9DA4C58AF50BFF"]
+			description: ["Costs 60 Thermo Coins. You can buy it as often as you like."]
+			hide_dependency_lines: true
+			icon: "minecraft:dragon_head"
+			id: "58C8967A2BAC1505"
+			optional: true
+			rewards: [
+				{
+					id: "58FEC3961EAAC06B"
+					item: "minecraft:dragon_head"
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "3BFEE19B11B0821D"
+					item: "kubejs:thermo_coin"
+					count: 60L
+					consume_items: true
+					type: "item"
+				}
+			]
+			x: -4.0d
+			y: 5.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["5E9DA4C58AF50BFF"]
+			description: ["Costs 40 Thermo Coins. You can buy it as often as you like."]
+			hide_dependency_lines: true
+			icon: "minecraft:end_crystal"
+			id: "35B3751A418DB8C3"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "79991D684C86D915"
+					item: "minecraft:end_crystal"
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "74931DB872F59B0D"
+					item: "kubejs:thermo_coin"
+					count: 40L
+					consume_items: true
+					type: "item"
+				}
+			]
+			x: -2.5d
+			y: 5.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["5E9DA4C58AF50BFF"]
+			description: ["Costs 150 Thermo Coins. You can buy it as often as you like."]
+			hide_dependency_lines: true
+			icon: "minecraft:nether_star"
+			id: "1BB27EDBB7830413"
+			optional: true
+			rewards: [
+				{
+					count: 3
+					id: "79DCAA28DA81641D"
+					item: "minecraft:nether_star"
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "718581E3CB07EC30"
+					item: "kubejs:thermo_coin"
+					count: 150L
+					consume_items: true
+					type: "item"
+				}
+			]
+			x: -1.0d
+			y: 5.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["5E9DA4C58AF50BFF"]
+			description: ["Costs 120 Thermo Coins. You can buy it as often as you like."]
+			hide_dependency_lines: true
+			icon: "minecraft:netherite_ingot"
+			id: "19F00C39DD125906"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "58F67DE900CD0E90"
+					item: "minecraft:netherite_ingot"
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "794A902FE0F2DB01"
+					item: "kubejs:thermo_coin"
+					count: 120L
+					consume_items: true
+					type: "item"
+				}
+			]
+			x: 0.5d
+			y: 5.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["5E9DA4C58AF50BFF"]
+			description: ["Costs 20 Thermo Coins. You can buy it as often as you like."]
+			hide_dependency_lines: true
+			icon: "minecraft:chorus_flower"
+			id: "1A405D2349FE7E9B"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "5380398594522D1F"
+					item: "minecraft:chorus_flower"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "57B1EC01BA2F8017"
+					item: "minecraft:chorus_fruit"
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "780B47B9C46E382C"
+					item: "kubejs:thermo_coin"
+					count: 20L
+					consume_items: true
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 5.0d
+		}
+	]
+	subtitle: ["Spend your Thermo Coins"]
+	title: "Shop"
+}

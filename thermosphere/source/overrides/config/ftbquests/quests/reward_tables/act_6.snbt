@@ -1,0 +1,31 @@
+{
+	icon: "kubejs:thermo_coin"
+	id: "5AD460FA7A42847E"
+	loot_size: 1
+	order_index: 5
+	rewards: [
+		{
+			count: 2
+			item: "minecraft:diamond_block"
+		}
+		{
+			item: "minecraft:netherite_ingot"
+		}
+		{
+			count: 2
+			item: "minecraft:nether_star"
+		}
+		{
+			item: "minecraft:enchanted_golden_apple"
+		}
+		{
+			count: 64
+			item: "minecraft:experience_bottle"
+		}
+		{
+			count: 32
+			item: "mysticalagriculture:mystical_fertilizer"
+		}
+	]
+	title: "Act VI Supplies"
+}

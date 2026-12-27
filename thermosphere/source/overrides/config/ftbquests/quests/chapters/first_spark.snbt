@@ -1,0 +1,1067 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "first_spark"
+	group: "1AAE8C5B183F9276"
+	icon: "thermal:dynamo_stirling"
+	id: "1D1EDF20FBC48F1E"
+	order_index: 13
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["32C7D36DFFE0FBD5"]
+			description: ["Keep the core close. Each machine frame you craft needs it, and gives it back."]
+			id: "1E8B3981A7D540C7"
+			rewards: [
+				{
+					count: 3
+					id: "7D3CA33634A61F2B"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "17C94A568C852A46"
+					item: "botania:fertilizer"
+					type: "item"
+				}
+				{
+					id: "5A52CF26DDA53D70"
+					type: "xp"
+					xp: 30
+				}
+			]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "5A22B922DBE4B9C2"
+					item: "kubejs:mechanical_core"
+					type: "item"
+				}
+				{
+					id: "31E671872C688371"
+					item: {
+						Count: 1b
+						id: "itemfilters:tag"
+						tag: {
+							value: "forge:ingots/tin"
+						}
+					}
+					title: "Any Tin Ingot"
+					count: 8L
+					type: "item"
+				}
+			]
+			title: "New Age"
+			x: -8.45d
+			y: -3.6d
+		}
+		{
+			dependencies: ["1E8B3981A7D540C7"]
+			description: ["Every Thermal machine grows out of this block."]
+			id: "37FC266AA82325F5"
+			rewards: [
+				{
+					count: 3
+					id: "3D40B911029C9DDE"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "3C1FEBE6D86035AF"
+					item: "minecraft:obsidian"
+					type: "item"
+				}
+				{
+					id: "5E5B82A9B71FE02B"
+					type: "xp"
+					xp: 30
+				}
+			]
+			size: 1.25d
+			tasks: [
+				{
+					id: "700D50D2236B26E1"
+					item: "thermal:machine_frame"
+					type: "item"
+				}
+			]
+			title: "Machine Frame"
+			x: -6.7d
+			y: -3.6d
+		}
+		{
+			dependencies: ["37FC266AA82325F5"]
+			description: ["Four ingots each by hand. A press will do it cheaper later."]
+			id: "315AF320213C050C"
+			rewards: [
+				{
+					count: 3
+					id: "1F8764EF1A5A774B"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "711FD64C7E1FB5EF"
+					item: "minecraft:redstone"
+					type: "item"
+				}
+				{
+					id: "3D976578B8832890"
+					type: "xp"
+					xp: 30
+				}
+			]
+			size: 1.25d
+			tasks: [
+				{
+					id: "736EDEC9A6E562D6"
+					item: {
+						Count: 1b
+						id: "itemfilters:tag"
+						tag: {
+							value: "forge:gears/iron"
+						}
+					}
+					title: "Any Iron Gear"
+					count: 2L
+					type: "item"
+				}
+				{
+					id: "5EB34047981C1574"
+					item: {
+						Count: 1b
+						id: "itemfilters:tag"
+						tag: {
+							value: "forge:gears/copper"
+						}
+					}
+					title: "Any Copper Gear"
+					count: 2L
+					type: "item"
+				}
+			]
+			title: "Gears"
+			x: -4.95d
+			y: -3.6d
+		}
+		{
+			dependencies: ["315AF320213C050C"]
+			description: ["The muscle of a machine."]
+			id: "1CC5B510B9D77717"
+			rewards: [
+				{
+					count: 3
+					id: "77F6C8034056316F"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "1258F1AE24254783"
+					item: "thermal:phytogro"
+					type: "item"
+				}
+				{
+					id: "125BBC2DDCC63B9D"
+					type: "xp"
+					xp: 30
+				}
+			]
+			size: 1.25d
+			tasks: [
+				{
+					id: "1B6C58384BED54AB"
+					item: "thermal:redstone_servo"
+					count: 2L
+					type: "item"
+				}
+			]
+			title: "Redstone Servo"
+			x: -3.2d
+			y: -3.6d
+		}
+		{
+			dependencies: ["1CC5B510B9D77717"]
+			description: ["And its nerves."]
+			id: "549B111C15A99FC5"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "1E687C129A641E65"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "51EB5438CFB33E55"
+					item: "minecraft:glowstone_dust"
+					type: "item"
+				}
+				{
+					id: "54217F88E5E1ADF7"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "160625ABBF087E8B"
+					item: "thermal:rf_coil"
+					count: 2L
+					type: "item"
+				}
+			]
+			title: "RF Coil"
+			x: -1.45d
+			y: -3.6d
+		}
+		{
+			dependencies: ["549B111C15A99FC5"]
+			description: ["Turns machines around and picks them up without losing anything."]
+			id: "1AAE4B143F765926"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "3F4C5F4AB31E9565"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "780FCD206686F8BF"
+					item: "minecraft:golden_carrot"
+					type: "item"
+				}
+				{
+					id: "3CEA008EAECD3B12"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "3151784E26ADDD38"
+					item: "thermal:wrench"
+					type: "item"
+				}
+			]
+			title: "Crescent Hammer"
+			x: 0.3d
+			y: -3.6d
+		}
+		{
+			dependencies: ["1CC5B510B9D77717"]
+			description: ["Burns anything a furnace burns. Your tree farm just became a power plant."]
+			id: "3C844C40FB56320D"
+			rewards: [
+				{
+					count: 3
+					id: "1A0A45D0C170F870"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "54FF2F7255F88B40"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+				{
+					id: "17359F22B022C5C7"
+					type: "xp"
+					xp: 30
+				}
+			]
+			size: 1.25d
+			tasks: [
+				{
+					id: "1CAD8117299DD596"
+					item: "thermal:dynamo_stirling"
+					type: "item"
+				}
+			]
+			title: "Stirling Dynamo"
+			x: -1.3d
+			y: -1.2d
+		}
+		{
+			dependencies: ["3C844C40FB56320D"]
+			description: ["Fuel is cheap, waiting is not."]
+			id: "3DB62602EF162E6F"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "7A9AB697E2CAAA0D"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "10F534AA65D59DEE"
+					item: "thermal:sulfur"
+					type: "item"
+				}
+				{
+					id: "74ED36B0C4246ECE"
+					type: "xp"
+					xp: 15
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "1CA07A17C53C3E07"
+					item: "thermal:dynamo_stirling"
+					count: 2L
+					type: "item"
+				}
+			]
+			title: "Two Dynamos"
+			x: -1.3d
+			y: -2.5d
+		}
+		{
+			dependencies: ["3C844C40FB56320D"]
+			description: ["Runs on lava. A crucible or two will keep it going."]
+			id: "584D32E06D4F522B"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "7CAB072AEE0167DF"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "13CCD32091CDD266"
+					item: "thermal:niter"
+					type: "item"
+				}
+				{
+					id: "389135B1430A7F48"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "121D048A98EB33E6"
+					item: "thermal:dynamo_magmatic"
+					type: "item"
+				}
+			]
+			title: "Magmatic Dynamo"
+			x: 0.45d
+			y: -1.2d
+		}
+		{
+			dependencies: ["584D32E06D4F522B"]
+			description: ["For liquid fuels. You will meet them a few chapters ahead."]
+			id: "56276F3DDA184179"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "1E593F99F50981E6"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "3BDA5B2FBABC4A53"
+					item: "minecraft:quartz"
+					type: "item"
+				}
+				{
+					id: "728FD2B932B8F13D"
+					type: "xp"
+					xp: 15
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "774545C4A13640E2"
+					item: "thermal:dynamo_compression"
+					type: "item"
+				}
+			]
+			title: "Compression Dynamo"
+			x: 0.45d
+			y: -2.5d
+		}
+		{
+			dependencies: ["584D32E06D4F522B"]
+			description: ["It eats money. Coins from a press, to be precise."]
+			id: "5E7D2CB46F1C88DD"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "1D0C09E7B1C84C43"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "7FA2B33A68D5DE6F"
+					item: "minecraft:ender_pearl"
+					type: "item"
+				}
+				{
+					id: "33F2F1181E782A3F"
+					type: "xp"
+					xp: 15
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "7A5F4329BCE20836"
+					item: "thermal:dynamo_numismatic"
+					type: "item"
+				}
+			]
+			title: "Numismatic Dynamo"
+			x: 0.45d
+			y: 0.1d
+		}
+		{
+			dependencies: ["584D32E06D4F522B"]
+			description: ["It eats gems. Only for people with too many gems."]
+			id: "10EDE21B9FB00DC4"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "1FC1400BDC0DC7F4"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 32
+					id: "73269193C0F4A2C1"
+					item: "minecraft:charcoal"
+					type: "item"
+				}
+				{
+					id: "71EBFC808E533C81"
+					type: "xp"
+					xp: 15
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "7DA670441FBAEBE4"
+					item: "thermal:dynamo_lapidary"
+					type: "item"
+				}
+			]
+			title: "Lapidary Dynamo"
+			x: 1.7d
+			y: -2.5d
+		}
+		{
+			dependencies: ["584D32E06D4F522B"]
+			description: ["It eats food. The kitchen chapter was not for nothing."]
+			id: "30B03A482814B59D"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "340017EB4A29E644"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "326A4F6606D10B08"
+					item: "minecraft:blaze_powder"
+					type: "item"
+				}
+				{
+					id: "1434BE5E1595BA65"
+					type: "xp"
+					xp: 15
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "53B29331E6849D49"
+					item: "thermal:dynamo_gourmand"
+					type: "item"
+				}
+			]
+			title: "Gourmand Dynamo"
+			x: 1.7d
+			y: 0.1d
+		}
+		{
+			dependencies: ["584D32E06D4F522B"]
+			description: ["Do not tear down your wheels. They make electricity too."]
+			id: "31B5535690C4E12C"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "79E9B36A13E189C4"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "3942640F014FFED9"
+					item: "thermal:apatite"
+					type: "item"
+				}
+				{
+					id: "5E75B712F38AE12C"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "138C307FD35E7570"
+					item: "createaddition:alternator"
+					type: "item"
+				}
+			]
+			title: "Spinning Coins"
+			x: 3.45d
+			y: -1.2d
+		}
+		{
+			dependencies: ["3C844C40FB56320D"]
+			description: ["Lead, redstone glass and no losses."]
+			id: "1D7EAFEB73FBD114"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "50599FE1542D10B1"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "5DAFB1EADD9D8D42"
+					item: "mysticalagriculture:inferium_essence"
+					type: "item"
+				}
+				{
+					id: "1738B0540484903A"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "55CBFE04EC917867"
+					item: "thermal:energy_duct"
+					count: 8L
+					type: "item"
+				}
+			]
+			title: "Fluxducts"
+			x: 0.6d
+			y: 1.2d
+		}
+		{
+			dependencies: ["1D7EAFEB73FBD114"]
+			description: ["A battery, so the lights stay on when the fuel runs out."]
+			id: "7ADDC88A5E946269"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "1A9A1647FEDF3EC2"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "19030E691E5482ED"
+					item: "botania:fertilizer"
+					type: "item"
+				}
+				{
+					id: "1BC85A9C7CDD9BD5"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "72A45807101E9A52"
+					item: "thermal:energy_cell"
+					type: "item"
+				}
+			]
+			title: "Energy Cell"
+			x: 2.35d
+			y: 1.2d
+		}
+		{
+			dependencies: ["7ADDC88A5E946269"]
+			description: ["Used for the cell, and for a few other things ahead."]
+			id: "1C4E947A83D78CBC"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "75D1AD6ED35DE682"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "73F15174FBE1EE45"
+					item: "minecraft:obsidian"
+					type: "item"
+				}
+				{
+					id: "37F22D41CE479862"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "53BF3FE0A5019400"
+					item: "thermal:energy_cell_frame"
+					type: "item"
+				}
+			]
+			title: "Cell Frame"
+			x: 4.1d
+			y: 1.2d
+		}
+		{
+			dependencies: ["1C4E947A83D78CBC"]
+			description: ["Charges tools and augmentable toys."]
+			id: "7631BDB32553D8AE"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "5729BA044F4F6528"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "78D0241C6FB71504"
+					item: "minecraft:redstone"
+					type: "item"
+				}
+				{
+					id: "7BA78B33DCC31D5E"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "5E957B14DF5D8A0C"
+					item: "thermal:charge_bench"
+					type: "item"
+				}
+			]
+			title: "Charge Bench"
+			x: 5.85d
+			y: 1.2d
+		}
+		{
+			dependencies: ["7631BDB32553D8AE"]
+			description: ["A battery for your pocket."]
+			id: "3A1C34BAD08F99C4"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "38B65287D34A89B2"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "3D3F5293FF394EB1"
+					item: "thermal:phytogro"
+					type: "item"
+				}
+				{
+					id: "32D89A4835EB9E82"
+					type: "xp"
+					xp: 15
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "53F438ACB45DD4DF"
+					item: "thermal:flux_capacitor"
+					type: "item"
+				}
+			]
+			title: "Flux Capacitor"
+			x: 5.85d
+			y: -0.1d
+		}
+		{
+			dependencies: ["3C844C40FB56320D"]
+			description: ["One ore, two dusts and sometimes a bonus. This one machine changes your economy."]
+			id: "5720A3DA16728314"
+			rewards: [
+				{
+					count: 3
+					id: "35F128A4AA38568E"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "1F099EF09F8447CB"
+					item: "minecraft:glowstone_dust"
+					type: "item"
+				}
+				{
+					id: "365989FB5EFE3B47"
+					type: "xp"
+					xp: 30
+				}
+			]
+			size: 1.25d
+			tasks: [
+				{
+					id: "1F684E22256074BB"
+					item: "thermal:machine_pulverizer"
+					type: "item"
+				}
+			]
+			title: "Double or Nothing"
+			x: 0.6d
+			y: 2.4d
+		}
+		{
+			dependencies: ["5720A3DA16728314"]
+			description: ["No coal, no smoke."]
+			id: "1A2DB40C7B138053"
+			rewards: [
+				{
+					count: 3
+					id: "163C64BA78194562"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "39105131D4949737"
+					item: "minecraft:golden_carrot"
+					type: "item"
+				}
+				{
+					id: "5B211AF4ED003DDF"
+					type: "xp"
+					xp: 30
+				}
+			]
+			size: 1.25d
+			tasks: [
+				{
+					id: "52F716C5A54AD641"
+					item: "thermal:machine_furnace"
+					type: "item"
+				}
+			]
+			title: "Redstone Furnace"
+			x: 2.35d
+			y: 2.4d
+		}
+		{
+			dependencies: ["1A2DB40C7B138053"]
+			description: ["This is where augments go into machines."]
+			id: "3739C045B63D37B0"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "3D17B0438BDE7361"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "3CEFD45115A5A129"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+				{
+					id: "7A2A0FB847A3C6EE"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "307EB9A61575EF64"
+					item: "thermal:tinker_bench"
+					type: "item"
+				}
+			]
+			title: "Tinker's Workbench"
+			x: 4.1d
+			y: 2.4d
+		}
+		{
+			dependencies: ["3739C045B63D37B0"]
+			description: ["A hardened kit makes a machine faster and opens more augment slots."]
+			id: "5A036424FFCF5992"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "71A8DC311098DD14"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "1B6FDE031848D785"
+					item: "thermal:sulfur"
+					type: "item"
+				}
+				{
+					id: "526266BB1D84C711"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "35C6214FE70512DA"
+					item: "thermal:upgrade_augment_1"
+					type: "item"
+				}
+			]
+			title: "First Upgrade"
+			x: 5.85d
+			y: 2.4d
+		}
+		{
+			dependencies: ["7ADDC88A5E946269"]
+			description: ["Digs in three by three if you ask nicely."]
+			id: "7FE03CDAC8571D1C"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "5E6A2F11CA14BE28"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "31342A58890A8F93"
+					item: "thermal:niter"
+					type: "item"
+				}
+				{
+					id: "3A8B8F9B44C95657"
+					type: "xp"
+					xp: 15
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "1A8A67B67AA55379"
+					item: "thermal:flux_drill"
+					type: "item"
+				}
+			]
+			title: "Drill"
+			x: 4.25d
+			y: 3.6d
+		}
+		{
+			dependencies: ["7ADDC88A5E946269"]
+			description: ["For the few trees you still cut yourself."]
+			id: "34D6DC4E5B8B3172"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "31BF6555D681AB78"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "3BA2ACF3EEBACE85"
+					item: "minecraft:quartz"
+					type: "item"
+				}
+				{
+					id: "1D8795BE718C6D22"
+					type: "xp"
+					xp: 15
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "727B3C69F43F2C88"
+					item: "thermal:flux_saw"
+					type: "item"
+				}
+			]
+			title: "Saw"
+			x: 4.25d
+			y: 4.8d
+		}
+		{
+			dependencies: ["7ADDC88A5E946269"]
+			description: ["Yes, another magnet. This one has a filter."]
+			id: "3CF2AB5C281D1882"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "3AD8AF56609DB6C9"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "7BB8BE2D2DF93C13"
+					item: "minecraft:ender_pearl"
+					type: "item"
+				}
+				{
+					id: "708D3FA22C2CAD75"
+					type: "xp"
+					xp: 15
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "1B7EB8A32ABEE725"
+					item: "thermal:flux_magnet"
+					type: "item"
+				}
+			]
+			title: "Magnet"
+			x: 5.65d
+			y: 3.6d
+		}
+		{
+			dependencies: ["3C844C40FB56320D"]
+			description: ["Not everything has to be productive."]
+			id: "15D1422F1013A489"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "16D6E1BFFA888BAD"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 32
+					id: "3951172A8045100F"
+					item: "minecraft:charcoal"
+					type: "item"
+				}
+				{
+					id: "50335B44C168F92B"
+					type: "xp"
+					xp: 15
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "18B8FD8FC9AAC895"
+					item: "minecraft:redstone_lamp"
+					count: 4L
+					type: "item"
+				}
+			]
+			title: "Wireless Light"
+			x: 0.6d
+			y: -4.8d
+		}
+		{
+			dependencies: [
+				"5720A3DA16728314"
+				"1A2DB40C7B138053"
+			]
+			description: [
+				"Crush, smelt, double. Put it between two chests and forget about it."
+				""
+				"&7Opens: Thermal Workshop, Heavy Industry, Full Steam, Pipes \\& Routers, Unfriendly Neighbours&r"
+			]
+			id: "78820944175B6A1C"
+			rewards: [
+				{
+					count: 10
+					id: "34857847E91A6DF6"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "7E1852B60D86322B"
+					item: "thermal:rf_coil"
+					type: "item"
+				}
+				{
+					id: "7958505B5C89F13E"
+					table_id: 1281286974177052916L
+					type: "choice"
+				}
+				{
+					id: "7A2411B9F80F7142"
+					type: "xp"
+					xp: 120
+				}
+			]
+			shape: "hexagon"
+			size: 1.75d
+			tasks: [
+				{
+					id: "5964CDD395219386"
+					item: "thermal:machine_pulverizer"
+					type: "item"
+				}
+				{
+					id: "796C3B8E5DBE6590"
+					item: "thermal:machine_furnace"
+					type: "item"
+				}
+				{
+					id: "590707AF11031254"
+					item: "thermal:energy_cell"
+					type: "item"
+				}
+			]
+			title: "Two From One"
+			x: 8.45d
+			y: 2.4d
+		}
+	]
+	subtitle: ["Rotation was fun. Electricity is quiet."]
+	title: "★ First Spark"
+}

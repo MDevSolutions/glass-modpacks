@@ -1,0 +1,1005 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "terminals"
+	group: "39C8BB1E3CC54F30"
+	icon: "ae2wtlib:wireless_universal_terminal"
+	id: "5B3BCDD2808819AE"
+	order_index: 27
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["7EDCA8B4A12DB4BF"]
+			description: [
+				"A small antenna for a big idea."
+				""
+				"&7This chapter is optional.&r"
+			]
+			id: "3F34D312E106EB92"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "5A6207A74B215F2A"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "52E3B8EFB8F4F294"
+					item: "ae2:sky_stone_block"
+					type: "item"
+				}
+				{
+					id: "59928D0FE2CBA5B1"
+					type: "xp"
+					xp: 40
+				}
+			]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "1C83B2B96F4AD78A"
+					item: "ae2:wireless_receiver"
+					type: "item"
+				}
+			]
+			title: "Receiver"
+			x: -7.5d
+			y: 0.65d
+		}
+		{
+			dependencies: ["3F34D312E106EB92"]
+			description: ["The network goes on air."]
+			id: "57060DF5031AF64F"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "1050FDD2D343D545"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "7516E7CA94981DC0"
+					item: "mysticalagriculture:mystical_fertilizer"
+					type: "item"
+				}
+				{
+					id: "15FCF6BF869F21F7"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "37A81E281F7D3626"
+					item: "ae2:wireless_access_point"
+					type: "item"
+				}
+			]
+			title: "Access Point"
+			x: -5.75d
+			y: 0.65d
+		}
+		{
+			dependencies: ["57060DF5031AF64F"]
+			description: ["More range, more power use."]
+			id: "5CCC8EA839DA04DD"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "5ECE8A3B4C6F72D9"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "19B95F26470B9F32"
+					item: "minecraft:slime_ball"
+					type: "item"
+				}
+				{
+					id: "5B4EF38D0BBA0668"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "34DF594AE65C4458"
+					item: "ae2:wireless_booster"
+					count: 8L
+					type: "item"
+				}
+			]
+			title: "Boosters"
+			x: -4.0d
+			y: 0.65d
+		}
+		{
+			dependencies: ["5CCC8EA839DA04DD"]
+			description: ["Link it in the access point first."]
+			id: "5732ABB849A69515"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "56CC5610D1287B46"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "184EEDFB30E8A01E"
+					item: "minecraft:lapis_block"
+					type: "item"
+				}
+				{
+					id: "19066DD095D97B28"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "7933F7B1EE25A185"
+					item: "ae2:wireless_terminal"
+					type: "item"
+				}
+			]
+			title: "Wireless Terminal"
+			x: -2.25d
+			y: 0.65d
+		}
+		{
+			dependencies: ["5732ABB849A69515"]
+			description: ["Craft from anywhere, with everything you own."]
+			id: "52AA23BC90B8A0E7"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "71B23D6EC2950CC1"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "3EC46C31A3406ED8"
+					item: "ae2:certus_quartz_crystal"
+					type: "item"
+				}
+				{
+					id: "57D1DCA1B7725ADE"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "51A9569F2851A278"
+					item: "ae2:wireless_crafting_terminal"
+					type: "item"
+				}
+			]
+			title: "Wireless Crafting"
+			x: -0.5d
+			y: 0.65d
+		}
+		{
+			dependencies: ["52AA23BC90B8A0E7"]
+			description: ["All terminals in one item. Switch with a key."]
+			id: "5EE5C15C8479A612"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "5FB8E19523B672AF"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "30F2E632661C9657"
+					item: "minecraft:ender_pearl"
+					type: "item"
+				}
+				{
+					id: "78E8197E9D8006CC"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "33464BDD8BD04875"
+					item: "ae2wtlib:wireless_universal_terminal"
+					type: "item"
+				}
+			]
+			title: "Universal Terminal"
+			x: 1.25d
+			y: 0.65d
+		}
+		{
+			dependencies: ["5EE5C15C8479A612"]
+			description: ["No more range at all, not even between dimensions."]
+			id: "573304527D221BAE"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "7D1D0FB895D684B1"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "719DB4FED6E47FB7"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+				{
+					id: "101B9855DE7E771A"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "7B3476BF928EC561"
+					item: "ae2wtlib:quantum_bridge_card"
+					type: "item"
+				}
+			]
+			title: "Quantum Bridge Card"
+			x: 3.0d
+			y: 0.65d
+		}
+		{
+			dependencies: ["5732ABB849A69515"]
+			description: ["Draw patterns on the couch."]
+			id: "36CB643184E3B69B"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "5CF67AA3D2AB98BA"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "787349C3154BFE95"
+					item: "minecraft:golden_carrot"
+					type: "item"
+				}
+				{
+					id: "7ECE369C39E0AF20"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "3163832EBEA3BF53"
+					item: "ae2wtlib:wireless_pattern_encoding_terminal"
+					type: "item"
+				}
+			]
+			title: "Wireless Encoding"
+			x: -0.35d
+			y: 1.85d
+		}
+		{
+			dependencies: ["5732ABB849A69515"]
+			description: ["Manage them on the couch."]
+			id: "700B99BD940BC627"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "7D0C6685FAABCF2F"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "7C4BA493081EB1F7"
+					item: "mysticalagriculture:inferium_essence"
+					type: "item"
+				}
+				{
+					id: "7A416C0DEBCCD186"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "575B71AA092484BC"
+					item: "ae2wtlib:wireless_pattern_access_terminal"
+					type: "item"
+				}
+			]
+			title: "Wireless Pattern Access"
+			x: -0.35d
+			y: 3.05d
+		}
+		{
+			dependencies: ["5732ABB849A69515"]
+			description: ["Two windows, one block."]
+			id: "1EBF32220850B49F"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "5EBCFCA0DEA0455A"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "724AC8E809FABD3D"
+					item: "minecraft:redstone_block"
+					type: "item"
+				}
+				{
+					id: "1EFE57E4342CE39F"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "14893B20901B8AE7"
+					item: "ae2peat:pattern_encoding_access_terminal"
+					type: "item"
+				}
+			]
+			title: "Encoding and Access"
+			x: 1.05d
+			y: 1.85d
+		}
+		{
+			dependencies: ["5732ABB849A69515"]
+			description: ["With search. You need search."]
+			id: "106C886EAC4426BD"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "5C61DEBBE1E8FE96"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "7072B5322869887D"
+					item: "minecraft:glowstone"
+					type: "item"
+				}
+				{
+					id: "598C165474C52CCA"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "7C65ABAEB0B731E0"
+					item: {
+						Count: 1b
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "expatternprovider:ex_pattern_access_part"
+								}
+								{
+									Count: 1b
+									id: "expatternprovider:wireless_ex_pat"
+								}
+							]
+						}
+					}
+					title: "Any of These"
+					type: "item"
+				}
+			]
+			title: "Extended Pattern Access"
+			x: 1.05d
+			y: 3.05d
+		}
+		{
+			dependencies: ["5732ABB849A69515"]
+			description: ["A bit more room."]
+			id: "55913DE8D10FFA1A"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "73EC973F42549E4F"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "38932FFE9B2CA0A3"
+					item: "thermal:cinnabar"
+					type: "item"
+				}
+				{
+					id: "34BD915CD25AD5DC"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "3BA92C29E1E64E53"
+					item: "expatternprovider:ex_crafting_terminal"
+					type: "item"
+				}
+			]
+			title: "Extended Crafting Terminal"
+			x: 2.45d
+			y: 1.85d
+		}
+		{
+			dependencies: ["5732ABB849A69515"]
+			description: ["Picks up items straight into the network."]
+			id: "344DC0B7ACAB0CFD"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "5393701AF8C3EA7D"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5AF2A753440FD9EB"
+					item: "minecraft:blaze_rod"
+					type: "item"
+				}
+				{
+					id: "722E8E434F7DAD71"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "165B8A911168C64D"
+					item: "ae2wtlib:magnet_card"
+					type: "item"
+				}
+			]
+			title: "Magnet Card"
+			x: -0.35d
+			y: -0.55d
+		}
+		{
+			dependencies: ["344DC0B7ACAB0CFD"]
+			description: ["Sends your inventory home."]
+			id: "525F639A3F2267A3"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "30415614DE87B2D4"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 32
+					id: "17E9921156BB6AA0"
+					item: "minecraft:quartz"
+					type: "item"
+				}
+				{
+					id: "53C4F3E36DAC4718"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "54690A103DE4651E"
+					item: "ae2insertexportcard:insert_card"
+					type: "item"
+				}
+			]
+			title: "Insert Card"
+			x: 1.4d
+			y: -0.55d
+		}
+		{
+			dependencies: ["525F639A3F2267A3"]
+			description: ["Keeps your pockets stocked."]
+			id: "3D0B765980ED7230"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "1BF9A709EFBE051E"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "31FC617C407F6A68"
+					item: "ae2:sky_stone_block"
+					type: "item"
+				}
+				{
+					id: "34186C99ADC9E8BC"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "36D9B4A3607F3678"
+					item: "ae2insertexportcard:export_card"
+					type: "item"
+				}
+			]
+			title: "Export Card"
+			x: 3.15d
+			y: -0.55d
+		}
+		{
+			dependencies: ["3D0B765980ED7230"]
+			description: ["More battery."]
+			id: "723F4C9FE7027989"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "1F1287752B9D4DDE"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "52C77F5430ACCB9F"
+					item: "mysticalagriculture:mystical_fertilizer"
+					type: "item"
+				}
+				{
+					id: "1E7B00098A46DB09"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "71393A30A6203762"
+					item: "ae2:energy_card"
+					count: 2L
+					type: "item"
+				}
+			]
+			title: "Energy Card"
+			x: 4.9d
+			y: -0.55d
+		}
+		{
+			dependencies: ["723F4C9FE7027989"]
+			description: ["One switch for a filter."]
+			id: "76680BDF2D4DE3E1"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "1C1D286FF567ABB2"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "14EBD36E398657AF"
+					item: "minecraft:slime_ball"
+					type: "item"
+				}
+				{
+					id: "5DB75EECE8C167D5"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "11834D06AF6A6709"
+					item: "ae2_toggleable_view_cell:toggleable_view_cell"
+					type: "item"
+				}
+			]
+			title: "Toggleable View Cell"
+			x: 4.9d
+			y: -1.85d
+		}
+		{
+			dependencies: ["723F4C9FE7027989"]
+			description: ["Links P2P tunnels from a map. Saves an evening."]
+			id: "3A7C08AA51DB2B80"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "738A0A6DFA299075"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "533EB780C2F4BAB5"
+					item: "minecraft:lapis_block"
+					type: "item"
+				}
+				{
+					id: "37E86BD2CE96D2CE"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "5FDD3B07A84F9A1E"
+					item: "advanced_memory_card:advanced_memory_card"
+					type: "item"
+				}
+			]
+			title: "Advanced Memory Card"
+			x: 4.9d
+			y: 0.75d
+		}
+		{
+			dependencies: ["57060DF5031AF64F"]
+			description: ["A network bridge across dimensions."]
+			id: "7B61E7CD7A875EB4"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "7685C612811A6A6B"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "5285EA1BF40E6BF8"
+					item: "ae2:certus_quartz_crystal"
+					type: "item"
+				}
+				{
+					id: "7615E560950A4D7C"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "75829BF4F5C3CBC6"
+					item: "ae2:quantum_ring"
+					count: 8L
+					type: "item"
+				}
+				{
+					id: "722606087693D27D"
+					item: "ae2:quantum_link"
+					type: "item"
+				}
+			]
+			title: "Quantum Ring"
+			x: -3.85d
+			y: -1.75d
+		}
+		{
+			dependencies: ["7B61E7CD7A875EB4"]
+			description: ["Two singularities that never lose each other. TNT is involved."]
+			id: "74C4EF50E03E8BE1"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "363A69FC80E87BCE"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "5EE28E1B79064C88"
+					item: "minecraft:ender_pearl"
+					type: "item"
+				}
+				{
+					id: "3B0F1BDEB5D2C6E4"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "7F5032E8A76E4D9F"
+					item: "ae2:quantum_entangled_singularity"
+					type: "item"
+				}
+			]
+			title: "Entangled"
+			x: -2.1d
+			y: -1.75d
+		}
+		{
+			dependencies: ["74C4EF50E03E8BE1"]
+			description: ["Feed it your spare cobblestone. All of it."]
+			id: "348D6C20CD2AE022"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "732909FA865EDCFE"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "34FD9025A0F2179C"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+				{
+					id: "7762767718086180"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "5BB4CEDCEFA6CEC2"
+					item: "ae2:condenser"
+					type: "item"
+				}
+			]
+			title: "Matter Condenser"
+			x: -0.35d
+			y: -1.75d
+		}
+		{
+			dependencies: ["348D6C20CD2AE022"]
+			description: ["Puts a room into a disk."]
+			id: "5CFD6F7FAD2836B6"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "35955DA7C533CEFE"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "57B2138F29F6AB1F"
+					item: "minecraft:golden_carrot"
+					type: "item"
+				}
+				{
+					id: "52A511BED8B1085C"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "79503D711C1191E0"
+					item: "ae2:spatial_io_port"
+					type: "item"
+				}
+			]
+			title: "Spatial Storage"
+			x: -0.35d
+			y: -3.05d
+		}
+		{
+			dependencies: ["3F34D312E106EB92"]
+			description: ["Your kitchen cooks from the network. Applied Cooking."]
+			id: "7619292ADA369050"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "1D265AB86CE521CA"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "7A0CC47197777692"
+					item: "mysticalagriculture:inferium_essence"
+					type: "item"
+				}
+				{
+					id: "30708EE38872F50E"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "7161AD06B17D0FDC"
+					item: "appliedcooking:kitchen_station"
+					type: "item"
+				}
+			]
+			title: "Cooking Table Link"
+			x: -5.6d
+			y: 1.85d
+		}
+		{
+			dependencies: ["3F34D312E106EB92"]
+			description: ["A small network without a network."]
+			id: "735C36F5D3634CCC"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "5804B5FB84897F77"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "56A99947DE14B4A6"
+					item: "minecraft:redstone_block"
+					type: "item"
+				}
+				{
+					id: "355DA9D0300DFF09"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "77022C32F2C1896B"
+					item: "ae2:portable_item_cell_4k"
+					type: "item"
+				}
+			]
+			title: "Portable Cell"
+			x: -5.6d
+			y: 3.05d
+		}
+		{
+			dependencies: ["3F34D312E106EB92"]
+			description: ["Fires anything small and heavy."]
+			id: "358EE16686A05D7A"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "376FF6B513A0C8B7"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "77EA8500808B341C"
+					item: "minecraft:glowstone"
+					type: "item"
+				}
+				{
+					id: "517072FB75EFEE0B"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "1E4CAC06CFB2F28B"
+					item: "ae2:matter_cannon"
+					type: "item"
+				}
+			]
+			title: "Matter Cannon"
+			x: -4.2d
+			y: 1.85d
+		}
+		{
+			dependencies: ["3F34D312E106EB92"]
+			description: ["Hides cables behind any block you like."]
+			id: "3E6705F5AA7128C6"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "10546ADC7CCE4802"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "5B32CF9345F30EBB"
+					item: "thermal:cinnabar"
+					type: "item"
+				}
+				{
+					id: "19376A093668A4FB"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "510E38480D2AFF02"
+					item: "ae2:facade"
+					type: "item"
+				}
+			]
+			title: "Facades"
+			x: -4.2d
+			y: 3.05d
+		}
+		{
+			dependencies: [
+				"52AA23BC90B8A0E7"
+				"344DC0B7ACAB0CFD"
+			]
+			description: ["You could move out of your base. You will not."]
+			id: "3BB1CE8E64981454"
+			optional: true
+			rewards: [
+				{
+					count: 10
+					id: "3FF7B2D545B53608"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					id: "1B492429B3B475B3"
+					table_id: 3806638009867032530L
+					type: "choice"
+				}
+				{
+					id: "5D5D8D7C6B4242C5"
+					type: "xp"
+					xp: 160
+				}
+			]
+			shape: "hexagon"
+			size: 1.75d
+			tasks: [
+				{
+					id: "3A9AC141E907298F"
+					item: "ae2:wireless_crafting_terminal"
+					type: "item"
+				}
+			]
+			title: "Always Connected"
+			x: 7.5d
+			y: 0.05d
+		}
+	]
+	subtitle: ["The network in your pocket."]
+	title: "Terminals \\& Cards"
+}

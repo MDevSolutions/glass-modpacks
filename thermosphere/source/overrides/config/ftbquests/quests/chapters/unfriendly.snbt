@@ -1,0 +1,1052 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "unfriendly"
+	group: "1AAE8C5B183F9276"
+	icon: "mob_grinding_utils:saw"
+	id: "75867378B6464A9F"
+	order_index: 20
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["78820944175B6A1C"]
+			description: [
+				"Two blocks high, no light, some distance from your bed."
+				""
+				"&7This chapter is optional.&r"
+			]
+			id: "364605094AD66FFF"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "7F534EE4C8B516AC"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "30943A61E0AC587E"
+					item: "mysticalagriculture:inferium_essence"
+					type: "item"
+				}
+				{
+					id: "1753EF7D02FA4869"
+					type: "xp"
+					xp: 30
+				}
+			]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "50352326CA60D4CE"
+					item: "minecraft:rotten_flesh"
+					count: 16L
+					type: "item"
+				}
+			]
+			title: "Dark Room"
+			x: -6.38d
+			y: -0.3d
+		}
+		{
+			dependencies: ["364605094AD66FFF"]
+			description: ["Skeletons are the reason bone meal is cheap."]
+			id: "1F82772C1171ADC2"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "358D8486FCC46B9B"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "5CF9CE396C00D60E"
+					item: "botania:fertilizer"
+					type: "item"
+				}
+				{
+					id: "353BE32EDF5552B7"
+					type: "xp"
+					xp: 15
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "526C155032B471DD"
+					item: "minecraft:bone"
+					count: 16L
+					type: "item"
+				}
+				{
+					id: "3928954B2698B54F"
+					item: "minecraft:arrow"
+					count: 16L
+					type: "item"
+				}
+			]
+			title: "Bones and Arrows"
+			x: -6.38d
+			y: -1.6d
+		}
+		{
+			dependencies: ["364605094AD66FFF"]
+			description: ["Spiders get stuck in everything. Give them room."]
+			id: "76423D1929CE7287"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "553FF089CF54D280"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "50C356B57381A62F"
+					item: "minecraft:obsidian"
+					type: "item"
+				}
+				{
+					id: "3E04905319947E54"
+					type: "xp"
+					xp: 15
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "7271586DF055DCC8"
+					item: "minecraft:spider_eye"
+					count: 4L
+					type: "item"
+				}
+			]
+			title: "String and Eyes"
+			x: -6.38d
+			y: 1.0d
+		}
+		{
+			dependencies: ["364605094AD66FFF"]
+			description: ["Collect it before it explodes."]
+			id: "5AE4DB9D1325F17D"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "3D73C1B0E8FDED66"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "5FB4C823561FC1EC"
+					item: "minecraft:redstone"
+					type: "item"
+				}
+				{
+					id: "14C10A2BCF7FCA54"
+					type: "xp"
+					xp: 15
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "399B77178663B6BE"
+					item: "minecraft:gunpowder"
+					count: 8L
+					type: "item"
+				}
+			]
+			title: "Gunpowder"
+			x: -5.12d
+			y: -1.6d
+		}
+		{
+			dependencies: ["364605094AD66FFF"]
+			description: ["Tall rooms help. So does a carved pumpkin on your head."]
+			id: "54893B125FEAB2B5"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "3C952638FB1AB348"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "7F576343A012F19D"
+					item: "thermal:phytogro"
+					type: "item"
+				}
+				{
+					id: "3C3386A71D248A9D"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "10E385FF799E04AB"
+					item: "minecraft:ender_pearl"
+					count: 4L
+					type: "item"
+				}
+			]
+			title: "Ender Pearls"
+			x: -3.38d
+			y: -0.3d
+		}
+		{
+			dependencies: ["364605094AD66FFF"]
+			description: ["Pushes everything to one place. It needs redstone."]
+			id: "556F288919DFCC81"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "3CC218372EDA466D"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "7CF58B5B99DAE579"
+					item: "minecraft:glowstone_dust"
+					type: "item"
+				}
+				{
+					id: "1DD1DD6B6944699C"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "7F5B7499E9FD5423"
+					item: "mob_grinding_utils:fan"
+					count: 2L
+					type: "item"
+				}
+			]
+			title: "Mob Fan"
+			x: -4.47d
+			y: 2.1d
+		}
+		{
+			dependencies: ["364605094AD66FFF"]
+			description: ["Counts as a player kill, so you get the good drops."]
+			id: "15814A5C226B7893"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "1EB32B3DA5BC78D1"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "7ACD714BB1DFEB97"
+					item: "minecraft:golden_carrot"
+					type: "item"
+				}
+				{
+					id: "700559943B3CE6EA"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "1FCF1919B420C8FE"
+					item: "mob_grinding_utils:saw"
+					type: "item"
+				}
+			]
+			title: "Mob Masher"
+			x: -2.73d
+			y: 2.1d
+		}
+		{
+			dependencies: ["15814A5C226B7893"]
+			description: ["Fewer rounds per customer."]
+			id: "1BB4265883588761"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "3EF5B079D9A17FFC"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "5A59743B0B3C2AFE"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+				{
+					id: "55347A6F51F4760A"
+					type: "xp"
+					xp: 15
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "3BDB1ACCE952B0C3"
+					item: "mob_grinding_utils:saw_upgrade_sharpness"
+					type: "item"
+				}
+			]
+			title: "Sharpness"
+			x: -2.73d
+			y: 0.8d
+		}
+		{
+			dependencies: ["15814A5C226B7893"]
+			description: ["More drops from the same work."]
+			id: "1E94EB495A616264"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "756FBAF4CEBB02E7"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "1D30725EE78D6825"
+					item: "thermal:sulfur"
+					type: "item"
+				}
+				{
+					id: "5598540753AD0108"
+					type: "xp"
+					xp: 15
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "579AC5A889BBA880"
+					item: "mob_grinding_utils:saw_upgrade_looting"
+					type: "item"
+				}
+			]
+			title: "Looting"
+			x: -2.73d
+			y: 3.4d
+		}
+		{
+			dependencies: ["15814A5C226B7893"]
+			description: ["Heads. Wither skeletons are waiting."]
+			id: "30DCA3226E81F60E"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "529D902A82F54DC8"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "5AC39B0F14B3DD7C"
+					item: "thermal:niter"
+					type: "item"
+				}
+				{
+					id: "34CB1B08EA4374CC"
+					type: "xp"
+					xp: 15
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "3368CBD9BA0BFE85"
+					item: "mob_grinding_utils:saw_upgrade_beheading"
+					type: "item"
+				}
+			]
+			title: "Beheading"
+			x: -1.47d
+			y: 0.8d
+		}
+		{
+			dependencies: ["15814A5C226B7893"]
+			description: ["Cooks while it cuts."]
+			id: "7ED2AFC4F1B78D82"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "549ABB0FD16B5D2C"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "3B42A6AF175B6C42"
+					item: "minecraft:quartz"
+					type: "item"
+				}
+				{
+					id: "7086B864566B3E14"
+					type: "xp"
+					xp: 15
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "11790DA61109767F"
+					item: "mob_grinding_utils:saw_upgrade_fire"
+					type: "item"
+				}
+			]
+			title: "Fire Aspect"
+			x: -1.47d
+			y: 3.4d
+		}
+		{
+			dependencies: ["364605094AD66FFF"]
+			description: ["Low technology, high pain."]
+			id: "75701AFEA9D2E2E3"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "598B4B9E7CC190B8"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "7F27B3509A13CA6B"
+					item: "minecraft:ender_pearl"
+					type: "item"
+				}
+				{
+					id: "17E251F4205C7FC4"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "17F0A7B7BCEEE564"
+					item: "mob_grinding_utils:spikes"
+					count: 4L
+					type: "item"
+				}
+			]
+			title: "Spikes"
+			x: 0.28d
+			y: 2.1d
+		}
+		{
+			dependencies: ["364605094AD66FFF"]
+			description: ["Takes items and experience in a large radius."]
+			id: "792B43AB5C0B6675"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "59FF338EE4BB6BF0"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 32
+					id: "3F9FDF711F086266"
+					item: "minecraft:charcoal"
+					type: "item"
+				}
+				{
+					id: "1C062AA07F8AAFFD"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "307A88722CA7C95B"
+					item: "mob_grinding_utils:absorption_hopper"
+					type: "item"
+				}
+			]
+			title: "Absorption Hopper"
+			x: 2.03d
+			y: 2.1d
+		}
+		{
+			dependencies: ["364605094AD66FFF"]
+			description: ["Store levels instead of losing them."]
+			id: "516BEAB6206F3988"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "56EFAE58E5784F51"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "53E1F715A8D11F85"
+					item: "minecraft:blaze_powder"
+					type: "item"
+				}
+				{
+					id: "36A3C628DD6C6611"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "75ED4D2DC5439D8A"
+					item: "mob_grinding_utils:tank"
+					type: "item"
+				}
+			]
+			title: "Experience Tank"
+			x: 3.78d
+			y: 2.1d
+		}
+		{
+			dependencies: ["516BEAB6206F3988"]
+			description: ["Turn it to get them back."]
+			id: "3C6613A4ACE15B20"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "559681D834995A1C"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "3C116E0BD72D6898"
+					item: "thermal:apatite"
+					type: "item"
+				}
+				{
+					id: "361CCAF06B64165E"
+					type: "xp"
+					xp: 15
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "308AA5B52F6919D0"
+					item: "mob_grinding_utils:xp_tap"
+					type: "item"
+				}
+			]
+			title: "Tap"
+			x: 3.78d
+			y: 0.8d
+		}
+		{
+			dependencies: ["15814A5C226B7893"]
+			description: ["Monsters spawn on it all the time. Keep it dark and keep out."]
+			id: "3C3052FB3A83A6DD"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "17B2F31DFCC1435B"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "18F50B3471723C7B"
+					item: "mysticalagriculture:inferium_essence"
+					type: "item"
+				}
+				{
+					id: "125B578FC1C31AFE"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "5F5BDBC9B5C7259B"
+					item: "mob_grinding_utils:dreadful_dirt"
+					count: 4L
+					type: "item"
+				}
+			]
+			title: "Dreadful Dirt"
+			x: -0.83d
+			y: -0.3d
+		}
+		{
+			dependencies: ["3C3052FB3A83A6DD"]
+			description: ["The friendly version, for animals."]
+			id: "74B32DFD9F83D214"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "74B95507D7B79970"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "3ADD00813F550E71"
+					item: "botania:fertilizer"
+					type: "item"
+				}
+				{
+					id: "788E2F5AFB093582"
+					type: "xp"
+					xp: 15
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "77FA0128B79A878B"
+					item: "mob_grinding_utils:delightful_dirt"
+					count: 4L
+					type: "item"
+				}
+			]
+			title: "Delightful Dirt"
+			x: -0.83d
+			y: -1.6d
+		}
+		{
+			dependencies: ["3C3052FB3A83A6DD"]
+			description: ["Swab a creature to record it."]
+			id: "7DB0E034B53A1B44"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "3137F67B432BF139"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "3B5E65EACBBC914A"
+					item: "minecraft:obsidian"
+					type: "item"
+				}
+				{
+					id: "3A7D322FCFC466BB"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "1D0A672ABE1414B0"
+					item: "mob_grinding_utils:mob_swab"
+					type: "item"
+				}
+			]
+			title: "Mob Swab"
+			x: 0.92d
+			y: -0.3d
+		}
+		{
+			dependencies: ["7DB0E034B53A1B44"]
+			description: ["Makes the one you swabbed."]
+			id: "1EDA8762DE3F1EB4"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "10CBD27FC51A481F"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "7D2FDF713128A0DE"
+					item: "minecraft:redstone"
+					type: "item"
+				}
+				{
+					id: "3F2F4B494742D7FF"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "1FC1D59BDE4F9379"
+					item: "mob_grinding_utils:entity_spawner"
+					type: "item"
+				}
+			]
+			title: "Entity Spawner"
+			x: 2.68d
+			y: -0.3d
+		}
+		{
+			dependencies: ["1EDA8762DE3F1EB4"]
+			description: ["Next, please."]
+			id: "5BA52DDAEC12BD05"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "1BAFD3FE11EC9C9D"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "343B74A8A036B6EE"
+					item: "thermal:phytogro"
+					type: "item"
+				}
+				{
+					id: "7F655AAB5896F7E6"
+					type: "xp"
+					xp: 15
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "7CF60AB4F3943F31"
+					item: "mob_grinding_utils:entity_conveyor"
+					count: 8L
+					type: "item"
+				}
+			]
+			title: "Conveyor"
+			x: 2.68d
+			y: -1.6d
+		}
+		{
+			dependencies: ["364605094AD66FFF"]
+			description: ["Slime Create belts, or grow them."]
+			id: "71F0871C97C3131D"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "793673632A04FA56"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "750D07A171580BF7"
+					item: "minecraft:glowstone_dust"
+					type: "item"
+				}
+				{
+					id: "71D4578FBA880FE1"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "54E7D69B6BCE02B5"
+					item: "minecraft:slime_ball"
+					count: 16L
+					type: "item"
+				}
+			]
+			title: "Slimes"
+			x: -4.47d
+			y: -4.5d
+		}
+		{
+			dependencies: ["71F0871C97C3131D"]
+			description: ["Your ears will be grateful."]
+			id: "12BE159F1B8EEE43"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "14FC1B098129D806"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "38445273DEFB7A26"
+					item: "minecraft:golden_carrot"
+					type: "item"
+				}
+				{
+					id: "72DD1C4283D09C35"
+					type: "xp"
+					xp: 15
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "5CB0768FBCF711FA"
+					item: {
+						Count: 1b
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "mob_grinding_utils:wither_muffler"
+								}
+								{
+									Count: 1b
+									id: "mob_grinding_utils:dragon_muffler"
+								}
+							]
+						}
+					}
+					title: "Any of These"
+					type: "item"
+				}
+			]
+			title: "Muffle the Noise"
+			x: -4.47d
+			y: -5.8d
+		}
+		{
+			dependencies: ["71F0871C97C3131D"]
+			description: ["Not sold in normal shops."]
+			id: "34E5382F191FCEAB"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "1BFD76928E4AA1C3"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "7ABA83468A1A1B6E"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+				{
+					id: "34C3FB26B37CD3FA"
+					type: "xp"
+					xp: 15
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "11F380A040FB2D95"
+					item: "mob_grinding_utils:gm_chicken_feed"
+					type: "item"
+				}
+			]
+			title: "Chicken Feed"
+			x: -4.47d
+			y: -3.2d
+		}
+		{
+			dependencies: ["71F0871C97C3131D"]
+			description: ["They come if you do not sleep. Up here they come close."]
+			id: "1BA4D54E803A44E6"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "3BA02DD870068051"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "1214B4A6CBF632EC"
+					item: "thermal:sulfur"
+					type: "item"
+				}
+				{
+					id: "1917BE31E4EA8149"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "56D325D9568156C5"
+					item: "minecraft:phantom_membrane"
+					count: 2L
+					type: "item"
+				}
+			]
+			title: "Sleepless"
+			x: -2.73d
+			y: -4.5d
+		}
+		{
+			dependencies: ["364605094AD66FFF"]
+			description: ["Nothing hostile spawns near it. Your base deserves one."]
+			id: "1FE1D55894658EC7"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "165C3AEDA270B921"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "3AEAB8FB435F4BD4"
+					item: "thermal:niter"
+					type: "item"
+				}
+				{
+					id: "3828F62F324BD9BA"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "12D7E53A8FAE097E"
+					item: "torchmaster:megatorch"
+					type: "item"
+				}
+			]
+			title: "Mega Torch"
+			x: -4.47d
+			y: 4.5d
+		}
+		{
+			dependencies: ["1FE1D55894658EC7"]
+			description: ["The same promise, over a dark area."]
+			id: "3ED8C26D349EE07E"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "3DF6EB0505EA5369"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "14E54407AB4EA17D"
+					item: "minecraft:quartz"
+					type: "item"
+				}
+				{
+					id: "5CB1035A59E4AC39"
+					type: "xp"
+					xp: 15
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "7D59AC29D89131E6"
+					item: "torchmaster:dreadlamp"
+					type: "item"
+				}
+			]
+			title: "Dread Lamp"
+			x: -4.47d
+			y: 3.2d
+		}
+		{
+			dependencies: ["1FE1D55894658EC7"]
+			description: ["Fills the area with invisible light."]
+			id: "58747E578397C0E2"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "546F3F4F737A6B92"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "1D82FFD21228A5BA"
+					item: "minecraft:ender_pearl"
+					type: "item"
+				}
+				{
+					id: "175429AC84717C84"
+					type: "xp"
+					xp: 15
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "16BB10455FF1D23B"
+					item: "torchmaster:feral_flare_lantern"
+					type: "item"
+				}
+			]
+			title: "Feral Lantern"
+			x: -4.47d
+			y: 5.8d
+		}
+		{
+			dependencies: [
+				"15814A5C226B7893"
+				"792B43AB5C0B6675"
+			]
+			description: ["A farm like this pays for everything in the arena later."]
+			id: "1E74180C1DAB83A3"
+			optional: true
+			rewards: [
+				{
+					count: 10
+					id: "1B3B563EABD357B3"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					id: "1FFA9705CFBFAF0D"
+					table_id: 1281286974177052916L
+					type: "choice"
+				}
+				{
+					id: "1E89D36F1381CE8E"
+					type: "xp"
+					xp: 120
+				}
+			]
+			shape: "hexagon"
+			size: 1.75d
+			tasks: [
+				{
+					id: "3DDC98E8F9E3AB75"
+					item: "mob_grinding_utils:tank"
+					type: "item"
+				}
+			]
+			title: "Pest Control"
+			x: 6.38d
+			y: 2.1d
+		}
+	]
+	subtitle: ["Turn visitors into bones, pearls and experience."]
+	title: "Unfriendly Neighbours"
+}
