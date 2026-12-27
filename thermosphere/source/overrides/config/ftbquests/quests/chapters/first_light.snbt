@@ -12,6 +12,9 @@
 			description: [
 				"The void has nothing to offer, so everything from here on is something you made. Read each quest: it tells you what to build and why you will want it."
 				""
+				"&6How it works&r"
+				"Tip: hold right-click with a crook on leaves instead of cutting the tree. It gives more saplings and it is how you find silk worms."
+				""
 				"&6How this book works&r"
 				"Finish quests, take your reward and collect &6Thermo Coins&r. The Shop at the bottom of the chapter list trades them for things a sky island cannot give you easily."
 				""
@@ -44,7 +47,7 @@
 			]
 			title: "First Light"
 			x: -7.15d
-			y: 0.9d
+			y: 0.0d
 		}
 		{
 			dependencies: ["5172DCD10C91BA1B"]
@@ -59,9 +62,8 @@
 					type: "item"
 				}
 				{
-					count: 16
 					id: "32282F4FBA12CF77"
-					item: "minecraft:gravel"
+					item: "crafting_on_a_stick:crafting_table"
 					type: "item"
 				}
 				{
@@ -81,7 +83,7 @@
 			]
 			title: "Punch Wood"
 			x: -7.15d
-			y: -0.4d
+			y: -1.3d
 		}
 		{
 			dependencies: ["5172DCD10C91BA1B"]
@@ -96,9 +98,9 @@
 					type: "item"
 				}
 				{
-					count: 6
+					count: 8
 					id: "3933F76021AE2101"
-					item: "minecraft:bone"
+					item: "minecraft:oak_log"
 					type: "item"
 				}
 				{
@@ -117,7 +119,7 @@
 			]
 			title: "Workbench"
 			x: -7.15d
-			y: 2.2d
+			y: 1.3d
 		}
 		{
 			dependencies: ["5172DCD10C91BA1B"]
@@ -131,9 +133,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 5
 					id: "761342BA97C2495B"
-					item: "minecraft:glass"
+					item: "minecraft:oak_planks"
 					type: "item"
 				}
 				{
@@ -153,7 +155,7 @@
 			]
 			title: "Plan Ahead"
 			x: -5.4d
-			y: 0.9d
+			y: 0.0d
 		}
 		{
 			dependencies: ["1A315D4DC997CFF7"]
@@ -168,9 +170,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 5
 					id: "393A2E879E05D2FE"
-					item: "minecraft:bone_meal"
+					item: "minecraft:oak_planks"
 					type: "item"
 				}
 				{
@@ -190,7 +192,7 @@
 			]
 			title: "A Small Forest"
 			x: -5.4d
-			y: -0.4d
+			y: -1.3d
 		}
 		{
 			dependencies: ["5172DCD10C91BA1B"]
@@ -204,9 +206,9 @@
 					type: "item"
 				}
 				{
-					count: 4
+					count: 16
 					id: "7C489CF3CD4C0455"
-					item: "minecraft:oak_sapling"
+					item: "minecraft:gravel"
 					type: "item"
 				}
 				{
@@ -225,11 +227,18 @@
 			]
 			title: "By Hook or by Crook"
 			x: -5.25d
-			y: 2.1d
+			y: 1.2d
 		}
 		{
 			dependencies: ["379ED9B6F2A255E1"]
-			description: ["Right-click leaves with it. The infestation spreads through the whole tree by itself."]
+			description: [
+				"Right-click leaves with it. The infestation spreads through the whole tree by itself."
+				""
+				"&6How it works&r"
+				"1. Use the worm on a leaf block."
+				"2. Wait. The infestation spreads through the whole tree."
+				"3. When the leaves are completely white, break them with a crook. Axes and hands give much less string."
+			]
 			id: "73465888A954768B"
 			rewards: [
 				{
@@ -239,9 +248,9 @@
 					type: "item"
 				}
 				{
-					count: 16
+					count: 6
 					id: "1476B4A982A2FAEC"
-					item: "minecraft:dirt"
+					item: "minecraft:bone"
 					type: "item"
 				}
 				{
@@ -260,7 +269,7 @@
 			]
 			title: "Silk Worm"
 			x: -3.5d
-			y: 2.1d
+			y: 1.2d
 		}
 		{
 			dependencies: ["73465888A954768B"]
@@ -274,9 +283,9 @@
 					type: "item"
 				}
 				{
-					count: 4
+					count: 8
 					id: "7CC6034B0FDD27EB"
-					item: "minecraft:bread"
+					item: "minecraft:glass"
 					type: "item"
 				}
 				{
@@ -296,80 +305,7 @@
 			]
 			title: "Worms at Work"
 			x: -1.75d
-			y: 2.1d
-		}
-		{
-			dependencies: ["520FC95E2F038387"]
-			description: ["Keep one worm back for the next tree and you will never run out."]
-			id: "16E9C594DC1598F7"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "3469C476CA01A59F"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 16
-					id: "578D0F12BA6B9E3B"
-					item: "exdeorum:stone_pebble"
-					type: "item"
-				}
-				{
-					id: "7D8E6F058C229900"
-					type: "xp"
-					xp: 5
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "78F802EC25A482E9"
-					item: "minecraft:string"
-					count: 24L
-					type: "item"
-				}
-			]
-			title: "Second Harvest"
-			x: -1.75d
-			y: 0.8d
-		}
-		{
-			dependencies: ["520FC95E2F038387"]
-			description: ["Crunchy. Do not think about it too much."]
-			id: "537B3613131F6DFC"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "7343C59234A17490"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 16
-					id: "170FE4477AD89AD3"
-					item: "minecraft:torch"
-					type: "item"
-				}
-				{
-					id: "521C006075632660"
-					type: "xp"
-					xp: 5
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "32D96DA89A6D081D"
-					item: "exdeorum:cooked_silk_worm"
-					type: "item"
-				}
-			]
-			title: "Snack Time"
-			x: -1.75d
-			y: 3.4d
+			y: 1.2d
 		}
 		{
 			dependencies: ["1A315D4DC997CFF7"]
@@ -383,7 +319,7 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 7
 					id: "106F56A9E4535577"
 					item: "minecraft:string"
 					type: "item"
@@ -404,7 +340,7 @@
 			]
 			title: "Waste Not"
 			x: -3.5d
-			y: -2.1d
+			y: 0.0d
 		}
 		{
 			dependencies: ["3B4BC803DC362FC0"]
@@ -419,9 +355,9 @@
 					type: "item"
 				}
 				{
-					count: 4
+					count: 3
 					id: "37E6CC13469BE00E"
-					item: "minecraft:apple"
+					item: "minecraft:oak_planks"
 					type: "item"
 				}
 				{
@@ -440,44 +376,7 @@
 			]
 			title: "Room to Stand"
 			x: -1.75d
-			y: -2.1d
-		}
-		{
-			dependencies: ["7C0E082BC6466B63"]
-			description: ["Compost runs in parallel. Rain fills open barrels with water too."]
-			id: "35BD5D59EBA2666D"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "14FB985BDCAA75BC"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 4
-					id: "779B286C497493A0"
-					item: "exdeorum:grass_seeds"
-					type: "item"
-				}
-				{
-					id: "36EAAA7FFFA3EAFB"
-					type: "xp"
-					xp: 5
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "161299512E615C7A"
-					item: "exdeorum:oak_barrel"
-					count: 3L
-					type: "item"
-				}
-			]
-			title: "Second Barrel"
-			x: -1.75d
-			y: -3.4d
+			y: 0.0d
 		}
 		{
 			dependencies: ["7C0E082BC6466B63"]
@@ -492,9 +391,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 3
 					id: "5D0C074A527D20BD"
-					item: "minecraft:clay_ball"
+					item: "minecraft:oak_planks"
 					type: "item"
 				}
 				{
@@ -514,7 +413,7 @@
 			]
 			title: "Bread and Butter"
 			x: -1.75d
-			y: -0.8d
+			y: -1.3d
 		}
 		{
 			dependencies: ["7C0E082BC6466B63"]
@@ -529,9 +428,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 7
 					id: "5B0AB25DC0D7288C"
-					item: "minecraft:coal"
+					item: "minecraft:string"
 					type: "item"
 				}
 				{
@@ -549,7 +448,7 @@
 			]
 			title: "Watering Can"
 			x: 0.0d
-			y: -2.1d
+			y: 0.0d
 		}
 		{
 			dependencies: [
@@ -566,9 +465,9 @@
 					type: "item"
 				}
 				{
-					count: 16
+					count: 3
 					id: "5E2863713036D45E"
-					item: "minecraft:gravel"
+					item: "minecraft:oak_planks"
 					type: "item"
 				}
 				{
@@ -587,11 +486,11 @@
 			]
 			title: "String Mesh"
 			x: 0.15d
-			y: 2.1d
+			y: 1.2d
 		}
 		{
 			dependencies: ["51DEFF0920218A65"]
-			description: ["Put the mesh on the frame and click it with dirt in your hand."]
+			description: ["Put the mesh on the frame, then hold right-click on it with dirt in your hand."]
 			id: "17FA95F532C7C92C"
 			rewards: [
 				{
@@ -601,9 +500,9 @@
 					type: "item"
 				}
 				{
-					count: 6
+					count: 2
 					id: "34308C3D048918A9"
-					item: "minecraft:bone"
+					item: "exdeorum:stone_pebble"
 					type: "item"
 				}
 				{
@@ -615,14 +514,18 @@
 			size: 1.25d
 			tasks: [
 				{
-					id: "51B879DC00628674"
-					item: "exdeorum:oak_sieve"
-					type: "item"
+					id: "55129CC04D5D014A"
+					icon: "exdeorum:oak_sieve"
+					observe_type: 0
+					timer: 0L
+					title: "Look at: Oak Sieve"
+					to_observe: "exdeorum:oak_sieve"
+					type: "observation"
 				}
 			]
 			title: "First Sift"
 			x: 1.9d
-			y: 2.1d
+			y: 1.2d
 		}
 		{
 			dependencies: ["17FA95F532C7C92C"]
@@ -638,7 +541,7 @@
 				{
 					count: 8
 					id: "5F737C8F884F4F97"
-					item: "minecraft:glass"
+					item: "minecraft:bone_meal"
 					type: "item"
 				}
 				{
@@ -658,7 +561,7 @@
 			]
 			title: "Rock Bottom"
 			x: 3.65d
-			y: 2.1d
+			y: 1.2d
 		}
 		{
 			dependencies: ["717728D0043A49DF"]
@@ -672,9 +575,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 4
 					id: "570862DA24FDB0F4"
-					item: "minecraft:bone_meal"
+					item: "minecraft:oak_sapling"
 					type: "item"
 				}
 				{
@@ -694,7 +597,7 @@
 			]
 			title: "Cobblestone"
 			x: 5.4d
-			y: 2.1d
+			y: 1.2d
 		}
 		{
 			dependencies: ["3C1D488EDD7B759B"]
@@ -738,7 +641,7 @@
 			]
 			title: "Stone Age"
 			x: 7.15d
-			y: 2.1d
+			y: 1.2d
 		}
 		{
 			dependencies: ["17FA95F532C7C92C"]
@@ -753,9 +656,9 @@
 					type: "item"
 				}
 				{
-					count: 4
+					count: 16
 					id: "7627A535C644F9E4"
-					item: "minecraft:oak_sapling"
+					item: "minecraft:dirt"
 					type: "item"
 				}
 				{
@@ -774,7 +677,7 @@
 			]
 			title: "Grass Is Greener"
 			x: 3.8d
-			y: -0.3d
+			y: -1.2d
 		}
 		{
 			dependencies: ["17FA95F532C7C92C"]
@@ -789,9 +692,9 @@
 					type: "item"
 				}
 				{
-					count: 16
+					count: 4
 					id: "5DA49E2E6DFC9988"
-					item: "minecraft:dirt"
+					item: "minecraft:bread"
 					type: "item"
 				}
 				{
@@ -835,7 +738,7 @@
 			]
 			title: "Something to Plant"
 			x: 3.8d
-			y: 0.9d
+			y: 0.0d
 		}
 	]
 	subtitle: ["One tree, some dirt and a torch."]

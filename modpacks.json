@@ -6,10 +6,20 @@
       "id": "thermosphere",
       "name": "Thermosphere",
       "author": "MDevSolutions",
-      "summary": "Tech-first skyblock: Thermal, Applied Energistics 2, Extreme Reactors and Mystical Agriculture, with magic on the side. 50 chapters and over 1600 quests lead from one tree to the endgame.",
+      "summary": "Tech-first skyblock: Thermal, Applied Energistics 2, Extreme Reactors and Mystical Agriculture, with magic on the side. 49 chapters and almost 1200 quests lead from one tree to the endgame.",
       "logo": "thermosphere/logo.png",
       "url": "https://github.com/MDevSolutions/glass-modpacks/tree/HEAD/thermosphere",
       "versions": [
+        {
+          "version": "1.4.0",
+          "date": "2026-12-27",
+          "minecraft": "1.20.1",
+          "loader": "forge",
+          "file": "thermosphere/releases/Thermosphere-1.4.0.zip",
+          "size": 4594353,
+          "sha1": "6e7ef96961d296e0eb55526c5d806599cf90dfa6",
+          "changelog": "Powah is gone. The first act is rebuilt around coal generators, automatic sieves and the new conductive plates. Cores now unlock real steps in technology and magic, repeated quests were cut, machines have to run before their quest counts, and over 350 quests explain how things work. Install it as a new instance and start a new world."
+        },
         {
           "version": "1.3.0",
           "date": "2026-12-27",

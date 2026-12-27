@@ -9,7 +9,7 @@
 	quest_links: [ ]
 	quests: [
 		{
-			dependencies: ["5D69C3A51C4241D3"]
+			dependencies: ["16E07E9C979FEB5B"]
 			description: [
 				"You have more stone than you can count. Time to stop living on a dirt platform."
 				""
@@ -25,9 +25,9 @@
 					type: "item"
 				}
 				{
-					count: 2
+					count: 3
 					id: "170F446A0A30F9D6"
-					item: "minecraft:experience_bottle"
+					item: "minecraft:iron_ingot"
 					type: "item"
 				}
 				{
@@ -48,7 +48,7 @@
 			]
 			title: "Room to Think"
 			x: -7.42d
-			y: 0.0d
+			y: -1.15d
 		}
 		{
 			dependencies: ["360B21119EFB8A28"]
@@ -63,9 +63,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 3
 					id: "1D7851396F4923E6"
-					item: "minecraft:quartz"
+					item: "minecraft:iron_ingot"
 					type: "item"
 				}
 				{
@@ -83,7 +83,7 @@
 			]
 			title: "Building Gadget"
 			x: -5.67d
-			y: 0.0d
+			y: -1.15d
 		}
 		{
 			dependencies: ["30632E44AF718638"]
@@ -98,9 +98,9 @@
 					type: "item"
 				}
 				{
-					count: 16
+					count: 3
 					id: "546708987214BFE9"
-					item: "minecraft:bone_meal"
+					item: "minecraft:iron_ingot"
 					type: "item"
 				}
 				{
@@ -118,7 +118,7 @@
 			]
 			title: "Exchanging Gadget"
 			x: -3.92d
-			y: 0.0d
+			y: -1.15d
 		}
 		{
 			dependencies: ["1114C5BC0E40ABCB"]
@@ -133,9 +133,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 3
 					id: "55DB4F82CE9C1C2D"
-					item: "minecraft:iron_bars"
+					item: "minecraft:iron_ingot"
 					type: "item"
 				}
 				{
@@ -153,7 +153,7 @@
 			]
 			title: "Destruction Gadget"
 			x: -2.17d
-			y: 0.0d
+			y: -1.15d
 		}
 		{
 			dependencies: ["5AA84BC4A2BF811A"]
@@ -168,9 +168,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 3
 					id: "11B434FEF0A1C8A4"
-					item: "minecraft:paper"
+					item: "minecraft:iron_ingot"
 					type: "item"
 				}
 				{
@@ -188,7 +188,7 @@
 			]
 			title: "Copy and Paste"
 			x: -0.42d
-			y: 0.0d
+			y: -1.15d
 		}
 		{
 			dependencies: ["3B507F66A761CE41"]
@@ -203,9 +203,9 @@
 					type: "item"
 				}
 				{
-					count: 4
+					count: 3
 					id: "320489D890150F16"
-					item: "minecraft:leather"
+					item: "minecraft:iron_ingot"
 					type: "item"
 				}
 				{
@@ -223,7 +223,7 @@
 			]
 			title: "Cut and Paste"
 			x: 1.33d
-			y: 0.0d
+			y: -1.15d
 		}
 		{
 			dependencies: ["759D0B29F6EF20C1"]
@@ -238,9 +238,8 @@
 					type: "item"
 				}
 				{
-					count: 16
 					id: "323F64AD971AC869"
-					item: "minecraft:charcoal"
+					item: "minecraft:iron_ingot"
 					type: "item"
 				}
 				{
@@ -258,7 +257,7 @@
 			]
 			title: "Template Manager"
 			x: 3.08d
-			y: 0.0d
+			y: -1.15d
 		}
 		{
 			dependencies: ["11C5FD5D6DF789D0"]
@@ -273,9 +272,8 @@
 					type: "item"
 				}
 				{
-					count: 4
 					id: "3C79328053BDC4F8"
-					item: "minecraft:slime_ball"
+					item: "minecraft:iron_ingot"
 					type: "item"
 				}
 				{
@@ -293,7 +291,7 @@
 			]
 			title: "Iron Wand"
 			x: 4.83d
-			y: 0.0d
+			y: -1.15d
 		}
 		{
 			dependencies: ["360B21119EFB8A28"]
@@ -308,9 +306,9 @@
 					type: "item"
 				}
 				{
-					count: 32
+					count: 2
 					id: "7A25FD9790E5D50F"
-					item: "minecraft:oak_planks"
+					item: "minecraft:dark_oak_log"
 					type: "item"
 				}
 				{
@@ -328,7 +326,7 @@
 			]
 			title: "Chisel"
 			x: -5.53d
-			y: 2.4d
+			y: 1.25d
 		}
 		{
 			dependencies: ["360B21119EFB8A28"]
@@ -343,9 +341,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 3
 					id: "3DEC1034CB9CDB8D"
-					item: "minecraft:lapis_lazuli"
+					item: "minecraft:dark_oak_log"
 					type: "item"
 				}
 				{
@@ -363,7 +361,7 @@
 			]
 			title: "Mason Table"
 			x: -3.77d
-			y: 2.4d
+			y: 1.25d
 		}
 		{
 			dependencies: ["3D0B6F5E68DAC467"]
@@ -378,9 +376,9 @@
 					type: "item"
 				}
 				{
-					count: 4
+					count: 3
 					id: "59612CDB3E64CB63"
-					item: "minecraft:amethyst_shard"
+					item: "minecraft:dark_oak_log"
 					type: "item"
 				}
 				{
@@ -399,7 +397,7 @@
 			]
 			title: "Carpenter's Table"
 			x: -3.77d
-			y: 1.1d
+			y: -0.05d
 		}
 		{
 			dependencies: ["3D0B6F5E68DAC467"]
@@ -414,9 +412,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 12
 					id: "5FEE7CE91E27619F"
-					item: "powah:dielectric_paste"
+					item: "minecraft:oak_planks"
 					type: "item"
 				}
 				{
@@ -451,7 +449,7 @@
 			]
 			title: "Glassblower"
 			x: -3.77d
-			y: 3.7d
+			y: 2.55d
 		}
 		{
 			dependencies: ["360B21119EFB8A28"]
@@ -466,9 +464,8 @@
 					type: "item"
 				}
 				{
-					count: 18
 					id: "1E9CA2CE12B873E8"
-					item: "minecraft:iron_nugget"
+					item: "minecraft:iron_ingot"
 					type: "item"
 				}
 				{
@@ -493,7 +490,7 @@
 			]
 			title: "Framed Blocks"
 			x: -2.02d
-			y: 2.4d
+			y: 1.25d
 		}
 		{
 			dependencies: ["360B21119EFB8A28"]
@@ -508,9 +505,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 9
 					id: "73E0BC522D7A68A1"
-					item: "minecraft:redstone"
+					item: "minecraft:glowstone"
 					type: "item"
 				}
 				{
@@ -528,7 +525,7 @@
 			]
 			title: "Framing Saw"
 			x: -0.27d
-			y: 2.4d
+			y: 1.25d
 		}
 		{
 			dependencies: ["360B21119EFB8A28"]
@@ -543,9 +540,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 3
 					id: "56DDE427447F5C27"
-					item: "minecraft:dried_kelp"
+					item: "minecraft:iron_ingot"
 					type: "item"
 				}
 				{
@@ -564,7 +561,7 @@
 			]
 			title: "Illuminant Blocks"
 			x: -5.53d
-			y: -2.4d
+			y: -3.55d
 		}
 		{
 			dependencies: ["360B21119EFB8A28"]
@@ -579,9 +576,9 @@
 					type: "item"
 				}
 				{
-					count: 6
+					count: 9
 					id: "5B5BEA96DCF44E37"
-					item: "minecraft:cooked_beef"
+					item: "minecraft:glowstone"
 					type: "item"
 				}
 				{
@@ -600,7 +597,7 @@
 			]
 			title: "Light Panels"
 			x: -5.53d
-			y: -1.2d
+			y: -2.35d
 		}
 		{
 			dependencies: ["360B21119EFB8A28"]
@@ -615,9 +612,9 @@
 					type: "item"
 				}
 				{
-					count: 2
+					count: 12
 					id: "75623744A6FE943B"
-					item: "minecraft:experience_bottle"
+					item: "minecraft:glass"
 					type: "item"
 				}
 				{
@@ -636,7 +633,7 @@
 			]
 			title: "Edge Lights"
 			x: -4.12d
-			y: -2.4d
+			y: -3.55d
 		}
 		{
 			dependencies: ["360B21119EFB8A28"]
@@ -651,9 +648,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 2
 					id: "365D814688C994A7"
-					item: "minecraft:quartz"
+					item: "minecraft:iron_ingot"
 					type: "item"
 				}
 				{
@@ -672,7 +669,7 @@
 			]
 			title: "Borderless Glass"
 			x: -4.12d
-			y: -1.2d
+			y: -2.35d
 		}
 		{
 			dependencies: ["360B21119EFB8A28"]
@@ -687,9 +684,9 @@
 					type: "item"
 				}
 				{
-					count: 16
+					count: 3
 					id: "52E9C7E23342FAE6"
-					item: "minecraft:bone_meal"
+					item: "minecraft:oak_planks"
 					type: "item"
 				}
 				{
@@ -707,7 +704,7 @@
 			]
 			title: "Furniture Hammer"
 			x: -5.53d
-			y: -3.6d
+			y: -4.75d
 		}
 		{
 			dependencies: ["360B21119EFB8A28"]
@@ -722,9 +719,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 6
 					id: "1906CB929CA2138E"
-					item: "minecraft:iron_bars"
+					item: "minecraft:oak_log"
 					type: "item"
 				}
 				{
@@ -762,7 +759,7 @@
 			]
 			title: "Somewhere to Sit"
 			x: -3.77d
-			y: -3.6d
+			y: -4.75d
 		}
 		{
 			dependencies: ["360B21119EFB8A28"]
@@ -777,9 +774,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 6
 					id: "3061F9DC862D12CB"
-					item: "minecraft:paper"
+					item: "minecraft:oak_log"
 					type: "item"
 				}
 				{
@@ -818,7 +815,7 @@
 			]
 			title: "Bridge"
 			x: -2.02d
-			y: -3.6d
+			y: -4.75d
 		}
 		{
 			dependencies: ["1E5BBE25A0D6FB07"]
@@ -833,9 +830,9 @@
 					type: "item"
 				}
 				{
-					count: 4
+					count: 3
 					id: "5FD88B0E69FF1334"
-					item: "minecraft:leather"
+					item: "minecraft:oak_log"
 					type: "item"
 				}
 				{
@@ -855,7 +852,7 @@
 			]
 			title: "Roof"
 			x: -2.02d
-			y: -4.9d
+			y: -6.05d
 		}
 		{
 			dependencies: ["1E5BBE25A0D6FB07"]
@@ -870,9 +867,9 @@
 					type: "item"
 				}
 				{
-					count: 16
+					count: 3
 					id: "19056CC472D30868"
-					item: "minecraft:charcoal"
+					item: "minecraft:ender_pearl"
 					type: "item"
 				}
 				{
@@ -892,7 +889,7 @@
 			]
 			title: "Windows"
 			x: -2.02d
-			y: -2.3d
+			y: -3.45d
 		}
 		{
 			dependencies: ["360B21119EFB8A28"]
@@ -907,9 +904,9 @@
 					type: "item"
 				}
 				{
-					count: 4
+					count: 3
 					id: "16C3994FB3DE6440"
-					item: "minecraft:slime_ball"
+					item: "minecraft:ender_pearl"
 					type: "item"
 				}
 				{
@@ -928,18 +925,11 @@
 			]
 			title: "Elevators"
 			x: -5.53d
-			y: -6.0d
+			y: 2.45d
 		}
 		{
-			dependencies: [
-				"360B21119EFB8A28"
-				"70678459954065DE"
-			]
-			description: [
-				"One block outside, a whole room inside. Pipes and cables pass through its walls."
-				""
-				"&7Needs the Thermal Core.&r"
-			]
+			dependencies: ["360B21119EFB8A28"]
+			description: ["One block outside, a whole room inside. Pipes and cables pass through its walls."]
 			id: "733237F7BA230196"
 			optional: true
 			rewards: [
@@ -970,50 +960,7 @@
 			]
 			title: "Hyperbox"
 			x: -5.53d
-			y: -4.8d
-		}
-		{
-			dependencies: [
-				"360B21119EFB8A28"
-				"70678459954065DE"
-			]
-			description: [
-				"One for each factory. Your island stays tidy."
-				""
-				"&7Needs the Thermal Core.&r"
-			]
-			id: "7A34BE99035B3890"
-			optional: true
-			rewards: [
-				{
-					count: 2
-					id: "597B49EE3EC8974A"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 32
-					id: "70D7BE8F46C70DC9"
-					item: "minecraft:oak_planks"
-					type: "item"
-				}
-				{
-					id: "176C2313D0764EFC"
-					type: "xp"
-					xp: 20
-				}
-			]
-			tasks: [
-				{
-					id: "3CBE86B7F062308D"
-					item: "hyperbox:hyperbox"
-					count: 2L
-					type: "item"
-				}
-			]
-			title: "Second Hyperbox"
-			x: -4.12d
-			y: -6.0d
+			y: 3.65d
 		}
 		{
 			dependencies: ["360B21119EFB8A28"]
@@ -1028,9 +975,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 9
 					id: "71710B9FA4AAD040"
-					item: "minecraft:lapis_lazuli"
+					item: "minecraft:stone_brick_slab"
 					type: "item"
 				}
 				{
@@ -1049,7 +996,7 @@
 			]
 			title: "Sack"
 			x: -5.53d
-			y: 4.8d
+			y: 4.85d
 		}
 		{
 			dependencies: ["360B21119EFB8A28"]
@@ -1064,9 +1011,9 @@
 					type: "item"
 				}
 				{
-					count: 4
+					count: 11
 					id: "58F75ADF1028BCAA"
-					item: "minecraft:amethyst_shard"
+					item: "minecraft:glass"
 					type: "item"
 				}
 				{
@@ -1085,7 +1032,7 @@
 			]
 			title: "Pedestal"
 			x: -5.53d
-			y: 6.0d
+			y: 6.05d
 		}
 		{
 			dependencies: ["360B21119EFB8A28"]
@@ -1100,9 +1047,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 6
 					id: "5D29C5455D9C044D"
-					item: "powah:dielectric_paste"
+					item: "minecraft:oak_planks"
 					type: "item"
 				}
 				{
@@ -1121,7 +1068,7 @@
 			]
 			title: "Jar"
 			x: -4.12d
-			y: 4.8d
+			y: 4.85d
 		}
 		{
 			dependencies: ["360B21119EFB8A28"]
@@ -1136,9 +1083,9 @@
 					type: "item"
 				}
 				{
-					count: 18
+					count: 6
 					id: "5942CAAFF35A70E8"
-					item: "minecraft:iron_nugget"
+					item: "minecraft:oak_planks"
 					type: "item"
 				}
 				{
@@ -1157,7 +1104,7 @@
 			]
 			title: "Item Shelf"
 			x: -4.12d
-			y: 6.0d
+			y: 6.05d
 		}
 		{
 			dependencies: ["360B21119EFB8A28"]
@@ -1172,9 +1119,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 2
 					id: "1C899396FC3841D7"
-					item: "minecraft:redstone"
+					item: "minecraft:lapis_lazuli"
 					type: "item"
 				}
 				{
@@ -1192,11 +1139,18 @@
 			]
 			title: "Clock Block"
 			x: -2.72d
-			y: 4.8d
+			y: 4.85d
 		}
 		{
-			dependencies: ["360B21119EFB8A28"]
-			description: ["It collects the minutes you spend here. Spend them on a slow machine."]
+			dependencies: [
+				"360B21119EFB8A28"
+				"70678459954065DE"
+			]
+			description: [
+				"It collects the minutes you spend here. Spend them on a slow machine."
+				""
+				"&7Needs the Thermal Core.&r"
+			]
 			id: "36FA0DE2F9CB16E5"
 			optional: true
 			rewards: [
@@ -1207,9 +1161,8 @@
 					type: "item"
 				}
 				{
-					count: 8
 					id: "76DD3625B531AADF"
-					item: "minecraft:dried_kelp"
+					item: "minecraft:diamond"
 					type: "item"
 				}
 				{
@@ -1227,7 +1180,7 @@
 			]
 			title: "Time in a Bottle"
 			x: -2.72d
-			y: 6.0d
+			y: 6.05d
 		}
 		{
 			dependencies: [
@@ -1272,7 +1225,7 @@
 			]
 			title: "Home"
 			x: 7.42d
-			y: -1.2d
+			y: -2.35d
 		}
 	]
 	subtitle: ["A base should also look like one."]

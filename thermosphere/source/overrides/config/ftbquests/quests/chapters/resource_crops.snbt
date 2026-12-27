@@ -28,9 +28,9 @@
 					type: "item"
 				}
 				{
-					count: 4
+					count: 3
 					id: "3F5AFE05E2007900"
-					item: "minecraft:glowstone"
+					item: "matc:prudentium_crystal"
 					type: "item"
 				}
 				{
@@ -51,7 +51,7 @@
 			]
 			title: "Better Soil"
 			x: -4.88d
-			y: 0.65d
+			y: 0.0d
 		}
 		{
 			dependencies: [
@@ -73,9 +73,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 3
 					id: "5660EA4CEFDCC15B"
-					item: "thermal:cinnabar"
+					item: "matc:prudentium_crystal"
 					type: "item"
 				}
 				{
@@ -94,7 +94,7 @@
 			]
 			title: "Tertium Crystal"
 			x: -4.88d
-			y: -0.65d
+			y: -1.3d
 		}
 		{
 			dependencies: ["3605E066B660BD40"]
@@ -130,7 +130,7 @@
 			]
 			title: "Tertium Essence"
 			x: -3.12d
-			y: 0.65d
+			y: 0.0d
 		}
 		{
 			dependencies: ["358055964F376F8C"]
@@ -145,9 +145,9 @@
 					type: "item"
 				}
 				{
-					count: 2
+					count: 3
 					id: "3AC26543480B1FD6"
-					item: "minecraft:blaze_rod"
+					item: "mysticalagriculture:prudentium_ingot"
 					type: "item"
 				}
 				{
@@ -166,7 +166,7 @@
 			]
 			title: "Tertium Accelerator"
 			x: -1.38d
-			y: 0.65d
+			y: 0.0d
 		}
 		{
 			dependencies: [
@@ -188,9 +188,9 @@
 					type: "item"
 				}
 				{
-					count: 32
+					count: 4
 					id: "5948B85D5351D99E"
-					item: "minecraft:quartz"
+					item: "minecraft:glowstone"
 					type: "item"
 				}
 				{
@@ -208,18 +208,11 @@
 			]
 			title: "Gold Seeds"
 			x: -2.98d
-			y: 1.85d
+			y: 1.2d
 		}
 		{
-			dependencies: [
-				"3605E066B660BD40"
-				"1113A940869C58D5"
-			]
-			description: [
-				"For invar and constantan."
-				""
-				"&7Needs the Digital Core.&r"
-			]
+			dependencies: ["3605E066B660BD40"]
+			description: ["Or osmium, aluminum, steel, bronze, electrum or invar. Plant the one you always run out of."]
 			id: "5C8EFDB6C3502220"
 			optional: true
 			rewards: [
@@ -230,9 +223,8 @@
 					type: "item"
 				}
 				{
-					count: 8
 					id: "596A14F71D1AC8AB"
-					item: "ae2:sky_stone_block"
+					item: "mysticalagriculture:certus_quartz_seeds"
 					type: "item"
 				}
 				{
@@ -244,90 +236,49 @@
 			tasks: [
 				{
 					id: "160454C20F7CC8FD"
-					item: "mysticalagriculture:nickel_seeds"
+					item: {
+						Count: 1b
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "mysticalagriculture:nickel_seeds"
+								}
+								{
+									Count: 1b
+									id: "mysticalagriculture:osmium_seeds"
+								}
+								{
+									Count: 1b
+									id: "mysticalagriculture:aluminum_seeds"
+								}
+								{
+									Count: 1b
+									id: "mysticalagriculture:steel_seeds"
+								}
+								{
+									Count: 1b
+									id: "mysticalagriculture:bronze_seeds"
+								}
+								{
+									Count: 1b
+									id: "mysticalagriculture:electrum_seeds"
+								}
+								{
+									Count: 1b
+									id: "mysticalagriculture:invar_seeds"
+								}
+							]
+						}
+					}
+					title: "Any of These"
 					type: "item"
 				}
 			]
 			title: "Nickel Seeds"
 			x: -2.98d
-			y: 3.05d
-		}
-		{
-			dependencies: [
-				"3605E066B660BD40"
-				"1113A940869C58D5"
-			]
-			description: [
-				"Mekanism on a stalk."
-				""
-				"&7Needs the Digital Core.&r"
-			]
-			id: "7634B69B066C8713"
-			optional: true
-			rewards: [
-				{
-					count: 2
-					id: "711AC969BA782770"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 2
-					id: "764FC16E1C6C118F"
-					item: "mysticalagriculture:mystical_fertilizer"
-					type: "item"
-				}
-				{
-					id: "7B9AF3CBB3FDDCD6"
-					type: "xp"
-					xp: 40
-				}
-			]
-			tasks: [
-				{
-					id: "36C3F5F3F9D9914C"
-					item: "mysticalagriculture:osmium_seeds"
-					type: "item"
-				}
-			]
-			title: "Osmium Seeds"
-			x: -2.98d
-			y: 4.25d
-		}
-		{
-			dependencies: ["3605E066B660BD40"]
-			description: ["Light and leafy."]
-			id: "3ECF590BE3B3FEC9"
-			optional: true
-			rewards: [
-				{
-					count: 2
-					id: "5C0C8983897FB593"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 8
-					id: "1F46657B8864F073"
-					item: "minecraft:slime_ball"
-					type: "item"
-				}
-				{
-					id: "511668FF6623AD90"
-					type: "xp"
-					xp: 40
-				}
-			]
-			tasks: [
-				{
-					id: "7333EBD0FE87D393"
-					item: "mysticalagriculture:aluminum_seeds"
-					type: "item"
-				}
-			]
-			title: "Aluminum Seeds"
-			x: -1.58d
-			y: 1.85d
+			y: 2.4d
 		}
 		{
 			dependencies: [
@@ -349,9 +300,8 @@
 					type: "item"
 				}
 				{
-					count: 2
 					id: "1988FF2C916CF21E"
-					item: "minecraft:lapis_block"
+					item: "mysticalagriculture:lapis_lazuli_seeds"
 					type: "item"
 				}
 				{
@@ -369,215 +319,7 @@
 			]
 			title: "Uranium Seeds"
 			x: -1.58d
-			y: 3.05d
-		}
-		{
-			dependencies: [
-				"3605E066B660BD40"
-				"1113A940869C58D5"
-			]
-			description: [
-				"The smelters may rest."
-				""
-				"&7Needs the Digital Core.&r"
-			]
-			id: "5C17E15DF1A03CE2"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "71A9D3D6154166FC"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 8
-					id: "30253183049FC5DA"
-					item: "ae2:certus_quartz_crystal"
-					type: "item"
-				}
-				{
-					id: "393443A3C1603DFC"
-					type: "xp"
-					xp: 20
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "1979C069F18A4048"
-					item: "mysticalagriculture:steel_seeds"
-					type: "item"
-				}
-			]
-			title: "Steel Seeds"
-			x: -1.58d
-			y: 4.25d
-		}
-		{
-			dependencies: ["3605E066B660BD40"]
-			description: ["Alloys grow too."]
-			id: "53C7628C62BF8C00"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "588C3D5F51908B78"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 4
-					id: "5DE159E97762A71F"
-					item: "minecraft:ender_pearl"
-					type: "item"
-				}
-				{
-					id: "7CFD355BBC8EA09D"
-					type: "xp"
-					xp: 20
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "3587A4F6E2BC6C36"
-					item: "mysticalagriculture:bronze_seeds"
-					type: "item"
-				}
-			]
-			title: "Bronze Seeds"
-			x: -0.17d
-			y: 1.85d
-		}
-		{
-			dependencies: [
-				"3605E066B660BD40"
-				"1113A940869C58D5"
-			]
-			description: [
-				"Saves two others."
-				""
-				"&7Needs the Digital Core.&r"
-			]
-			id: "115B52C80AA009EF"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "34457A5434AB6C1F"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 6
-					id: "7D2E76475C018627"
-					item: "minecraft:experience_bottle"
-					type: "item"
-				}
-				{
-					id: "13C0BE35049FF450"
-					type: "xp"
-					xp: 20
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "578BF4B835DFA6AC"
-					item: "mysticalagriculture:electrum_seeds"
-					type: "item"
-				}
-			]
-			title: "Electrum Seeds"
-			x: -0.17d
-			y: 3.05d
-		}
-		{
-			dependencies: [
-				"3605E066B660BD40"
-				"1113A940869C58D5"
-			]
-			description: [
-				"The same."
-				""
-				"&7Needs the Digital Core.&r"
-			]
-			id: "70901A99746F8A07"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "3D6A0E697D52ADE1"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 8
-					id: "14AF9A79C3F040AD"
-					item: "minecraft:golden_carrot"
-					type: "item"
-				}
-				{
-					id: "7C331BA3BBA5C7FC"
-					type: "xp"
-					xp: 20
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "1A79627E5AB7470D"
-					item: "mysticalagriculture:invar_seeds"
-					type: "item"
-				}
-			]
-			title: "Invar Seeds"
-			x: -0.17d
-			y: 4.25d
-		}
-		{
-			dependencies: [
-				"3605E066B660BD40"
-				"1113A940869C58D5"
-			]
-			description: [
-				"The same, but warm."
-				""
-				"&7Needs the Digital Core.&r"
-			]
-			id: "7EE7EE60AE9AB383"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "3BC7CED90A0B5B47"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 16
-					id: "5C286F87F273C3BA"
-					item: "mysticalagriculture:inferium_essence"
-					type: "item"
-				}
-				{
-					id: "14BA633E2F4203DF"
-					type: "xp"
-					xp: 20
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "78BDEF06E4512439"
-					item: "mysticalagriculture:constantan_seeds"
-					type: "item"
-				}
-			]
-			title: "Constantan Seeds"
-			x: 1.22d
-			y: 1.85d
+			y: 1.2d
 		}
 		{
 			dependencies: [
@@ -599,9 +341,8 @@
 					type: "item"
 				}
 				{
-					count: 2
 					id: "5248B59C27130532"
-					item: "minecraft:redstone_block"
+					item: "mysticalagriculture:certus_quartz_seeds"
 					type: "item"
 				}
 				{
@@ -619,11 +360,11 @@
 			]
 			title: "Lapis Seeds"
 			x: -2.98d
-			y: -1.75d
+			y: -2.4d
 		}
 		{
 			dependencies: ["3605E066B660BD40"]
-			description: ["Budding quartz has competition now."]
+			description: ["Budding quartz has competition now. Plant a few and the whole AE2 line stops asking for sieves."]
 			id: "12305BB352382F6D"
 			optional: true
 			rewards: [
@@ -634,9 +375,9 @@
 					type: "item"
 				}
 				{
-					count: 4
+					count: 8
 					id: "1170CEB16377147B"
-					item: "minecraft:glowstone"
+					item: "thermal:cinnabar"
 					type: "item"
 				}
 				{
@@ -654,7 +395,7 @@
 			]
 			title: "Certus Seeds"
 			x: -2.98d
-			y: -0.55d
+			y: -1.2d
 		}
 		{
 			dependencies: [
@@ -676,9 +417,8 @@
 					type: "item"
 				}
 				{
-					count: 8
 					id: "7EA3D5101955F54C"
-					item: "thermal:cinnabar"
+					item: "mysticalagriculture:blaze_seeds"
 					type: "item"
 				}
 				{
@@ -697,86 +437,7 @@
 			]
 			title: "Fluix Seeds"
 			x: -1.58d
-			y: -1.75d
-		}
-		{
-			dependencies: ["3605E066B660BD40"]
-			description: ["They ring in the wind."]
-			id: "1C0F1B6EB8DBBD33"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "15E490CAC5DEEAE4"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 2
-					id: "1371C61547BD524E"
-					item: "minecraft:blaze_rod"
-					type: "item"
-				}
-				{
-					id: "14E994331AC71455"
-					type: "xp"
-					xp: 20
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "7EF20DBF8381C0C1"
-					item: "mysticalagriculture:amethyst_seeds"
-					type: "item"
-				}
-			]
-			title: "Amethyst Seeds"
-			x: -1.58d
-			y: -0.55d
-		}
-		{
-			dependencies: [
-				"3605E066B660BD40"
-				"1113A940869C58D5"
-			]
-			description: [
-				"For very strong acids."
-				""
-				"&7Needs the Digital Core.&r"
-			]
-			id: "3096C7136D4AEC10"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "75C46AA91B0A2C0D"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 32
-					id: "7A869F8715B13C5A"
-					item: "minecraft:quartz"
-					type: "item"
-				}
-				{
-					id: "5E2E00E48315DE59"
-					type: "xp"
-					xp: 20
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "135EFE8E73555FA0"
-					item: "mysticalagriculture:fluorite_seeds"
-					type: "item"
-				}
-			]
-			title: "Fluorite Seeds"
-			x: -0.17d
-			y: -1.75d
+			y: -2.4d
 		}
 		{
 			dependencies: [
@@ -798,9 +459,8 @@
 					type: "item"
 				}
 				{
-					count: 8
 					id: "147259A7B6EDC0B4"
-					item: "ae2:sky_stone_block"
+					item: "mysticalagriculture:blaze_seeds"
 					type: "item"
 				}
 				{
@@ -834,8 +494,8 @@
 				}
 			]
 			title: "Ruby and Sapphire"
-			x: -0.17d
-			y: -0.55d
+			x: -1.58d
+			y: -1.2d
 		}
 		{
 			dependencies: [
@@ -857,9 +517,8 @@
 					type: "item"
 				}
 				{
-					count: 2
 					id: "7B85700CEE3446EB"
-					item: "mysticalagriculture:mystical_fertilizer"
+					item: "mysticalagriculture:emerald_seeds"
 					type: "item"
 				}
 				{
@@ -877,8 +536,8 @@
 				}
 			]
 			title: "Diamond Seeds"
-			x: 1.22d
-			y: -1.75d
+			x: -0.17d
+			y: -2.4d
 		}
 		{
 			dependencies: [
@@ -900,9 +559,8 @@
 					type: "item"
 				}
 				{
-					count: 8
 					id: "53350CAD930AEE9C"
-					item: "minecraft:slime_ball"
+					item: "mysticalagriculture:blaze_seeds"
 					type: "item"
 				}
 				{
@@ -920,8 +578,8 @@
 				}
 			]
 			title: "Emerald Seeds"
-			x: 1.22d
-			y: -0.55d
+			x: -0.17d
+			y: -1.2d
 		}
 		{
 			dependencies: [
@@ -943,9 +601,8 @@
 					type: "item"
 				}
 				{
-					count: 2
 					id: "514FBF77C9558531"
-					item: "minecraft:lapis_block"
+					item: "mysticalagriculture:blaze_seeds"
 					type: "item"
 				}
 				{
@@ -963,162 +620,11 @@
 			]
 			title: "Experience Seeds"
 			x: -2.98d
-			y: -4.15d
-		}
-		{
-			dependencies: [
-				"3605E066B660BD40"
-				"1113A940869C58D5"
-			]
-			description: [
-				"End stone, chorus, shells."
-				""
-				"&7Needs the Digital Core.&r"
-			]
-			id: "74ABB4521EF06D94"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "30B6E58E82B83E69"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 8
-					id: "1C3933FC62771801"
-					item: "ae2:certus_quartz_crystal"
-					type: "item"
-				}
-				{
-					id: "311BB0A261CF9689"
-					type: "xp"
-					xp: 20
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "390E9FCF1FFF1421"
-					item: "mysticalagriculture:end_seeds"
-					type: "item"
-				}
-			]
-			title: "End Seeds"
-			x: -2.98d
-			y: -2.95d
+			y: 3.6d
 		}
 		{
 			dependencies: ["3605E066B660BD40"]
-			description: ["It takes a while."]
-			id: "131406BFC218EE54"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "5CE5F99FC7A87576"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 4
-					id: "5C8170CCADFFC872"
-					item: "minecraft:ender_pearl"
-					type: "item"
-				}
-				{
-					id: "120741C8D26FA99C"
-					type: "xp"
-					xp: 20
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "128D9F3ABC906D21"
-					item: "mysticalagriculture:obsidian_seeds"
-					type: "item"
-				}
-			]
-			title: "Obsidian Seeds"
-			x: -1.58d
-			y: -4.15d
-		}
-		{
-			dependencies: ["3605E066B660BD40"]
-			description: ["The only ocean you will ever have."]
-			id: "384F3B2B93359BAC"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "302A5A9B7DF72856"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 6
-					id: "16738038740C09A8"
-					item: "minecraft:experience_bottle"
-					type: "item"
-				}
-				{
-					id: "797614ED12509CCD"
-					type: "xp"
-					xp: 20
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "3CB54C7263349C50"
-					item: "mysticalagriculture:prismarine_seeds"
-					type: "item"
-				}
-			]
-			title: "Prismarine Seeds"
-			x: -1.58d
-			y: -2.95d
-		}
-		{
-			dependencies: ["3605E066B660BD40"]
-			description: ["Bees not included."]
-			id: "7402471DC72718B1"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "1D51EF10BC7D2CDA"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 8
-					id: "575778F257F85CE0"
-					item: "minecraft:golden_carrot"
-					type: "item"
-				}
-				{
-					id: "717A1B0D849AE16C"
-					type: "xp"
-					xp: 20
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "7743B94B171A1D39"
-					item: "mysticalagriculture:honey_seeds"
-					type: "item"
-				}
-			]
-			title: "Honey Seeds"
-			x: -0.17d
-			y: -4.15d
-		}
-		{
-			dependencies: ["3605E066B660BD40"]
-			description: ["A fire hazard with roots."]
+			description: ["Or slime, creeper, spider, ghast. Mob drops without the mob."]
 			id: "3901A67EF18DD8B5"
 			optional: true
 			rewards: [
@@ -1129,9 +635,8 @@
 					type: "item"
 				}
 				{
-					count: 16
 					id: "50D4D7AD84AB5C4E"
-					item: "mysticalagriculture:inferium_essence"
+					item: "mysticalagriculture:manasteel_seeds"
 					type: "item"
 				}
 				{
@@ -1143,13 +648,41 @@
 			tasks: [
 				{
 					id: "772192C5BACA6768"
-					item: "mysticalagriculture:blaze_seeds"
+					item: {
+						Count: 1b
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "mysticalagriculture:blaze_seeds"
+								}
+								{
+									Count: 1b
+									id: "mysticalagriculture:slime_seeds"
+								}
+								{
+									Count: 1b
+									id: "mysticalagriculture:creeper_seeds"
+								}
+								{
+									Count: 1b
+									id: "mysticalagriculture:spider_seeds"
+								}
+								{
+									Count: 1b
+									id: "mysticalagriculture:ghast_seeds"
+								}
+							]
+						}
+					}
+					title: "Any of These"
 					type: "item"
 				}
 			]
 			title: "Blaze Seeds"
 			x: -2.98d
-			y: 5.45d
+			y: -4.8d
 		}
 		{
 			dependencies: [
@@ -1171,9 +704,8 @@
 					type: "item"
 				}
 				{
-					count: 2
 					id: "32AFE3F7BD6CA900"
-					item: "minecraft:redstone_block"
+					item: "mysticalagriculture:manasteel_seeds"
 					type: "item"
 				}
 				{
@@ -1191,158 +723,7 @@
 			]
 			title: "Enderman Seeds"
 			x: -2.98d
-			y: 6.65d
-		}
-		{
-			dependencies: [
-				"3605E066B660BD40"
-				"1113A940869C58D5"
-			]
-			description: [
-				"You can hear them at night."
-				""
-				"&7Needs the Digital Core.&r"
-			]
-			id: "535B5D2190AB0857"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "51C18068218BBE0B"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 4
-					id: "1B8DFB280D1F3C06"
-					item: "minecraft:glowstone"
-					type: "item"
-				}
-				{
-					id: "1A2BC72B1FAB569F"
-					type: "xp"
-					xp: 20
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "16B09E16DE3BB7AC"
-					item: "mysticalagriculture:ghast_seeds"
-					type: "item"
-				}
-			]
-			title: "Ghast Seeds"
-			x: -1.58d
-			y: 5.45d
-		}
-		{
-			dependencies: ["3605E066B660BD40"]
-			description: ["Bouncy."]
-			id: "511694BA94088EA8"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "5CC8D5D1E2E9218F"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 8
-					id: "7059D481998249D8"
-					item: "thermal:cinnabar"
-					type: "item"
-				}
-				{
-					id: "7CBDA8C9DBD72702"
-					type: "xp"
-					xp: 20
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "7E8476CADE27A2FC"
-					item: "mysticalagriculture:slime_seeds"
-					type: "item"
-				}
-			]
-			title: "Slime Seeds"
-			x: -1.58d
-			y: 6.65d
-		}
-		{
-			dependencies: ["3605E066B660BD40"]
-			description: ["Step carefully."]
-			id: "78D84C695FF5624F"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "572E4237B2ECFCA4"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 2
-					id: "7D27997FA32D5629"
-					item: "minecraft:blaze_rod"
-					type: "item"
-				}
-				{
-					id: "5B854A6B095A181E"
-					type: "xp"
-					xp: 20
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "156E20DEEDC8A180"
-					item: "mysticalagriculture:creeper_seeds"
-					type: "item"
-				}
-			]
-			title: "Creeper Seeds"
-			x: -0.17d
-			y: 5.45d
-		}
-		{
-			dependencies: ["3605E066B660BD40"]
-			description: ["String and more string."]
-			id: "3535E6CAC75A3705"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "7F2AC6F43EACB0F3"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 32
-					id: "35D77049534541F6"
-					item: "minecraft:quartz"
-					type: "item"
-				}
-				{
-					id: "11197536161D7007"
-					type: "xp"
-					xp: 20
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "1C56F7ED32FE1C3D"
-					item: "mysticalagriculture:spider_seeds"
-					type: "item"
-				}
-			]
-			title: "Spider Seeds"
-			x: -0.17d
-			y: 6.65d
+			y: -3.6d
 		}
 		{
 			dependencies: ["3605E066B660BD40"]
@@ -1357,9 +738,8 @@
 					type: "item"
 				}
 				{
-					count: 8
 					id: "55CF87E60917D82F"
-					item: "ae2:sky_stone_block"
+					item: "mysticalagriculture:tertium_gemstone"
 					type: "item"
 				}
 				{
@@ -1377,54 +757,11 @@
 			]
 			title: "Manasteel Seeds"
 			x: -2.98d
-			y: -6.55d
-		}
-		{
-			dependencies: [
-				"3605E066B660BD40"
-				"1113A940869C58D5"
-			]
-			description: [
-				"The elves are offended as well."
-				""
-				"&7Needs the Digital Core.&r"
-			]
-			id: "53AE9818E18CD64D"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "5B249B1FF98D8259"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 2
-					id: "3D1390FE332C6668"
-					item: "mysticalagriculture:mystical_fertilizer"
-					type: "item"
-				}
-				{
-					id: "50C5E5CE4D5ACDD6"
-					type: "xp"
-					xp: 20
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "576ED7EED250A1C6"
-					item: "mysticalagriculture:elementium_seeds"
-					type: "item"
-				}
-			]
-			title: "Elementium Seeds"
-			x: -2.98d
-			y: -5.35d
+			y: 4.8d
 		}
 		{
 			dependencies: ["358055964F376F8C"]
-			description: ["A gem of pure essence."]
+			description: ["A gem of pure essence. Two tertium essence around a prosperity gemstone, in a crafting grid."]
 			id: "1CC1543D5D4063C1"
 			optional: true
 			rewards: [
@@ -1435,9 +772,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 2
 					id: "788FCF2192DB0557"
-					item: "minecraft:slime_ball"
+					item: "minecraft:blaze_rod"
 					type: "item"
 				}
 				{
@@ -1455,7 +792,7 @@
 			]
 			title: "Tertium Gemstone"
 			x: -1.23d
-			y: -5.35d
+			y: 2.4d
 		}
 		{
 			dependencies: ["1CC1543D5D4063C1"]
@@ -1470,9 +807,9 @@
 					type: "item"
 				}
 				{
-					count: 2
+					count: 32
 					id: "560C6F2A7FEDF2DF"
-					item: "minecraft:lapis_block"
+					item: "minecraft:quartz"
 					type: "item"
 				}
 				{
@@ -1510,7 +847,7 @@
 			]
 			title: "Tertium Gear"
 			x: 0.53d
-			y: -5.35d
+			y: 2.4d
 		}
 		{
 			dependencies: ["1A5988EF47AE0F55"]
@@ -1527,7 +864,7 @@
 				{
 					count: 8
 					id: "3B074883AA31E33F"
-					item: "ae2:certus_quartz_crystal"
+					item: "ae2:sky_stone_block"
 					type: "item"
 				}
 				{
@@ -1569,7 +906,7 @@
 			]
 			title: "Augments"
 			x: 2.28d
-			y: -5.35d
+			y: 2.4d
 		}
 		{
 			dependencies: ["7DA3ADFA715A5B07"]
@@ -1584,9 +921,9 @@
 					type: "item"
 				}
 				{
-					count: 4
+					count: 3
 					id: "3278094D3C73E9D6"
-					item: "minecraft:ender_pearl"
+					item: "mysticalagriculture:prudentium_ingot"
 					type: "item"
 				}
 				{
@@ -1605,83 +942,11 @@
 			]
 			title: "No Fall Damage"
 			x: 2.28d
-			y: -6.65d
-		}
-		{
-			dependencies: ["7DA3ADFA715A5B07"]
-			description: ["Sixteen colours in one."]
-			id: "54B56253C70AA70D"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "3A904443F1AE3B1E"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 6
-					id: "319989A3DC356920"
-					item: "minecraft:experience_bottle"
-					type: "item"
-				}
-				{
-					id: "193B2775763A0209"
-					type: "xp"
-					xp: 20
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "37884B595652208C"
-					item: "mysticalagriculture:mystical_flower_agglomeratio"
-					type: "item"
-				}
-			]
-			title: "Flower Agglomeratio"
-			x: 2.28d
-			y: -4.05d
+			y: 1.1d
 		}
 		{
 			dependencies: ["39DB3BED39516FAF"]
-			description: ["One pot for each seed, all of it into the network."]
-			id: "36A32B63B67D2372"
-			optional: true
-			rewards: [
-				{
-					count: 2
-					id: "3098B62B57B450E9"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 8
-					id: "544B7CAD20785CE1"
-					item: "minecraft:golden_carrot"
-					type: "item"
-				}
-				{
-					id: "52423A7BD8B8D97F"
-					type: "xp"
-					xp: 40
-				}
-			]
-			tasks: [
-				{
-					id: "72EBDAF19901E734"
-					item: "botanypotstiers:elite_terracotta_hopper_botany_pot"
-					count: 8L
-					type: "item"
-				}
-			]
-			title: "Pot Farm"
-			x: 0.53d
-			y: 0.65d
-		}
-		{
-			dependencies: ["36A32B63B67D2372"]
-			description: ["Faster and wider."]
+			description: ["Faster and wider. Click the harvester with it. No need to craft a new one."]
 			id: "3DC2AEC3CBCBC2C2"
 			optional: true
 			rewards: [
@@ -1692,9 +957,9 @@
 					type: "item"
 				}
 				{
-					count: 16
+					count: 2
 					id: "1673425B318E66CA"
-					item: "mysticalagriculture:inferium_essence"
+					item: "mysticalagriculture:mystical_fertilizer"
 					type: "item"
 				}
 				{
@@ -1727,8 +992,8 @@
 				}
 			]
 			title: "Harvester Upgrade"
-			x: 2.28d
-			y: 0.65d
+			x: 0.53d
+			y: 0.0d
 		}
 		{
 			dependencies: [
@@ -1765,20 +1030,13 @@
 			tasks: [
 				{
 					id: "347DC870F084EBBF"
-					item: "mysticalagriculture:tertium_essence"
-					count: 16L
-					type: "item"
-				}
-				{
-					id: "758210E3531B9075"
-					item: "mysticalagriculture:gold_essence"
-					count: 16L
-					type: "item"
+					type: "checkmark"
+					title: "Chapter complete"
 				}
 			]
 			title: "Fields of Plenty"
 			x: 4.88d
-			y: 1.25d
+			y: 0.6d
 		}
 	]
 	subtitle: ["A field for every metal."]

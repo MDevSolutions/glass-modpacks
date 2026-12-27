@@ -7,7 +7,7 @@ A bigger mesh finds better things in the same gravel.
 Put lava under a crucible and stone melts much faster.
 Three gold upgrades make a flux sieve work on eight blocks at once.
 A sieve with a full output stops working. Give it a pipe.
-Charge a battery before you start the Energizing Orb.
+A generator powers every machine that touches it. No cable needed.
 Each core needs one path of your choice: magic or the farm.
 Hopper botany pots harvest themselves.
 Put a sapling in a botany pot and give your axe a holiday.

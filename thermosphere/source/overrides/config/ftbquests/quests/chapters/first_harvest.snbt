@@ -9,7 +9,7 @@
 	quest_links: [ ]
 	quests: [
 		{
-			dependencies: ["5D69C3A51C4241D3"]
+			dependencies: ["16E07E9C979FEB5B"]
 			description: [
 				"Sift gravel. These little crystals are in everything from here on."
 				""
@@ -25,9 +25,9 @@
 					type: "item"
 				}
 				{
-					count: 16
+					count: 4
 					id: "7337A77A70735C22"
-					item: "minecraft:quartz"
+					item: "mysticalagriculture:inferium_essence"
 					type: "item"
 				}
 				{
@@ -48,7 +48,7 @@
 			]
 			title: "Prosperity"
 			x: -9.25d
-			y: -1.25d
+			y: -1.15d
 		}
 		{
 			dependencies: ["54BEF6786DEFABCF"]
@@ -63,9 +63,9 @@
 					type: "item"
 				}
 				{
-					count: 2
+					count: 6
 					id: "3F45D9922CCCFA9A"
-					item: "minecraft:ender_pearl"
+					item: "mysticalagriculture:prosperity_shard"
 					type: "item"
 				}
 				{
@@ -84,7 +84,7 @@
 			]
 			title: "Inferium Essence"
 			x: -7.5d
-			y: -1.25d
+			y: -1.15d
 		}
 		{
 			dependencies: ["525E0692D9F2D106"]
@@ -99,9 +99,9 @@
 					type: "item"
 				}
 				{
-					count: 32
+					count: 4
 					id: "708F7DD173358AFB"
-					item: "minecraft:charcoal"
+					item: "minecraft:stone"
 					type: "item"
 				}
 				{
@@ -120,11 +120,11 @@
 			]
 			title: "Seed Base"
 			x: -5.75d
-			y: -1.25d
+			y: -1.15d
 		}
 		{
 			dependencies: ["574075AFBBAA491B"]
-			description: ["Plant them. They return more essence than they cost."]
+			description: ["Plant your first seeds and look at a fully grown plant. They return more essence than they cost."]
 			id: "5905E37FE7BA5ADA"
 			optional: true
 			rewards: [
@@ -135,9 +135,9 @@
 					type: "item"
 				}
 				{
-					count: 4
+					count: 16
 					id: "38766BB5CBCCA219"
-					item: "minecraft:blaze_powder"
+					item: "minecraft:quartz"
 					type: "item"
 				}
 				{
@@ -148,54 +148,21 @@
 			]
 			tasks: [
 				{
-					id: "1362FAFC3D315F7B"
-					item: "mysticalagriculture:inferium_seeds"
-					count: 2L
-					type: "item"
+					id: "16214B547D90B106"
+					icon: "minecraft:spyglass"
+					observe_type: 2
+					timer: 0L
+					title: "Look at: Inferium Crop"
+					to_observe: "mysticalagriculture:inferium_crop[age=7]"
+					type: "observation"
 				}
 			]
 			title: "Inferium Seeds"
 			x: -4.0d
-			y: -1.25d
+			y: -1.15d
 		}
 		{
 			dependencies: ["5905E37FE7BA5ADA"]
-			description: ["Nine is enough for the moment."]
-			id: "59F787C8629319B5"
-			optional: true
-			rewards: [
-				{
-					count: 2
-					id: "57E49F57CB4ECBF9"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 8
-					id: "1A3C1E90F2C7967E"
-					item: "thermal:apatite"
-					type: "item"
-				}
-				{
-					id: "182664433FEAD398"
-					type: "xp"
-					xp: 30
-				}
-			]
-			tasks: [
-				{
-					id: "18922CC509F37C17"
-					item: "mysticalagriculture:inferium_seeds"
-					count: 9L
-					type: "item"
-				}
-			]
-			title: "Little Field"
-			x: -2.25d
-			y: -1.25d
-		}
-		{
-			dependencies: ["59F787C8629319B5"]
 			description: ["Rub essence into farmland. Better odds for a second seed."]
 			id: "79B7EAC981C5AB1F"
 			optional: true
@@ -207,7 +174,7 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 6
 					id: "502518425F465C10"
 					item: "mysticalagriculture:inferium_essence"
 					type: "item"
@@ -227,8 +194,8 @@
 				}
 			]
 			title: "Inferium Farmland"
-			x: -0.5d
-			y: -1.25d
+			x: -2.25d
+			y: -1.15d
 		}
 		{
 			dependencies: ["79B7EAC981C5AB1F"]
@@ -243,9 +210,9 @@
 					type: "item"
 				}
 				{
-					count: 4
+					count: 6
 					id: "79EAE2DAA5D91FB9"
-					item: "botania:fertilizer"
+					item: "mysticalagriculture:inferium_essence"
 					type: "item"
 				}
 				{
@@ -264,8 +231,8 @@
 				}
 			]
 			title: "Fertilizer"
-			x: -0.5d
-			y: -2.55d
+			x: -2.25d
+			y: -2.45d
 		}
 		{
 			dependencies: ["79B7EAC981C5AB1F"]
@@ -280,9 +247,9 @@
 					type: "item"
 				}
 				{
-					count: 4
+					count: 3
 					id: "3D9135198EDD98DB"
-					item: "minecraft:obsidian"
+					item: "mysticalagriculture:prosperity_shard"
 					type: "item"
 				}
 				{
@@ -300,12 +267,17 @@
 				}
 			]
 			title: "Growth Accelerator"
-			x: 1.25d
-			y: -1.25d
+			x: -0.5d
+			y: -1.15d
 		}
 		{
 			dependencies: ["525E0692D9F2D106"]
-			description: ["Turns Inferium into Prudentium. Every tier of essence needs the crystal below it."]
+			description: [
+				"Turns Inferium into Prudentium. Every tier of essence needs the crystal below it."
+				""
+				"&6How it works&r"
+				"Crystals upgrade essence: four essence around the crystal make one of the next tier. The crystal wears out slowly."
+			]
 			id: "506DD29E780926CC"
 			optional: true
 			rewards: [
@@ -316,9 +288,9 @@
 					type: "item"
 				}
 				{
-					count: 16
+					count: 12
 					id: "3E2EFA9BF161C713"
-					item: "minecraft:redstone"
+					item: "mysticalagriculture:inferium_essence"
 					type: "item"
 				}
 				{
@@ -336,7 +308,7 @@
 			]
 			title: "Inferium Crystal"
 			x: -5.6d
-			y: -2.45d
+			y: -2.35d
 		}
 		{
 			dependencies: [
@@ -358,9 +330,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 12
 					id: "1D1E0BCEFF0AC186"
-					item: "thermal:phytogro"
+					item: "mysticalagriculture:inferium_essence"
 					type: "item"
 				}
 				{
@@ -379,7 +351,7 @@
 			]
 			title: "Prudentium Crystal"
 			x: -5.6d
-			y: -3.75d
+			y: -3.65d
 		}
 		{
 			dependencies: ["506DD29E780926CC"]
@@ -415,11 +387,18 @@
 			]
 			title: "Prudentium Essence"
 			x: -3.85d
-			y: -2.45d
+			y: -2.35d
 		}
 		{
 			dependencies: ["574075AFBBAA491B"]
-			description: ["One of the things that needs the Electric Core."]
+			description: [
+				"The heart of the whole mod. It needs the Electric Core."
+				""
+				"&6How it works&r"
+				"1. Place the altar and eight pedestals. The altar shows where they go."
+				"2. Seed base in the middle, four essence and four materials around it."
+				"3. Click the altar with the wand or give it redstone."
+			]
 			id: "3EC77F479C6D036F"
 			optional: true
 			rewards: [
@@ -430,9 +409,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 6
 					id: "305582D3E2D7C019"
-					item: "minecraft:glowstone_dust"
+					item: "minecraft:stone"
 					type: "item"
 				}
 				{
@@ -443,14 +422,18 @@
 			]
 			tasks: [
 				{
-					id: "7E417B66F4E61004"
-					item: "mysticalagriculture:infusion_altar"
-					type: "item"
+					id: "3E02D147C5C782DD"
+					icon: "mysticalagriculture:infusion_altar"
+					observe_type: 0
+					timer: 0L
+					title: "Look at: Infusion Altar"
+					to_observe: "mysticalagriculture:infusion_altar"
+					type: "observation"
 				}
 			]
 			title: "Infusion Altar"
 			x: -3.85d
-			y: -0.05d
+			y: 0.05d
 		}
 		{
 			dependencies: ["3EC77F479C6D036F"]
@@ -465,9 +448,8 @@
 					type: "item"
 				}
 				{
-					count: 4
 					id: "170CBAD8B00FC474"
-					item: "minecraft:golden_carrot"
+					item: "mysticalagriculture:inferium_essence"
 					type: "item"
 				}
 				{
@@ -486,7 +468,7 @@
 			]
 			title: "Pedestals"
 			x: -2.1d
-			y: -0.05d
+			y: 0.05d
 		}
 		{
 			dependencies: ["33F2264D12BE04F5"]
@@ -501,9 +483,9 @@
 					type: "item"
 				}
 				{
-					count: 4
+					count: 2
 					id: "17F3066D21E9DBB0"
-					item: "minecraft:experience_bottle"
+					item: "minecraft:ender_pearl"
 					type: "item"
 				}
 				{
@@ -521,7 +503,7 @@
 			]
 			title: "Infusion Wand"
 			x: -0.35d
-			y: -0.05d
+			y: 0.05d
 		}
 		{
 			dependencies: ["730247EFC10506AE"]
@@ -536,9 +518,8 @@
 					type: "item"
 				}
 				{
-					count: 8
 					id: "11922F00074D4588"
-					item: "thermal:sulfur"
+					item: "mysticalagriculture:stone_seeds"
 					type: "item"
 				}
 				{
@@ -581,7 +562,7 @@
 			]
 			title: "Elemental Seeds"
 			x: 1.4d
-			y: -0.05d
+			y: 0.05d
 		}
 		{
 			dependencies: ["5C6BA254E785644F"]
@@ -596,9 +577,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 32
 					id: "74869B527609DB75"
-					item: "thermal:niter"
+					item: "minecraft:charcoal"
 					type: "item"
 				}
 				{
@@ -616,7 +597,7 @@
 			]
 			title: "Stone Seeds"
 			x: 3.15d
-			y: -0.05d
+			y: 0.05d
 		}
 		{
 			dependencies: ["5A5A5CCACC1E6F1F"]
@@ -631,9 +612,8 @@
 					type: "item"
 				}
 				{
-					count: 16
 					id: "5130F43962BC62A1"
-					item: "minecraft:quartz"
+					item: "mysticalagriculture:coal_seeds"
 					type: "item"
 				}
 				{
@@ -667,11 +647,11 @@
 			]
 			title: "Wood and Dirt"
 			x: 4.9d
-			y: -0.05d
+			y: 0.05d
 		}
 		{
 			dependencies: ["1682AB928171588A"]
-			description: ["Free fuel, forever."]
+			description: ["Free fuel, forever. The generators from Act I never run dry again."]
 			id: "7B869E7E5671E037"
 			optional: true
 			rewards: [
@@ -682,9 +662,9 @@
 					type: "item"
 				}
 				{
-					count: 2
+					count: 4
 					id: "362B172ED255B907"
-					item: "minecraft:ender_pearl"
+					item: "minecraft:blaze_powder"
 					type: "item"
 				}
 				{
@@ -702,7 +682,7 @@
 			]
 			title: "Coal Seeds"
 			x: 6.65d
-			y: -0.05d
+			y: 0.05d
 		}
 		{
 			dependencies: [
@@ -720,9 +700,8 @@
 					type: "item"
 				}
 				{
-					count: 32
 					id: "3F98C16CCCAA5879"
-					item: "minecraft:charcoal"
+					item: "mysticalagriculture:copper_seeds"
 					type: "item"
 				}
 				{
@@ -740,11 +719,11 @@
 			]
 			title: "Iron Seeds"
 			x: -1.95d
-			y: 2.35d
+			y: 2.45d
 		}
 		{
 			dependencies: ["764F6F097B2AF6D8"]
-			description: ["Also good."]
+			description: ["Also good. Copper goes into every coil and cable, so give it several pots."]
 			id: "104485357FA49DDB"
 			optional: true
 			rewards: [
@@ -755,9 +734,8 @@
 					type: "item"
 				}
 				{
-					count: 4
 					id: "35690DABE45BCEE9"
-					item: "minecraft:blaze_powder"
+					item: "mysticalagriculture:tin_seeds"
 					type: "item"
 				}
 				{
@@ -775,7 +753,7 @@
 			]
 			title: "Copper Seeds"
 			x: -0.2d
-			y: 2.35d
+			y: 2.45d
 		}
 		{
 			dependencies: ["104485357FA49DDB"]
@@ -790,9 +768,8 @@
 					type: "item"
 				}
 				{
-					count: 8
 					id: "34E0FEF6837EAF98"
-					item: "thermal:apatite"
+					item: "mysticalagriculture:redstone_seeds"
 					type: "item"
 				}
 				{
@@ -826,63 +803,11 @@
 			]
 			title: "Tin or Nickel"
 			x: 1.55d
-			y: 2.35d
+			y: 2.45d
 		}
 		{
 			dependencies: ["781FEDBCE1CE3CB0"]
-			description: ["Both go into better metal."]
-			id: "3D41CE25D262B24D"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "346A5F5397C6A843"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 8
-					id: "531C542136326EA1"
-					item: "mysticalagriculture:inferium_essence"
-					type: "item"
-				}
-				{
-					id: "76F66F069560C585"
-					type: "xp"
-					xp: 15
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "14637893A1A49A5D"
-					item: {
-						Count: 1b
-						id: "itemfilters:or"
-						tag: {
-							items: [
-								{
-									Count: 1b
-									id: "mysticalagriculture:lead_seeds"
-								}
-								{
-									Count: 1b
-									id: "mysticalagriculture:silver_seeds"
-								}
-							]
-						}
-					}
-					title: "Any of These"
-					type: "item"
-				}
-			]
-			title: "Lead or Silver"
-			x: 1.55d
-			y: 1.05d
-		}
-		{
-			dependencies: ["781FEDBCE1CE3CB0"]
-			description: ["Red flowers with a buzz."]
+			description: ["Red flowers with a buzz. From now on dust is free, and the sieve can rest."]
 			id: "3EB4637851D5B59D"
 			optional: true
 			rewards: [
@@ -893,9 +818,8 @@
 					type: "item"
 				}
 				{
-					count: 4
 					id: "139DD5BE4422DF46"
-					item: "botania:fertilizer"
+					item: "mysticalagriculture:glowstone_seeds"
 					type: "item"
 				}
 				{
@@ -914,43 +838,7 @@
 			]
 			title: "Redstone Seeds"
 			x: 1.55d
-			y: 3.65d
-		}
-		{
-			dependencies: ["781FEDBCE1CE3CB0"]
-			description: ["Prepare for Applied Energistics."]
-			id: "7200FB01BB98DB6E"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "30022C377D8BA86B"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 4
-					id: "592EE27933DB5719"
-					item: "minecraft:obsidian"
-					type: "item"
-				}
-				{
-					id: "30F8027B1E39B3EE"
-					type: "xp"
-					xp: 15
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "50339CEAEA85D76A"
-					item: "mysticalagriculture:nether_quartz_seeds"
-					type: "item"
-				}
-			]
-			title: "Quartz Seeds"
-			x: 2.8d
-			y: 1.05d
+			y: 1.15d
 		}
 		{
 			dependencies: ["781FEDBCE1CE3CB0"]
@@ -965,9 +853,8 @@
 					type: "item"
 				}
 				{
-					count: 16
 					id: "5605E7DC2799A1BE"
-					item: "minecraft:redstone"
+					item: "mysticalagriculture:soulium_dust"
 					type: "item"
 				}
 				{
@@ -985,8 +872,8 @@
 				}
 			]
 			title: "Glowstone Seeds"
-			x: 2.8d
-			y: 3.65d
+			x: 1.55d
+			y: 3.75d
 		}
 		{
 			dependencies: ["3EC77F479C6D036F"]
@@ -1003,7 +890,7 @@
 				{
 					count: 8
 					id: "796AF573A6A5C91B"
-					item: "thermal:phytogro"
+					item: "thermal:apatite"
 					type: "item"
 				}
 				{
@@ -1022,7 +909,7 @@
 			]
 			title: "Soulium Dust"
 			x: -1.95d
-			y: -3.65d
+			y: -3.55d
 		}
 		{
 			dependencies: ["759B27F9B7E7C620"]
@@ -1037,9 +924,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 3
 					id: "1F765EE593E852A6"
-					item: "minecraft:glowstone_dust"
+					item: "mysticalagriculture:soul_glass"
 					type: "item"
 				}
 				{
@@ -1057,7 +944,7 @@
 			]
 			title: "Soulium Dagger"
 			x: -0.2d
-			y: -3.65d
+			y: -3.55d
 		}
 		{
 			dependencies: ["515629892BB41AA8"]
@@ -1072,9 +959,9 @@
 					type: "item"
 				}
 				{
-					count: 4
+					count: 8
 					id: "31A7BCDA311A1EF9"
-					item: "minecraft:golden_carrot"
+					item: "mysticalagriculture:inferium_essence"
 					type: "item"
 				}
 				{
@@ -1092,7 +979,7 @@
 			]
 			title: "Soul Jar"
 			x: 1.55d
-			y: -3.65d
+			y: -3.55d
 		}
 		{
 			dependencies: ["5C5C6B69B0615E82"]
@@ -1107,9 +994,9 @@
 					type: "item"
 				}
 				{
-					count: 4
+					count: 6
 					id: "5870AE1F53AE4B2F"
-					item: "minecraft:experience_bottle"
+					item: "minecraft:stone"
 					type: "item"
 				}
 				{
@@ -1156,7 +1043,7 @@
 			]
 			title: "Mob Seeds"
 			x: 1.55d
-			y: -4.95d
+			y: -4.85d
 		}
 		{
 			dependencies: ["3EC77F479C6D036F"]
@@ -1171,9 +1058,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 3
 					id: "7B8F1A0E631E927E"
-					item: "thermal:sulfur"
+					item: "minecraft:iron_ingot"
 					type: "item"
 				}
 				{
@@ -1191,139 +1078,11 @@
 			]
 			title: "Tinkering Table"
 			x: -1.95d
-			y: 4.75d
-		}
-		{
-			dependencies: ["7BB8C82FB2AFB9D8"]
-			description: ["Accepts augments, never leaves your side."]
-			id: "3BFEBBD398207112"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "782DC55EA8F2CCFB"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 8
-					id: "5042D7CF0ED2BD05"
-					item: "thermal:niter"
-					type: "item"
-				}
-				{
-					id: "1E9A3BF7E5FD9697"
-					type: "xp"
-					xp: 15
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "3823AE11B85B34A6"
-					item: {
-						Count: 1b
-						id: "itemfilters:or"
-						tag: {
-							items: [
-								{
-									Count: 1b
-									id: "mysticalagriculture:inferium_pickaxe"
-								}
-								{
-									Count: 1b
-									id: "mysticalagriculture:inferium_sword"
-								}
-								{
-									Count: 1b
-									id: "mysticalagriculture:inferium_chestplate"
-								}
-							]
-						}
-					}
-					title: "Any of These"
-					type: "item"
-				}
-			]
-			title: "Inferium Gear"
-			x: -1.95d
-			y: 3.45d
-		}
-		{
-			dependencies: ["7BB8C82FB2AFB9D8"]
-			description: ["A blank page."]
-			id: "37DFA0361F5B70C9"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "5F7858D8075B03B8"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 16
-					id: "3C196B1B15415483"
-					item: "minecraft:quartz"
-					type: "item"
-				}
-				{
-					id: "3429C71DBCCFE8B3"
-					type: "xp"
-					xp: 15
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "5E367B0F04FD2B90"
-					item: "mysticalagriculture:unattuned_augment"
-					type: "item"
-				}
-			]
-			title: "Augment"
-			x: -1.95d
-			y: 6.05d
-		}
-		{
-			dependencies: ["7BB8C82FB2AFB9D8"]
-			description: ["It waters three by three and can stay on."]
-			id: "7B09E077A3E38354"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "794C293EC1F9063C"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 2
-					id: "7CC74D41BCCF2AC0"
-					item: "minecraft:ender_pearl"
-					type: "item"
-				}
-				{
-					id: "5672E9DA118D1E38"
-					type: "xp"
-					xp: 15
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "5CD410BA09273159"
-					item: "mysticalagriculture:inferium_watering_can"
-					type: "item"
-				}
-			]
-			title: "Watering Can"
-			x: -0.7d
-			y: 3.45d
+			y: 1.25d
 		}
 		{
 			dependencies: ["3EC77F479C6D036F"]
-			description: ["Turns extra seeds into essence."]
+			description: ["Turns extra seeds into essence. Keep one seed of each kind and throw the rest in here."]
 			id: "396205C8A54B7C72"
 			optional: true
 			rewards: [
@@ -1334,9 +1093,8 @@
 					type: "item"
 				}
 				{
-					count: 32
 					id: "1359FBF5F7A5E369"
-					item: "minecraft:charcoal"
+					item: "minecraft:hopper"
 					type: "item"
 				}
 				{
@@ -1354,7 +1112,7 @@
 			]
 			title: "Seed Reprocessor"
 			x: -1.95d
-			y: -6.05d
+			y: 4.85d
 		}
 		{
 			dependencies: ["396205C8A54B7C72"]
@@ -1369,9 +1127,9 @@
 					type: "item"
 				}
 				{
-					count: 4
+					count: 3
 					id: "3651C28A5D37EA6B"
-					item: "minecraft:blaze_powder"
+					item: "minecraft:iron_ingot"
 					type: "item"
 				}
 				{
@@ -1389,7 +1147,7 @@
 			]
 			title: "Resource Pot"
 			x: -0.2d
-			y: -6.05d
+			y: 4.85d
 		}
 		{
 			dependencies: ["76D8613F03427376"]
@@ -1404,9 +1162,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 4
 					id: "3F731EE812E16EFF"
-					item: "thermal:apatite"
+					item: "botania:fertilizer"
 					type: "item"
 				}
 				{
@@ -1424,7 +1182,7 @@
 			]
 			title: "Harvester"
 			x: 1.55d
-			y: -6.05d
+			y: 4.85d
 		}
 		{
 			dependencies: [
@@ -1461,20 +1219,13 @@
 			tasks: [
 				{
 					id: "37A0F94E75588D83"
-					item: "mysticalagriculture:coal_essence"
-					count: 16L
-					type: "item"
-				}
-				{
-					id: "39020181F10520C2"
-					item: "mysticalagriculture:inferium_essence"
-					count: 64L
-					type: "item"
+					type: "checkmark"
+					title: "Chapter complete"
 				}
 			]
 			title: "Harvest Time"
 			x: 9.25d
-			y: -0.65d
+			y: -0.55d
 		}
 	]
 	subtitle: ["Seeds that grow metal."]

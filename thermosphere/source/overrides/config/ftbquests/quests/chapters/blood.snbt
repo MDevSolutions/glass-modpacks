@@ -25,9 +25,8 @@
 					type: "item"
 				}
 				{
-					count: 16
 					id: "1DEB2D7648295C32"
-					item: "minecraft:obsidian"
+					item: "bloodmagic:soulgempetty"
 					type: "item"
 				}
 				{
@@ -48,7 +47,7 @@
 			]
 			title: "Snare a Will"
 			x: -12.03d
-			y: -1.2d
+			y: -0.6d
 		}
 		{
 			dependencies: ["1A609B92B1FF7E34"]
@@ -63,9 +62,8 @@
 					type: "item"
 				}
 				{
-					count: 8
 					id: "7880C0BB95E48513"
-					item: "minecraft:experience_bottle"
+					item: "bloodmagic:blankslate"
 					type: "item"
 				}
 				{
@@ -83,7 +81,7 @@
 			]
 			title: "Petty Gem"
 			x: -10.28d
-			y: -1.2d
+			y: -0.6d
 		}
 		{
 			dependencies: ["315C9C45F85E869E"]
@@ -98,9 +96,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 16
 					id: "705B0C16EC883937"
-					item: "bigreactors:graphite_ingot"
+					item: "minecraft:obsidian"
 					type: "item"
 				}
 				{
@@ -118,45 +116,18 @@
 			]
 			title: "Hellfire Forge"
 			x: -8.53d
-			y: -1.2d
-		}
-		{
-			dependencies: ["1B7F84531F5A5A11"]
-			description: ["Shows the will in the air of the chunk."]
-			id: "1485A81CE3E77984"
-			optional: true
-			rewards: [
-				{
-					count: 2
-					id: "1850EDAE8BA35E78"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					id: "351A2C4BCCF689FA"
-					item: "minecraft:golden_apple"
-					type: "item"
-				}
-				{
-					id: "3CA3A4F562626DB9"
-					type: "xp"
-					xp: 50
-				}
-			]
-			tasks: [
-				{
-					id: "15558F6E70371809"
-					item: "bloodmagic:demonwillgauge"
-					type: "item"
-				}
-			]
-			title: "Demon Will Gauge"
-			x: -6.78d
-			y: -1.2d
+			y: -0.6d
 		}
 		{
 			dependencies: ["1A609B92B1FF7E34"]
-			description: ["Fill it with your own life. Eat first."]
+			description: [
+				"It needs the Digital Core. Fill it with your own life, and eat first."
+				""
+				"&6How it works&r"
+				"Tier two: eight runes in a ring around the altar, one block lower."
+				"Tier three: a second, wider ring and four pillars with glowstone on top."
+				"The altar shows the size of its tank only when you hold a Divination Sigil."
+			]
 			id: "753EA47C0524C208"
 			optional: true
 			rewards: [
@@ -167,9 +138,8 @@
 					type: "item"
 				}
 				{
-					count: 2
 					id: "32EDE26AD27EB6AB"
-					item: "minecraft:diamond"
+					item: "minecraft:gold_ingot"
 					type: "item"
 				}
 				{
@@ -180,14 +150,18 @@
 			]
 			tasks: [
 				{
-					id: "1351891A77B10B0B"
-					item: "bloodmagic:altar"
-					type: "item"
+					id: "7B26360DA7093BEA"
+					icon: "bloodmagic:altar"
+					observe_type: 0
+					timer: 0L
+					title: "Look at: Blood Altar"
+					to_observe: "bloodmagic:altar"
+					type: "observation"
 				}
 			]
 			title: "Blood Altar"
 			x: -10.12d
-			y: 0.0d
+			y: 0.6d
 		}
 		{
 			dependencies: ["753EA47C0524C208"]
@@ -204,7 +178,7 @@
 				{
 					count: 8
 					id: "574C1525C2362168"
-					item: "minecraft:ender_pearl"
+					item: "minecraft:experience_bottle"
 					type: "item"
 				}
 				{
@@ -222,7 +196,7 @@
 			]
 			title: "Sacrificial Dagger"
 			x: -8.38d
-			y: 0.0d
+			y: 0.6d
 		}
 		{
 			dependencies: ["77FB3DA257FFB15C"]
@@ -237,9 +211,8 @@
 					type: "item"
 				}
 				{
-					count: 4
 					id: "1260535301826925"
-					item: "mysticalagriculture:mystical_fertilizer"
+					item: "bloodmagic:blankslate"
 					type: "item"
 				}
 				{
@@ -257,7 +230,7 @@
 			]
 			title: "Weak Blood Orb"
 			x: -6.62d
-			y: 0.0d
+			y: 0.6d
 		}
 		{
 			dependencies: ["1F55C223EE436E90"]
@@ -299,7 +272,7 @@
 			]
 			title: "Slates"
 			x: -4.88d
-			y: 0.0d
+			y: 0.6d
 		}
 		{
 			dependencies: ["39E2387F2DD13C30"]
@@ -314,9 +287,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 6
 					id: "3C775719EDF7F338"
-					item: "thermal:rich_slag"
+					item: "bloodmagic:blankslate"
 					type: "item"
 				}
 				{
@@ -335,11 +308,11 @@
 			]
 			title: "Blank Runes"
 			x: -3.12d
-			y: 0.0d
+			y: 0.6d
 		}
 		{
 			dependencies: ["1EEFBF89AE4B3105"]
-			description: ["Room for more."]
+			description: ["Room for more. Infuse it on the altar. A larger orb also opens the next recipes."]
 			id: "75B706605CA73259"
 			optional: true
 			rewards: [
@@ -350,9 +323,8 @@
 					type: "item"
 				}
 				{
-					count: 4
 					id: "560CB0A65084839F"
-					item: "minecraft:blaze_rod"
+					item: "bloodmagic:infusedslate"
 					type: "item"
 				}
 				{
@@ -370,11 +342,11 @@
 			]
 			title: "Apprentice Orb"
 			x: -1.38d
-			y: 0.0d
+			y: 0.6d
 		}
 		{
 			dependencies: ["1EEFBF89AE4B3105"]
-			description: ["Faster infusions."]
+			description: ["Faster infusions. Runes only count when the altar tier can use them, so fill the ring."]
 			id: "14D7239E7C12622D"
 			optional: true
 			rewards: [
@@ -385,9 +357,9 @@
 					type: "item"
 				}
 				{
-					count: 4
+					count: 3
 					id: "1C25861AC66A0AAD"
-					item: "minecraft:emerald"
+					item: "bloodmagic:blankrune"
 					type: "item"
 				}
 				{
@@ -407,11 +379,11 @@
 			]
 			title: "Speed Rune"
 			x: -1.22d
-			y: -2.4d
+			y: -1.8d
 		}
 		{
 			dependencies: ["1EEFBF89AE4B3105"]
-			description: ["More from others."]
+			description: ["More from others. Use this kind if a mob farm feeds your altar."]
 			id: "3B80F8A1660FD186"
 			optional: true
 			rewards: [
@@ -422,9 +394,9 @@
 					type: "item"
 				}
 				{
-					count: 4
+					count: 3
 					id: "71B7BC208901E528"
-					item: "minecraft:redstone_block"
+					item: "bloodmagic:blankrune"
 					type: "item"
 				}
 				{
@@ -444,11 +416,11 @@
 			]
 			title: "Sacrifice Rune"
 			x: -1.22d
-			y: -1.2d
+			y: -0.6d
 		}
 		{
 			dependencies: ["1EEFBF89AE4B3105"]
-			description: ["More from you."]
+			description: ["More from you. Use this kind if the knife feeds your altar."]
 			id: "31E372F3E520EF61"
 			optional: true
 			rewards: [
@@ -460,7 +432,7 @@
 				}
 				{
 					id: "33D9B2AF803706A8"
-					item: "minecraft:ghast_tear"
+					item: "bloodmagic:infusedslate"
 					type: "item"
 				}
 				{
@@ -480,84 +452,11 @@
 			]
 			title: "Self-Sacrifice Rune"
 			x: 0.17d
-			y: -2.4d
-		}
-		{
-			dependencies: ["1EEFBF89AE4B3105"]
-			description: ["A deeper bowl."]
-			id: "7D265DE2FD818DE4"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "5145AEDC78CEB555"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 16
-					id: "795B1A97768AED50"
-					item: "minecraft:obsidian"
-					type: "item"
-				}
-				{
-					id: "139CCB720C5ADFA0"
-					type: "xp"
-					xp: 25
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "739E5BE8F76EF4C0"
-					item: "bloodmagic:altarcapacityrune"
-					count: 4L
-					type: "item"
-				}
-			]
-			title: "Capacity Rune"
-			x: 0.17d
-			y: -1.2d
-		}
-		{
-			dependencies: ["1EEFBF89AE4B3105"]
-			description: ["The altar thinks faster."]
-			id: "322BFFB2E781E22B"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "1E30DC480C4A77CB"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 8
-					id: "5DE0988A2D97B0BC"
-					item: "minecraft:experience_bottle"
-					type: "item"
-				}
-				{
-					id: "3A3457C11E16559D"
-					type: "xp"
-					xp: 25
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "3E65E05817804C1E"
-					item: "bloodmagic:accelerationrune"
-					type: "item"
-				}
-			]
-			title: "Acceleration Rune"
-			x: 1.57d
-			y: -2.4d
+			y: -1.8d
 		}
 		{
 			dependencies: ["75B706605CA73259"]
-			description: ["Third slate."]
+			description: ["Third slate. An altar of tier three makes it from the second slate."]
 			id: "5ACC9A9716B49A3D"
 			optional: true
 			rewards: [
@@ -589,7 +488,7 @@
 			]
 			title: "Infused Slate"
 			x: 0.53d
-			y: 0.0d
+			y: 0.6d
 		}
 		{
 			dependencies: ["5ACC9A9716B49A3D"]
@@ -605,7 +504,7 @@
 				}
 				{
 					id: "3FA4406CEEE27806"
-					item: "minecraft:golden_apple"
+					item: "bloodmagic:demonslate"
 					type: "item"
 				}
 				{
@@ -623,11 +522,11 @@
 			]
 			title: "Magician's Orb"
 			x: 2.28d
-			y: 0.0d
+			y: 0.6d
 		}
 		{
 			dependencies: ["7B8DA6E68C0A4444"]
-			description: ["Fourth slate."]
+			description: ["Fourth slate. This one needs a tier four altar and a lot of blood in the basin."]
 			id: "50BA41F41FCF2C48"
 			optional: true
 			rewards: [
@@ -638,9 +537,8 @@
 					type: "item"
 				}
 				{
-					count: 2
 					id: "5588990BD8786589"
-					item: "minecraft:diamond"
+					item: "minecraft:golden_apple"
 					type: "item"
 				}
 				{
@@ -658,7 +556,7 @@
 			]
 			title: "Demonic Slate"
 			x: 4.03d
-			y: 0.0d
+			y: 0.6d
 		}
 		{
 			dependencies: ["50BA41F41FCF2C48"]
@@ -673,9 +571,8 @@
 					type: "item"
 				}
 				{
-					count: 8
 					id: "361BD43CFDF5ECCA"
-					item: "minecraft:ender_pearl"
+					item: "bloodmagic:etherealslate"
 					type: "item"
 				}
 				{
@@ -693,11 +590,11 @@
 			]
 			title: "Master Orb"
 			x: 5.78d
-			y: 0.0d
+			y: 0.6d
 		}
 		{
 			dependencies: ["76BB94696448E7B7"]
-			description: ["The last one."]
+			description: ["The last one. This one needs a tier five altar."]
 			id: "72DA10B4D6607767"
 			optional: true
 			rewards: [
@@ -708,9 +605,8 @@
 					type: "item"
 				}
 				{
-					count: 4
 					id: "58713BE563404C66"
-					item: "mysticalagriculture:mystical_fertilizer"
+					item: "bloodmagic:blankslate"
 					type: "item"
 				}
 				{
@@ -728,7 +624,7 @@
 			]
 			title: "Ethereal Slate"
 			x: 7.53d
-			y: 0.0d
+			y: 0.6d
 		}
 		{
 			dependencies: ["1F55C223EE436E90"]
@@ -743,9 +639,8 @@
 					type: "item"
 				}
 				{
-					count: 8
 					id: "575DB760D3DB0467"
-					item: "thermal:rich_slag"
+					item: "bloodmagic:blankslate"
 					type: "item"
 				}
 				{
@@ -764,7 +659,7 @@
 			]
 			title: "Divination Sigil"
 			x: -4.73d
-			y: 1.2d
+			y: -1.8d
 		}
 		{
 			dependencies: ["1F55C223EE436E90"]
@@ -779,9 +674,8 @@
 					type: "item"
 				}
 				{
-					count: 4
 					id: "503F7E50E4A6D07F"
-					item: "minecraft:blaze_rod"
+					item: "bloodmagic:blankslate"
 					type: "item"
 				}
 				{
@@ -800,7 +694,7 @@
 			]
 			title: "Water Sigil"
 			x: -4.73d
-			y: 2.4d
+			y: -0.6d
 		}
 		{
 			dependencies: ["1F55C223EE436E90"]
@@ -815,9 +709,8 @@
 					type: "item"
 				}
 				{
-					count: 4
 					id: "5260716F1542DE58"
-					item: "minecraft:emerald"
+					item: "bloodmagic:blankslate"
 					type: "item"
 				}
 				{
@@ -836,7 +729,7 @@
 			]
 			title: "Lava Sigil"
 			x: -3.33d
-			y: 1.2d
+			y: -1.8d
 		}
 		{
 			dependencies: ["1F55C223EE436E90"]
@@ -851,9 +744,8 @@
 					type: "item"
 				}
 				{
-					count: 4
 					id: "55100CC7C151927E"
-					item: "minecraft:redstone_block"
+					item: "bloodmagic:blankslate"
 					type: "item"
 				}
 				{
@@ -872,114 +764,7 @@
 			]
 			title: "Air Sigil"
 			x: -3.33d
-			y: 2.4d
-		}
-		{
-			dependencies: ["1F55C223EE436E90"]
-			description: ["Plants listen to it."]
-			id: "1B7527E8A789BC0C"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "386DF279ED832E31"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					id: "1E809D3CFCDE6EDF"
-					item: "minecraft:ghast_tear"
-					type: "item"
-				}
-				{
-					id: "3B9716AB835D8066"
-					type: "xp"
-					xp: 25
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "16A10F99F71E61BB"
-					item: "bloodmagic:growthsigil"
-					type: "item"
-				}
-			]
-			title: "Growth Sigil"
-			x: -1.93d
-			y: 1.2d
-		}
-		{
-			dependencies: ["1F55C223EE436E90"]
-			description: ["A bloody magnet."]
-			id: "37EDC1116730DF48"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "54D2C84143DBD352"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 16
-					id: "12966B18EE9696F4"
-					item: "minecraft:obsidian"
-					type: "item"
-				}
-				{
-					id: "1B8F4AF4259C32EA"
-					type: "xp"
-					xp: 25
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "562A3B8C21132FF5"
-					item: "bloodmagic:sigilofmagnetism"
-					type: "item"
-				}
-			]
-			title: "Magnetism Sigil"
-			x: -1.93d
-			y: 2.4d
-		}
-		{
-			dependencies: ["1F55C223EE436E90"]
-			description: ["Throw lamps."]
-			id: "1B5FD67514DBB06A"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "558F7ABC4BDE54FE"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 8
-					id: "156DD9CE823F66B6"
-					item: "minecraft:experience_bottle"
-					type: "item"
-				}
-				{
-					id: "52AD35FEA93CA868"
-					type: "xp"
-					xp: 25
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "54798B1B67FC7DEE"
-					item: "bloodmagic:bloodlightsigil"
-					type: "item"
-				}
-			]
-			title: "Blood Light"
-			x: -0.53d
-			y: 1.2d
+			y: -0.6d
 		}
 		{
 			dependencies: ["1F55C223EE436E90"]
@@ -994,9 +779,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 2
 					id: "773538D8F3FAA4FA"
-					item: "bigreactors:graphite_ingot"
+					item: "bloodmagic:infusedslate"
 					type: "item"
 				}
 				{
@@ -1014,7 +799,7 @@
 			]
 			title: "Alchemy Table"
 			x: -4.73d
-			y: -1.2d
+			y: 1.8d
 		}
 		{
 			dependencies: ["77C63EDC902B9E56"]
@@ -1029,8 +814,9 @@
 					type: "item"
 				}
 				{
+					count: 3
 					id: "3937B59F5D6C78F6"
-					item: "minecraft:golden_apple"
+					item: "bloodmagic:ritualstone"
 					type: "item"
 				}
 				{
@@ -1048,7 +834,7 @@
 			]
 			title: "Reaction Chamber"
 			x: -2.97d
-			y: -1.2d
+			y: 1.8d
 		}
 		{
 			dependencies: ["7B8DA6E68C0A4444"]
@@ -1076,20 +862,18 @@
 			]
 			tasks: [
 				{
-					id: "51505CC0322A0617"
-					item: "bloodmagic:masterritualstone"
-					type: "item"
-				}
-				{
-					id: "59C12E099B07770C"
-					item: "bloodmagic:ritualstone"
-					count: 8L
-					type: "item"
+					id: "3C5679E4FBA77400"
+					icon: "bloodmagic:masterritualstone"
+					observe_type: 0
+					timer: 0L
+					title: "Look at: Master Ritual Stone"
+					to_observe: "bloodmagic:masterritualstone"
+					type: "observation"
 				}
 			]
 			title: "Ritual Stones"
 			x: 4.17d
-			y: -1.2d
+			y: -0.6d
 		}
 		{
 			dependencies: ["3B845E06DC018E70"]
@@ -1104,9 +888,8 @@
 					type: "item"
 				}
 				{
-					count: 8
 					id: "148E3B7205794CD0"
-					item: "minecraft:ender_pearl"
+					item: "bloodmagic:activationcrystalweak"
 					type: "item"
 				}
 				{
@@ -1124,11 +907,11 @@
 			]
 			title: "Ritual Diviner"
 			x: 5.92d
-			y: -1.2d
+			y: -0.6d
 		}
 		{
 			dependencies: ["3CBBC2B6CB181E05"]
-			description: ["The key."]
+			description: ["The key. Bind it to yourself with a click, then use it on the Master Ritual Stone."]
 			id: "52733EFF9027C83E"
 			optional: true
 			rewards: [
@@ -1139,9 +922,9 @@
 					type: "item"
 				}
 				{
-					count: 4
+					count: 6
 					id: "77DF949570516BB0"
-					item: "mysticalagriculture:mystical_fertilizer"
+					item: "bloodmagic:largebloodstonebrick"
 					type: "item"
 				}
 				{
@@ -1159,7 +942,7 @@
 			]
 			title: "Activation Crystal"
 			x: 7.67d
-			y: -1.2d
+			y: -0.6d
 		}
 		{
 			dependencies: ["52733EFF9027C83E"]
@@ -1174,9 +957,8 @@
 					type: "item"
 				}
 				{
-					count: 8
 					id: "75F2A81B7B38DA77"
-					item: "thermal:rich_slag"
+					item: "bloodmagic:livingplate"
 					type: "item"
 				}
 				{
@@ -1211,7 +993,7 @@
 			]
 			title: "Well of Suffering"
 			x: 9.42d
-			y: -1.2d
+			y: -0.6d
 		}
 		{
 			dependencies: ["1B7F84531F5A5A11"]
@@ -1226,9 +1008,8 @@
 					type: "item"
 				}
 				{
-					count: 4
 					id: "19840CBCFB318AEC"
-					item: "minecraft:blaze_rod"
+					item: "bloodmagic:livingplate"
 					type: "item"
 				}
 				{
@@ -1246,7 +1027,7 @@
 			]
 			title: "Sentient Sword"
 			x: -6.62d
-			y: -3.6d
+			y: -3.0d
 		}
 		{
 			dependencies: ["7EAD904E574BEB1B"]
@@ -1261,9 +1042,8 @@
 					type: "item"
 				}
 				{
-					count: 4
 					id: "1992B2E507D85C54"
-					item: "minecraft:emerald"
+					item: "bloodmagic:rawdemoncrystal"
 					type: "item"
 				}
 				{
@@ -1305,7 +1085,7 @@
 			]
 			title: "Living Armour"
 			x: -4.88d
-			y: -3.6d
+			y: -3.0d
 		}
 		{
 			dependencies: ["1431A7DB1D178E85"]
@@ -1320,9 +1100,8 @@
 					type: "item"
 				}
 				{
-					count: 4
 					id: "3414F7EFCCFA22D8"
-					item: "minecraft:redstone_block"
+					item: "bloodmagic:masterroutingnode"
 					type: "item"
 				}
 				{
@@ -1341,11 +1120,11 @@
 			]
 			title: "Demon Crystals"
 			x: -3.12d
-			y: -3.6d
+			y: -3.0d
 		}
 		{
 			dependencies: ["707D05F740D1B67F"]
-			description: ["Transport through the air."]
+			description: ["Transport through the air. Connect input and output nodes to one master with the node router."]
 			id: "78052364198D9EC3"
 			optional: true
 			rewards: [
@@ -1356,8 +1135,9 @@
 					type: "item"
 				}
 				{
+					count: 2
 					id: "7E874686ECB0EC75"
-					item: "minecraft:ghast_tear"
+					item: "bloodmagic:infusedslate"
 					type: "item"
 				}
 				{
@@ -1381,79 +1161,7 @@
 			]
 			title: "Routing Nodes"
 			x: -1.38d
-			y: -3.6d
-		}
-		{
-			dependencies: ["75B706605CA73259"]
-			description: ["From Animus. It comes back."]
-			id: "5F9220F460A8353B"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "7CF049038FAD10F6"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 16
-					id: "542F226D5DB5CFD4"
-					item: "minecraft:obsidian"
-					type: "item"
-				}
-				{
-					id: "1105CD95D677718E"
-					type: "xp"
-					xp: 25
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "5C50BC16EE59A838"
-					item: "animus:spear_bound"
-					type: "item"
-				}
-			]
-			title: "Bound Spear"
-			x: 0.53d
-			y: 2.4d
-		}
-		{
-			dependencies: ["75B706605CA73259"]
-			description: ["Catches a mob, keeps it."]
-			id: "5A12901C7BEB4B90"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "3413732857CAE075"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 8
-					id: "5ECAFA788BE019C8"
-					item: "minecraft:experience_bottle"
-					type: "item"
-				}
-				{
-					id: "72F0BEC825D44600"
-					type: "xp"
-					xp: 25
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "1FBC0655D9640B99"
-					item: "animus:sigil_chains"
-					type: "item"
-				}
-			]
-			title: "Sigil of Chains"
-			x: 0.53d
-			y: 3.6d
+			y: -3.0d
 		}
 		{
 			dependencies: ["75B706605CA73259"]
@@ -1468,9 +1176,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 2
 					id: "7B0DE2081134180B"
-					item: "bigreactors:graphite_ingot"
+					item: "bloodmagic:infusedslate"
 					type: "item"
 				}
 				{
@@ -1488,8 +1196,8 @@
 				}
 			]
 			title: "Tome of Blood"
-			x: 1.92d
-			y: 2.4d
+			x: 0.53d
+			y: 1.8d
 		}
 		{
 			dependencies: ["75B706605CA73259"]
@@ -1504,8 +1212,9 @@
 					type: "item"
 				}
 				{
+					count: 2
 					id: "33C6B2EC7597B017"
-					item: "minecraft:golden_apple"
+					item: "minecraft:diamond"
 					type: "item"
 				}
 				{
@@ -1523,8 +1232,8 @@
 				}
 			]
 			title: "Virtual Sacrificer"
-			x: 1.92d
-			y: 3.6d
+			x: 0.53d
+			y: 3.0d
 		}
 		{
 			dependencies: ["75B706605CA73259"]
@@ -1539,9 +1248,9 @@
 					type: "item"
 				}
 				{
-					count: 2
+					count: 8
 					id: "15AD7BC1BA884DFC"
-					item: "minecraft:diamond"
+					item: "minecraft:ender_pearl"
 					type: "item"
 				}
 				{
@@ -1559,8 +1268,8 @@
 				}
 			]
 			title: "Altar Assembler"
-			x: 3.32d
-			y: 2.4d
+			x: 1.92d
+			y: 1.8d
 		}
 		{
 			dependencies: [
@@ -1593,19 +1302,13 @@
 			tasks: [
 				{
 					id: "7B04F33F5AB34488"
-					item: "bloodmagic:reinforcedslate"
-					count: 8L
-					type: "item"
-				}
-				{
-					id: "5084544D9755DD06"
-					item: "bloodmagic:apprenticebloodorb"
-					type: "item"
+					type: "checkmark"
+					title: "Chapter complete"
 				}
 			]
 			title: "Blood Mage"
 			x: 12.03d
-			y: 0.0d
+			y: 0.6d
 		}
 	]
 	subtitle: ["Strong magic with an honest price."]

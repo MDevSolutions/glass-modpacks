@@ -10,7 +10,12 @@
 	quests: [
 		{
 			dependencies: ["56B2F196B0001D0E"]
-			description: ["Breaking a block with a hammer turns it into a finer one. This is where metal comes from."]
+			description: [
+				"Breaking a block with a hammer turns it into a finer one. This is where metal comes from."
+				""
+				"&6How it works&r"
+				"Cobblestone > gravel > sand > dust. One block, one hit for each step."
+			]
 			id: "3910B7A82D798697"
 			rewards: [
 				{
@@ -42,11 +47,11 @@
 			]
 			title: "Hammer Time"
 			x: -9.4d
-			y: -0.6d
+			y: 0.05d
 		}
 		{
 			dependencies: ["3910B7A82D798697"]
-			description: ["Cobblestone becomes gravel."]
+			description: ["Cobblestone becomes gravel. It is the main source of iron, copper and most other metals, so always keep a stack ready."]
 			id: "70F07E0E4EB698D0"
 			rewards: [
 				{
@@ -56,9 +61,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 4
 					id: "7B66C9558C5040C4"
-					item: "minecraft:string"
+					item: "minecraft:sand"
 					type: "item"
 				}
 				{
@@ -78,7 +83,7 @@
 			]
 			title: "Gravel"
 			x: -7.65d
-			y: -0.6d
+			y: 0.05d
 		}
 		{
 			dependencies: ["70F07E0E4EB698D0"]
@@ -95,7 +100,7 @@
 				{
 					count: 4
 					id: "340F678EAB23FD61"
-					item: "minecraft:apple"
+					item: "exdeorum:dust"
 					type: "item"
 				}
 				{
@@ -114,7 +119,7 @@
 			]
 			title: "Sand"
 			x: -5.9d
-			y: -0.6d
+			y: 0.05d
 		}
 		{
 			dependencies: ["338BAC122C8256FD"]
@@ -131,7 +136,7 @@
 				{
 					count: 4
 					id: "5FA1B68DD03FCA85"
-					item: "exdeorum:grass_seeds"
+					item: "minecraft:string"
 					type: "item"
 				}
 				{
@@ -150,44 +155,7 @@
 			]
 			title: "Dust"
 			x: -4.15d
-			y: -0.6d
-		}
-		{
-			dependencies: ["5B9252E65F04D945"]
-			description: ["Logs work too. A quick way to feed a barrel."]
-			id: "74DECABFDEF6AE6E"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "55770BBFA300C06F"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 8
-					id: "1DA69D1763A653E1"
-					item: "minecraft:clay_ball"
-					type: "item"
-				}
-				{
-					id: "51CFFBB342AC7407"
-					type: "xp"
-					xp: 5
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "5988394FC62A6424"
-					item: "exdeorum:wood_chippings"
-					count: 8L
-					type: "item"
-				}
-			]
-			title: "Wood Chippings"
-			x: -4.15d
-			y: -1.9d
+			y: 0.05d
 		}
 		{
 			dependencies: ["70F07E0E4EB698D0"]
@@ -201,9 +169,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 4
 					id: "13E43EF62CFB4932"
-					item: "minecraft:coal"
+					item: "minecraft:string"
 					type: "item"
 				}
 				{
@@ -223,7 +191,7 @@
 			]
 			title: "Flint"
 			x: -5.75d
-			y: 0.6d
+			y: 1.25d
 		}
 		{
 			dependencies: ["50B05EABB90D6543"]
@@ -237,9 +205,9 @@
 					type: "item"
 				}
 				{
-					count: 16
+					count: 12
 					id: "3D3A97EC07085F77"
-					item: "minecraft:gravel"
+					item: "minecraft:oak_planks"
 					type: "item"
 				}
 				{
@@ -258,7 +226,7 @@
 			]
 			title: "Finer Holes"
 			x: -4.0d
-			y: 0.6d
+			y: 1.25d
 		}
 		{
 			dependencies: ["3992BF5F3B0B7B2F"]
@@ -272,9 +240,9 @@
 					type: "item"
 				}
 				{
-					count: 6
+					count: 8
 					id: "356CD8218387D22D"
-					item: "minecraft:bone"
+					item: "minecraft:string"
 					type: "item"
 				}
 				{
@@ -294,7 +262,7 @@
 			]
 			title: "Iron at Last"
 			x: -2.25d
-			y: 0.6d
+			y: 1.25d
 		}
 		{
 			dependencies: ["5F75E789203EE74D"]
@@ -308,9 +276,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 2
 					id: "742771EC779340CA"
-					item: "minecraft:glass"
+					item: "minecraft:copper_ingot"
 					type: "item"
 				}
 				{
@@ -330,7 +298,7 @@
 			]
 			title: "Eight Ingots"
 			x: -0.5d
-			y: 0.6d
+			y: 1.25d
 		}
 		{
 			dependencies: ["55E21B6BEFC06E4E"]
@@ -344,9 +312,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 3
 					id: "72F200D362A236B2"
-					item: "minecraft:bone_meal"
+					item: "minecraft:iron_ingot"
 					type: "item"
 				}
 				{
@@ -366,7 +334,7 @@
 			]
 			title: "Copper"
 			x: 1.25d
-			y: 0.6d
+			y: 1.25d
 		}
 		{
 			dependencies: ["307384F65A0D9385"]
@@ -383,7 +351,7 @@
 				{
 					count: 4
 					id: "1DF0C066A3E7E849"
-					item: "minecraft:oak_sapling"
+					item: "minecraft:string"
 					type: "item"
 				}
 				{
@@ -402,7 +370,7 @@
 			]
 			title: "Gold"
 			x: 3.0d
-			y: 0.6d
+			y: 1.25d
 		}
 		{
 			dependencies: ["55E21B6BEFC06E4E"]
@@ -416,9 +384,9 @@
 					type: "item"
 				}
 				{
-					count: 16
+					count: 4
 					id: "154128BE3112EEBA"
-					item: "minecraft:dirt"
+					item: "minecraft:string"
 					type: "item"
 				}
 				{
@@ -437,11 +405,11 @@
 			]
 			title: "Iron Mesh"
 			x: 1.4d
-			y: -0.6d
+			y: 0.05d
 		}
 		{
 			dependencies: ["3258DE27B1D8652B"]
-			description: ["Gems start falling out here."]
+			description: ["Gems start falling out here. Sieves only look at the mesh you put in. Swap it by hand at any time, you get the old one back."]
 			id: "3AF708DDC9F3E50D"
 			optional: true
 			rewards: [
@@ -454,7 +422,7 @@
 				{
 					count: 4
 					id: "7F9897D31DDEF432"
-					item: "minecraft:bread"
+					item: "minecraft:string"
 					type: "item"
 				}
 				{
@@ -472,7 +440,7 @@
 			]
 			title: "Golden Mesh"
 			x: 3.15d
-			y: -0.6d
+			y: 0.05d
 		}
 		{
 			dependencies: ["3AF708DDC9F3E50D"]
@@ -487,9 +455,9 @@
 					type: "item"
 				}
 				{
-					count: 16
+					count: 4
 					id: "760307C78FC31850"
-					item: "exdeorum:stone_pebble"
+					item: "minecraft:apple"
 					type: "item"
 				}
 				{
@@ -507,7 +475,7 @@
 			]
 			title: "Diamond Mesh"
 			x: 4.9d
-			y: -0.6d
+			y: 0.05d
 		}
 		{
 			dependencies: ["5B6AC254C90CEF32"]
@@ -522,9 +490,9 @@
 					type: "item"
 				}
 				{
-					count: 16
+					count: 2
 					id: "515FC86FB1D481B0"
-					item: "minecraft:torch"
+					item: "minecraft:iron_ingot"
 					type: "item"
 				}
 				{
@@ -543,7 +511,7 @@
 			]
 			title: "Netherite Mesh"
 			x: 4.9d
-			y: -1.9d
+			y: -1.25d
 		}
 		{
 			dependencies: ["55E21B6BEFC06E4E"]
@@ -558,9 +526,8 @@
 					type: "item"
 				}
 				{
-					count: 8
 					id: "1E74984EBB8EC623"
-					item: "minecraft:string"
+					item: "minecraft:diamond"
 					type: "item"
 				}
 				{
@@ -578,7 +545,7 @@
 			]
 			title: "Iron Hammer"
 			x: 1.4d
-			y: 3.0d
+			y: 3.65d
 		}
 		{
 			dependencies: ["5F87DA0F46DB08F8"]
@@ -593,9 +560,9 @@
 					type: "item"
 				}
 				{
-					count: 4
+					count: 12
 					id: "77BD5676A984DAD0"
-					item: "minecraft:apple"
+					item: "minecraft:oak_planks"
 					type: "item"
 				}
 				{
@@ -614,47 +581,52 @@
 			]
 			title: "Diamond Hammer"
 			x: 1.4d
-			y: 1.7d
+			y: 2.35d
 		}
 		{
-			dependencies: ["5F87DA0F46DB08F8"]
-			description: ["Place nine sieves in a square and one click works on all of them."]
-			id: "1A61B5D33418D2C0"
-			optional: true
+			dependencies: ["3992BF5F3B0B7B2F"]
+			description: [
+				"One click works on every sieve in the square. Start with four and add more."
+				""
+				"&6How it works&r"
+				"Put the sieves next to each other in a square, up to five by five. Fill and click one, and all sieves with a mesh work at the same time."
+				"Nine sieves are about nine times faster than one. Do not skip this, it is the difference between minutes and an evening."
+			]
+			id: "1714A670FAECEA45"
 			rewards: [
 				{
-					count: 1
-					id: "3B2118EE1721B350"
+					count: 3
+					id: "7569543DF2E93727"
 					item: "kubejs:thermo_coin"
 					type: "item"
 				}
 				{
-					count: 4
-					id: "735C607C374C66E4"
-					item: "exdeorum:grass_seeds"
+					count: 7
+					id: "5420604C38750C6C"
+					item: "exdeorum:stone_hammer"
 					type: "item"
 				}
 				{
-					id: "1499337695843E45"
+					id: "3BF33525566324DE"
 					type: "xp"
-					xp: 5
+					xp: 10
 				}
 			]
-			shape: "circle"
+			size: 1.25d
 			tasks: [
 				{
-					id: "72574CB10F873370"
+					id: "33A5B6879568AB4B"
 					item: "exdeorum:oak_sieve"
-					count: 9L
+					count: 4L
 					type: "item"
 				}
 			]
-			title: "Bigger Grid"
-			x: 1.4d
-			y: 4.3d
+			title: "A Field of Sieves"
+			x: 3.15d
+			y: 3.65d
 		}
 		{
-			dependencies: ["5F87DA0F46DB08F8"]
+			dependencies: ["1714A670FAECEA45"]
 			description: ["Compressed blocks go in, nine times the loot comes out."]
 			id: "30F51659D96ED2A4"
 			optional: true
@@ -666,9 +638,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 7
 					id: "1DE2F401FF2DEF93"
-					item: "minecraft:clay_ball"
+					item: "exdeorum:stone_hammer"
 					type: "item"
 				}
 				{
@@ -686,44 +658,48 @@
 				}
 			]
 			title: "Lucky Dip"
-			x: 2.65d
-			y: 1.7d
+			x: 3.15d
+			y: 2.35d
 		}
 		{
-			dependencies: ["5F87DA0F46DB08F8"]
-			description: ["It crushes compressed blocks in a single hit."]
-			id: "165892AA4CCE1316"
-			optional: true
+			dependencies: ["1714A670FAECEA45"]
+			description: [
+				"Nine stone hammers in one. It crushes a compressed block in a single hit, so nine blocks turn to gravel at once."
+				""
+				"&6How it works&r"
+				"Craft nine cobblestone into compressed cobblestone, place it and hit it with this hammer. You get compressed gravel, then sand, then dust, and each block unpacks into nine."
+			]
+			id: "3526463E0D3FAAC7"
 			rewards: [
 				{
-					count: 1
-					id: "7852A732C203BC1E"
+					count: 3
+					id: "39E9AF68E065DBCD"
 					item: "kubejs:thermo_coin"
 					type: "item"
 				}
 				{
-					count: 8
-					id: "3DC1FF7E9F9A8EAC"
-					item: "minecraft:coal"
+					count: 4
+					id: "3B33FF7C4FD35079"
+					item: "exdeorum:grass_seeds"
 					type: "item"
 				}
 				{
-					id: "710017968862BF0C"
+					id: "521B2E8BF2A28D0A"
 					type: "xp"
-					xp: 5
+					xp: 10
 				}
 			]
-			shape: "circle"
+			size: 1.25d
 			tasks: [
 				{
-					id: "333AEABDE9DCF49E"
-					item: "exdeorum:compressed_iron_hammer"
+					id: "127312E1ADA37730"
+					item: "exdeorum:compressed_stone_hammer"
 					type: "item"
 				}
 			]
-			title: "Pressed Hammer"
-			x: 2.65d
-			y: 4.3d
+			title: "Nine at a Time"
+			x: 4.9d
+			y: 3.65d
 		}
 		{
 			dependencies: ["3992BF5F3B0B7B2F"]
@@ -738,9 +714,9 @@
 					type: "item"
 				}
 				{
-					count: 16
+					count: 8
 					id: "3C2ACED346F23956"
-					item: "minecraft:gravel"
+					item: "minecraft:clay_ball"
 					type: "item"
 				}
 				{
@@ -766,7 +742,7 @@
 			]
 			title: "Tin"
 			x: -2.1d
-			y: -3.0d
+			y: -2.35d
 		}
 		{
 			dependencies: ["3992BF5F3B0B7B2F"]
@@ -781,9 +757,9 @@
 					type: "item"
 				}
 				{
-					count: 6
+					count: 8
 					id: "799FE183A5EF6787"
-					item: "minecraft:bone"
+					item: "minecraft:coal"
 					type: "item"
 				}
 				{
@@ -809,11 +785,11 @@
 			]
 			title: "Lead"
 			x: -2.1d
-			y: -1.8d
+			y: -1.15d
 		}
 		{
 			dependencies: ["3992BF5F3B0B7B2F"]
-			description: ["Half of electrum."]
+			description: ["Half of electrum. Melt it with gold later on and you have the metal for power lines."]
 			id: "128902EC2628CCEA"
 			optional: true
 			rewards: [
@@ -824,9 +800,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 16
 					id: "51C9198A57C698ED"
-					item: "minecraft:glass"
+					item: "minecraft:gravel"
 					type: "item"
 				}
 				{
@@ -852,7 +828,7 @@
 			]
 			title: "Silver"
 			x: -0.7d
-			y: -3.0d
+			y: -2.35d
 		}
 		{
 			dependencies: ["3992BF5F3B0B7B2F"]
@@ -867,9 +843,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 6
 					id: "1363ED096FAC35C1"
-					item: "minecraft:bone_meal"
+					item: "minecraft:bone"
 					type: "item"
 				}
 				{
@@ -895,11 +871,11 @@
 			]
 			title: "Nickel"
 			x: -0.7d
-			y: -1.8d
+			y: -1.15d
 		}
 		{
 			dependencies: ["3992BF5F3B0B7B2F"]
-			description: ["Light wires and light frames."]
+			description: ["Light wires and light frames. It drops from gravel like the others."]
 			id: "75F52E60E6FFA3D1"
 			optional: true
 			rewards: [
@@ -910,9 +886,9 @@
 					type: "item"
 				}
 				{
-					count: 4
+					count: 8
 					id: "3045F8584CC206E9"
-					item: "minecraft:oak_sapling"
+					item: "minecraft:glass"
 					type: "item"
 				}
 				{
@@ -938,7 +914,7 @@
 			]
 			title: "Aluminum"
 			x: 0.7d
-			y: -3.0d
+			y: -2.35d
 		}
 		{
 			dependencies: ["3992BF5F3B0B7B2F"]
@@ -953,9 +929,9 @@
 					type: "item"
 				}
 				{
-					count: 16
+					count: 8
 					id: "1A771A814A5774A9"
-					item: "minecraft:dirt"
+					item: "minecraft:bone_meal"
 					type: "item"
 				}
 				{
@@ -981,7 +957,7 @@
 			]
 			title: "Osmium"
 			x: 0.7d
-			y: -1.8d
+			y: -1.15d
 		}
 		{
 			dependencies: ["3992BF5F3B0B7B2F"]
@@ -996,9 +972,8 @@
 					type: "item"
 				}
 				{
-					count: 4
 					id: "3AA4565E17F4C153"
-					item: "minecraft:bread"
+					item: "minecraft:amethyst_shard"
 					type: "item"
 				}
 				{
@@ -1024,7 +999,7 @@
 			]
 			title: "Uranium"
 			x: 2.1d
-			y: -3.0d
+			y: -2.35d
 		}
 		{
 			dependencies: ["3258DE27B1D8652B"]
@@ -1038,9 +1013,9 @@
 					type: "item"
 				}
 				{
-					count: 16
+					count: 4
 					id: "7E81975564115517"
-					item: "exdeorum:stone_pebble"
+					item: "minecraft:oak_sapling"
 					type: "item"
 				}
 				{
@@ -1060,7 +1035,7 @@
 			]
 			title: "Redstone"
 			x: 3.3d
-			y: -3.0d
+			y: -2.35d
 		}
 		{
 			dependencies: ["5B528F2E95C2F506"]
@@ -1077,7 +1052,7 @@
 				{
 					count: 16
 					id: "7DC3290C46BE8C98"
-					item: "minecraft:torch"
+					item: "minecraft:dirt"
 					type: "item"
 				}
 				{
@@ -1096,7 +1071,7 @@
 			]
 			title: "Lapis"
 			x: 5.05d
-			y: -3.0d
+			y: -2.35d
 		}
 		{
 			dependencies: ["5E0F74C1D86E8595"]
@@ -1111,9 +1086,8 @@
 					type: "item"
 				}
 				{
-					count: 8
 					id: "786371AD6EFB4122"
-					item: "minecraft:string"
+					item: "minecraft:amethyst_shard"
 					type: "item"
 				}
 				{
@@ -1133,7 +1107,7 @@
 			]
 			title: "Coal"
 			x: 5.05d
-			y: -4.3d
+			y: -3.65d
 		}
 		{
 			dependencies: ["5E0F74C1D86E8595"]
@@ -1148,9 +1122,8 @@
 					type: "item"
 				}
 				{
-					count: 4
 					id: "195BB468AA0B6FAA"
-					item: "minecraft:apple"
+					item: "minecraft:amethyst_shard"
 					type: "item"
 				}
 				{
@@ -1169,7 +1142,7 @@
 			]
 			title: "Shine"
 			x: 6.8d
-			y: -3.0d
+			y: -2.35d
 		}
 		{
 			dependencies: ["55EC5FCFD6251E11"]
@@ -1186,7 +1159,7 @@
 				{
 					count: 4
 					id: "1C01D35A627FD48A"
-					item: "exdeorum:grass_seeds"
+					item: "minecraft:bread"
 					type: "item"
 				}
 				{
@@ -1206,13 +1179,14 @@
 			]
 			title: "Amethyst"
 			x: 6.8d
-			y: -4.3d
+			y: -3.65d
 		}
 		{
 			dependencies: [
-				"55E21B6BEFC06E4E"
 				"307384F65A0D9385"
 				"5B528F2E95C2F506"
+				"1714A670FAECEA45"
+				"3526463E0D3FAAC7"
 			]
 			description: [
 				"You could keep clicking forever. Or you could build something that does it for you."
@@ -1243,20 +1217,13 @@
 			tasks: [
 				{
 					id: "3A7E5BCB6CBB96AF"
-					item: "minecraft:iron_ingot"
-					count: 32L
-					type: "item"
-				}
-				{
-					id: "1345D17DE5C2E1DC"
-					item: "minecraft:redstone"
-					count: 16L
-					type: "item"
+					type: "checkmark"
+					title: "Chapter complete"
 				}
 			]
 			title: "Enough by Hand"
 			x: 9.4d
-			y: -0.6d
+			y: 1.55d
 		}
 	]
 	subtitle: ["Every ore in the game, one click at a time."]

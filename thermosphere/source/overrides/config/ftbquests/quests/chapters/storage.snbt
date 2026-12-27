@@ -25,9 +25,9 @@
 					type: "item"
 				}
 				{
-					count: 6
+					count: 5
 					id: "31FAC25518D5D51E"
-					item: "minecraft:cooked_beef"
+					item: "minecraft:birch_planks"
 					type: "item"
 				}
 				{
@@ -48,7 +48,7 @@
 			]
 			title: "Chest Number One"
 			x: -5.67d
-			y: -1.2d
+			y: 0.05d
 		}
 		{
 			dependencies: ["1C308A62657F5548"]
@@ -63,9 +63,9 @@
 					type: "item"
 				}
 				{
-					count: 2
+					count: 4
 					id: "194F365B3499CD79"
-					item: "minecraft:experience_bottle"
+					item: "minecraft:oak_planks"
 					type: "item"
 				}
 				{
@@ -83,7 +83,7 @@
 			]
 			title: "Better Barrels"
 			x: -3.92d
-			y: -1.2d
+			y: 0.05d
 		}
 		{
 			dependencies: ["5D71623A98A661FB"]
@@ -98,9 +98,8 @@
 					type: "item"
 				}
 				{
-					count: 8
 					id: "7088E97721AF93F7"
-					item: "minecraft:quartz"
+					item: "sophisticatedstorage:gold_barrel"
 					type: "item"
 				}
 				{
@@ -134,11 +133,11 @@
 			]
 			title: "Iron Storage"
 			x: -2.17d
-			y: -1.2d
+			y: 0.05d
 		}
 		{
 			dependencies: ["3B1F993CBD221FBC"]
-			description: ["More rows, more upgrade slots."]
+			description: ["More rows, more upgrade slots. Upgrade the block in place and everything inside stays there."]
 			id: "3FD1A3CB8CA6A5A9"
 			optional: true
 			rewards: [
@@ -149,9 +148,8 @@
 					type: "item"
 				}
 				{
-					count: 16
 					id: "51F5675AE6686BAB"
-					item: "minecraft:bone_meal"
+					item: "sophisticatedstorage:diamond_barrel"
 					type: "item"
 				}
 				{
@@ -185,7 +183,7 @@
 			]
 			title: "Golden Storage"
 			x: -0.42d
-			y: -1.2d
+			y: 0.05d
 		}
 		{
 			dependencies: ["3FD1A3CB8CA6A5A9"]
@@ -200,9 +198,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 2
 					id: "3F7ED76DD6B45669"
-					item: "minecraft:iron_bars"
+					item: "minecraft:comparator"
 					type: "item"
 				}
 				{
@@ -236,7 +234,7 @@
 			]
 			title: "Diamond Storage"
 			x: 1.33d
-			y: -1.2d
+			y: 0.05d
 		}
 		{
 			dependencies: ["76D9CEFA2A35DA1E"]
@@ -251,9 +249,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 4
 					id: "16FF17D9F2977EC7"
-					item: "minecraft:paper"
+					item: "minecraft:oak_planks"
 					type: "item"
 				}
 				{
@@ -264,91 +262,22 @@
 			]
 			tasks: [
 				{
-					id: "14EC98B7F905C488"
-					item: "sophisticatedstorage:controller"
-					type: "item"
+					id: "578006E9E6983C85"
+					icon: "sophisticatedstorage:controller"
+					observe_type: 0
+					timer: 0L
+					title: "Look at: Storage Controller"
+					to_observe: "sophisticatedstorage:controller"
+					type: "observation"
 				}
 			]
 			title: "Storage Controller"
 			x: 3.08d
-			y: -1.2d
-		}
-		{
-			dependencies: ["5B104F7260FE7C79"]
-			description: ["Link distant storage to the controller."]
-			id: "53BD0E1124F620BF"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "52C6C09D5678C878"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 4
-					id: "330B5C7FDC1584D9"
-					item: "minecraft:leather"
-					type: "item"
-				}
-				{
-					id: "530A64B6F8508075"
-					type: "xp"
-					xp: 10
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "7531F279FF925ECA"
-					item: "sophisticatedstorage:storage_link"
-					count: 2L
-					type: "item"
-				}
-			]
-			title: "Labels"
-			x: 3.08d
-			y: -2.5d
-		}
-		{
-			dependencies: ["5B104F7260FE7C79"]
-			description: ["Match the barrels to your walls."]
-			id: "73E3E50CFCA81988"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "7902D70AEE556454"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 16
-					id: "1C8A9DE60A03CD2E"
-					item: "minecraft:charcoal"
-					type: "item"
-				}
-				{
-					id: "1759C6C96B0DBBAF"
-					type: "xp"
-					xp: 10
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "7D321D6EAC28F9DF"
-					item: "sophisticatedstorage:paintbrush"
-					type: "item"
-				}
-			]
-			title: "Paint Job"
-			x: 3.08d
-			y: 0.1d
+			y: 0.05d
 		}
 		{
 			dependencies: ["5D71623A98A661FB"]
-			description: ["Every upgrade starts here."]
+			description: ["Every upgrade starts here. Make a few at once, because you will put one in every backpack."]
 			id: "52484DC8D946DEE6"
 			optional: true
 			rewards: [
@@ -359,9 +288,9 @@
 					type: "item"
 				}
 				{
-					count: 4
+					count: 6
 					id: "598390EA037D6105"
-					item: "minecraft:slime_ball"
+					item: "minecraft:dark_oak_log"
 					type: "item"
 				}
 				{
@@ -379,7 +308,7 @@
 			]
 			title: "Upgrade Base"
 			x: -2.02d
-			y: 1.2d
+			y: 2.45d
 		}
 		{
 			dependencies: ["52484DC8D946DEE6"]
@@ -394,9 +323,9 @@
 					type: "item"
 				}
 				{
-					count: 32
+					count: 3
 					id: "7997DC30ADD4958E"
-					item: "minecraft:oak_planks"
+					item: "minecraft:obsidian"
 					type: "item"
 				}
 				{
@@ -415,7 +344,7 @@
 			]
 			title: "Stack Upgrade"
 			x: -2.02d
-			y: -0.1d
+			y: 1.15d
 		}
 		{
 			dependencies: ["52484DC8D946DEE6"]
@@ -430,9 +359,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 3
 					id: "7C20DF78F46DFBE0"
-					item: "minecraft:lapis_lazuli"
+					item: "minecraft:piston"
 					type: "item"
 				}
 				{
@@ -451,7 +380,7 @@
 			]
 			title: "Void Upgrade"
 			x: -2.02d
-			y: 2.5d
+			y: 3.75d
 		}
 		{
 			dependencies: ["52484DC8D946DEE6"]
@@ -466,9 +395,9 @@
 					type: "item"
 				}
 				{
-					count: 4
+					count: 3
 					id: "797CC3BEC8D4AF8A"
-					item: "minecraft:amethyst_shard"
+					item: "minecraft:redstone"
 					type: "item"
 				}
 				{
@@ -487,7 +416,7 @@
 			]
 			title: "Compacting"
 			x: -0.77d
-			y: -0.1d
+			y: 1.15d
 		}
 		{
 			dependencies: ["52484DC8D946DEE6"]
@@ -502,9 +431,8 @@
 					type: "item"
 				}
 				{
-					count: 8
 					id: "1CEA539E065B4F4C"
-					item: "powah:dielectric_paste"
+					item: "sophisticatedbackpacks:gold_backpack"
 					type: "item"
 				}
 				{
@@ -523,7 +451,7 @@
 			]
 			title: "Hopper Upgrade"
 			x: -0.77d
-			y: 2.5d
+			y: 3.75d
 		}
 		{
 			dependencies: ["52484DC8D946DEE6"]
@@ -538,9 +466,8 @@
 					type: "item"
 				}
 				{
-					count: 18
 					id: "5CEECF81576D9064"
-					item: "minecraft:iron_nugget"
+					item: "sophisticatedbackpacks:gold_backpack"
 					type: "item"
 				}
 				{
@@ -559,7 +486,7 @@
 			]
 			title: "Pickup and Magnet"
 			x: 0.48d
-			y: -0.1d
+			y: 1.15d
 		}
 		{
 			dependencies: ["1C308A62657F5548"]
@@ -574,9 +501,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 6
 					id: "18FBAAD96213D640"
-					item: "minecraft:redstone"
+					item: "minecraft:cooked_beef"
 					type: "item"
 				}
 				{
@@ -594,7 +521,7 @@
 			]
 			title: "Backpack"
 			x: -3.77d
-			y: -3.6d
+			y: -2.35d
 		}
 		{
 			dependencies: ["798C424496E54990"]
@@ -609,9 +536,8 @@
 					type: "item"
 				}
 				{
-					count: 8
 					id: "3A738515484EAC4B"
-					item: "minecraft:dried_kelp"
+					item: "sophisticatedbackpacks:gold_backpack"
 					type: "item"
 				}
 				{
@@ -629,11 +555,11 @@
 			]
 			title: "Iron Backpack"
 			x: -2.02d
-			y: -3.6d
+			y: -2.35d
 		}
 		{
 			dependencies: ["7E68CC090D1F890B"]
-			description: ["Room for bad decisions."]
+			description: ["Room for bad decisions. The contents stay when you upgrade. Craft the new one from the old one."]
 			id: "720834EFEE3AA577"
 			optional: true
 			rewards: [
@@ -644,9 +570,8 @@
 					type: "item"
 				}
 				{
-					count: 6
 					id: "38AA7B65667F03EE"
-					item: "minecraft:cooked_beef"
+					item: "sophisticatedbackpacks:crafting_upgrade"
 					type: "item"
 				}
 				{
@@ -664,11 +589,11 @@
 			]
 			title: "Golden Backpack"
 			x: -0.27d
-			y: -3.6d
+			y: -2.35d
 		}
 		{
 			dependencies: ["720834EFEE3AA577"]
-			description: ["Stop walking over things."]
+			description: ["Stop walking over things. Put it in the upgrade slots on the left side of the backpack."]
 			id: "55CF86B5C6B22438"
 			optional: true
 			rewards: [
@@ -679,9 +604,8 @@
 					type: "item"
 				}
 				{
-					count: 2
 					id: "5922BD4436D2E551"
-					item: "minecraft:experience_bottle"
+					item: "sophisticatedbackpacks:crafting_upgrade"
 					type: "item"
 				}
 				{
@@ -700,7 +624,7 @@
 			]
 			title: "Magnet"
 			x: -0.27d
-			y: -4.9d
+			y: -3.65d
 		}
 		{
 			dependencies: ["720834EFEE3AA577"]
@@ -715,9 +639,8 @@
 					type: "item"
 				}
 				{
-					count: 8
 					id: "59469DD60933124A"
-					item: "minecraft:quartz"
+					item: "sophisticatedbackpacks:crafting_upgrade"
 					type: "item"
 				}
 				{
@@ -736,43 +659,7 @@
 			]
 			title: "Feeding"
 			x: -0.27d
-			y: -2.3d
-		}
-		{
-			dependencies: ["720834EFEE3AA577"]
-			description: ["Sneak-click a chest to refill your blocks."]
-			id: "16C5B75903CDF823"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "1CA4EA0E080B5FA2"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 16
-					id: "7BE4B6529280572A"
-					item: "minecraft:bone_meal"
-					type: "item"
-				}
-				{
-					id: "18B83124EFA7820B"
-					type: "xp"
-					xp: 10
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "3912A4ECD092C2A9"
-					item: "sophisticatedbackpacks:restock_upgrade"
-					type: "item"
-				}
-			]
-			title: "Restock"
-			x: 0.98d
-			y: -4.9d
+			y: -1.05d
 		}
 		{
 			dependencies: ["720834EFEE3AA577"]
@@ -787,9 +674,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 4
 					id: "75D45CFDA02B0D4B"
-					item: "minecraft:iron_bars"
+					item: "minecraft:stone"
 					type: "item"
 				}
 				{
@@ -808,7 +695,7 @@
 			]
 			title: "Crafting"
 			x: 0.98d
-			y: -2.3d
+			y: -3.65d
 		}
 		{
 			dependencies: ["720834EFEE3AA577"]
@@ -823,9 +710,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 4
 					id: "74244D30A649405F"
-					item: "minecraft:paper"
+					item: "minecraft:stone"
 					type: "item"
 				}
 				{
@@ -843,8 +730,8 @@
 				}
 			]
 			title: "Backpack Tank"
-			x: 2.23d
-			y: -4.9d
+			x: 0.98d
+			y: -1.05d
 		}
 		{
 			dependencies: ["1C308A62657F5548"]
@@ -861,7 +748,7 @@
 				{
 					count: 4
 					id: "31A7B43882DFFF1E"
-					item: "minecraft:leather"
+					item: "minecraft:stone"
 					type: "item"
 				}
 				{
@@ -899,7 +786,7 @@
 			]
 			title: "Drawers"
 			x: -3.77d
-			y: 4.8d
+			y: 4.85d
 		}
 		{
 			dependencies: ["3DAB9EF74986AFEA"]
@@ -914,9 +801,8 @@
 					type: "item"
 				}
 				{
-					count: 16
 					id: "5D5AFA251B942A6D"
-					item: "minecraft:charcoal"
+					item: "minecraft:comparator"
 					type: "item"
 				}
 				{
@@ -934,7 +820,7 @@
 			]
 			title: "Compacting Drawer"
 			x: -2.02d
-			y: 4.8d
+			y: 4.85d
 		}
 		{
 			dependencies: ["5C768DBBD7CE4938"]
@@ -949,9 +835,9 @@
 					type: "item"
 				}
 				{
-					count: 4
+					count: 3
 					id: "18AC727E8614AB01"
-					item: "minecraft:slime_ball"
+					item: "minecraft:stone_bricks"
 					type: "item"
 				}
 				{
@@ -962,86 +848,18 @@
 			]
 			tasks: [
 				{
-					id: "7BDCC20EC7FB6A73"
-					item: "functionalstorage:storage_controller"
-					type: "item"
+					id: "53C37E58521A9D4D"
+					icon: "functionalstorage:storage_controller"
+					observe_type: 0
+					timer: 0L
+					title: "Look at: Storage Controller"
+					to_observe: "functionalstorage:storage_controller"
+					type: "observation"
 				}
 			]
 			title: "Drawer Controller"
 			x: -0.27d
-			y: 4.8d
-		}
-		{
-			dependencies: ["51A21969581F84CA"]
-			description: ["Same idea, for liquids."]
-			id: "5016D8374F77D642"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "5BA0B6749F4B1ECF"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 32
-					id: "7E45D389E6F9A527"
-					item: "minecraft:oak_planks"
-					type: "item"
-				}
-				{
-					id: "712ED735A7A96C6E"
-					type: "xp"
-					xp: 10
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "7832CEAE7150A58F"
-					item: "functionalstorage:fluid_1"
-					type: "item"
-				}
-			]
-			title: "Fluid Drawer"
-			x: -0.27d
-			y: 3.5d
-		}
-		{
-			dependencies: ["51A21969581F84CA"]
-			description: ["Picks up items in front of the drawer."]
-			id: "525E65B4D593830D"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "3D9B498E04716498"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 8
-					id: "55510785A486C7F9"
-					item: "minecraft:lapis_lazuli"
-					type: "item"
-				}
-				{
-					id: "1DDE114EFACC4609"
-					type: "xp"
-					xp: 10
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "1EC8F5638BDBB25F"
-					item: "functionalstorage:collector_upgrade"
-					type: "item"
-				}
-			]
-			title: "Collector"
-			x: -0.27d
-			y: 6.1d
+			y: 4.85d
 		}
 		{
 			dependencies: ["1C308A62657F5548"]
@@ -1056,9 +874,9 @@
 					type: "item"
 				}
 				{
-					count: 4
+					count: 3
 					id: "3F175A9F02AF17F1"
-					item: "minecraft:amethyst_shard"
+					item: "minecraft:paper"
 					type: "item"
 				}
 				{
@@ -1069,14 +887,18 @@
 			]
 			tasks: [
 				{
-					id: "364FDD544701EBF7"
-					item: "waystones:waystone"
-					type: "item"
+					id: "14E8CEE891E10E04"
+					icon: "waystones:waystone"
+					observe_type: 0
+					timer: 0L
+					title: "Look at: Waystone"
+					to_observe: "waystones:waystone"
+					type: "observation"
 				}
 			]
 			title: "Waystone"
 			x: -3.77d
-			y: -4.8d
+			y: -3.55d
 		}
 		{
 			dependencies: ["13D882A61D0C55E8"]
@@ -1091,9 +913,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 4
 					id: "13359BC8EE3CF5FB"
-					item: "powah:dielectric_paste"
+					item: "minecraft:cobblestone"
 					type: "item"
 				}
 				{
@@ -1112,7 +934,7 @@
 			]
 			title: "Return Scroll"
 			x: -3.77d
-			y: -6.1d
+			y: -4.85d
 		}
 		{
 			dependencies: ["13D882A61D0C55E8"]
@@ -1127,9 +949,9 @@
 					type: "item"
 				}
 				{
-					count: 18
+					count: 2
 					id: "3EE5552EBCE89233"
-					item: "minecraft:iron_nugget"
+					item: "minecraft:experience_bottle"
 					type: "item"
 				}
 				{
@@ -1147,11 +969,11 @@
 			]
 			title: "Ender Chest"
 			x: -2.02d
-			y: -4.8d
+			y: -3.55d
 		}
 		{
 			dependencies: ["54E2CB66A2C6CA30"]
-			description: ["The same trick for fluids."]
+			description: ["The same trick for fluids. Two tanks with the same three colours share the same fluid, across any distance."]
 			id: "1AFA5101AE2417EA"
 			optional: true
 			rewards: [
@@ -1162,9 +984,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 4
 					id: "3119DC5CBC80C546"
-					item: "minecraft:redstone"
+					item: "minecraft:cobblestone"
 					type: "item"
 				}
 				{
@@ -1183,7 +1005,7 @@
 			]
 			title: "Ender Tank"
 			x: -2.02d
-			y: -6.1d
+			y: -4.85d
 		}
 		{
 			dependencies: ["1C308A62657F5548"]
@@ -1198,9 +1020,8 @@
 					type: "item"
 				}
 				{
-					count: 8
 					id: "3759A8C2FFF1F666"
-					item: "minecraft:dried_kelp"
+					item: "minecraft:cobblestone"
 					type: "item"
 				}
 				{
@@ -1219,7 +1040,7 @@
 			]
 			title: "Trash Can"
 			x: -3.77d
-			y: 0.0d
+			y: 1.25d
 		}
 		{
 			dependencies: ["1C308A62657F5548"]
@@ -1234,9 +1055,9 @@
 					type: "item"
 				}
 				{
-					count: 6
+					count: 8
 					id: "7195C6726957F295"
-					item: "minecraft:cooked_beef"
+					item: "minecraft:quartz"
 					type: "item"
 				}
 				{
@@ -1255,7 +1076,7 @@
 			]
 			title: "Building Wand"
 			x: -3.77d
-			y: 1.2d
+			y: 2.45d
 		}
 		{
 			dependencies: [
@@ -1288,14 +1109,13 @@
 			tasks: [
 				{
 					id: "37CF8E30A740BC93"
-					item: "minecraft:iron_ingot"
-					count: 16L
-					type: "item"
+					type: "checkmark"
+					title: "Chapter complete"
 				}
 			]
 			title: "Organised"
 			x: 5.67d
-			y: -2.4d
+			y: -1.15d
 		}
 	]
 	subtitle: ["A place for sixteen kinds of cobblestone."]

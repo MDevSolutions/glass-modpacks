@@ -6,21 +6,21 @@
 [general]
 	#Ticks per operation for the gold upgrade.
 	#Range: 10 ~ 1200
-	goldTicksPerOperation = 80
+	goldTicksPerOperation = 160
 	#Energy per block for the gold upgrade.
 	#(160 * 1280) * 8 = 1,280RF/operation, 8RF/t
 	#Range: 0 ~ 128000
-	goldEnergyPerOperation = 640
+	goldEnergyPerOperation = 1280
 	#Ticks per operation for the diamond upgrade.
 	#Range: 10 ~ 1200
-	diamondTicksPerOperation = 80
+	diamondTicksPerOperation = 400
 	#Energy per block for the diamond upgrade.
 	#(80 * 2560) * 64 = 163,840RF/operation, 2,048RF/t
 	#Range: 0 ~ 256000
 	diamondEnergyPerOperation = 2560
 	#Ticks per operation for the netherite upgrade.
 	#Range: 10 ~ 1200
-	netheriteTicksPerOperation = 20
+	netheriteTicksPerOperation = 200
 	#Energy per block for the netherite upgrade.
 	#(20 * 2560) * 64 = 163,840RF/operation, 8,192RF/t
 	#Range: 0 ~ 256000

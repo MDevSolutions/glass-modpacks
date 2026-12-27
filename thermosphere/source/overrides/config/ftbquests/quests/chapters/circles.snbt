@@ -63,12 +63,12 @@
 				}
 			]
 			title: "Demon's Dream"
-			x: -15.28d
-			y: -0.55d
+			x: -14.65d
+			y: -0.6d
 		}
 		{
 			dependencies: ["189B6DE5E1553104"]
-			description: ["Throw a fruit on the ground and light it. Many things change in that fire."]
+			description: ["Throw a Demon's Dream fruit on the ground and light it. Many things change in that fire."]
 			id: "7AF2EE25FE4CB120"
 			optional: true
 			rewards: [
@@ -79,9 +79,8 @@
 					type: "item"
 				}
 				{
-					count: 8
 					id: "36F97D5BE1B3F81F"
-					item: "minecraft:golden_carrot"
+					item: "minecraft:book"
 					type: "item"
 				}
 				{
@@ -92,23 +91,27 @@
 			]
 			tasks: [
 				{
-					id: "57179C7E27A85B85"
-					item: "occultism:datura"
-					type: "item"
-				}
-				{
-					id: "3ED146CA00184D4B"
-					item: "minecraft:flint_and_steel"
-					type: "item"
+					id: "1201563E8E167BFD"
+					icon: "minecraft:spyglass"
+					observe_type: 0
+					timer: 0L
+					title: "Look at: Spiritfire"
+					to_observe: "occultism:spirit_fire"
+					type: "observation"
 				}
 			]
 			title: "Spirit Fire"
-			x: -13.53d
-			y: -0.55d
+			x: -12.9d
+			y: -0.6d
 		}
 		{
 			dependencies: ["7AF2EE25FE4CB120"]
-			description: ["A book from spirit fire. It shows every circle block by block."]
+			description: [
+				"A book from spirit fire. It shows every circle block by block."
+				""
+				"&6How it works&r"
+				"Open it and look at the pentacles. The book can show a ghost of the circle in the world, so you only have to follow it."
+			]
 			id: "1472C1841D1B93DE"
 			optional: true
 			rewards: [
@@ -119,9 +122,8 @@
 					type: "item"
 				}
 				{
-					count: 16
 					id: "33145052861C608F"
-					item: "mysticalagriculture:inferium_essence"
+					item: "occultism:otherworld_log"
 					type: "item"
 				}
 				{
@@ -138,8 +140,8 @@
 				}
 			]
 			title: "Dictionary of Spirits"
-			x: -11.78d
-			y: -0.55d
+			x: -11.15d
+			y: -0.6d
 		}
 		{
 			dependencies: ["1472C1841D1B93DE"]
@@ -156,7 +158,7 @@
 				{
 					count: 2
 					id: "15DB5E251ECDED08"
-					item: "minecraft:redstone_block"
+					item: "occultism:otherstone"
 					type: "item"
 				}
 				{
@@ -190,12 +192,12 @@
 				}
 			]
 			title: "Otherworld Wood"
-			x: -10.03d
-			y: -0.55d
+			x: -9.4d
+			y: -0.6d
 		}
 		{
 			dependencies: ["7F4886B4AF5CC6E8"]
-			description: ["Andesite in spirit fire."]
+			description: ["Andesite in spirit fire. Throw the item into spirit fire. It pays for storage and pedestals."]
 			id: "54CD2009BC3B2030"
 			optional: true
 			rewards: [
@@ -206,9 +208,9 @@
 					type: "item"
 				}
 				{
-					count: 4
+					count: 3
 					id: "773F2D12B812A187"
-					item: "minecraft:glowstone"
+					item: "minecraft:leather"
 					type: "item"
 				}
 				{
@@ -226,8 +228,8 @@
 				}
 			]
 			title: "Otherstone"
-			x: -8.28d
-			y: -0.55d
+			x: -7.65d
+			y: -0.6d
 		}
 		{
 			dependencies: ["54CD2009BC3B2030"]
@@ -242,9 +244,8 @@
 					type: "item"
 				}
 				{
-					count: 8
 					id: "3DB9DF96203C637F"
-					item: "thermal:cinnabar"
+					item: "occultism:chalk_white"
 					type: "item"
 				}
 				{
@@ -261,8 +262,8 @@
 				}
 			]
 			title: "Otherworld Goggles"
-			x: -6.53d
-			y: -0.55d
+			x: -5.9d
+			y: -0.6d
 		}
 		{
 			dependencies: ["1472C1841D1B93DE"]
@@ -277,9 +278,9 @@
 					type: "item"
 				}
 				{
-					count: 2
+					count: 3
 					id: "37B4E6000B275453"
-					item: "minecraft:blaze_rod"
+					item: "occultism:tallow"
 					type: "item"
 				}
 				{
@@ -296,8 +297,8 @@
 				}
 			]
 			title: "White Chalk"
-			x: -9.88d
-			y: 0.65d
+			x: -9.25d
+			y: 0.6d
 		}
 		{
 			dependencies: ["521E102FF57D378B"]
@@ -312,9 +313,9 @@
 					type: "item"
 				}
 				{
-					count: 32
+					count: 6
 					id: "1F74F15EC9DB6631"
-					item: "minecraft:quartz"
+					item: "minecraft:gold_ingot"
 					type: "item"
 				}
 				{
@@ -332,12 +333,19 @@
 				}
 			]
 			title: "Candles"
-			x: -8.12d
-			y: 0.65d
+			x: -7.5d
+			y: 0.6d
 		}
 		{
 			dependencies: ["5E7ACA980C115EFB"]
-			description: ["Ingredients around, golden bowl in the middle."]
+			description: [
+				"Eight normal bowls around, one golden bowl in the middle. The golden one needs the Thermal Core."
+				""
+				"&6How it works&r"
+				"1. Draw the circle with the right chalks and candles."
+				"2. Golden bowl in the middle, ingredients in the bowls around."
+				"3. Click the golden bowl with the book of binding."
+			]
 			id: "5BF8D26F97DF9578"
 			optional: true
 			rewards: [
@@ -350,7 +358,7 @@
 				{
 					count: 8
 					id: "1245DFBCD815EC34"
-					item: "ae2:sky_stone_block"
+					item: "minecraft:golden_carrot"
 					type: "item"
 				}
 				{
@@ -361,24 +369,22 @@
 			]
 			tasks: [
 				{
-					id: "788BC51DF390F784"
-					item: "occultism:sacrificial_bowl"
-					count: 8L
-					type: "item"
-				}
-				{
-					id: "54E6E8AF492397BF"
-					item: "occultism:golden_sacrificial_bowl"
-					type: "item"
+					id: "3322B75AF99D66DC"
+					icon: "occultism:golden_sacrificial_bowl"
+					observe_type: 0
+					timer: 0L
+					title: "Look at: Golden Sacrificial Bowl"
+					to_observe: "occultism:golden_sacrificial_bowl"
+					type: "observation"
 				}
 			]
 			title: "Sacrificial Bowls"
-			x: -6.38d
-			y: 0.65d
+			x: -5.75d
+			y: 0.6d
 		}
 		{
 			dependencies: ["5BF8D26F97DF9578"]
-			description: ["Tallow comes from here."]
+			description: ["Tallow comes from here. Kill animals with it. Tallow makes the candles for every bigger circle."]
 			id: "737F4EA1C614D41A"
 			optional: true
 			rewards: [
@@ -389,9 +395,8 @@
 					type: "item"
 				}
 				{
-					count: 2
 					id: "1382C78F1F9104A2"
-					item: "mysticalagriculture:mystical_fertilizer"
+					item: "occultism:taboo_book"
 					type: "item"
 				}
 				{
@@ -408,8 +413,8 @@
 				}
 			]
 			title: "Butcher Knife"
-			x: -4.62d
-			y: 0.65d
+			x: -4.0d
+			y: 0.6d
 		}
 		{
 			dependencies: ["737F4EA1C614D41A"]
@@ -424,9 +429,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 16
 					id: "32ACD205C5B988A9"
-					item: "minecraft:slime_ball"
+					item: "mysticalagriculture:inferium_essence"
 					type: "item"
 				}
 				{
@@ -443,8 +448,8 @@
 				}
 			]
 			title: "Book of Binding"
-			x: -2.88d
-			y: 0.65d
+			x: -2.25d
+			y: 0.6d
 		}
 		{
 			dependencies: ["71AE5550ED93D3F6"]
@@ -459,9 +464,8 @@
 					type: "item"
 				}
 				{
-					count: 2
 					id: "39D678EB133C0CA5"
-					item: "minecraft:lapis_block"
+					item: "occultism:spirit_attuned_gem"
 					type: "item"
 				}
 				{
@@ -486,12 +490,12 @@
 				}
 			]
 			title: "Foliot Crusher"
-			x: -0.97d
-			y: 0.65d
+			x: -0.35d
+			y: 0.6d
 		}
 		{
 			dependencies: ["7490758964133330"]
-			description: ["It cuts, you count."]
+			description: ["It cuts, you count. Use the book on the ground to set its area and on a chest to set the target."]
 			id: "54E452AB4C46B682"
 			optional: true
 			rewards: [
@@ -502,9 +506,8 @@
 					type: "item"
 				}
 				{
-					count: 8
 					id: "73FDD3A17171B2C6"
-					item: "ae2:certus_quartz_crystal"
+					item: "occultism:book_of_binding_bound_foliot"
 					type: "item"
 				}
 				{
@@ -522,8 +525,8 @@
 				}
 			]
 			title: "Lumberjack"
-			x: -0.97d
-			y: -0.65d
+			x: -0.35d
+			y: -0.7d
 		}
 		{
 			dependencies: ["7490758964133330"]
@@ -538,9 +541,8 @@
 					type: "item"
 				}
 				{
-					count: 4
 					id: "3624F0B1DB76D9BC"
-					item: "minecraft:ender_pearl"
+					item: "occultism:spirit_attuned_gem"
 					type: "item"
 				}
 				{
@@ -558,44 +560,8 @@
 				}
 			]
 			title: "Transporter"
-			x: -0.97d
-			y: 1.95d
-		}
-		{
-			dependencies: ["7490758964133330"]
-			description: ["Picks up what you dropped."]
-			id: "7D7E081818AA9FA1"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "18C4EAC2D6CAD246"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 6
-					id: "1416E81904C90D93"
-					item: "minecraft:experience_bottle"
-					type: "item"
-				}
-				{
-					id: "3DD5A02F602D5824"
-					type: "xp"
-					xp: 20
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "71882F45A916FBA7"
-					item: "occultism:book_of_calling_foliot_cleaner"
-					type: "item"
-				}
-			]
-			title: "Janitor"
-			x: 0.28d
-			y: -0.65d
+			x: -0.35d
+			y: 1.9d
 		}
 		{
 			dependencies: ["7490758964133330"]
@@ -630,12 +596,12 @@
 				}
 			]
 			title: "Spirit Attuned Gem"
-			x: 2.03d
-			y: 0.65d
+			x: 1.4d
+			y: 0.6d
 		}
 		{
 			dependencies: ["77FF46A10356D230"]
-			description: ["Better colour, better spirits."]
+			description: ["Better colour, better spirits. Needed for every pentacle that calls a djinni."]
 			id: "3E6DBB46DB87BD4A"
 			optional: true
 			rewards: [
@@ -646,9 +612,8 @@
 					type: "item"
 				}
 				{
-					count: 8
 					id: "3B506FCA351F15BD"
-					item: "minecraft:golden_carrot"
+					item: "occultism:chalk_purple"
 					type: "item"
 				}
 				{
@@ -665,12 +630,12 @@
 				}
 			]
 			title: "Golden Chalk"
-			x: 3.92d
-			y: 0.65d
+			x: 3.3d
+			y: 0.6d
 		}
 		{
 			dependencies: ["3E6DBB46DB87BD4A"]
-			description: ["For storage and dimensions."]
+			description: ["For storage and dimensions. Needed for the storage circles."]
 			id: "11CAEB655A84BC85"
 			optional: true
 			rewards: [
@@ -681,9 +646,8 @@
 					type: "item"
 				}
 				{
-					count: 16
 					id: "148F36E184BD99D5"
-					item: "mysticalagriculture:inferium_essence"
+					item: "occultism:chalk_red"
 					type: "item"
 				}
 				{
@@ -700,8 +664,8 @@
 				}
 			]
 			title: "Purple Chalk"
-			x: 5.67d
-			y: 0.65d
+			x: 5.05d
+			y: 0.6d
 		}
 		{
 			dependencies: ["11CAEB655A84BC85"]
@@ -716,9 +680,8 @@
 					type: "item"
 				}
 				{
-					count: 2
 					id: "7A7786E664118A06"
-					item: "minecraft:redstone_block"
+					item: "occultism:book_of_binding_bound_djinni"
 					type: "item"
 				}
 				{
@@ -735,12 +698,12 @@
 				}
 			]
 			title: "Red Chalk"
-			x: 7.42d
-			y: 0.65d
+			x: 6.8d
+			y: 0.6d
 		}
 		{
 			dependencies: ["13D2120E4E415B92"]
-			description: ["Smarter, stronger, more expensive."]
+			description: ["Smarter, stronger, more expensive. Craft the book together with your Dictionary of Spirits to bind it, otherwise the ritual will not start."]
 			id: "527199FBE440D794"
 			optional: true
 			rewards: [
@@ -751,9 +714,8 @@
 					type: "item"
 				}
 				{
-					count: 4
 					id: "38DE9BEE5690C89C"
-					item: "minecraft:glowstone"
+					item: "occultism:book_of_binding_bound_afrit"
 					type: "item"
 				}
 				{
@@ -770,12 +732,12 @@
 				}
 			]
 			title: "Djinni"
-			x: 9.17d
-			y: 0.65d
+			x: 8.55d
+			y: 0.6d
 		}
 		{
 			dependencies: ["527199FBE440D794"]
-			description: ["Fire with a temper."]
+			description: ["Fire with a temper. Its circle is larger. The ritual book can show it as a ghost on the floor."]
 			id: "1727FAC28281D8EB"
 			optional: true
 			rewards: [
@@ -786,9 +748,8 @@
 					type: "item"
 				}
 				{
-					count: 8
 					id: "17F151A8172AAE91"
-					item: "thermal:cinnabar"
+					item: "occultism:book_of_binding_bound_marid"
 					type: "item"
 				}
 				{
@@ -805,12 +766,12 @@
 				}
 			]
 			title: "Afrit"
-			x: 10.92d
-			y: 0.65d
+			x: 10.3d
+			y: 0.6d
 		}
 		{
 			dependencies: ["1727FAC28281D8EB"]
-			description: ["Knows what you did."]
+			description: ["Knows what you did. The strongest spirit. Only a few rituals need it."]
 			id: "73AD8571782E8C67"
 			optional: true
 			rewards: [
@@ -821,9 +782,8 @@
 					type: "item"
 				}
 				{
-					count: 2
 					id: "7421CD3F2FC75041"
-					item: "minecraft:blaze_rod"
+					item: "occultism:dimensional_matrix"
 					type: "item"
 				}
 				{
@@ -840,44 +800,8 @@
 				}
 			]
 			title: "Marid"
-			x: 12.67d
-			y: 0.65d
-		}
-		{
-			dependencies: ["73AD8571782E8C67"]
-			description: ["Djinn can make it day, clear or thunder."]
-			id: "13187A9E28F4573B"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "3C0032EC582658ED"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 32
-					id: "3B350F8FD1774FFA"
-					item: "minecraft:quartz"
-					type: "item"
-				}
-				{
-					id: "7AB33B01FA87D9FD"
-					type: "xp"
-					xp: 20
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "5BE9098D2AA72FBF"
-					item: "occultism:book_of_binding_djinni"
-					type: "item"
-				}
-			]
-			title: "Weather and Time"
-			x: 12.67d
-			y: -0.65d
+			x: 12.05d
+			y: 0.6d
 		}
 		{
 			dependencies: ["11CAEB655A84BC85"]
@@ -892,9 +816,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 2
 					id: "777605E21AD4EF37"
-					item: "ae2:sky_stone_block"
+					item: "minecraft:redstone_block"
 					type: "item"
 				}
 				{
@@ -911,8 +835,8 @@
 				}
 			]
 			title: "Dimensional Matrix"
-			x: 7.58d
-			y: -1.75d
+			x: 6.95d
+			y: -0.6d
 		}
 		{
 			dependencies: ["1E51B2B8A70B39EA"]
@@ -927,9 +851,9 @@
 					type: "item"
 				}
 				{
-					count: 2
+					count: 4
 					id: "3F8C6D6E6B25F0AB"
-					item: "mysticalagriculture:mystical_fertilizer"
+					item: "minecraft:glowstone"
 					type: "item"
 				}
 				{
@@ -940,18 +864,22 @@
 			]
 			tasks: [
 				{
-					id: "33CDB5EA5A16A4C4"
-					item: "occultism:storage_controller"
-					type: "item"
+					id: "14F1419864081EC8"
+					icon: "occultism:storage_controller"
+					observe_type: 0
+					timer: 0L
+					title: "Look at: Dimensional Storage Actuator"
+					to_observe: "occultism:storage_controller"
+					type: "observation"
 				}
 			]
 			title: "Storage Actuator"
-			x: 9.33d
-			y: -1.75d
+			x: 8.7d
+			y: -0.6d
 		}
 		{
 			dependencies: ["52A2DC1537BBA5AB"]
-			description: ["Each one adds space."]
+			description: ["Each one adds space. Place them around the storage actuator, facing it."]
 			id: "565AC528D854E005"
 			optional: true
 			rewards: [
@@ -964,7 +892,7 @@
 				{
 					count: 8
 					id: "56BE79D4B46BAA25"
-					item: "minecraft:slime_ball"
+					item: "thermal:cinnabar"
 					type: "item"
 				}
 				{
@@ -981,8 +909,8 @@
 				}
 			]
 			title: "Stabilizers"
-			x: 11.08d
-			y: -1.75d
+			x: 10.45d
+			y: -0.6d
 		}
 		{
 			dependencies: ["565AC528D854E005"]
@@ -997,9 +925,8 @@
 					type: "item"
 				}
 				{
-					count: 2
 					id: "342B02DBBA181D1B"
-					item: "minecraft:lapis_block"
+					item: "occultism:iesnium_ingot"
 					type: "item"
 				}
 				{
@@ -1017,44 +944,8 @@
 				}
 			]
 			title: "Wormhole"
-			x: 11.08d
-			y: -3.05d
-		}
-		{
-			dependencies: ["565AC528D854E005"]
-			description: ["The same storage in your pocket."]
-			id: "3E311151BE4F3D24"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "55891F285E2F868A"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 8
-					id: "7EC2C640B67E9941"
-					item: "ae2:certus_quartz_crystal"
-					type: "item"
-				}
-				{
-					id: "148417867C7230A3"
-					type: "xp"
-					xp: 20
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "364F8A40671A4D81"
-					item: "occultism:storage_remote"
-					type: "item"
-				}
-			]
-			title: "Remote"
-			x: 11.08d
-			y: -0.45d
+			x: 10.45d
+			y: -1.9d
 		}
 		{
 			dependencies: ["11CAEB655A84BC85"]
@@ -1069,9 +960,9 @@
 					type: "item"
 				}
 				{
-					count: 4
+					count: 2
 					id: "5DF08A1B32A3D073"
-					item: "minecraft:ender_pearl"
+					item: "minecraft:blaze_rod"
 					type: "item"
 				}
 				{
@@ -1088,12 +979,12 @@
 				}
 			]
 			title: "Dimensional Mineshaft"
-			x: 7.58d
-			y: 3.05d
+			x: 6.95d
+			y: 1.8d
 		}
 		{
 			dependencies: ["1FBC125458343188"]
-			description: ["Cheap labour."]
+			description: ["Cheap labour. Put it into the Dimensional Mineshaft and attach a chest. It wears out over time."]
 			id: "72CDA3DB9BE49477"
 			optional: true
 			rewards: [
@@ -1104,9 +995,9 @@
 					type: "item"
 				}
 				{
-					count: 6
+					count: 32
 					id: "55E9E81D0EB97741"
-					item: "minecraft:experience_bottle"
+					item: "minecraft:quartz"
 					type: "item"
 				}
 				{
@@ -1123,12 +1014,12 @@
 				}
 			]
 			title: "Foliot Miner"
-			x: 9.33d
-			y: 3.05d
+			x: 8.7d
+			y: 1.8d
 		}
 		{
 			dependencies: ["72CDA3DB9BE49477"]
-			description: ["Only ores."]
+			description: ["Only ores. Faster than the foliot, and it brings no stone at all."]
 			id: "1B5B97B7A4B2A67A"
 			optional: true
 			rewards: [
@@ -1139,9 +1030,8 @@
 					type: "item"
 				}
 				{
-					count: 8
 					id: "7636DFD93C1792D9"
-					item: "minecraft:golden_carrot"
+					item: "occultism:iesnium_ingot"
 					type: "item"
 				}
 				{
@@ -1158,44 +1048,8 @@
 				}
 			]
 			title: "Djinni Miner"
-			x: 11.08d
-			y: 3.05d
-		}
-		{
-			dependencies: ["1B5B97B7A4B2A67A"]
-			description: ["Deep ores."]
-			id: "5E98C5A7CB29A9D9"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "3C0B9B4B1E72637D"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 16
-					id: "1D2BF8D93B35B8B4"
-					item: "mysticalagriculture:inferium_essence"
-					type: "item"
-				}
-				{
-					id: "3BBA2EFA5364D0B1"
-					type: "xp"
-					xp: 20
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "1C4EED9E23E376EF"
-					item: "occultism:miner_afrit_deeps"
-					type: "item"
-				}
-			]
-			title: "Afrit Miner"
-			x: 11.08d
-			y: 1.75d
+			x: 10.45d
+			y: 1.8d
 		}
 		{
 			dependencies: ["77FF46A10356D230"]
@@ -1210,9 +1064,9 @@
 					type: "item"
 				}
 				{
-					count: 2
+					count: 8
 					id: "3FC6E98884E3C5C1"
-					item: "minecraft:redstone_block"
+					item: "ae2:sky_stone_block"
 					type: "item"
 				}
 				{
@@ -1229,79 +1083,8 @@
 				}
 			]
 			title: "Iesnium"
-			x: 3.92d
-			y: -0.55d
-		}
-		{
-			dependencies: ["1395287D8036ECB8"]
-			description: ["It sees what you do not."]
-			id: "7A25A48352DD719B"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "527A7E42B19A4B6D"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 4
-					id: "3A667B213B096EE2"
-					item: "minecraft:glowstone"
-					type: "item"
-				}
-				{
-					id: "57EA0F7439E0FB64"
-					type: "xp"
-					xp: 20
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "5320B366F7DE2E7C"
-					item: "occultism:iesnium_pickaxe"
-					type: "item"
-				}
-			]
-			title: "Iesnium Pickaxe"
-			x: 3.92d
-			y: -1.85d
-		}
-		{
-			dependencies: ["3E6DBB46DB87BD4A"]
-			description: ["Take a spirit with you and get its blessing."]
-			id: "396329A390E04171"
-			optional: true
-			rewards: [
-				{
-					count: 2
-					id: "7BEA3749520C8587"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 8
-					id: "1E50A729538FC273"
-					item: "thermal:cinnabar"
-					type: "item"
-				}
-				{
-					id: "3944B04A002CFB2D"
-					type: "xp"
-					xp: 40
-				}
-			]
-			tasks: [
-				{
-					id: "514C66D29486B16B"
-					item: "occultism:familiar_ring"
-					type: "item"
-				}
-			]
-			title: "Familiar Ring"
-			x: 5.83d
-			y: 1.85d
+			x: 3.3d
+			y: -0.6d
 		}
 		{
 			dependencies: [
@@ -1334,14 +1117,13 @@
 			tasks: [
 				{
 					id: "3E2B07C987557073"
-					item: "occultism:spirit_attuned_gem"
-					count: 8L
-					type: "item"
+					type: "checkmark"
+					title: "Chapter complete"
 				}
 			]
 			title: "Summoner"
-			x: 15.28d
-			y: 0.65d
+			x: 14.65d
+			y: 0.6d
 		}
 	]
 	subtitle: ["Chalk, candles and very cheap workers."]

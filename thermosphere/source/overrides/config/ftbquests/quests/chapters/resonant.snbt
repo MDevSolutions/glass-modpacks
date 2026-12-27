@@ -20,9 +20,9 @@
 					type: "item"
 				}
 				{
-					count: 16
+					count: 3
 					id: "5AFF9556B6ED7907"
-					item: "minecraft:experience_bottle"
+					item: "minecraft:iron_nugget"
 					type: "item"
 				}
 				{
@@ -42,12 +42,12 @@
 				}
 			]
 			title: "Enderium"
-			x: -5.4d
-			y: -1.75d
+			x: -4.7d
+			y: 0.65d
 		}
 		{
 			dependencies: ["71969F61910C8F49"]
-			description: ["Cold and heavy."]
+			description: ["Cold and heavy. Press four ingots with a gear die."]
 			id: "753C3D979B965344"
 			rewards: [
 				{
@@ -59,7 +59,7 @@
 				{
 					count: 2
 					id: "3D7B4D6D07709536"
-					item: "minecraft:golden_apple"
+					item: "thermal:enderium_ingot"
 					type: "item"
 				}
 				{
@@ -78,12 +78,12 @@
 				}
 			]
 			title: "Enderium Gears"
-			x: -3.65d
-			y: -1.75d
+			x: -2.95d
+			y: 0.65d
 		}
 		{
 			dependencies: ["753C3D979B965344"]
-			description: ["The top kit of Thermal."]
+			description: ["The top kit of Thermal. Click the machine with it. You can upgrade older machines in place."]
 			id: "37835E10B596BEA8"
 			rewards: [
 				{
@@ -93,9 +93,9 @@
 					type: "item"
 				}
 				{
-					count: 4
+					count: 2
 					id: "57A9AE9CFEFFE70E"
-					item: "minecraft:diamond"
+					item: "bigreactors:ludicrite_ingot"
 					type: "item"
 				}
 				{
@@ -113,8 +113,8 @@
 				}
 			]
 			title: "Resonant Kit"
-			x: -1.9d
-			y: -1.75d
+			x: -1.2d
+			y: 0.65d
 		}
 		{
 			dependencies: ["37835E10B596BEA8"]
@@ -129,9 +129,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 3
 					id: "3F6DD685611A1A44"
-					item: "minecraft:emerald"
+					item: "thermal:enderium_ingot"
 					type: "item"
 				}
 				{
@@ -149,8 +149,8 @@
 				}
 			]
 			title: "Resonant Line"
-			x: -0.15d
-			y: -1.75d
+			x: 0.55d
+			y: 0.65d
 		}
 		{
 			dependencies: ["18D029A63F011132"]
@@ -165,9 +165,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 3
 					id: "779950777B56070C"
-					item: "mysticalagriculture:mystical_fertilizer"
+					item: "thermalendergy:prismalium_ingot"
 					type: "item"
 				}
 				{
@@ -186,44 +186,8 @@
 				}
 			]
 			title: "Enderium Plates"
-			x: -0.15d
-			y: -3.05d
-		}
-		{
-			dependencies: ["37835E10B596BEA8"]
-			description: ["Everything in this line now fits."]
-			id: "19F38848FF2EE6C4"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "7ECD0DBFC1AB2FF8"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					id: "33947377AF9CF2E8"
-					item: "minecraft:netherite_scrap"
-					type: "item"
-				}
-				{
-					id: "50C56FEE03C478CB"
-					type: "xp"
-					xp: 30
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "1E440499D23D33B1"
-					item: "thermal:machine_speed_augment"
-					count: 4L
-					type: "item"
-				}
-			]
-			title: "Three Speeds"
-			x: 0.0d
-			y: -0.55d
+			x: 0.55d
+			y: -0.65d
 		}
 		{
 			dependencies: ["37835E10B596BEA8"]
@@ -238,9 +202,9 @@
 					type: "item"
 				}
 				{
-					count: 16
+					count: 3
 					id: "5AECC95F8E766D47"
-					item: "minecraft:ender_pearl"
+					item: "thermalendergy:prismalium_ingot"
 					type: "item"
 				}
 				{
@@ -258,29 +222,29 @@
 				}
 			]
 			title: "Parallel Three"
-			x: 0.0d
-			y: 0.65d
+			x: 0.7d
+			y: 1.85d
 		}
 		{
 			dependencies: ["37835E10B596BEA8"]
-			description: ["One dynamo, silly numbers."]
-			id: "3563E05937333C6B"
+			description: ["A side path of upgrades that starts where Resonant ends."]
+			id: "740388672558BED2"
 			optional: true
 			rewards: [
 				{
 					count: 1
-					id: "3DE4F943B61875BA"
+					id: "12169E281CD614AF"
 					item: "kubejs:thermo_coin"
 					type: "item"
 				}
 				{
-					count: 2
-					id: "57D69FFF94AB0889"
-					item: "minecraft:echo_shard"
+					count: 3
+					id: "5D785E8508549655"
+					item: "thermalendergy:melodium_ingot"
 					type: "item"
 				}
 				{
-					id: "3B0D9852D296E384"
+					id: "578CACE0BEC319F4"
 					type: "xp"
 					xp: 30
 				}
@@ -288,19 +252,18 @@
 			shape: "circle"
 			tasks: [
 				{
-					id: "5EF2560144DF1492"
-					item: "thermal:dynamo_output_augment"
-					count: 4L
+					id: "35BD8FA5ED67262B"
+					item: "thermalendergy:endergy_upgrade_1"
 					type: "item"
 				}
 			]
-			title: "Dynamo Stack"
-			x: 1.4d
-			y: -0.55d
+			title: "Endergy One"
+			x: 0.7d
+			y: 3.05d
 		}
 		{
 			dependencies: ["37835E10B596BEA8"]
-			description: ["Above resonant."]
+			description: ["Above resonant. It needs endergy one inside the machine first."]
 			id: "58F5181BB9982A18"
 			optional: true
 			rewards: [
@@ -311,9 +274,9 @@
 					type: "item"
 				}
 				{
-					count: 16
+					count: 3
 					id: "35E86E795AC94D8C"
-					item: "minecraft:glowstone"
+					item: "thermalendergy:stellarium_ingot"
 					type: "item"
 				}
 				{
@@ -331,12 +294,12 @@
 				}
 			]
 			title: "Endergy Two"
-			x: 1.4d
-			y: 0.65d
+			x: 2.1d
+			y: 1.85d
 		}
 		{
 			dependencies: ["37835E10B596BEA8"]
-			description: ["Far above resonant."]
+			description: ["Far above resonant. Only machines that already have the second kit take this one."]
 			id: "3761D2003DFF90DF"
 			optional: true
 			rewards: [
@@ -347,9 +310,8 @@
 					type: "item"
 				}
 				{
-					count: 8
 					id: "1CDA9B9603223ECD"
-					item: "minecraft:lapis_block"
+					item: "thermal_extra:abyssal_ingot"
 					type: "item"
 				}
 				{
@@ -367,60 +329,8 @@
 				}
 			]
 			title: "Endergy Three"
-			x: 2.8d
-			y: -0.55d
-		}
-		{
-			dependencies: ["37835E10B596BEA8"]
-			description: ["They break rules. Politely."]
-			id: "5E67B748AA0DA0B4"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "5B1173CEADA0834B"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 16
-					id: "197750922834D6C7"
-					item: "minecraft:experience_bottle"
-					type: "item"
-				}
-				{
-					id: "55F812037212F8AD"
-					type: "xp"
-					xp: 30
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "36985B2820F1024D"
-					item: {
-						Count: 1b
-						id: "itemfilters:or"
-						tag: {
-							items: [
-								{
-									Count: 1b
-									id: "thermalendergy:energy_nullifier_augment"
-								}
-								{
-									Count: 1b
-									id: "thermalendergy:dynamo_fuel_nullifier_augment"
-								}
-							]
-						}
-					}
-					title: "Any of These"
-					type: "item"
-				}
-			]
-			title: "Null Augments"
-			x: 2.8d
-			y: 0.65d
+			x: 2.1d
+			y: 3.05d
 		}
 		{
 			dependencies: ["71969F61910C8F49"]
@@ -435,9 +345,8 @@
 					type: "item"
 				}
 				{
-					count: 2
 					id: "7E2A5BB60A872145"
-					item: "minecraft:golden_apple"
+					item: "thermal_extra:abyssal_ingot"
 					type: "item"
 				}
 				{
@@ -454,12 +363,12 @@
 				}
 			]
 			title: "Dragonsteel"
-			x: -3.5d
-			y: -4.15d
+			x: -2.8d
+			y: -1.75d
 		}
 		{
 			dependencies: ["77F1B9286B3F3953"]
-			description: ["The end of that line."]
+			description: ["The end of that line. The best coil material of the alloy smelter line."]
 			id: "3F9D3AA872E9564B"
 			optional: true
 			rewards: [
@@ -470,9 +379,9 @@
 					type: "item"
 				}
 				{
-					count: 4
+					count: 2
 					id: "3BC050F7C8E2F9EC"
-					item: "minecraft:diamond"
+					item: "thermal:obsidian_glass"
 					type: "item"
 				}
 				{
@@ -489,12 +398,12 @@
 				}
 			]
 			title: "Abyssal"
-			x: -1.75d
-			y: -4.15d
+			x: -1.05d
+			y: -1.75d
 		}
 		{
 			dependencies: ["3F9D3AA872E9564B"]
-			description: ["Bigger than you need."]
+			description: ["Bigger than you need. It goes into energy cells and machines alike."]
 			id: "13F086A41BC41A67"
 			optional: true
 			rewards: [
@@ -505,9 +414,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 2
 					id: "5AA88607AFF769B8"
-					item: "minecraft:emerald"
+					item: "thermal:obsidian_glass"
 					type: "item"
 				}
 				{
@@ -525,8 +434,8 @@
 				}
 			]
 			title: "Dragonsteel Coil"
-			x: -1.75d
-			y: -5.45d
+			x: -1.05d
+			y: -3.05d
 		}
 		{
 			dependencies: ["3F9D3AA872E9564B"]
@@ -541,9 +450,8 @@
 					type: "item"
 				}
 				{
-					count: 8
 					id: "17E4726EBFE76A7F"
-					item: "mysticalagriculture:mystical_fertilizer"
+					item: "thermal:enderium_gear"
 					type: "item"
 				}
 				{
@@ -561,12 +469,12 @@
 				}
 			]
 			title: "Advanced Refinery"
-			x: -1.75d
-			y: -2.85d
+			x: -1.05d
+			y: -0.45d
 		}
 		{
 			dependencies: ["3F9D3AA872E9564B"]
-			description: ["Builds complicated parts."]
+			description: ["Builds complicated parts. Late Thermal Extra recipes ask for it."]
 			id: "73B859A9572C349A"
 			optional: true
 			rewards: [
@@ -578,7 +486,7 @@
 				}
 				{
 					id: "7EE135F93972C22A"
-					item: "minecraft:netherite_scrap"
+					item: "bigreactors:ludicrite_ingot"
 					type: "item"
 				}
 				{
@@ -596,263 +504,48 @@
 				}
 			]
 			title: "Component Assembly"
-			x: -0.5d
-			y: -5.45d
+			x: 0.2d
+			y: -3.05d
 		}
 		{
 			dependencies: ["71969F61910C8F49"]
-			description: ["You need these before the next one."]
-			id: "7F12A8EC9195E83D"
+			description: ["The strangest metal of Extreme Reactors, and the best turbine coil there is. The core wants four."]
+			id: "7E8B83F6A92A55FB"
 			rewards: [
 				{
 					count: 3
-					id: "707B2854E1B60711"
+					id: "5FEEAE5CF40B6AA5"
 					item: "kubejs:thermo_coin"
 					type: "item"
 				}
 				{
 					count: 16
-					id: "7669EADEF021DBCB"
-					item: "minecraft:ender_pearl"
-					type: "item"
-				}
-				{
-					id: "3D3BC358F09DA9CF"
-					type: "xp"
-					xp: 60
-				}
-			]
-			size: 1.25d
-			tasks: [
-				{
-					id: "5F476DDFA1A8A4A3"
-					item: "powah:crystal_spirited"
-					count: 4L
-					type: "item"
-				}
-			]
-			title: "Spirited Crystal"
-			x: -3.5d
-			y: 3.05d
-		}
-		{
-			dependencies: ["7F12A8EC9195E83D"]
-			description: ["A nether star, redstone and a very large bill from the energizing orb."]
-			id: "11818A00A290B853"
-			rewards: [
-				{
-					count: 3
-					id: "7F07715FCC7CD1EB"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 2
-					id: "399506AD37ADB1AB"
-					item: "minecraft:echo_shard"
-					type: "item"
-				}
-				{
-					id: "777C1BCAD7A4B723"
-					type: "xp"
-					xp: 60
-				}
-			]
-			size: 1.25d
-			tasks: [
-				{
-					id: "74A9E7327E41B4E6"
-					item: "powah:crystal_nitro"
-					count: 4L
-					type: "item"
-				}
-			]
-			title: "Nitro Crystal"
-			x: -1.75d
-			y: 3.05d
-		}
-		{
-			dependencies: ["11818A00A290B853"]
-			description: ["Shortens that bill."]
-			id: "1039658571C9A7A1"
-			optional: true
-			rewards: [
-				{
-					count: 2
-					id: "1FC483F0A97E6567"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 16
-					id: "3A9A2A31774CB4BF"
-					item: "minecraft:glowstone"
-					type: "item"
-				}
-				{
-					id: "5A4C730F8C975870"
-					type: "xp"
-					xp: 60
-				}
-			]
-			tasks: [
-				{
-					id: "1FD49F5A50EC6EC4"
-					item: "powah:energizing_rod_nitro"
-					type: "item"
-				}
-			]
-			title: "Nitro Rods"
-			x: 0.0d
-			y: 3.05d
-		}
-		{
-			dependencies: ["1039658571C9A7A1"]
-			description: ["Holds more than everything you built in Act II."]
-			id: "1F9DE2F8EB8E421D"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "517AB8808CEB97C0"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 8
-					id: "1A6898996AFC0A80"
-					item: "minecraft:lapis_block"
-					type: "item"
-				}
-				{
-					id: "140486AEC1197A16"
-					type: "xp"
-					xp: 30
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "358A83C8402BE002"
-					item: "powah:energy_cell_nitro"
-					type: "item"
-				}
-			]
-			title: "Nitro Cell"
-			x: 0.0d
-			y: 1.75d
-		}
-		{
-			dependencies: ["1039658571C9A7A1"]
-			description: ["Nobody needs thirty-six of them. Nobody."]
-			id: "5C047FC156E5220B"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "331101549C06DFE7"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 16
-					id: "54BF5E04B576A77D"
+					id: "5AB3D4FEE23B5E00"
 					item: "minecraft:experience_bottle"
 					type: "item"
 				}
 				{
-					id: "314969DCCC3CC8D1"
+					id: "73911135FDEA67DC"
 					type: "xp"
-					xp: 30
+					xp: 60
 				}
 			]
-			shape: "circle"
+			size: 1.25d
 			tasks: [
 				{
-					id: "3FD8882011670F8B"
-					item: "powah:reactor_nitro"
+					id: "7528DC800A4CAB1A"
+					item: "bigreactors:ludicrite_ingot"
+					count: 4L
 					type: "item"
 				}
 			]
-			title: "Nitro Reactor"
-			x: 0.0d
-			y: 4.35d
-		}
-		{
-			dependencies: ["1039658571C9A7A1"]
-			description: ["A star on your roof."]
-			id: "7A4D9C2C3C62A2C4"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "1711F918CF46EA8B"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 2
-					id: "1F74204966A3AE7F"
-					item: "minecraft:golden_apple"
-					type: "item"
-				}
-				{
-					id: "1D291D55520E96C5"
-					type: "xp"
-					xp: 30
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "14FDE9B095EC6CB1"
-					item: "powah:solar_panel_nitro"
-					type: "item"
-				}
-			]
-			title: "Nitro Solar"
-			x: 1.25d
-			y: 1.75d
-		}
-		{
-			dependencies: ["37835E10B596BEA8"]
-			description: ["Upgrade it with a resonant kit as well."]
-			id: "35C489835C0D51D7"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "5180F8EBB0836352"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 4
-					id: "34EAA5450D087FCB"
-					item: "minecraft:diamond"
-					type: "item"
-				}
-				{
-					id: "1920DEC76A5C553A"
-					type: "xp"
-					xp: 30
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "7AA574C7713F33E0"
-					item: "thermal:flux_capacitor"
-					type: "item"
-				}
-			]
-			title: "Capacitor"
-			x: 0.0d
-			y: -4.15d
+			title: "Ludicrite"
+			x: -2.8d
+			y: 1.85d
 		}
 		{
 			dependencies: [
-				"11818A00A290B853"
+				"7E8B83F6A92A55FB"
 				"327D466C2E9D4625"
 				"7A5A07C4B072DAB4"
 				"1D2EE9628881EFA4"
@@ -883,8 +576,8 @@
 				}
 			]
 			title: "Pick a Path"
-			x: 0.15d
-			y: 5.45d
+			x: -0.9d
+			y: 1.85d
 		}
 		{
 			dependencies: [
@@ -935,8 +628,8 @@
 				}
 			]
 			title: "Synthesis Core"
-			x: 5.4d
-			y: 0.65d
+			x: 4.7d
+			y: 1.05d
 		}
 	]
 	subtitle: ["The top of Thermal, and one more core."]

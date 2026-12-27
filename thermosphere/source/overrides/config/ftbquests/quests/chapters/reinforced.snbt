@@ -20,9 +20,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 16
 					id: "1F531DA36DA29CC0"
-					item: "minecraft:slime_ball"
+					item: "thermal:signalum_nugget"
 					type: "item"
 				}
 				{
@@ -43,11 +43,11 @@
 			]
 			title: "Reinforced Kit"
 			x: -7.25d
-			y: 0.0d
+			y: -0.65d
 		}
 		{
 			dependencies: ["3B1AA6F225664BF3"]
-			description: ["Pipe liquid redstone into a smelter line and let it run."]
+			description: ["A production order: two stacks. Pipe liquid redstone into a smelter line and let it run."]
 			id: "372B0AC86EAD6F61"
 			rewards: [
 				{
@@ -59,7 +59,7 @@
 				{
 					count: 2
 					id: "5EB255FF4261B12D"
-					item: "minecraft:lapis_block"
+					item: "minecraft:iron_nugget"
 					type: "item"
 				}
 				{
@@ -73,17 +73,17 @@
 				{
 					id: "10583289F02E1315"
 					item: "thermal:signalum_ingot"
-					count: 16L
+					count: 128L
 					type: "item"
 				}
 			]
 			title: "Signalum in Bulk"
 			x: -5.5d
-			y: 0.0d
+			y: -0.65d
 		}
 		{
 			dependencies: ["372B0AC86EAD6F61"]
-			description: ["They hum."]
+			description: ["They hum. Press four ingots with a gear die."]
 			id: "529E71014180C87C"
 			rewards: [
 				{
@@ -93,9 +93,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 6
 					id: "1E2875D847F0DB1E"
-					item: "ae2:certus_quartz_crystal"
+					item: "thermal:lumium_ingot"
 					type: "item"
 				}
 				{
@@ -115,11 +115,11 @@
 			]
 			title: "Signalum Gears"
 			x: -3.75d
-			y: 0.0d
+			y: -0.65d
 		}
 		{
 			dependencies: ["529E71014180C87C"]
-			description: ["They glow."]
+			description: ["They glow. Press four ingots with a gear die."]
 			id: "333E2DE733D4B1EE"
 			rewards: [
 				{
@@ -129,9 +129,9 @@
 					type: "item"
 				}
 				{
-					count: 4
+					count: 6
 					id: "120F6E207309692B"
-					item: "minecraft:ender_pearl"
+					item: "thermal:signalum_ingot"
 					type: "item"
 				}
 				{
@@ -151,11 +151,11 @@
 			]
 			title: "Lumium Gears"
 			x: -2.0d
-			y: 0.0d
+			y: -0.65d
 		}
 		{
 			dependencies: ["333E2DE733D4B1EE"]
-			description: ["For cables, coils and armour."]
+			description: ["For cables, coils and armour. One ingot per plate in the press, no die needed."]
 			id: "7BF4A407AA03DEC6"
 			rewards: [
 				{
@@ -167,7 +167,7 @@
 				{
 					count: 6
 					id: "1885E41272780F44"
-					item: "minecraft:experience_bottle"
+					item: "thermal:signalum_gear"
 					type: "item"
 				}
 				{
@@ -193,7 +193,7 @@
 			]
 			title: "Heavy Plates"
 			x: -0.25d
-			y: 0.0d
+			y: -0.65d
 		}
 		{
 			dependencies: ["7BF4A407AA03DEC6"]
@@ -209,7 +209,7 @@
 				{
 					count: 8
 					id: "5AC7150A2E458D0E"
-					item: "minecraft:golden_carrot"
+					item: "minecraft:slime_ball"
 					type: "item"
 				}
 				{
@@ -229,85 +229,11 @@
 			]
 			title: "Reinforced Line"
 			x: 1.5d
-			y: 0.0d
+			y: -0.65d
 		}
 		{
 			dependencies: ["3B1AA6F225664BF3"]
-			description: ["They stack. So does the power bill."]
-			id: "34F20D0EAD66D704"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "7F4403CB1D71DF1C"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 16
-					id: "5E0229E92DCECB49"
-					item: "mysticalagriculture:inferium_essence"
-					type: "item"
-				}
-				{
-					id: "19E4671EDB53D291"
-					type: "xp"
-					xp: 20
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "530F57ECAE44DEDF"
-					item: "thermal:machine_speed_augment"
-					count: 2L
-					type: "item"
-				}
-			]
-			title: "Two Speeds"
-			x: -5.35d
-			y: 1.2d
-		}
-		{
-			dependencies: ["3B1AA6F225664BF3"]
-			description: ["Pulverizers love this."]
-			id: "76ADA0A750EDB1CC"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "7FDC20BCA8425BD1"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 2
-					id: "3A7FB02C67D8F86A"
-					item: "minecraft:redstone_block"
-					type: "item"
-				}
-				{
-					id: "3FA67D24751CF11B"
-					type: "xp"
-					xp: 20
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "1DA3345B1CBE3ABE"
-					item: "thermal:machine_output_augment"
-					count: 2L
-					type: "item"
-				}
-			]
-			title: "Two Outputs"
-			x: -5.35d
-			y: 2.4d
-		}
-		{
-			dependencies: ["3B1AA6F225664BF3"]
-			description: ["More items for every operation."]
+			description: ["More items for every operation. It costs more power per tick, so check the grid first."]
 			id: "767E84134095B550"
 			optional: true
 			rewards: [
@@ -318,9 +244,8 @@
 					type: "item"
 				}
 				{
-					count: 4
 					id: "7AF5948E107C4B4E"
-					item: "minecraft:glowstone"
+					item: "thermal_extra:soul_infused_ingot"
 					type: "item"
 				}
 				{
@@ -338,116 +263,8 @@
 				}
 			]
 			title: "Parallel Two"
-			x: -3.95d
-			y: 1.2d
-		}
-		{
-			dependencies: ["3B1AA6F225664BF3"]
-			description: ["A side path of upgrades that ends far above resonant."]
-			id: "727626E3E99590AF"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "7D737BF3C18EE71A"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 8
-					id: "3CEDABBABFF3BFA5"
-					item: "thermal:cinnabar"
-					type: "item"
-				}
-				{
-					id: "135EEE66B37E695F"
-					type: "xp"
-					xp: 20
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "7C563E02785ABA07"
-					item: "thermalendergy:endergy_upgrade_1"
-					type: "item"
-				}
-			]
-			title: "Endergy Kit"
-			x: -3.95d
-			y: 2.4d
-		}
-		{
-			dependencies: ["3B1AA6F225664BF3"]
-			description: ["The heart of the endergy path."]
-			id: "3254E491C8860DF1"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "585789A05A3A6ECF"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 2
-					id: "5946AED4AFB65B03"
-					item: "minecraft:blaze_rod"
-					type: "item"
-				}
-				{
-					id: "5622558D565C2B45"
-					type: "xp"
-					xp: 20
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "11B36FA96925EF2C"
-					item: "thermalendergy:vibrating_core"
-					type: "item"
-				}
-			]
-			title: "Vibrating Core"
-			x: -2.55d
-			y: 1.2d
-		}
-		{
-			dependencies: ["3B1AA6F225664BF3"]
-			description: ["Devices reach further."]
-			id: "135CE661D644E4AD"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "1E864748736C66FD"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 32
-					id: "7E7B35B691C8C3DB"
-					item: "minecraft:quartz"
-					type: "item"
-				}
-				{
-					id: "3BA6550B6FCD3FE2"
-					type: "xp"
-					xp: 20
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "111A66788F329B0E"
-					item: "thermal:area_radius_augment"
-					type: "item"
-				}
-			]
-			title: "Range Augment"
-			x: -2.55d
-			y: 2.4d
+			x: -5.35d
+			y: 0.55d
 		}
 		{
 			dependencies: ["372B0AC86EAD6F61"]
@@ -462,9 +279,8 @@
 					type: "item"
 				}
 				{
-					count: 8
 					id: "70D26E6AA3838C1F"
-					item: "ae2:sky_stone_block"
+					item: "thermal_extra:shellite_ingot"
 					type: "item"
 				}
 				{
@@ -483,11 +299,11 @@
 			]
 			title: "Soul Infused Metal"
 			x: -3.6d
-			y: -1.2d
+			y: -1.85d
 		}
 		{
 			dependencies: ["319B43694C6FA797"]
-			description: ["The second. Shells were harmed."]
+			description: ["The second. Shells were harmed. The alloy smelter makes it. JEI shows the exact mix."]
 			id: "3EAB957264C8AC3C"
 			optional: true
 			rewards: [
@@ -498,9 +314,8 @@
 					type: "item"
 				}
 				{
-					count: 2
 					id: "5AEF384046D1EB9E"
-					item: "mysticalagriculture:mystical_fertilizer"
+					item: "thermal_extra:twinite_ingot"
 					type: "item"
 				}
 				{
@@ -519,11 +334,11 @@
 			]
 			title: "Shellite"
 			x: -1.85d
-			y: -1.2d
+			y: -1.85d
 		}
 		{
 			dependencies: ["3EAB957264C8AC3C"]
-			description: ["The third. It wants both."]
+			description: ["The third. It wants both. One more alloy and you are ready for enderium gear."]
 			id: "70B83EB5E128ABB8"
 			optional: true
 			rewards: [
@@ -534,9 +349,8 @@
 					type: "item"
 				}
 				{
-					count: 8
 					id: "76D331381DDA2333"
-					item: "minecraft:slime_ball"
+					item: "redstone_arsenal:flux_ingot"
 					type: "item"
 				}
 				{
@@ -555,43 +369,7 @@
 			]
 			title: "Twinite"
 			x: -0.1d
-			y: -1.2d
-		}
-		{
-			dependencies: ["70B83EB5E128ABB8"]
-			description: ["Every alloy comes with its own augments."]
-			id: "34DC358737B93870"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "7946452705FAA162"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 2
-					id: "5BD55F08A6CEC848"
-					item: "minecraft:lapis_block"
-					type: "item"
-				}
-				{
-					id: "12706BCFE83D7E01"
-					type: "xp"
-					xp: 20
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "7EE2C4F1C39D0AEC"
-					item: "thermal_extra:soul_infused_rf_coil_augment"
-					type: "item"
-				}
-			]
-			title: "Soul Coil"
-			x: -0.1d
-			y: -2.5d
+			y: -1.85d
 		}
 		{
 			dependencies: ["7BF4A407AA03DEC6"]
@@ -608,7 +386,7 @@
 				{
 					count: 8
 					id: "798FD49EAAF3B50F"
-					item: "ae2:certus_quartz_crystal"
+					item: "minecraft:redstone"
 					type: "item"
 				}
 				{
@@ -627,7 +405,7 @@
 			]
 			title: "Flux-Infused Metal"
 			x: 1.65d
-			y: 1.2d
+			y: 0.55d
 		}
 		{
 			dependencies: ["320EDB346CEABEB5"]
@@ -642,9 +420,9 @@
 					type: "item"
 				}
 				{
-					count: 4
+					count: 3
 					id: "583BE83D53EB6DC6"
-					item: "minecraft:ender_pearl"
+					item: "redstone_arsenal:flux_ingot"
 					type: "item"
 				}
 				{
@@ -663,7 +441,7 @@
 			]
 			title: "Flux Crystal"
 			x: 3.4d
-			y: 1.2d
+			y: 0.55d
 		}
 		{
 			dependencies: ["3B8426CEC5FA7D9B"]
@@ -678,9 +456,9 @@
 					type: "item"
 				}
 				{
-					count: 6
+					count: 2
 					id: "7E5FEA9DDF3C0AF5"
-					item: "minecraft:experience_bottle"
+					item: "redstone_arsenal:flux_ingot"
 					type: "item"
 				}
 				{
@@ -715,7 +493,7 @@
 			]
 			title: "Fluxed Pickaxe"
 			x: 3.4d
-			y: -0.1d
+			y: -0.75d
 		}
 		{
 			dependencies: ["3B8426CEC5FA7D9B"]
@@ -730,9 +508,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 3
 					id: "37C2DB7670549272"
-					item: "minecraft:golden_carrot"
+					item: "redstone_arsenal:flux_plating"
 					type: "item"
 				}
 				{
@@ -751,7 +529,7 @@
 			]
 			title: "Fluxed Sword"
 			x: 3.4d
-			y: 2.5d
+			y: 1.85d
 		}
 		{
 			dependencies: ["3B8426CEC5FA7D9B"]
@@ -766,9 +544,9 @@
 					type: "item"
 				}
 				{
-					count: 16
+					count: 3
 					id: "51DBEBCACE7E7ACC"
-					item: "mysticalagriculture:inferium_essence"
+					item: "minecraft:diamond"
 					type: "item"
 				}
 				{
@@ -811,43 +589,7 @@
 			]
 			title: "Fluxed Armour"
 			x: 4.65d
-			y: -0.1d
-		}
-		{
-			dependencies: ["3B8426CEC5FA7D9B"]
-			description: ["Fly on electricity."]
-			id: "5FBE3A7672688C9A"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "34793B80BCC6B9B2"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 2
-					id: "5768B21289461A42"
-					item: "minecraft:redstone_block"
-					type: "item"
-				}
-				{
-					id: "375AD6FB3EDC33FE"
-					type: "xp"
-					xp: 20
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "549241E50CCF5432"
-					item: "redstone_arsenal:flux_elytra"
-					type: "item"
-				}
-			]
-			title: "Fluxed Elytra"
-			x: 4.65d
-			y: 2.5d
+			y: -0.75d
 		}
 		{
 			dependencies: ["3B1AA6F225664BF3"]
@@ -862,9 +604,9 @@
 					type: "item"
 				}
 				{
-					count: 4
+					count: 2
 					id: "7086FBB31CFD1EEB"
-					item: "minecraft:glowstone"
+					item: "minecraft:lapis_block"
 					type: "item"
 				}
 				{
@@ -883,78 +625,7 @@
 			]
 			title: "Diamond Upgrades"
 			x: -5.35d
-			y: -2.4d
-		}
-		{
-			dependencies: ["7F05F9A7FFD96E93"]
-			description: ["Metal by the chest, not by the stack."]
-			id: "322245F2F36F9A18"
-			optional: true
-			rewards: [
-				{
-					count: 2
-					id: "3CD90A81D2A55F44"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 8
-					id: "1DEDD3A292BD2B8B"
-					item: "thermal:cinnabar"
-					type: "item"
-				}
-				{
-					id: "5D54B7E7AF5EA1DE"
-					type: "xp"
-					xp: 40
-				}
-			]
-			tasks: [
-				{
-					id: "5F28247129A10331"
-					item: "exmachinis:flux_sieve"
-					count: 3L
-					type: "item"
-				}
-			]
-			title: "Three Flux Sieves"
-			x: -3.6d
-			y: -2.4d
-		}
-		{
-			dependencies: ["322245F2F36F9A18"]
-			description: ["The last word in sifting."]
-			id: "1137D95685837845"
-			optional: true
-			rewards: [
-				{
-					count: 2
-					id: "3CF15D2E054CBFC8"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 2
-					id: "39F80C8A3350CCD7"
-					item: "minecraft:blaze_rod"
-					type: "item"
-				}
-				{
-					id: "12467002970A2355"
-					type: "xp"
-					xp: 40
-				}
-			]
-			tasks: [
-				{
-					id: "5DB351C71972B78C"
-					item: "exmachinis:netherite_upgrade"
-					type: "item"
-				}
-			]
-			title: "Netherite Upgrade"
-			x: -1.85d
-			y: -2.4d
+			y: -1.85d
 		}
 		{
 			dependencies: [
@@ -990,26 +661,13 @@
 			tasks: [
 				{
 					id: "37DDBC98C095A889"
-					item: "thermal:upgrade_augment_2"
-					count: 4L
-					type: "item"
-				}
-				{
-					id: "7AF20E10CC640315"
-					item: "thermal:signalum_ingot"
-					count: 16L
-					type: "item"
-				}
-				{
-					id: "73421D5BEEC134FF"
-					item: "thermal:lumium_ingot"
-					count: 8L
-					type: "item"
+					type: "checkmark"
+					title: "Chapter complete"
 				}
 			]
 			title: "Well Armed"
 			x: 7.25d
-			y: 0.0d
+			y: -0.65d
 		}
 	]
 	subtitle: ["The same machines, twice as good."]

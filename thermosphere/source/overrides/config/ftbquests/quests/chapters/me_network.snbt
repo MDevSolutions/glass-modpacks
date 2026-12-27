@@ -20,9 +20,8 @@
 					type: "item"
 				}
 				{
-					count: 8
 					id: "13DC4AB4957C58EA"
-					item: "thermal:cinnabar"
+					item: "ae2:cable_energy_acceptor"
 					type: "item"
 				}
 				{
@@ -42,12 +41,18 @@
 				}
 			]
 			title: "Glass Cable"
-			x: -11.88d
-			y: -0.6d
+			x: -11.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["78D18B773D40B6FB"]
-			description: ["Feed it flux, it feeds the network."]
+			description: [
+				"Feed it flux, it feeds the network."
+				""
+				"&6How it works&r"
+				"The smallest network: energy acceptor, drive with a cell, terminal. They only have to touch each other or a cable."
+				"Give the acceptor power from any flux cable."
+			]
 			id: "353269361AF2CE03"
 			rewards: [
 				{
@@ -57,9 +62,8 @@
 					type: "item"
 				}
 				{
-					count: 2
 					id: "77D447FAC1C5C01B"
-					item: "minecraft:blaze_rod"
+					item: "ae2:engineering_processor"
 					type: "item"
 				}
 				{
@@ -77,12 +81,12 @@
 				}
 			]
 			title: "Energy Acceptor"
-			x: -10.12d
-			y: -0.6d
+			x: -9.25d
+			y: 0.0d
 		}
 		{
 			dependencies: ["353269361AF2CE03"]
-			description: ["Ten slots for ten cells."]
+			description: ["Ten slots for ten cells. It uses one channel, no matter how many cells are inside."]
 			id: "3F1DF14BC27653AD"
 			rewards: [
 				{
@@ -92,9 +96,8 @@
 					type: "item"
 				}
 				{
-					count: 32
 					id: "16F5AD6DC49588C9"
-					item: "minecraft:quartz"
+					item: "ae2:logic_processor"
 					type: "item"
 				}
 				{
@@ -112,8 +115,8 @@
 				}
 			]
 			title: "ME Drive"
-			x: -8.38d
-			y: -0.6d
+			x: -7.5d
+			y: 0.0d
 		}
 		{
 			dependencies: ["3F1DF14BC27653AD"]
@@ -127,9 +130,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 5
 					id: "5341551DFF017CDC"
-					item: "ae2:sky_stone_block"
+					item: "minecraft:redstone"
 					type: "item"
 				}
 				{
@@ -147,12 +150,12 @@
 				}
 			]
 			title: "Terminal"
-			x: -6.62d
-			y: -0.6d
+			x: -5.75d
+			y: 0.0d
 		}
 		{
 			dependencies: ["30A26DD9023D047B"]
-			description: ["The shell of a cell."]
+			description: ["The shell of a cell. Housing and component go together by hand, and come apart when the cell is empty."]
 			id: "545A3EE83424FF05"
 			rewards: [
 				{
@@ -162,9 +165,8 @@
 					type: "item"
 				}
 				{
-					count: 2
 					id: "70857B0E344F962A"
-					item: "mysticalagriculture:mystical_fertilizer"
+					item: "ae2:cell_component_1k"
 					type: "item"
 				}
 				{
@@ -183,12 +185,17 @@
 				}
 			]
 			title: "Cell Housing"
-			x: -4.88d
-			y: -0.6d
+			x: -4.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["545A3EE83424FF05"]
-			description: ["Sixty-three types of things. Types matter more than size."]
+			description: [
+				"Sixty-three types of things. Types matter more than size."
+				""
+				"&6How it works&r"
+				"A cell has two limits: bytes and 63 types. A cell with 63 different tools is full, even if it is nearly empty. Keep bulk items in drawers and connect them with a storage bus."
+			]
 			id: "340764D0FE2BDFAC"
 			rewards: [
 				{
@@ -198,9 +205,8 @@
 					type: "item"
 				}
 				{
-					count: 8
 					id: "74A2384647CA9B90"
-					item: "minecraft:slime_ball"
+					item: "ae2:calculation_processor"
 					type: "item"
 				}
 				{
@@ -218,8 +224,8 @@
 				}
 			]
 			title: "1k Cell"
-			x: -3.12d
-			y: -0.6d
+			x: -2.25d
+			y: 0.0d
 		}
 		{
 			dependencies: ["340764D0FE2BDFAC"]
@@ -233,9 +239,9 @@
 					type: "item"
 				}
 				{
-					count: 2
+					count: 8
 					id: "7BC780DA73B47A68"
-					item: "minecraft:lapis_block"
+					item: "thermal:cinnabar"
 					type: "item"
 				}
 				{
@@ -253,8 +259,8 @@
 				}
 			]
 			title: "Crafting Terminal"
-			x: -1.38d
-			y: -0.6d
+			x: -0.5d
+			y: 0.0d
 		}
 		{
 			dependencies: ["340764D0FE2BDFAC"]
@@ -269,9 +275,8 @@
 					type: "item"
 				}
 				{
-					count: 8
 					id: "19D04EBDCAE13D51"
-					item: "ae2:certus_quartz_crystal"
+					item: "ae2:cell_component_16k"
 					type: "item"
 				}
 				{
@@ -288,12 +293,12 @@
 				}
 			]
 			title: "4k Cell"
-			x: -1.22d
-			y: 0.6d
+			x: -0.35d
+			y: 1.2d
 		}
 		{
 			dependencies: ["75EEFA400988931E"]
-			description: ["A respectable amount of stuff."]
+			description: ["A respectable amount of stuff. Every cell holds at most 63 different items. Use many small cells for clutter."]
 			id: "3BAC4F82793DB120"
 			optional: true
 			rewards: [
@@ -304,9 +309,8 @@
 					type: "item"
 				}
 				{
-					count: 4
 					id: "5333C105759B4B27"
-					item: "minecraft:ender_pearl"
+					item: "ae2:cell_component_64k"
 					type: "item"
 				}
 				{
@@ -323,12 +327,12 @@
 				}
 			]
 			title: "16k Cell"
-			x: 0.53d
-			y: 0.6d
+			x: 1.4d
+			y: 1.2d
 		}
 		{
 			dependencies: ["3BAC4F82793DB120"]
-			description: ["For when the cobblestone wins."]
+			description: ["For when the cobblestone wins. Use a Cell Workbench to limit it to one item, and give it a high priority."]
 			id: "796F111FDEF4D713"
 			optional: true
 			rewards: [
@@ -339,9 +343,8 @@
 					type: "item"
 				}
 				{
-					count: 6
 					id: "538B38E388729B44"
-					item: "minecraft:experience_bottle"
+					item: "ae2:calculation_processor"
 					type: "item"
 				}
 				{
@@ -358,46 +361,11 @@
 				}
 			]
 			title: "64k Cell"
-			x: 2.28d
-			y: 0.6d
+			x: 3.15d
+			y: 1.2d
 		}
 		{
 			dependencies: ["796F111FDEF4D713"]
-			description: ["You are allowed to stop now."]
-			id: "3DD757E4C9E93284"
-			optional: true
-			rewards: [
-				{
-					count: 2
-					id: "33E0FA8A17D4312C"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 8
-					id: "515218F42551992C"
-					item: "minecraft:golden_carrot"
-					type: "item"
-				}
-				{
-					id: "7E4B200EF188EFF0"
-					type: "xp"
-					xp: 40
-				}
-			]
-			tasks: [
-				{
-					id: "346A0E169685635B"
-					item: "ae2:item_storage_cell_256k"
-					type: "item"
-				}
-			]
-			title: "256k Cell"
-			x: 4.03d
-			y: 0.6d
-		}
-		{
-			dependencies: ["3DD757E4C9E93284"]
 			description: ["Tell a cell what it may hold."]
 			id: "760B2584D9012391"
 			optional: true
@@ -409,9 +377,8 @@
 					type: "item"
 				}
 				{
-					count: 16
 					id: "1884CA5BDD21481C"
-					item: "mysticalagriculture:inferium_essence"
+					item: "ae2:cell_component_1k"
 					type: "item"
 				}
 				{
@@ -428,8 +395,8 @@
 				}
 			]
 			title: "Cell Workbench"
-			x: 5.77d
-			y: 0.6d
+			x: 4.9d
+			y: 1.2d
 		}
 		{
 			dependencies: ["760B2584D9012391"]
@@ -444,9 +411,8 @@
 					type: "item"
 				}
 				{
-					count: 2
 					id: "73DEA984FA37D2B7"
-					item: "minecraft:redstone_block"
+					item: "ae2:cell_component_1k"
 					type: "item"
 				}
 				{
@@ -480,12 +446,12 @@
 				}
 			]
 			title: "Cell Cards"
-			x: 5.77d
-			y: -0.7d
+			x: 4.9d
+			y: -0.1d
 		}
 		{
 			dependencies: ["760B2584D9012391"]
-			description: ["Your tanks can go too."]
+			description: ["Your tanks can go too. Fluids show up in the same terminal as items."]
 			id: "5B111B660E430AFC"
 			optional: true
 			rewards: [
@@ -496,9 +462,8 @@
 					type: "item"
 				}
 				{
-					count: 4
 					id: "3CFF09F63FC85F7F"
-					item: "minecraft:glowstone"
+					item: "ae2:logic_processor"
 					type: "item"
 				}
 				{
@@ -515,8 +480,8 @@
 				}
 			]
 			title: "Fluid Cells"
-			x: 7.52d
-			y: 0.6d
+			x: 6.65d
+			y: 1.2d
 		}
 		{
 			dependencies: ["5B111B660E430AFC"]
@@ -531,9 +496,8 @@
 					type: "item"
 				}
 				{
-					count: 8
 					id: "58925F5F3DEB3BE5"
-					item: "thermal:cinnabar"
+					item: "ae2:engineering_processor"
 					type: "item"
 				}
 				{
@@ -550,12 +514,12 @@
 				}
 			]
 			title: "IO Port"
-			x: 9.27d
-			y: 0.6d
+			x: 8.4d
+			y: 1.2d
 		}
 		{
 			dependencies: ["3F1DF14BC27653AD"]
-			description: ["Thirty-two channels on every side."]
+			description: ["Thirty-two channels on every side. Look at one that has power."]
 			id: "5B6A5075B2B6B08C"
 			rewards: [
 				{
@@ -565,9 +529,9 @@
 					type: "item"
 				}
 				{
-					count: 2
+					count: 3
 					id: "76C4F7053EC87A21"
-					item: "minecraft:blaze_rod"
+					item: "ae2:fluix_covered_cable"
 					type: "item"
 				}
 				{
@@ -579,18 +543,30 @@
 			size: 1.25d
 			tasks: [
 				{
-					id: "526375BADC5A4446"
-					item: "ae2:controller"
-					type: "item"
+					id: "39524502F1E07F86"
+					icon: "ae2:controller"
+					observe_type: 2
+					timer: 0L
+					title: "Look at: ME Controller"
+					to_observe: "ae2:controller[state=online]"
+					type: "observation"
 				}
 			]
 			title: "ME Controller"
-			x: -6.47d
-			y: -3.0d
+			x: -5.6d
+			y: -1.2d
 		}
 		{
 			dependencies: ["5B6A5075B2B6B08C"]
-			description: ["Each device uses one. Smart cable shows how many are taken."]
+			description: [
+				"Each device uses one. Smart cable shows how many are taken."
+				""
+				"&6How it works&r"
+				"Each bus, terminal, drive and provider uses one channel."
+				"Without a controller: 8 channels in the whole network."
+				"Normal cable: 8. Dense cable: 32. Each side of a controller: 32."
+				"If a device goes dark, count the channels on its cable first."
+			]
 			id: "3AEA310D3018C177"
 			optional: true
 			rewards: [
@@ -601,9 +577,9 @@
 					type: "item"
 				}
 				{
-					count: 32
+					count: 3
 					id: "771B0792CFCEAACE"
-					item: "minecraft:quartz"
+					item: "ae2:fluix_covered_dense_cable"
 					type: "item"
 				}
 				{
@@ -621,8 +597,8 @@
 				}
 			]
 			title: "Channels"
-			x: -4.72d
-			y: -3.0d
+			x: -3.85d
+			y: -1.2d
 		}
 		{
 			dependencies: ["3AEA310D3018C177"]
@@ -637,9 +613,8 @@
 					type: "item"
 				}
 				{
-					count: 8
 					id: "7076915CEF9CA4E0"
-					item: "ae2:sky_stone_block"
+					item: "ae2:engineering_processor"
 					type: "item"
 				}
 				{
@@ -657,8 +632,8 @@
 				}
 			]
 			title: "Dense Cable"
-			x: -2.97d
-			y: -3.0d
+			x: -2.1d
+			y: -1.2d
 		}
 		{
 			dependencies: ["126B4FC3CFD10F3E"]
@@ -673,9 +648,8 @@
 					type: "item"
 				}
 				{
-					count: 2
 					id: "7EB024652F70B006"
-					item: "mysticalagriculture:mystical_fertilizer"
+					item: "ae2:calculation_processor"
 					type: "item"
 				}
 				{
@@ -693,97 +667,8 @@
 				}
 			]
 			title: "P2P Tunnel"
-			x: -1.22d
-			y: -3.0d
-		}
-		{
-			dependencies: ["36D5BA987FEF56DA"]
-			description: ["Different colours do not connect. This is useful, not annoying."]
-			id: "3177E64AE744F142"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "39000D3B3CBD9FD9"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 8
-					id: "10EDD707CD13DAA3"
-					item: "minecraft:slime_ball"
-					type: "item"
-				}
-				{
-					id: "300E76E24CB41D2E"
-					type: "xp"
-					xp: 20
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "3E24ACF06E2412D3"
-					item: {
-						Count: 1b
-						id: "itemfilters:or"
-						tag: {
-							items: [
-								{
-									Count: 1b
-									id: "ae2:color_applicator"
-								}
-								{
-									Count: 1b
-									id: "ae2:white_glass_cable"
-								}
-							]
-						}
-					}
-					title: "Any of These"
-					count: 4L
-					type: "item"
-				}
-			]
-			title: "Colours"
-			x: -1.22d
-			y: -4.3d
-		}
-		{
-			dependencies: ["36D5BA987FEF56DA"]
-			description: ["A battery for the network."]
-			id: "5CF6823F87DDDEED"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "59A07BB39D01C97C"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 2
-					id: "5C34AC8C9B9BF8F0"
-					item: "minecraft:lapis_block"
-					type: "item"
-				}
-				{
-					id: "7D9E1514D6B40415"
-					type: "xp"
-					xp: 20
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "18AB7BCC664DC6DE"
-					item: "ae2:energy_cell"
-					type: "item"
-				}
-			]
-			title: "Energy Cell"
-			x: -1.22d
-			y: -1.7d
+			x: -0.35d
+			y: -1.2d
 		}
 		{
 			dependencies: ["36D5BA987FEF56DA"]
@@ -798,9 +683,8 @@
 					type: "item"
 				}
 				{
-					count: 8
 					id: "7A67305BF9E68490"
-					item: "ae2:certus_quartz_crystal"
+					item: "minecraft:sticky_piston"
 					type: "item"
 				}
 				{
@@ -818,8 +702,8 @@
 				}
 			]
 			title: "Dense Energy Cell"
-			x: 0.03d
-			y: -4.3d
+			x: -0.35d
+			y: -2.5d
 		}
 		{
 			dependencies: ["30A26DD9023D047B"]
@@ -834,9 +718,9 @@
 					type: "item"
 				}
 				{
-					count: 4
+					count: 3
 					id: "5F0FE100DDC8C590"
-					item: "minecraft:ender_pearl"
+					item: "ae2:fluix_crystal"
 					type: "item"
 				}
 				{
@@ -853,12 +737,12 @@
 				}
 			]
 			title: "Import Bus"
-			x: -4.72d
-			y: 3.0d
+			x: -3.85d
+			y: 3.6d
 		}
 		{
 			dependencies: ["30A26DD9023D047B"]
-			description: ["Pushes into one."]
+			description: ["Pushes into one. Put the item you want in its filter and it keeps the machine supplied."]
 			id: "550F1C847885C368"
 			optional: true
 			rewards: [
@@ -869,9 +753,9 @@
 					type: "item"
 				}
 				{
-					count: 6
+					count: 2
 					id: "1BA04CF24586ADF2"
-					item: "minecraft:experience_bottle"
+					item: "ae2:cable_interface"
 					type: "item"
 				}
 				{
@@ -888,12 +772,17 @@
 				}
 			]
 			title: "Export Bus"
-			x: -2.97d
-			y: 3.0d
+			x: -2.1d
+			y: 3.6d
 		}
 		{
 			dependencies: ["30A26DD9023D047B"]
-			description: ["Your drawers become part of the network. Do this today."]
+			description: [
+				"Your drawers become part of the network. Do this today."
+				""
+				"&6How it works&r"
+				"Point it at a Drawer Controller. Everything in your drawers now shows up in the terminal. Set a high priority on it, so that bulk items go there first."
+			]
 			id: "7E791248FDD018BD"
 			rewards: [
 				{
@@ -903,9 +792,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 2
 					id: "1F6C64F648CB8208"
-					item: "minecraft:golden_carrot"
+					item: "minecraft:blaze_rod"
 					type: "item"
 				}
 				{
@@ -924,8 +813,8 @@
 				}
 			]
 			title: "Storage Bus"
-			x: -1.22d
-			y: 3.0d
+			x: -0.35d
+			y: 3.6d
 		}
 		{
 			dependencies: ["30A26DD9023D047B"]
@@ -940,9 +829,8 @@
 					type: "item"
 				}
 				{
-					count: 16
 					id: "7BFD6AFB62C943EC"
-					item: "mysticalagriculture:inferium_essence"
+					item: "ae2:calculation_processor"
 					type: "item"
 				}
 				{
@@ -959,8 +847,8 @@
 				}
 			]
 			title: "Interface"
-			x: 0.53d
-			y: 3.0d
+			x: 1.4d
+			y: 3.6d
 		}
 		{
 			dependencies: ["30A26DD9023D047B"]
@@ -975,9 +863,9 @@
 					type: "item"
 				}
 				{
-					count: 2
+					count: 3
 					id: "76CFC492F0E427F3"
-					item: "minecraft:redstone_block"
+					item: "ae2:fluix_crystal"
 					type: "item"
 				}
 				{
@@ -994,8 +882,8 @@
 				}
 			]
 			title: "Level Emitter"
-			x: 2.28d
-			y: 3.0d
+			x: 3.15d
+			y: 3.6d
 		}
 		{
 			dependencies: ["38A1AF16B4A1B7E3"]
@@ -1010,9 +898,9 @@
 					type: "item"
 				}
 				{
-					count: 4
+					count: 3
 					id: "392C8F2462D04067"
-					item: "minecraft:glowstone"
+					item: "ae2:fluix_crystal"
 					type: "item"
 				}
 				{
@@ -1046,120 +934,12 @@
 				}
 			]
 			title: "Planes"
-			x: 2.28d
-			y: 1.7d
-		}
-		{
-			dependencies: ["38A1AF16B4A1B7E3"]
-			description: ["Show off the number of diamonds."]
-			id: "75D0320150F5D9DB"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "5542DC0163EFF5FE"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 8
-					id: "3C51EB5707638862"
-					item: "thermal:cinnabar"
-					type: "item"
-				}
-				{
-					id: "52B7DEAD4DFBCDC6"
-					type: "xp"
-					xp: 20
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "14E8462305684204"
-					item: "ae2:conversion_monitor"
-					type: "item"
-				}
-			]
-			title: "Monitor"
-			x: 2.28d
-			y: 4.3d
-		}
-		{
-			dependencies: ["38A1AF16B4A1B7E3"]
-			description: ["Switches off part of the network."]
-			id: "7A5194D19B390172"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "5577CA2846CB7397"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 2
-					id: "187C0150F80795E5"
-					item: "minecraft:blaze_rod"
-					type: "item"
-				}
-				{
-					id: "3A2C6424F4BB4D2F"
-					type: "xp"
-					xp: 20
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "1475A0E7E15CB312"
-					item: "ae2:toggle_bus"
-					type: "item"
-				}
-			]
-			title: "Toggle Bus"
-			x: 3.53d
-			y: 1.7d
-		}
-		{
-			dependencies: ["38A1AF16B4A1B7E3"]
-			description: ["Shows only what you want to see."]
-			id: "1D415641AE8536C9"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "78D53235DEB7395B"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 32
-					id: "70F3111DC12DDB5E"
-					item: "minecraft:quartz"
-					type: "item"
-				}
-				{
-					id: "52343085FF303FC9"
-					type: "xp"
-					xp: 20
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "30C7C03873BC5C3D"
-					item: "ae2:view_cell"
-					type: "item"
-				}
-			]
-			title: "View Cell"
-			x: 3.53d
-			y: 4.3d
+			x: 3.15d
+			y: 2.3d
 		}
 		{
 			dependencies: ["337C973A2E4FAF50"]
-			description: ["Four per bus."]
+			description: ["Four per bus. Each one lets the bus move more items per operation."]
 			id: "13B433AE5594F6EE"
 			optional: true
 			rewards: [
@@ -1170,9 +950,8 @@
 					type: "item"
 				}
 				{
-					count: 8
 					id: "34A59288BEFD66C1"
-					item: "ae2:sky_stone_block"
+					item: "ae2:calculation_processor"
 					type: "item"
 				}
 				{
@@ -1191,153 +970,8 @@
 				}
 			]
 			title: "Speed Card"
-			x: -2.82d
-			y: 4.2d
-		}
-		{
-			dependencies: ["337C973A2E4FAF50"]
-			description: ["More filter slots."]
-			id: "5BB9ACB4C9AEDE08"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "1CB8E6B2D1C2B0AB"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 2
-					id: "78E6A7E6ABB1683B"
-					item: "mysticalagriculture:mystical_fertilizer"
-					type: "item"
-				}
-				{
-					id: "78AC946921C66F12"
-					type: "xp"
-					xp: 20
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "7CCB2341153ABC9C"
-					item: "ae2:capacity_card"
-					count: 2L
-					type: "item"
-				}
-			]
-			title: "Capacity Card"
-			x: -2.82d
-			y: 5.4d
-		}
-		{
-			dependencies: ["337C973A2E4FAF50"]
-			description: ["Only when asked."]
-			id: "3EE649438481553E"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "338B3EB9C51EDC02"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 8
-					id: "70B914A6049627ED"
-					item: "minecraft:slime_ball"
-					type: "item"
-				}
-				{
-					id: "5E80D1A99D6A812B"
-					type: "xp"
-					xp: 20
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "308EC198BB6C09AD"
-					item: "ae2:redstone_card"
-					type: "item"
-				}
-			]
-			title: "Redstone Card"
-			x: -1.43d
-			y: 4.2d
-		}
-		{
-			dependencies: ["337C973A2E4FAF50"]
-			description: ["Close enough is good enough."]
-			id: "7DA4F0C965B52DD0"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "3B1F3AD0AC52350E"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 2
-					id: "7ABD811066C69200"
-					item: "minecraft:lapis_block"
-					type: "item"
-				}
-				{
-					id: "50C7A2ED85FCAA58"
-					type: "xp"
-					xp: 20
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "514CC26E383D9B06"
-					item: "ae2:fuzzy_card"
-					type: "item"
-				}
-			]
-			title: "Fuzzy Card"
-			x: -1.43d
-			y: 5.4d
-		}
-		{
-			dependencies: ["337C973A2E4FAF50"]
-			description: ["Everything except this."]
-			id: "32F596B6DCCEC0DE"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "38D07B9ACAD2B031"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 8
-					id: "5437537E12514882"
-					item: "ae2:certus_quartz_crystal"
-					type: "item"
-				}
-				{
-					id: "32EBF69C116CAF88"
-					type: "xp"
-					xp: 20
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "72E548DBCBC8AECB"
-					item: "ae2:inverter_card"
-					type: "item"
-				}
-			]
-			title: "Inverter Card"
-			x: -0.03d
-			y: 4.2d
+			x: -1.95d
+			y: 2.4d
 		}
 		{
 			dependencies: ["5B6A5075B2B6B08C"]
@@ -1352,9 +986,8 @@
 					type: "item"
 				}
 				{
-					count: 4
 					id: "5FB03DACF43EFA8B"
-					item: "minecraft:ender_pearl"
+					item: "ae2:calculation_processor"
 					type: "item"
 				}
 				{
@@ -1372,8 +1005,8 @@
 				}
 			]
 			title: "Network Tool"
-			x: -4.58d
-			y: -5.4d
+			x: -3.7d
+			y: -3.6d
 		}
 		{
 			dependencies: ["5B6A5075B2B6B08C"]
@@ -1388,9 +1021,9 @@
 					type: "item"
 				}
 				{
-					count: 6
+					count: 32
 					id: "3FFCF587CC220B9F"
-					item: "minecraft:experience_bottle"
+					item: "minecraft:quartz"
 					type: "item"
 				}
 				{
@@ -1408,8 +1041,8 @@
 				}
 			]
 			title: "Memory Card"
-			x: -4.58d
-			y: -4.2d
+			x: -3.7d
+			y: -2.4d
 		}
 		{
 			dependencies: [
@@ -1446,29 +1079,13 @@
 			tasks: [
 				{
 					id: "7BF06E5C72CB0123"
-					item: "ae2:controller"
-					type: "item"
-				}
-				{
-					id: "7BCE24068290DCEA"
-					item: "ae2:drive"
-					type: "item"
-				}
-				{
-					id: "7B02773312E8E10D"
-					item: "ae2:crafting_terminal"
-					type: "item"
-				}
-				{
-					id: "1B21AAA701260603"
-					item: "ae2:item_storage_cell_4k"
-					count: 2L
-					type: "item"
+					type: "checkmark"
+					title: "Chapter complete"
 				}
 			]
 			title: "One Window"
-			x: 11.88d
-			y: -0.2d
+			x: 11.0d
+			y: 0.8d
 		}
 	]
 	subtitle: ["All your chests, in one window."]

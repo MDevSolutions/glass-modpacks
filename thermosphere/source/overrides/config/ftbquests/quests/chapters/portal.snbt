@@ -13,6 +13,9 @@
 			description: [
 				"Four wide, five tall. The other side is a void too, so bring blocks."
 				""
+				"&6How it works&r"
+				"Your island has no ruined portals, but a normal frame works. Build a big floor on the other side before you look around."
+				""
 				"&7This chapter is optional.&r"
 			]
 			id: "1896E6056CF64E3F"
@@ -25,7 +28,7 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 12
 					id: "79F8242EAAE08FA3"
 					item: "minecraft:glowstone_dust"
 					type: "item"
@@ -53,11 +56,11 @@
 			]
 			title: "Portal"
 			x: -6.55d
-			y: 1.2d
+			y: 0.0d
 		}
 		{
 			dependencies: ["1896E6056CF64E3F"]
-			description: ["Build a floor first. Ghasts do not respect architecture."]
+			description: ["Step through. Bring sixty-four cobblestone and build a floor first, because ghasts do not respect architecture."]
 			id: "10A3325B5567D355"
 			optional: true
 			rewards: [
@@ -68,9 +71,9 @@
 					type: "item"
 				}
 				{
-					count: 4
+					count: 8
 					id: "7B57113CD1529C98"
-					item: "minecraft:golden_carrot"
+					item: "minecraft:glowstone_dust"
 					type: "item"
 				}
 				{
@@ -81,25 +84,20 @@
 			]
 			tasks: [
 				{
-					id: "3E51F6FDB9E6B277"
-					item: "minecraft:cobblestone"
-					count: 64L
-					type: "item"
-				}
-				{
-					id: "1B8E25329A351143"
-					item: "minecraft:bread"
-					count: 8L
-					type: "item"
+					id: "76D6ACF83A518BC8"
+					dimension: "minecraft:the_nether"
+					icon: "minecraft:obsidian"
+					title: "Enter the Nether"
+					type: "dimension"
 				}
 			]
 			title: "Safe Landing"
 			x: -4.8d
-			y: 1.2d
+			y: 0.0d
 		}
 		{
 			dependencies: ["10A3325B5567D355"]
-			description: ["Every Nether region still has its fortress floating around. Bridge along until you find it."]
+			description: ["Every Nether region still has its fortress floating around. Bridge along until you find it, then defeat ten blazes."]
 			id: "784AE161C21586F6"
 			optional: true
 			rewards: [
@@ -110,9 +108,9 @@
 					type: "item"
 				}
 				{
-					count: 4
+					count: 3
 					id: "3B95EB6210C163A1"
-					item: "minecraft:experience_bottle"
+					item: "minecraft:bone"
 					type: "item"
 				}
 				{
@@ -123,15 +121,17 @@
 			]
 			tasks: [
 				{
-					id: "1D7F326A83D664B8"
-					item: "minecraft:nether_brick"
-					count: 16L
-					type: "item"
+					id: "1E6F39536D314619"
+					entity: "minecraft:blaze"
+					icon: "minecraft:iron_sword"
+					title: "Defeat 10 Blazes"
+					type: "kill"
+					value: 10L
 				}
 			]
 			title: "Fortress"
 			x: -3.05d
-			y: 1.2d
+			y: 0.0d
 		}
 		{
 			dependencies: ["784AE161C21586F6"]
@@ -146,9 +146,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 3
 					id: "3F0E45F728ED2DAC"
-					item: "thermal:sulfur"
+					item: "minecraft:blaze_powder"
 					type: "item"
 				}
 				{
@@ -167,11 +167,11 @@
 			]
 			title: "Blaze Rods"
 			x: -1.3d
-			y: 1.2d
+			y: 0.0d
 		}
 		{
 			dependencies: ["18D4C999DA6358A7"]
-			description: ["Looting helps. So does patience."]
+			description: ["Looting helps. So does patience. The Beheading upgrade from Unfriendly Neighbours makes this much faster."]
 			id: "378BF292EF1C85C3"
 			optional: true
 			rewards: [
@@ -182,9 +182,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 4
 					id: "1C3CEBAEB5C720BF"
-					item: "thermal:niter"
+					item: "minecraft:golden_carrot"
 					type: "item"
 				}
 				{
@@ -203,7 +203,7 @@
 			]
 			title: "Wither Skulls"
 			x: 0.45d
-			y: 1.2d
+			y: 0.0d
 		}
 		{
 			dependencies: ["378BF292EF1C85C3"]
@@ -238,7 +238,7 @@
 			]
 			title: "The Wither"
 			x: 2.2d
-			y: 1.2d
+			y: 0.0d
 		}
 		{
 			dependencies: ["136EE60AC1CCD930"]
@@ -253,9 +253,9 @@
 					type: "item"
 				}
 				{
-					count: 16
+					count: 12
 					id: "122834D42F5D11ED"
-					item: "minecraft:quartz"
+					item: "minecraft:glowstone_dust"
 					type: "item"
 				}
 				{
@@ -266,14 +266,18 @@
 			]
 			tasks: [
 				{
-					id: "1A767ABEAC99852D"
-					item: "minecraft:beacon"
-					type: "item"
+					id: "53BEE0EEB70485BC"
+					icon: "minecraft:beacon"
+					observe_type: 0
+					timer: 0L
+					title: "Look at: Beacon"
+					to_observe: "minecraft:beacon"
+					type: "observation"
 				}
 			]
 			title: "Beacon"
 			x: 3.95d
-			y: 1.2d
+			y: 0.0d
 		}
 		{
 			dependencies: ["1896E6056CF64E3F"]
@@ -288,9 +292,9 @@
 					type: "item"
 				}
 				{
-					count: 2
+					count: 4
 					id: "72790F5681774915"
-					item: "minecraft:ender_pearl"
+					item: "minecraft:experience_bottle"
 					type: "item"
 				}
 				{
@@ -309,82 +313,10 @@
 			]
 			title: "Glowstone"
 			x: -4.65d
-			y: 3.6d
+			y: 2.4d
 		}
 		{
 			dependencies: ["32C55425867EC18C"]
-			description: ["Applied Energistics is about to need a lot."]
-			id: "31D8F51FC71CF32F"
-			optional: true
-			rewards: [
-				{
-					count: 2
-					id: "75A5C617652961DA"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 32
-					id: "71D46AD6435FF21E"
-					item: "minecraft:charcoal"
-					type: "item"
-				}
-				{
-					id: "1DD2400E44BD3722"
-					type: "xp"
-					xp: 30
-				}
-			]
-			tasks: [
-				{
-					id: "593D232DB80FFFB5"
-					item: "minecraft:quartz"
-					count: 32L
-					type: "item"
-				}
-			]
-			title: "Quartz"
-			x: -2.9d
-			y: 3.6d
-		}
-		{
-			dependencies: ["31D8F51FC71CF32F"]
-			description: ["Fire resistance in a bottle."]
-			id: "3C3D727EECF1F633"
-			optional: true
-			rewards: [
-				{
-					count: 2
-					id: "7BB49C7F2196B7F2"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 4
-					id: "3731B44D775D43B9"
-					item: "minecraft:blaze_powder"
-					type: "item"
-				}
-				{
-					id: "77C4DA9FD6977CBD"
-					type: "xp"
-					xp: 30
-				}
-			]
-			tasks: [
-				{
-					id: "7EFB6342DA2C0488"
-					item: "minecraft:magma_cream"
-					count: 4L
-					type: "item"
-				}
-			]
-			title: "Magma Cream"
-			x: -1.15d
-			y: 3.6d
-		}
-		{
-			dependencies: ["3C3D727EECF1F633"]
 			description: ["Catch them before they fall into nothing."]
 			id: "1FF99BEE96E396F4"
 			optional: true
@@ -396,9 +328,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 3
 					id: "586CFEE86F636020"
-					item: "thermal:apatite"
+					item: "minecraft:gold_ingot"
 					type: "item"
 				}
 				{
@@ -417,102 +349,12 @@
 				}
 			]
 			title: "Ghast Tears"
-			x: -1.15d
-			y: 2.3d
-		}
-		{
-			dependencies: ["3C3D727EECF1F633"]
-			description: ["Bring the forests home."]
-			id: "72047336571E82ED"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "7D768F5DB0DF2B5E"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 8
-					id: "1DFC22835504BC73"
-					item: "mysticalagriculture:inferium_essence"
-					type: "item"
-				}
-				{
-					id: "5C6A6871012D38AA"
-					type: "xp"
-					xp: 15
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "705CF16CFFB556AA"
-					item: {
-						Count: 1b
-						id: "itemfilters:or"
-						tag: {
-							items: [
-								{
-									Count: 1b
-									id: "minecraft:crimson_fungus"
-								}
-								{
-									Count: 1b
-									id: "minecraft:warped_fungus"
-								}
-							]
-						}
-					}
-					title: "Any of These"
-					count: 2L
-					type: "item"
-				}
-			]
-			title: "Crimson and Warped"
-			x: -1.15d
-			y: 4.9d
-		}
-		{
-			dependencies: ["3C3D727EECF1F633"]
-			description: ["They still love gold and still have no manners."]
-			id: "3642A1D9EF9336D3"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "159E04E94B2550DA"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 4
-					id: "1DB13DF56D9F4519"
-					item: "botania:fertilizer"
-					type: "item"
-				}
-				{
-					id: "75F8CFC77A39108F"
-					type: "xp"
-					xp: 15
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "5B136D64EEE91B4A"
-					item: "minecraft:gold_ingot"
-					count: 16L
-					type: "item"
-				}
-			]
-			title: "Piglin Trade"
-			x: 0.1d
-			y: 2.3d
+			x: -4.65d
+			y: 1.1d
 		}
 		{
 			dependencies: [
-				"3C3D727EECF1F633"
+				"32C55425867EC18C"
 				"70678459954065DE"
 			]
 			description: [
@@ -530,9 +372,9 @@
 					type: "item"
 				}
 				{
-					count: 4
+					count: 3
 					id: "7CA05893BF48476A"
-					item: "minecraft:obsidian"
+					item: "minecraft:gold_ingot"
 					type: "item"
 				}
 				{
@@ -551,8 +393,8 @@
 				}
 			]
 			title: "Crying Obsidian"
-			x: 0.1d
-			y: 4.9d
+			x: -4.65d
+			y: 3.7d
 		}
 		{
 			dependencies: ["32C55425867EC18C"]
@@ -567,9 +409,9 @@
 					type: "item"
 				}
 				{
-					count: 16
+					count: 3
 					id: "15B6DBF1CD597556"
-					item: "minecraft:redstone"
+					item: "minecraft:gold_ingot"
 					type: "item"
 				}
 				{
@@ -604,11 +446,11 @@
 			]
 			title: "Ancient Debris"
 			x: -2.75d
-			y: -0.0d
+			y: 2.4d
 		}
 		{
 			dependencies: ["52101DDDACA31C15"]
-			description: ["Four scrap, four gold."]
+			description: ["Four scrap, four gold. One is enough for now. The next tiers ask for more."]
 			id: "7CB80036659D612F"
 			optional: true
 			rewards: [
@@ -619,9 +461,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 3
 					id: "5A5EE5313C16C3F4"
-					item: "thermal:phytogro"
+					item: "minecraft:diamond"
 					type: "item"
 				}
 				{
@@ -639,7 +481,7 @@
 			]
 			title: "Netherite"
 			x: -1.0d
-			y: -0.0d
+			y: 2.4d
 		}
 		{
 			dependencies: ["7CB80036659D612F"]
@@ -654,9 +496,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 3
 					id: "173517F91DA288EC"
-					item: "minecraft:glowstone_dust"
+					item: "minecraft:blaze_powder"
 					type: "item"
 				}
 				{
@@ -674,63 +516,7 @@
 			]
 			title: "Smithing Template"
 			x: 0.75d
-			y: -0.0d
-		}
-		{
-			dependencies: ["78032AAAEE4E712A"]
-			description: ["They do not burn. You still do."]
-			id: "3F1E6F9E9DE6BB18"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "3A7933647AC5CD95"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 4
-					id: "57CC23EA551C64D7"
-					item: "minecraft:golden_carrot"
-					type: "item"
-				}
-				{
-					id: "150299263D633C47"
-					type: "xp"
-					xp: 15
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "7607576857C03FE0"
-					item: {
-						Count: 1b
-						id: "itemfilters:or"
-						tag: {
-							items: [
-								{
-									Count: 1b
-									id: "minecraft:netherite_pickaxe"
-								}
-								{
-									Count: 1b
-									id: "minecraft:netherite_sword"
-								}
-								{
-									Count: 1b
-									id: "minecraft:netherite_axe"
-								}
-							]
-						}
-					}
-					title: "Any of These"
-					type: "item"
-				}
-			]
-			title: "Netherite Tools"
-			x: 0.75d
-			y: -1.3d
+			y: 2.4d
 		}
 		{
 			dependencies: ["18D4C999DA6358A7"]
@@ -745,9 +531,9 @@
 					type: "item"
 				}
 				{
-					count: 4
+					count: 3
 					id: "79C490ECB95CFBBC"
-					item: "minecraft:experience_bottle"
+					item: "minecraft:cobblestone"
 					type: "item"
 				}
 				{
@@ -766,11 +552,11 @@
 			]
 			title: "Eyes of Ender"
 			x: 0.6d
-			y: -3.6d
+			y: -2.4d
 		}
 		{
 			dependencies: ["781BE8BEF3852363"]
-			description: ["Speed, strength, fire resistance."]
+			description: ["Speed, strength, fire resistance. Fire resistance first. The Nether has a lot of lava and few railings."]
 			id: "5576ACFB65213E4E"
 			optional: true
 			rewards: [
@@ -781,9 +567,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 3
 					id: "190EAA4455A579AF"
-					item: "thermal:sulfur"
+					item: "minecraft:glowstone"
 					type: "item"
 				}
 				{
@@ -802,7 +588,7 @@
 			]
 			title: "Brewing"
 			x: 0.6d
-			y: -4.9d
+			y: -3.7d
 		}
 		{
 			dependencies: [
@@ -826,7 +612,7 @@
 				{
 					count: 8
 					id: "7E369D97DD795311"
-					item: "thermal:niter"
+					item: "thermal:sulfur"
 					type: "item"
 				}
 				{
@@ -845,7 +631,7 @@
 			]
 			title: "Respawn Anchor"
 			x: 0.6d
-			y: -2.3d
+			y: -1.1d
 		}
 		{
 			dependencies: [
@@ -882,20 +668,13 @@
 			tasks: [
 				{
 					id: "53DCC4519AED105C"
-					item: "minecraft:glowstone"
-					count: 32L
-					type: "item"
-				}
-				{
-					id: "3E9BBBABFFB2DE4F"
-					item: "minecraft:blaze_rod"
-					count: 8L
-					type: "item"
+					type: "checkmark"
+					title: "Chapter complete"
 				}
 			]
 			title: "Tourist"
 			x: 6.55d
-			y: 2.4d
+			y: 1.2d
 		}
 	]
 	subtitle: ["A short trip with a long shopping list."]

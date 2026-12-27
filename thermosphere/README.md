@@ -8,7 +8,7 @@ A skyblock that starts with a tree and some dirt and ends with reactors, automat
 
 - **Technology first:** Thermal, Applied Energistics 2, Extreme Reactors, Mystical Agriculture and their add-ons.
 - **Magic as a second path**, never required to understand the first one.
-- **50 chapters, over 1600 quests**, plus a shop. Progress is gated so that nobody skips to the endgame, but how you build is up to you.
+- **49 chapters, almost 1200 quests**, plus a shop. Progress is gated so that nobody skips to the endgame, but how you build is up to you.
 - **Singleplayer and servers.**
 
 8 GB of memory for the game is recommended.

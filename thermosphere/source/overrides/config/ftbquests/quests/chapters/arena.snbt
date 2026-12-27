@@ -25,9 +25,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 3
 					id: "5792DB19BEFDE8C9"
-					item: "minecraft:golden_carrot"
+					item: "minecraft:diamond"
 					type: "item"
 				}
 				{
@@ -53,12 +53,12 @@
 				}
 			]
 			title: "A Place to Fight"
-			x: -6.62d
-			y: 1.25d
+			x: -5.58d
+			y: -0.3d
 		}
 		{
 			dependencies: ["733214DB90145C6D"]
-			description: ["Everything below hits hard."]
+			description: ["Everything below hits hard. Protection on every piece, and one spare totem."]
 			id: "3CA74B39322DB366"
 			optional: true
 			rewards: [
@@ -71,7 +71,7 @@
 				{
 					count: 16
 					id: "5DE7F7238D28F4BA"
-					item: "mysticalagriculture:inferium_essence"
+					item: "minecraft:gold_ingot"
 					type: "item"
 				}
 				{
@@ -114,8 +114,8 @@
 				}
 			]
 			title: "Dressed For It"
-			x: -4.88d
-			y: 1.25d
+			x: -3.83d
+			y: -0.3d
 		}
 		{
 			dependencies: ["3CA74B39322DB366"]
@@ -130,9 +130,8 @@
 					type: "item"
 				}
 				{
-					count: 2
 					id: "145B7249E3A21FD3"
-					item: "minecraft:redstone_block"
+					item: "gateways:gate_pearl"
 					type: "item"
 				}
 				{
@@ -150,8 +149,8 @@
 				}
 			]
 			title: "First Aid"
-			x: -3.12d
-			y: 1.25d
+			x: -2.08d
+			y: -0.3d
 		}
 		{
 			dependencies: ["3E150BBEBFBBBED5"]
@@ -166,9 +165,9 @@
 					type: "item"
 				}
 				{
-					count: 4
+					count: 8
 					id: "1933A8E285968B7E"
-					item: "minecraft:glowstone"
+					item: "minecraft:golden_carrot"
 					type: "item"
 				}
 				{
@@ -185,49 +184,12 @@
 				}
 			]
 			title: "Gate Pearl"
-			x: -1.38d
-			y: 1.25d
+			x: -0.33d
+			y: -0.3d
 		}
 		{
 			dependencies: ["162D534B7E401F3B"]
-			description: ["Bouncy beginners."]
-			id: "1C0A073C3969D204"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "104D49EB27075DB5"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 8
-					id: "5A25FAE66E4E5E5B"
-					item: "thermal:cinnabar"
-					type: "item"
-				}
-				{
-					id: "189014F60043ADCD"
-					type: "xp"
-					xp: 20
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "5F3CA88AC96B527A"
-					item: "minecraft:slime_ball"
-					count: 32L
-					type: "item"
-				}
-			]
-			title: "Slime Gate"
-			x: 0.53d
-			y: 0.65d
-		}
-		{
-			dependencies: ["162D534B7E401F3B"]
-			description: ["Bring fire resistance."]
+			description: ["Bring fire resistance. Defeat thirty blazes, in the gate or anywhere else."]
 			id: "71C946210D6CB1FC"
 			optional: true
 			rewards: [
@@ -238,9 +200,8 @@
 					type: "item"
 				}
 				{
-					count: 32
 					id: "33BACE58B9E3F964"
-					item: "minecraft:quartz"
+					item: "minecraft:echo_shard"
 					type: "item"
 				}
 				{
@@ -252,15 +213,17 @@
 			shape: "circle"
 			tasks: [
 				{
-					id: "14CE915518DFB8D5"
-					item: "minecraft:blaze_rod"
-					count: 16L
-					type: "item"
+					id: "165B546B62CA5F89"
+					entity: "minecraft:blaze"
+					icon: "minecraft:iron_sword"
+					title: "Defeat 30 Blazes"
+					type: "kill"
+					value: 30L
 				}
 			]
 			title: "Blaze Gate"
-			x: 0.53d
-			y: 1.85d
+			x: 1.58d
+			y: -0.9d
 		}
 		{
 			dependencies: ["162D534B7E401F3B"]
@@ -275,9 +238,8 @@
 					type: "item"
 				}
 				{
-					count: 8
 					id: "3F52C97B6283AB62"
-					item: "ae2:sky_stone_block"
+					item: "minecraft:echo_shard"
 					type: "item"
 				}
 				{
@@ -289,19 +251,21 @@
 			shape: "circle"
 			tasks: [
 				{
-					id: "385D1DA95766F6BA"
-					item: "minecraft:ender_pearl"
-					count: 16L
-					type: "item"
+					id: "792579D1A58B8CC8"
+					entity: "minecraft:enderman"
+					icon: "minecraft:iron_sword"
+					title: "Defeat 20 Endermen"
+					type: "kill"
+					value: 20L
 				}
 			]
 			title: "Enderman Gate"
-			x: 1.93d
-			y: 0.65d
+			x: 1.58d
+			y: 0.3d
 		}
 		{
 			dependencies: ["162D534B7E401F3B"]
-			description: ["Illagers with a budget."]
+			description: ["Illagers with a budget. Two evokers are enough."]
 			id: "5AA1D387888034CA"
 			optional: true
 			rewards: [
@@ -312,9 +276,8 @@
 					type: "item"
 				}
 				{
-					count: 2
 					id: "7DB0D33D7F1724CA"
-					item: "mysticalagriculture:mystical_fertilizer"
+					item: "minecraft:echo_shard"
 					type: "item"
 				}
 				{
@@ -326,129 +289,21 @@
 			shape: "circle"
 			tasks: [
 				{
-					id: "55F7555E88A98DDF"
-					item: "minecraft:emerald"
-					count: 8L
-					type: "item"
+					id: "50841819E10FE3CA"
+					entity: "minecraft:evoker"
+					icon: "minecraft:iron_sword"
+					title: "Defeat 2 Evokers"
+					type: "kill"
+					value: 2L
 				}
 			]
 			title: "Emerald Grove"
-			x: 1.93d
-			y: 1.85d
-		}
-		{
-			dependencies: ["162D534B7E401F3B"]
-			description: ["A whole night in five minutes."]
-			id: "77F691BF68BC3DE8"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "5FFCC7AAA2B5C8A3"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 8
-					id: "1C98E7FDCFEDB0DF"
-					item: "minecraft:slime_ball"
-					type: "item"
-				}
-				{
-					id: "1CECAFA480E5B53A"
-					type: "xp"
-					xp: 20
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "757025B12AC0A0FA"
-					item: "minecraft:experience_bottle"
-					count: 8L
-					type: "item"
-				}
-			]
-			title: "Overworldian Nights"
-			x: 3.32d
-			y: 0.65d
-		}
-		{
-			dependencies: ["162D534B7E401F3B"]
-			description: ["The Nether comes to visit."]
-			id: "7DF200CA5FF2606D"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "5B04DEA63CA1702F"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 2
-					id: "7F0A373DF3AE3485"
-					item: "minecraft:lapis_block"
-					type: "item"
-				}
-				{
-					id: "3C93076C211D37A6"
-					type: "xp"
-					xp: 20
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "3CB551A49B81562D"
-					item: "minecraft:wither_skeleton_skull"
-					count: 3L
-					type: "item"
-				}
-			]
-			title: "Hellish Fortress"
-			x: 3.32d
-			y: 1.85d
+			x: 2.98d
+			y: -0.9d
 		}
 		{
 			dependencies: ["3CA74B39322DB366"]
-			description: ["Now and then a boss finds your island by itself."]
-			id: "3B2DCC3A4E100A4C"
-			optional: true
-			rewards: [
-				{
-					count: 2
-					id: "7E8062A4AC30569A"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 8
-					id: "77432CFE76A7F5D8"
-					item: "ae2:certus_quartz_crystal"
-					type: "item"
-				}
-				{
-					id: "72006D4BD777A420"
-					type: "xp"
-					xp: 40
-				}
-			]
-			tasks: [
-				{
-					id: "7BB2071FCE4BC5F1"
-					item: "apotheosis:rare_material"
-					count: 2L
-					type: "item"
-				}
-			]
-			title: "Invader"
-			x: -2.98d
-			y: -0.55d
-		}
-		{
-			dependencies: ["3B2DCC3A4E100A4C"]
-			description: ["You know how this goes."]
+			description: ["You know how this goes. Fight it under a low roof, so that it cannot fly away."]
 			id: "38AD92DDBD3A5527"
 			optional: true
 			rewards: [
@@ -459,9 +314,9 @@
 					type: "item"
 				}
 				{
-					count: 4
+					count: 16
 					id: "18765859BAEB1D10"
-					item: "minecraft:ender_pearl"
+					item: "mysticalagriculture:inferium_essence"
 					type: "item"
 				}
 				{
@@ -472,54 +327,20 @@
 			]
 			tasks: [
 				{
-					id: "33E95ED54022A9CE"
-					item: "minecraft:nether_star"
-					count: 2L
-					type: "item"
+					id: "7E203223BA03544E"
+					entity: "minecraft:wither"
+					icon: "minecraft:iron_sword"
+					title: "Defeat the Wither 2 times"
+					type: "kill"
+					value: 2L
 				}
 			]
 			title: "Wither, Again"
-			x: -1.22d
-			y: -0.55d
+			x: -1.93d
+			y: -2.1d
 		}
 		{
 			dependencies: ["38AD92DDBD3A5527"]
-			description: ["You will need more of them than you think."]
-			id: "5AA68830A2BF6D12"
-			optional: true
-			rewards: [
-				{
-					count: 2
-					id: "19B542A900B82A6F"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 6
-					id: "3F8D900758BFFDF1"
-					item: "minecraft:experience_bottle"
-					type: "item"
-				}
-				{
-					id: "31F1FCC7193CCCF2"
-					type: "xp"
-					xp: 40
-				}
-			]
-			tasks: [
-				{
-					id: "5CD9A1FF2B1F185A"
-					item: "minecraft:nether_star"
-					count: 4L
-					type: "item"
-				}
-			]
-			title: "Star Bank"
-			x: 0.53d
-			y: -0.55d
-		}
-		{
-			dependencies: ["5AA68830A2BF6D12"]
 			description: ["Evokers carry them. One is worth a hundred deaths."]
 			id: "1697C014C07DE910"
 			optional: true
@@ -531,9 +352,8 @@
 					type: "item"
 				}
 				{
-					count: 8
 					id: "1EC72F269710569E"
-					item: "minecraft:golden_carrot"
+					item: "minecraft:echo_shard"
 					type: "item"
 				}
 				{
@@ -550,8 +370,8 @@
 				}
 			]
 			title: "Totem"
-			x: 2.28d
-			y: -0.55d
+			x: -0.17d
+			y: -2.1d
 		}
 		{
 			dependencies: ["1697C014C07DE910"]
@@ -566,9 +386,9 @@
 					type: "item"
 				}
 				{
-					count: 16
+					count: 2
 					id: "7D5E260D905BA4DD"
-					item: "mysticalagriculture:inferium_essence"
+					item: "minecraft:redstone_block"
 					type: "item"
 				}
 				{
@@ -586,8 +406,8 @@
 				}
 			]
 			title: "Echoes"
-			x: 4.03d
-			y: -0.55d
+			x: 1.58d
+			y: -2.1d
 		}
 		{
 			dependencies: ["733214DB90145C6D"]
@@ -602,9 +422,9 @@
 					type: "item"
 				}
 				{
-					count: 2
+					count: 4
 					id: "7445794D3FE8F3A8"
-					item: "minecraft:redstone_block"
+					item: "minecraft:glowstone"
 					type: "item"
 				}
 				{
@@ -646,8 +466,8 @@
 				}
 			]
 			title: "Trophy Wall"
-			x: -4.72d
-			y: 3.05d
+			x: -3.68d
+			y: 0.9d
 		}
 		{
 			dependencies: ["5D22C956DF5783A0"]
@@ -662,9 +482,9 @@
 					type: "item"
 				}
 				{
-					count: 4
+					count: 8
 					id: "3DE8BC0BB9B8A904"
-					item: "minecraft:glowstone"
+					item: "thermal:cinnabar"
 					type: "item"
 				}
 				{
@@ -681,8 +501,8 @@
 				}
 			]
 			title: "Trident"
-			x: -2.98d
-			y: 3.05d
+			x: -1.93d
+			y: 0.9d
 		}
 		{
 			dependencies: [
@@ -704,9 +524,8 @@
 					type: "item"
 				}
 				{
-					count: 8
 					id: "5C7C1E9EE78A13A5"
-					item: "thermal:cinnabar"
+					item: "minecraft:enchanted_golden_apple"
 					type: "item"
 				}
 				{
@@ -775,43 +594,8 @@
 				}
 			]
 			title: "Soundtrack"
-			x: -1.22d
-			y: 3.05d
-		}
-		{
-			dependencies: ["355F8ADEE9C4D70C"]
-			description: ["You can ride in circles. Large circles."]
-			id: "128BD0A12646F79A"
-			optional: true
-			rewards: [
-				{
-					count: 2
-					id: "1C97A8B18779AF23"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 2
-					id: "52EBB2D3E82CDF75"
-					item: "minecraft:blaze_rod"
-					type: "item"
-				}
-				{
-					id: "521C32CE8A29F1E4"
-					type: "xp"
-					xp: 40
-				}
-			]
-			tasks: [
-				{
-					id: "57B706E91BB8681D"
-					item: "minecraft:saddle"
-					type: "item"
-				}
-			]
-			title: "Horse and Lead"
-			x: 0.53d
-			y: 3.05d
+			x: -0.17d
+			y: 0.9d
 		}
 		{
 			dependencies: [
@@ -833,9 +617,9 @@
 					type: "item"
 				}
 				{
-					count: 32
+					count: 2
 					id: "361E25A9FD54C0C0"
-					item: "minecraft:quartz"
+					item: "minecraft:blaze_rod"
 					type: "item"
 				}
 				{
@@ -852,45 +636,8 @@
 				}
 			]
 			title: "Enchanted Apple"
-			x: -1.22d
-			y: -1.75d
-		}
-		{
-			dependencies: ["1C4E0C957FE464E6"]
-			description: ["Strength, speed, healing. In that order."]
-			id: "7504FDA8F9547BD0"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "34BA76CA163636BD"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 8
-					id: "14483E241B75EF35"
-					item: "ae2:sky_stone_block"
-					type: "item"
-				}
-				{
-					id: "3CBD4FDF72017ADB"
-					type: "xp"
-					xp: 20
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "5BA9C63EC64A02D4"
-					item: "minecraft:potion"
-					count: 3L
-					type: "item"
-				}
-			]
-			title: "Potions"
-			x: -1.22d
-			y: -3.05d
+			x: -0.17d
+			y: 2.1d
 		}
 		{
 			dependencies: [
@@ -923,18 +670,13 @@
 			tasks: [
 				{
 					id: "33E776C777EF6801"
-					item: "gateways:gate_pearl"
-					type: "item"
-				}
-				{
-					id: "522141BCAF82B146"
-					item: "minecraft:nether_star"
-					type: "item"
+					type: "checkmark"
+					title: "Chapter complete"
 				}
 			]
 			title: "Champion"
-			x: 6.62d
-			y: 0.35d
+			x: 5.58d
+			y: -1.2d
 		}
 	]
 	subtitle: ["Waves of trouble in exchange for loot."]

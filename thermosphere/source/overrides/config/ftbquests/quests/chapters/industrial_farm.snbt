@@ -20,9 +20,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 3
 					id: "7C813825B55D6523"
-					item: "thermal:rich_slag"
+					item: "matc:tertium_crystal"
 					type: "item"
 				}
 				{
@@ -41,8 +41,8 @@
 				}
 			]
 			title: "Fluid Extractor"
-			x: -10.12d
-			y: 0.65d
+			x: -10.05d
+			y: 0.6d
 		}
 		{
 			dependencies: ["35FF0605C3611866"]
@@ -56,9 +56,9 @@
 					type: "item"
 				}
 				{
-					count: 4
+					count: 8
 					id: "7D4923376918C608"
-					item: "minecraft:blaze_rod"
+					item: "thermal:rich_slag"
 					type: "item"
 				}
 				{
@@ -76,8 +76,8 @@
 				}
 			]
 			title: "Latex"
-			x: -8.38d
-			y: 0.65d
+			x: -8.3d
+			y: 0.6d
 		}
 		{
 			dependencies: ["3AC01FB777B3DB3F"]
@@ -91,9 +91,9 @@
 					type: "item"
 				}
 				{
-					count: 4
+					count: 16
 					id: "5FE6AA3664C96F74"
-					item: "minecraft:emerald"
+					item: "industrialforegoing:tinydryrubber"
 					type: "item"
 				}
 				{
@@ -111,12 +111,12 @@
 				}
 			]
 			title: "Latex Processing"
-			x: -6.62d
-			y: 0.65d
+			x: -6.55d
+			y: 0.6d
 		}
 		{
 			dependencies: ["33A13C643C92648A"]
-			description: ["Nine small ones."]
+			description: ["Nine small ones. The Latex Processing Unit makes tiny pieces from latex and water."]
 			id: "1E08851DEA960B99"
 			rewards: [
 				{
@@ -126,9 +126,9 @@
 					type: "item"
 				}
 				{
-					count: 4
+					count: 2
 					id: "3948AE34C2A1C6B3"
-					item: "minecraft:redstone_block"
+					item: "industrialforegoing:plastic"
 					type: "item"
 				}
 				{
@@ -147,12 +147,12 @@
 				}
 			]
 			title: "Dry Rubber"
-			x: -4.88d
-			y: 0.65d
+			x: -4.8d
+			y: 0.6d
 		}
 		{
 			dependencies: ["1E08851DEA960B99"]
-			description: ["Bake the rubber."]
+			description: ["Bake the rubber. Nearly every machine in this chapter needs some, so keep the line running."]
 			id: "3709EEF31ADE092A"
 			rewards: [
 				{
@@ -162,8 +162,9 @@
 					type: "item"
 				}
 				{
+					count: 2
 					id: "5EB243DF181124A5"
-					item: "minecraft:ghast_tear"
+					item: "minecraft:brick"
 					type: "item"
 				}
 				{
@@ -182,12 +183,17 @@
 				}
 			]
 			title: "Plastic"
-			x: -3.12d
-			y: 0.65d
+			x: -3.05d
+			y: 0.6d
 		}
 		{
 			dependencies: ["3709EEF31ADE092A"]
-			description: ["The Digital Core goes into this one. The name is honest."]
+			description: [
+				"The Digital Core goes into this one. The name is honest."
+				""
+				"&6How it works&r"
+				"Later frames come out of the Dissolution Chamber: pity, simple, advanced, supreme. Each needs a liquid, first latex, then pink slime, then ether gas."
+			]
 			id: "71C06A1B557849D5"
 			rewards: [
 				{
@@ -197,9 +203,9 @@
 					type: "item"
 				}
 				{
-					count: 16
+					count: 2
 					id: "328DA7A4806A4CF7"
-					item: "minecraft:obsidian"
+					item: "industrialforegoing:plastic"
 					type: "item"
 				}
 				{
@@ -217,8 +223,8 @@
 				}
 			]
 			title: "Pity Frame"
-			x: -1.38d
-			y: 0.65d
+			x: -1.3d
+			y: 0.6d
 		}
 		{
 			dependencies: ["71C06A1B557849D5"]
@@ -232,9 +238,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 4
 					id: "1A41E2DCD014B4CD"
-					item: "minecraft:experience_bottle"
+					item: "minecraft:blaze_rod"
 					type: "item"
 				}
 				{
@@ -252,8 +258,8 @@
 				}
 			]
 			title: "Dissolution Chamber"
-			x: 0.38d
-			y: 0.65d
+			x: 0.45d
+			y: 0.6d
 		}
 		{
 			dependencies: ["5CFD804FBFA047BB"]
@@ -268,9 +274,8 @@
 					type: "item"
 				}
 				{
-					count: 8
 					id: "7FAE1EB52D2BF5D2"
-					item: "bigreactors:graphite_ingot"
+					item: "industrialforegoing:infinity_drill"
 					type: "item"
 				}
 				{
@@ -304,8 +309,8 @@
 				}
 			]
 			title: "Pink Slime"
-			x: 2.12d
-			y: 0.65d
+			x: 2.2d
+			y: 0.6d
 		}
 		{
 			dependencies: ["51F950F92960B4EE"]
@@ -320,8 +325,9 @@
 					type: "item"
 				}
 				{
+					count: 4
 					id: "1DAD967A74CFE4EC"
-					item: "minecraft:golden_apple"
+					item: "minecraft:emerald"
 					type: "item"
 				}
 				{
@@ -338,8 +344,8 @@
 				}
 			]
 			title: "Simple Frame"
-			x: 3.88d
-			y: 0.65d
+			x: 3.95d
+			y: 0.6d
 		}
 		{
 			dependencies: ["788B964C51FE9951"]
@@ -354,9 +360,9 @@
 					type: "item"
 				}
 				{
-					count: 2
+					count: 4
 					id: "758CBF099BE52B2C"
-					item: "minecraft:diamond"
+					item: "minecraft:redstone_block"
 					type: "item"
 				}
 				{
@@ -373,12 +379,12 @@
 				}
 			]
 			title: "Advanced Frame"
-			x: 5.62d
-			y: 0.65d
+			x: 5.7d
+			y: 0.6d
 		}
 		{
 			dependencies: ["3B9EB577701DE7E0"]
-			description: ["Fourth. Ether gas and netherite."]
+			description: ["Fourth. Ether gas and netherite. Dissolution Chamber again. The ether gas comes from the Wither."]
 			id: "7056D7E1E64EF945"
 			optional: true
 			rewards: [
@@ -389,9 +395,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 2
 					id: "15AEF482AED9D579"
-					item: "minecraft:ender_pearl"
+					item: "industrialforegoing:plastic"
 					type: "item"
 				}
 				{
@@ -408,8 +414,8 @@
 				}
 			]
 			title: "Supreme Frame"
-			x: 7.38d
-			y: 0.65d
+			x: 7.45d
+			y: 0.6d
 		}
 		{
 			dependencies: ["71C06A1B557849D5"]
@@ -424,9 +430,9 @@
 					type: "item"
 				}
 				{
-					count: 4
+					count: 2
 					id: "5A5CC45905BCEF75"
-					item: "mysticalagriculture:mystical_fertilizer"
+					item: "industrialforegoing:plastic"
 					type: "item"
 				}
 				{
@@ -443,12 +449,12 @@
 				}
 			]
 			title: "Plant Sower"
-			x: 0.53d
-			y: -0.55d
+			x: 0.6d
+			y: 1.8d
 		}
 		{
 			dependencies: ["57153CC2E3312F80"]
-			description: ["Harvests everything, trees included."]
+			description: ["Harvests everything, trees included. Range add-ons make its field bigger. It needs power."]
 			id: "7B747178B2D67C0E"
 			optional: true
 			rewards: [
@@ -459,9 +465,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 2
 					id: "3416F6AD818B88DB"
-					item: "thermal:rich_slag"
+					item: "industrialforegoing:plastic"
 					type: "item"
 				}
 				{
@@ -478,8 +484,8 @@
 				}
 			]
 			title: "Plant Gatherer"
-			x: 2.28d
-			y: -0.55d
+			x: 2.35d
+			y: 1.8d
 		}
 		{
 			dependencies: ["7B747178B2D67C0E"]
@@ -494,9 +500,9 @@
 					type: "item"
 				}
 				{
-					count: 4
+					count: 2
 					id: "1A6742978FA4A824"
-					item: "minecraft:blaze_rod"
+					item: "industrialforegoing:plastic"
 					type: "item"
 				}
 				{
@@ -513,8 +519,8 @@
 				}
 			]
 			title: "Plant Fertilizer"
-			x: 4.03d
-			y: -0.55d
+			x: 4.1d
+			y: 1.8d
 		}
 		{
 			dependencies: ["7742F2407CCBDA08"]
@@ -529,9 +535,9 @@
 					type: "item"
 				}
 				{
-					count: 4
+					count: 3
 					id: "39A0F47DB42BB7DD"
-					item: "minecraft:emerald"
+					item: "industrialforegoing:plastic"
 					type: "item"
 				}
 				{
@@ -548,48 +554,12 @@
 				}
 			]
 			title: "Hydroponic Bed"
-			x: 5.78d
-			y: -0.55d
-		}
-		{
-			dependencies: ["39836389B9A83EEB"]
-			description: ["Learns a plant, then pretends to grow it. With real results."]
-			id: "55AD1F6ACD142528"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "140827D1D5B32930"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 4
-					id: "57F0539E23EE9EAF"
-					item: "minecraft:redstone_block"
-					type: "item"
-				}
-				{
-					id: "56335947B7D17210"
-					type: "xp"
-					xp: 25
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "5488754D10ECC27B"
-					item: "industrialforegoing:simulated_hydroponic_bed"
-					type: "item"
-				}
-			]
-			title: "Simulated Bed"
-			x: 5.78d
-			y: -1.85d
+			x: 5.85d
+			y: 1.8d
 		}
 		{
 			dependencies: ["71C06A1B557849D5"]
-			description: ["Milks and shears."]
+			description: ["Milks and shears. Leather, wool, milk and feathers without a click."]
 			id: "501A3366BC889204"
 			optional: true
 			rewards: [
@@ -600,8 +570,9 @@
 					type: "item"
 				}
 				{
+					count: 2
 					id: "18AEBC9A55980783"
-					item: "minecraft:ghast_tear"
+					item: "industrialforegoing:plastic"
 					type: "item"
 				}
 				{
@@ -618,12 +589,12 @@
 				}
 			]
 			title: "Animal Rancher"
-			x: 0.53d
-			y: 1.85d
+			x: 0.6d
+			y: -0.6d
 		}
 		{
 			dependencies: ["501A3366BC889204"]
-			description: ["Everybody eats, everybody breeds."]
+			description: ["Everybody eats, everybody breeds. Put the food in the machine. Baby animals go to a separator."]
 			id: "75063D9D757AB00F"
 			optional: true
 			rewards: [
@@ -634,9 +605,9 @@
 					type: "item"
 				}
 				{
-					count: 16
+					count: 2
 					id: "10AC5B68B8C2BE5F"
-					item: "minecraft:obsidian"
+					item: "industrialforegoing:plastic"
 					type: "item"
 				}
 				{
@@ -653,46 +624,11 @@
 				}
 			]
 			title: "Animal Feeder"
-			x: 2.28d
-			y: 1.85d
+			x: 2.35d
+			y: -0.6d
 		}
 		{
 			dependencies: ["75063D9D757AB00F"]
-			description: ["Kindergarten."]
-			id: "77327359F1C27A91"
-			optional: true
-			rewards: [
-				{
-					count: 2
-					id: "53E9B81FE9DA9AD4"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 8
-					id: "11049850784D7C49"
-					item: "minecraft:experience_bottle"
-					type: "item"
-				}
-				{
-					id: "55A0ED1A0AE70C7C"
-					type: "xp"
-					xp: 50
-				}
-			]
-			tasks: [
-				{
-					id: "5A1B56B4E9D860D3"
-					item: "industrialforegoing:animal_baby_separator"
-					type: "item"
-				}
-			]
-			title: "Baby Separator"
-			x: 4.03d
-			y: 1.85d
-		}
-		{
-			dependencies: ["77327359F1C27A91"]
 			description: ["The least popular block. Makes fertilizer and essence."]
 			id: "1CE8C03601C7BC3C"
 			optional: true
@@ -704,9 +640,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 2
 					id: "11134A1A3BE319E5"
-					item: "bigreactors:graphite_ingot"
+					item: "industrialforegoing:plastic"
 					type: "item"
 				}
 				{
@@ -723,12 +659,12 @@
 				}
 			]
 			title: "Sewer"
-			x: 5.78d
-			y: 1.85d
+			x: 4.1d
+			y: -0.6d
 		}
 		{
 			dependencies: ["71C06A1B557849D5"]
-			description: ["Liquid meat and pink slime."]
+			description: ["Liquid meat and pink slime. Pink slime makes the advanced and supreme frames."]
 			id: "3C3992CD57BC4C74"
 			optional: true
 			rewards: [
@@ -739,8 +675,9 @@
 					type: "item"
 				}
 				{
+					count: 2
 					id: "7493E73A1DE783C4"
-					item: "minecraft:golden_apple"
+					item: "industrialforegoing:plastic"
 					type: "item"
 				}
 				{
@@ -757,12 +694,12 @@
 				}
 			]
 			title: "Slaughter Factory"
-			x: 0.53d
-			y: 3.05d
+			x: 0.6d
+			y: 3.0d
 		}
 		{
 			dependencies: ["71C06A1B557849D5"]
-			description: ["Normal drops and liquid experience."]
+			description: ["Normal drops and liquid experience. Pair it with a spawner, and pipe the experience into a tank."]
 			id: "534AA13AA96A5D98"
 			optional: true
 			rewards: [
@@ -775,7 +712,7 @@
 				{
 					count: 2
 					id: "7C70C5EC5AA90F9C"
-					item: "minecraft:diamond"
+					item: "industrialforegoing:plastic"
 					type: "item"
 				}
 				{
@@ -786,14 +723,18 @@
 			]
 			tasks: [
 				{
-					id: "35B54E62A8D1B170"
-					item: "industrialforegoing:mob_crusher"
-					type: "item"
+					id: "337E953DC8BFB37E"
+					icon: "industrialforegoing:mob_crusher"
+					observe_type: 0
+					timer: 0L
+					title: "Look at: Mob Crusher"
+					to_observe: "industrialforegoing:mob_crusher"
+					type: "observation"
 				}
 			]
 			title: "Mob Crusher"
-			x: 0.53d
-			y: 4.25d
+			x: 0.6d
+			y: 4.2d
 		}
 		{
 			dependencies: ["71C06A1B557849D5"]
@@ -808,9 +749,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 3
 					id: "37BB82743A2F791F"
-					item: "minecraft:ender_pearl"
+					item: "industrialforegoing:plastic"
 					type: "item"
 				}
 				{
@@ -827,12 +768,12 @@
 				}
 			]
 			title: "Mob Duplicator"
-			x: 1.93d
-			y: 3.05d
+			x: 2.0d
+			y: 3.0d
 		}
 		{
 			dependencies: ["71C06A1B557849D5"]
-			description: ["Any mob in your pocket."]
+			description: ["Any mob in your pocket. Click a mob to catch it and a block to let it go."]
 			id: "7B731C6539FD62CB"
 			optional: true
 			rewards: [
@@ -843,9 +784,9 @@
 					type: "item"
 				}
 				{
-					count: 4
+					count: 2
 					id: "7DAAB0BD4D6A81E9"
-					item: "mysticalagriculture:mystical_fertilizer"
+					item: "industrialforegoing:plastic"
 					type: "item"
 				}
 				{
@@ -862,43 +803,8 @@
 				}
 			]
 			title: "Imprisonment Tool"
-			x: 1.93d
-			y: 4.25d
-		}
-		{
-			dependencies: ["71C06A1B557849D5"]
-			description: ["Nobody moves."]
-			id: "59E7CEB2225C3B9B"
-			optional: true
-			rewards: [
-				{
-					count: 2
-					id: "11C5DE5CEBA947F3"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 8
-					id: "771C657F69D8801E"
-					item: "thermal:rich_slag"
-					type: "item"
-				}
-				{
-					id: "14F9B01381F5F507"
-					type: "xp"
-					xp: 50
-				}
-			]
-			tasks: [
-				{
-					id: "3D06EB69AF969214"
-					item: "industrialforegoing:stasis_chamber"
-					type: "item"
-				}
-			]
-			title: "Stasis Chamber"
-			x: 3.32d
-			y: 3.05d
+			x: 2.0d
+			y: 4.2d
 		}
 		{
 			dependencies: ["71C06A1B557849D5"]
@@ -913,9 +819,9 @@
 					type: "item"
 				}
 				{
-					count: 4
+					count: 2
 					id: "35BF7DF9993A0705"
-					item: "minecraft:blaze_rod"
+					item: "industrialforegoing:plastic"
 					type: "item"
 				}
 				{
@@ -932,12 +838,12 @@
 				}
 			]
 			title: "Wither Builder"
-			x: 3.32d
-			y: 4.25d
+			x: 3.4d
+			y: 3.0d
 		}
 		{
 			dependencies: ["3709EEF31ADE092A"]
-			description: ["Plants to fuel to flux."]
+			description: ["Plants to fuel to flux. More kinds of plants at once give more biofuel."]
 			id: "5655DB31058C0EFF"
 			optional: true
 			rewards: [
@@ -948,9 +854,9 @@
 					type: "item"
 				}
 				{
-					count: 4
+					count: 2
 					id: "5534473834C352C0"
-					item: "minecraft:emerald"
+					item: "minecraft:redstone"
 					type: "item"
 				}
 				{
@@ -972,8 +878,8 @@
 				}
 			]
 			title: "Bioreactor"
-			x: -1.22d
-			y: -1.75d
+			x: -1.15d
+			y: -1.8d
 		}
 		{
 			dependencies: ["5655DB31058C0EFF"]
@@ -988,9 +894,9 @@
 					type: "item"
 				}
 				{
-					count: 4
+					count: 2
 					id: "7808E73EB430791B"
-					item: "minecraft:redstone_block"
+					item: "industrialforegoing:plastic"
 					type: "item"
 				}
 				{
@@ -1031,12 +937,12 @@
 				}
 			]
 			title: "Mycelial Generators"
-			x: 0.53d
-			y: -1.75d
+			x: 0.6d
+			y: -1.8d
 		}
 		{
 			dependencies: ["71C06A1B557849D5"]
-			description: ["Cobble to anything stone."]
+			description: ["Cobble to anything stone. Set the four steps in its menu: smelt, crush, or craft."]
 			id: "53C88D1376BFBC53"
 			optional: true
 			rewards: [
@@ -1047,8 +953,9 @@
 					type: "item"
 				}
 				{
+					count: 2
 					id: "12F2C8F66141697D"
-					item: "minecraft:ghast_tear"
+					item: "industrialforegoing:plastic"
 					type: "item"
 				}
 				{
@@ -1065,47 +972,12 @@
 				}
 			]
 			title: "Stonework Factory"
-			x: 0.53d
-			y: -2.95d
+			x: 0.6d
+			y: -4.2d
 		}
 		{
 			dependencies: ["71C06A1B557849D5"]
-			description: ["More fishing without fishing."]
-			id: "5EF5413EF1E830F9"
-			optional: true
-			rewards: [
-				{
-					count: 2
-					id: "5447525427C05830"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 16
-					id: "106967F7172E94A5"
-					item: "minecraft:obsidian"
-					type: "item"
-				}
-				{
-					id: "30B8730E468D9446"
-					type: "xp"
-					xp: 50
-				}
-			]
-			tasks: [
-				{
-					id: "5EC3D3A891E00266"
-					item: "industrialforegoing:marine_fisher"
-					type: "item"
-				}
-			]
-			title: "Marine Fisher"
-			x: 2.28d
-			y: -2.95d
-		}
-		{
-			dependencies: ["5EF5413EF1E830F9"]
-			description: ["Take, put, sort."]
+			description: ["Take, put, sort. One takes enchantments off, one puts them on, one sorts the items."]
 			id: "3ABE2C229CC9647C"
 			optional: true
 			rewards: [
@@ -1116,9 +988,8 @@
 					type: "item"
 				}
 				{
-					count: 8
 					id: "39CBBF69A66592B5"
-					item: "minecraft:experience_bottle"
+					item: "thermal:iron_gear"
 					type: "item"
 				}
 				{
@@ -1156,8 +1027,8 @@
 				}
 			]
 			title: "Enchantment Machines"
-			x: 2.28d
-			y: -4.25d
+			x: 0.6d
+			y: -3.0d
 		}
 		{
 			dependencies: ["71C06A1B557849D5"]
@@ -1172,9 +1043,8 @@
 					type: "item"
 				}
 				{
-					count: 8
 					id: "72CB986725E939DF"
-					item: "bigreactors:graphite_ingot"
+					item: "industrialforegoing:speed_addon_1"
 					type: "item"
 				}
 				{
@@ -1207,43 +1077,8 @@
 				}
 			]
 			title: "Black Hole Unit"
-			x: 4.03d
-			y: -2.95d
-		}
-		{
-			dependencies: ["71C06A1B557849D5"]
-			description: ["With upgrades. You love conveyors."]
-			id: "3D8C6720149FDA2A"
-			optional: true
-			rewards: [
-				{
-					count: 2
-					id: "15BA46E117115AB8"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					id: "3E11EC6B702E2181"
-					item: "minecraft:golden_apple"
-					type: "item"
-				}
-				{
-					id: "74A19F8DB0FACA25"
-					type: "xp"
-					xp: 50
-				}
-			]
-			tasks: [
-				{
-					id: "58C0D8DE1F85E433"
-					item: "industrialforegoing:conveyor"
-					count: 16L
-					type: "item"
-				}
-			]
-			title: "Conveyors"
-			x: 5.78d
-			y: -2.95d
+			x: 2.0d
+			y: -4.2d
 		}
 		{
 			dependencies: ["71C06A1B557849D5"]
@@ -1258,9 +1093,8 @@
 					type: "item"
 				}
 				{
-					count: 2
 					id: "7C7DE96FEA5D5D39"
-					item: "minecraft:diamond"
+					item: "industrialforegoing:infinity_drill"
 					type: "item"
 				}
 				{
@@ -1287,80 +1121,8 @@
 				}
 			]
 			title: "Addons"
-			x: 7.52d
-			y: -2.95d
-		}
-		{
-			dependencies: ["7D17A11FFAD07F4E"]
-			description: ["Bigger fields."]
-			id: "335C7FC14D09D3BD"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "5F3441D5A4F1D9D8"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 8
-					id: "756BF076EC44427F"
-					item: "minecraft:ender_pearl"
-					type: "item"
-				}
-				{
-					id: "38B7935ADE986CDC"
-					type: "xp"
-					xp: 25
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "59CD12456872FEE6"
-					item: "industrialforegoing:range_addon3"
-					type: "item"
-				}
-			]
-			title: "Range Addon"
-			x: 7.52d
-			y: -4.25d
-		}
-		{
-			dependencies: ["7D17A11FFAD07F4E"]
-			description: ["From MIFA. Two more tiers."]
-			id: "7D35437336D16DEE"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "122D84C614763B8C"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 4
-					id: "16BF1C0A73CD912C"
-					item: "mysticalagriculture:mystical_fertilizer"
-					type: "item"
-				}
-				{
-					id: "1651437CD400832D"
-					type: "xp"
-					xp: 25
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "1A4DD58BDD8A2B9D"
-					item: "mifa:speed_addon_3"
-					type: "item"
-				}
-			]
-			title: "Better Addons"
-			x: 7.52d
-			y: -1.65d
+			x: 2.0d
+			y: -3.0d
 		}
 		{
 			dependencies: ["51F950F92960B4EE"]
@@ -1375,9 +1137,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 3
 					id: "13E21173754B0128"
-					item: "thermal:rich_slag"
+					item: "mysticalagriculture:imperium_essence"
 					type: "item"
 				}
 				{
@@ -1395,8 +1157,8 @@
 				}
 			]
 			title: "Infinity Drill"
-			x: 4.03d
-			y: -1.75d
+			x: 4.1d
+			y: -1.8d
 		}
 		{
 			dependencies: [
@@ -1418,9 +1180,9 @@
 					type: "item"
 				}
 				{
-					count: 4
+					count: 3
 					id: "7576A9CF16A0B5D6"
-					item: "minecraft:blaze_rod"
+					item: "matc:tertium_crystal"
 					type: "item"
 				}
 				{
@@ -1438,8 +1200,8 @@
 				}
 			]
 			title: "Imperium Crystal"
-			x: -8.22d
-			y: 1.85d
+			x: -8.15d
+			y: 1.8d
 		}
 		{
 			dependencies: ["35FF0605C3611866"]
@@ -1474,8 +1236,8 @@
 				}
 			]
 			title: "Imperium Essence"
-			x: -8.22d
-			y: 3.05d
+			x: -8.15d
+			y: 3.0d
 		}
 		{
 			dependencies: [
@@ -1511,19 +1273,13 @@
 			tasks: [
 				{
 					id: "1F36D125397BA186"
-					item: "industrialforegoing:plastic"
-					count: 32L
-					type: "item"
-				}
-				{
-					id: "317B9C0C5AF83DB9"
-					item: "industrialforegoing:dissolution_chamber"
-					type: "item"
+					type: "checkmark"
+					title: "Chapter complete"
 				}
 			]
 			title: "Head Farmer"
-			x: 10.12d
-			y: 0.65d
+			x: 10.05d
+			y: 0.6d
 		}
 	]
 	subtitle: ["Plants, animals and rubber on a conveyor."]

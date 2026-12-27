@@ -10,7 +10,13 @@
 	quests: [
 		{
 			dependencies: ["56B2F196B0001D0E"]
-			description: ["Fill it with leaves or saplings and they melt down into water."]
+			description: [
+				"Fill it with leaves or saplings and they melt down into water."
+				""
+				"&6How it works&r"
+				"Water: put saplings or leaves in the wooden crucible, then take the water out with a bucket."
+				"Endless pool: two water buckets in opposite corners of a two by two hole."
+			]
 			id: "5AF6FD007AB5AB1A"
 			rewards: [
 				{
@@ -20,9 +26,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 3
 					id: "1F6799EF29F37E89"
-					item: "minecraft:string"
+					item: "minecraft:iron_ingot"
 					type: "item"
 				}
 				{
@@ -56,9 +62,8 @@
 					type: "item"
 				}
 				{
-					count: 4
 					id: "3A0B132A81138A92"
-					item: "minecraft:apple"
+					item: "ars_nouveau:water_essence"
 					type: "item"
 				}
 				{
@@ -91,9 +96,9 @@
 					type: "item"
 				}
 				{
-					count: 4
+					count: 3
 					id: "30938B80A3574385"
-					item: "exdeorum:grass_seeds"
+					item: "minecraft:clay_ball"
 					type: "item"
 				}
 				{
@@ -116,43 +121,6 @@
 		}
 		{
 			dependencies: ["70D7C75DB45D1905"]
-			description: ["Water next to tilled soil. No more watering by hand."]
-			id: "5AF1220C629C24DA"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "756CF7E804A5F23B"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 8
-					id: "1AE8FCF4F075AEDE"
-					item: "minecraft:clay_ball"
-					type: "item"
-				}
-				{
-					id: "14A9500654820530"
-					type: "xp"
-					xp: 5
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "7DA1D96EC9C670B8"
-					item: "minecraft:wheat"
-					count: 8L
-					type: "item"
-				}
-			]
-			title: "Farmland"
-			x: -7.65d
-			y: -1.3d
-		}
-		{
-			dependencies: ["70D7C75DB45D1905"]
 			description: ["Drop dust into a barrel of water."]
 			id: "3BE722F7A621BF2A"
 			rewards: [
@@ -163,9 +131,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 3
 					id: "34513299A5B91AD8"
-					item: "minecraft:coal"
+					item: "minecraft:bone_meal"
 					type: "item"
 				}
 				{
@@ -198,9 +166,9 @@
 					type: "item"
 				}
 				{
-					count: 16
+					count: 8
 					id: "16711247A8FD834F"
-					item: "minecraft:gravel"
+					item: "minecraft:string"
 					type: "item"
 				}
 				{
@@ -224,7 +192,12 @@
 		}
 		{
 			dependencies: ["5D9BABC1B220DA2C"]
-			description: ["Shape it, bake it, and you have a pot that can hold molten stone."]
+			description: [
+				"Shape it, bake it, and you have a pot that can hold molten stone."
+				""
+				"&6How it works&r"
+				"Put cobblestone in and a heat source below. A torch is slow, fire is faster, lava is the fastest."
+			]
 			id: "1A63C4700F279DFD"
 			rewards: [
 				{
@@ -234,9 +207,9 @@
 					type: "item"
 				}
 				{
-					count: 6
+					count: 4
 					id: "1FC51A65DA0E92A4"
-					item: "minecraft:bone"
+					item: "minecraft:brick"
 					type: "item"
 				}
 				{
@@ -270,9 +243,8 @@
 					type: "item"
 				}
 				{
-					count: 8
 					id: "3BDAED6969701ABA"
-					item: "minecraft:glass"
+					item: "minecraft:iron_ingot"
 					type: "item"
 				}
 				{
@@ -296,7 +268,7 @@
 		}
 		{
 			dependencies: ["1A63C4700F279DFD"]
-			description: ["A torch under the crucible works. It is slow, but it works."]
+			description: ["A torch below is enough to start. Look at the crucible once it stands over a flame."]
 			id: "58A18CF86758BCF2"
 			rewards: [
 				{
@@ -306,9 +278,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 4
 					id: "382CC14D1C47A23A"
-					item: "minecraft:bone_meal"
+					item: "minecraft:apple"
 					type: "item"
 				}
 				{
@@ -320,10 +292,13 @@
 			size: 1.25d
 			tasks: [
 				{
-					id: "596E37DE4997FA64"
-					item: "minecraft:torch"
-					count: 4L
-					type: "item"
+					id: "3E86DEA109D2C9C8"
+					icon: "exdeorum:porcelain_crucible"
+					observe_type: 0
+					timer: 0L
+					title: "Look at: Porcelain Crucible"
+					to_observe: "exdeorum:porcelain_crucible"
+					type: "observation"
 				}
 			]
 			title: "Slow Heat"
@@ -342,9 +317,9 @@
 					type: "item"
 				}
 				{
-					count: 4
+					count: 12
 					id: "7731EFACAAFC2742"
-					item: "minecraft:oak_sapling"
+					item: "exdeorum:stone_pebble"
 					type: "item"
 				}
 				{
@@ -378,9 +353,9 @@
 					type: "item"
 				}
 				{
-					count: 16
+					count: 3
 					id: "5F797107585756EC"
-					item: "minecraft:dirt"
+					item: "ars_nouveau:water_essence"
 					type: "item"
 				}
 				{
@@ -414,9 +389,9 @@
 					type: "item"
 				}
 				{
-					count: 4
+					count: 12
 					id: "3C61ED529A86647A"
-					item: "minecraft:bread"
+					item: "exdeorum:stone_pebble"
 					type: "item"
 				}
 				{
@@ -439,7 +414,7 @@
 		}
 		{
 			dependencies: ["1A27314EF3D3D3F9"]
-			description: ["Lava meets water. You will never run out of stone again."]
+			description: ["Lava meets water. Let it run while you do something else, then come back for four stacks."]
 			id: "3FBB29A5D547BA6D"
 			rewards: [
 				{
@@ -449,9 +424,9 @@
 					type: "item"
 				}
 				{
-					count: 16
+					count: 5
 					id: "5A0DF07BCC656586"
-					item: "exdeorum:stone_pebble"
+					item: "minecraft:dark_oak_log"
 					type: "item"
 				}
 				{
@@ -465,7 +440,7 @@
 				{
 					id: "34F24700C99FAEE5"
 					item: "minecraft:cobblestone"
-					count: 64L
+					count: 256L
 					type: "item"
 				}
 			]
@@ -486,9 +461,9 @@
 					type: "item"
 				}
 				{
-					count: 16
+					count: 5
 					id: "7D488056E399A8C7"
-					item: "minecraft:torch"
+					item: "minecraft:cobblestone"
 					type: "item"
 				}
 				{
@@ -521,9 +496,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 12
 					id: "5A269CD4EF65C3D3"
-					item: "minecraft:string"
+					item: "connectedglass:scratched_glass"
 					type: "item"
 				}
 				{
@@ -545,42 +520,6 @@
 		}
 		{
 			dependencies: ["7661A6690C2D22FE"]
-			description: ["Point a hopper at it and walk away."]
-			id: "378BBA01B4B8A3AE"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "77F59D187243138D"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 4
-					id: "56B68A930BDE996F"
-					item: "minecraft:apple"
-					type: "item"
-				}
-				{
-					id: "5CA2CC80AEC9F396"
-					type: "xp"
-					xp: 5
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "5A9C49CEB017BCA2"
-					item: "cobblefordays:tier_3"
-					type: "item"
-				}
-			]
-			title: "Stone Factory"
-			x: 6.8d
-			y: -0.1d
-		}
-		{
-			dependencies: ["7661A6690C2D22FE"]
 			description: ["Machines need windows. So do you."]
 			id: "1C9A51E1B62AD66B"
 			optional: true
@@ -592,9 +531,9 @@
 					type: "item"
 				}
 				{
-					count: 4
+					count: 16
 					id: "397E4A0D5F168408"
-					item: "exdeorum:grass_seeds"
+					item: "minecraft:sand"
 					type: "item"
 				}
 				{
@@ -628,9 +567,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 4
 					id: "3D0DB2DBD445B464"
-					item: "minecraft:clay_ball"
+					item: "exdeorum:grass_seeds"
 					type: "item"
 				}
 				{
@@ -652,7 +591,12 @@
 		}
 		{
 			dependencies: ["33DC8EF4B95604F6"]
-			description: ["A water barrel near mycelium slowly turns purple. Do not drink it."]
+			description: [
+				"A water barrel near mycelium slowly turns purple. Do not drink it."
+				""
+				"&6How it works&r"
+				"Dirt with mycelium spores becomes mycelium. Place a barrel of water next to or on it and wait. Take the water out with a bucket."
+			]
 			id: "5D9FC5B27BA3CFC8"
 			optional: true
 			rewards: [
@@ -665,7 +609,7 @@
 				{
 					count: 8
 					id: "72782C06D7934ECB"
-					item: "minecraft:coal"
+					item: "minecraft:clay_ball"
 					type: "item"
 				}
 				{
@@ -700,7 +644,7 @@
 				{
 					count: 16
 					id: "38F3CC6DACB54BF5"
-					item: "minecraft:gravel"
+					item: "minecraft:sand"
 					type: "item"
 				}
 				{
@@ -723,7 +667,7 @@
 		}
 		{
 			dependencies: ["1CE1AEC78C34C838"]
-			description: ["Sand dropped into witch water."]
+			description: ["Sand dropped into witch water. Nether plants grow on it, and it sieves into quartz."]
 			id: "7DD0F5230AD84970"
 			optional: true
 			rewards: [
@@ -734,9 +678,9 @@
 					type: "item"
 				}
 				{
-					count: 6
+					count: 16
 					id: "5CC4EB86A0500725"
-					item: "minecraft:bone"
+					item: "minecraft:quartz"
 					type: "item"
 				}
 				{
@@ -770,9 +714,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 6
 					id: "36B1AE1593A4089F"
-					item: "minecraft:glass"
+					item: "minecraft:sandstone"
 					type: "item"
 				}
 				{
@@ -806,9 +750,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 12
 					id: "56F6BD3EDBCF69F7"
-					item: "minecraft:bone_meal"
+					item: "exdeorum:blackstone_pebble"
 					type: "item"
 				}
 				{
@@ -842,9 +786,9 @@
 					type: "item"
 				}
 				{
-					count: 4
+					count: 8
 					id: "10764C4C3F631FA8"
-					item: "minecraft:oak_sapling"
+					item: "minecraft:coal"
 					type: "item"
 				}
 				{
@@ -867,7 +811,7 @@
 		}
 		{
 			dependencies: ["70D7C75DB45D1905"]
-			description: ["Paper, and later spell books."]
+			description: ["Paper, and later spell books. It needs water beside the block it stands on."]
 			id: "326EBE1AD311353F"
 			optional: true
 			rewards: [
@@ -880,7 +824,7 @@
 				{
 					count: 16
 					id: "5F6FD8A27FB1B2DE"
-					item: "minecraft:dirt"
+					item: "minecraft:gravel"
 					type: "item"
 				}
 				{
@@ -915,9 +859,9 @@
 					type: "item"
 				}
 				{
-					count: 4
+					count: 6
 					id: "5BF669B75825779C"
-					item: "minecraft:bread"
+					item: "minecraft:bone"
 					type: "item"
 				}
 				{
@@ -973,15 +917,8 @@
 			tasks: [
 				{
 					id: "791C1D56E0947D9B"
-					item: "minecraft:water_bucket"
-					count: 2L
-					type: "item"
-				}
-				{
-					id: "756087F5F8EC836F"
-					item: "minecraft:cobblestone"
-					count: 64L
-					type: "item"
+					type: "checkmark"
+					title: "Chapter complete"
 				}
 			]
 			title: "Ready for Machines"

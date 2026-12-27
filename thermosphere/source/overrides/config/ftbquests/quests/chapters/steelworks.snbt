@@ -42,12 +42,17 @@
 				}
 			]
 			title: "Better Than Coal"
-			x: -7.25d
-			y: 0.0d
+			x: -3.83d
+			y: -0.6d
 		}
 		{
 			dependencies: ["7F338A7D6F1AE0EF"]
-			description: ["Iron and coke in the induction smelter. The first metal that takes the whole pack forward."]
+			description: [
+				"The first metal that takes the whole pack forward."
+				""
+				"&6How it works&r"
+				"Induction Smelter: one iron ingot or dust and one coal coke. Coke comes from the pyrolyzer."
+			]
 			id: "7F2798D1A5F4ED2E"
 			rewards: [
 				{
@@ -57,9 +62,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 3
 					id: "509FBA29C75178DF"
-					item: "thermal:apatite"
+					item: "minecraft:diamond"
 					type: "item"
 				}
 				{
@@ -85,12 +90,12 @@
 				}
 			]
 			title: "Steel"
-			x: -5.5d
-			y: 0.0d
+			x: -2.08d
+			y: -0.6d
 		}
 		{
 			dependencies: ["7F2798D1A5F4ED2E"]
-			description: ["One pyrolyzer feeds two smelters. Connect them once and forget about it."]
+			description: ["A production order: one stack of steel. One pyrolyzer feeds two smelters. Connect them once and forget about it."]
 			id: "567C6750CF8B98FA"
 			rewards: [
 				{
@@ -102,7 +107,7 @@
 				{
 					count: 8
 					id: "5AAE475A3B383708"
-					item: "mysticalagriculture:inferium_essence"
+					item: "thermal:apatite"
 					type: "item"
 				}
 				{
@@ -123,135 +128,13 @@
 						}
 					}
 					title: "Any Steel Ingot"
-					count: 32L
+					count: 64L
 					type: "item"
 				}
 			]
 			title: "Steel Line"
-			x: -3.75d
-			y: 0.0d
-		}
-		{
-			dependencies: ["567C6750CF8B98FA"]
-			description: ["They do not slip."]
-			id: "3E670DFD1EB4314E"
-			optional: true
-			rewards: [
-				{
-					count: 2
-					id: "35065462E20D522B"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 4
-					id: "72434AA6D5A1C4ED"
-					item: "botania:fertilizer"
-					type: "item"
-				}
-				{
-					id: "19E476B76D3A840F"
-					type: "xp"
-					xp: 30
-				}
-			]
-			tasks: [
-				{
-					id: "1C935D47AF66C6F1"
-					item: "thermal:steel_gear"
-					count: 2L
-					type: "item"
-				}
-			]
-			title: "Steel Gears"
-			x: -2.0d
-			y: 0.0d
-		}
-		{
-			dependencies: ["3E670DFD1EB4314E"]
-			description: ["Your press already knows how."]
-			id: "32A5B1D2A4A66E11"
-			optional: true
-			rewards: [
-				{
-					count: 2
-					id: "553EF382525C7AA2"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 4
-					id: "796944771B4506A4"
-					item: "minecraft:obsidian"
-					type: "item"
-				}
-				{
-					id: "598BC4A29598984A"
-					type: "xp"
-					xp: 30
-				}
-			]
-			tasks: [
-				{
-					id: "586877EDC30B6B71"
-					item: {
-						Count: 1b
-						id: "itemfilters:tag"
-						tag: {
-							value: "forge:plates/steel"
-						}
-					}
-					title: "Any Steel Plate"
-					count: 4L
-					type: "item"
-				}
-			]
-			title: "Steel Plates"
-			x: -0.25d
-			y: 0.0d
-		}
-		{
-			dependencies: ["32A5B1D2A4A66E11"]
-			description: ["Nine ingots you will be glad to have."]
-			id: "77E9F735E78071DA"
-			optional: true
-			rewards: [
-				{
-					count: 2
-					id: "5B145C1654531F10"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 16
-					id: "1FB6173896FE4557"
-					item: "minecraft:redstone"
-					type: "item"
-				}
-				{
-					id: "596F2613D11B1845"
-					type: "xp"
-					xp: 30
-				}
-			]
-			tasks: [
-				{
-					id: "1196391CF19D3394"
-					item: {
-						Count: 1b
-						id: "itemfilters:tag"
-						tag: {
-							value: "forge:storage_blocks/steel"
-						}
-					}
-					title: "Any Steel Storage Block"
-					count: 2L
-					type: "item"
-				}
-			]
-			title: "Steel Block"
-			x: 1.5d
-			y: 0.0d
+			x: -0.33d
+			y: -0.6d
 		}
 		{
 			dependencies: ["7F338A7D6F1AE0EF"]
@@ -266,9 +149,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 3
 					id: "71CFC1B225D6BC0D"
-					item: "thermal:phytogro"
+					item: "minecraft:diamond"
 					type: "item"
 				}
 				{
@@ -293,8 +176,8 @@
 				}
 			]
 			title: "Coke by the Block"
-			x: -5.35d
-			y: 1.2d
+			x: -1.93d
+			y: 0.6d
 		}
 		{
 			dependencies: ["7F338A7D6F1AE0EF"]
@@ -309,9 +192,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 3
 					id: "3D0B6F7862BED08B"
-					item: "minecraft:glowstone_dust"
+					item: "minecraft:diamond"
 					type: "item"
 				}
 				{
@@ -328,44 +211,8 @@
 				}
 			]
 			title: "Creosote"
-			x: -5.35d
-			y: 2.4d
-		}
-		{
-			dependencies: ["7F338A7D6F1AE0EF"]
-			description: ["Coke is the slow part. Make it parallel."]
-			id: "740CC027DFE4828C"
-			optional: true
-			rewards: [
-				{
-					count: 2
-					id: "39CF4B424BF0DB50"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 4
-					id: "17A8132F2C815ACB"
-					item: "minecraft:golden_carrot"
-					type: "item"
-				}
-				{
-					id: "57C36E0ACD421A84"
-					type: "xp"
-					xp: 30
-				}
-			]
-			tasks: [
-				{
-					id: "10BB6CBCFF3F76A7"
-					item: "thermal:machine_pyrolyzer"
-					count: 2L
-					type: "item"
-				}
-			]
-			title: "Two Pyrolyzers"
-			x: -3.95d
-			y: 1.2d
+			x: -1.93d
+			y: 1.8d
 		}
 		{
 			dependencies: ["7F338A7D6F1AE0EF"]
@@ -380,9 +227,9 @@
 					type: "item"
 				}
 				{
-					count: 4
+					count: 3
 					id: "32C97E1AEA320829"
-					item: "minecraft:experience_bottle"
+					item: "minecraft:diamond"
 					type: "item"
 				}
 				{
@@ -400,365 +247,8 @@
 				}
 			]
 			title: "Graphite"
-			x: -3.95d
-			y: 2.4d
-		}
-		{
-			dependencies: ["7F338A7D6F1AE0EF"]
-			description: ["Energized steel, large capacitors and your orb working overtime."]
-			id: "3D56A56DC1B38B0E"
-			optional: true
-			rewards: [
-				{
-					count: 2
-					id: "3303D8AA9EFADCD4"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 8
-					id: "1602A43BA66134C2"
-					item: "thermal:sulfur"
-					type: "item"
-				}
-				{
-					id: "144D2B3319A6AE01"
-					type: "xp"
-					xp: 30
-				}
-			]
-			tasks: [
-				{
-					id: "11CE9BF9C7846373"
-					item: "powah:capacitor_hardened"
-					count: 4L
-					type: "item"
-				}
-			]
-			title: "Hardened Capacitors"
-			x: -5.35d
-			y: -2.4d
-		}
-		{
-			dependencies: ["7F338A7D6F1AE0EF"]
-			description: ["Machines are getting hungry, and thin wires hold them back."]
-			id: "3C26F6397265117C"
-			optional: true
-			rewards: [
-				{
-					count: 2
-					id: "5FB54E7C23082D2C"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 8
-					id: "7709DD55779E4458"
-					item: "thermal:niter"
-					type: "item"
-				}
-				{
-					id: "37103DFE15CEF9F2"
-					type: "xp"
-					xp: 30
-				}
-			]
-			tasks: [
-				{
-					id: "5A3C367E4CC3F2CD"
-					item: "powah:energy_cable_hardened"
-					count: 8L
-					type: "item"
-				}
-			]
-			title: "Hardened Cables"
-			x: -3.6d
-			y: -2.4d
-		}
-		{
-			dependencies: ["7F338A7D6F1AE0EF"]
-			description: ["Big enough to run the workshop for a night."]
-			id: "7222232D8B624E9B"
-			optional: true
-			rewards: [
-				{
-					count: 2
-					id: "7832FDBC95F08644"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 16
-					id: "502FA9769BF9039D"
-					item: "minecraft:quartz"
-					type: "item"
-				}
-				{
-					id: "3DE95647862F70B4"
-					type: "xp"
-					xp: 30
-				}
-			]
-			tasks: [
-				{
-					id: "1DB72B807DB2C42F"
-					item: "powah:energy_cell_hardened"
-					type: "item"
-				}
-			]
-			title: "Hardened Cell"
-			x: -1.85d
-			y: -2.4d
-		}
-		{
-			dependencies: ["7F338A7D6F1AE0EF"]
-			description: ["Feed it coke."]
-			id: "322B8C5780C0E712"
-			optional: true
-			rewards: [
-				{
-					count: 2
-					id: "587FDCF571BBB5C1"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 2
-					id: "34AF8BDA92D47FC3"
-					item: "minecraft:ender_pearl"
-					type: "item"
-				}
-				{
-					id: "1A1CCDFE79F492BB"
-					type: "xp"
-					xp: 30
-				}
-			]
-			tasks: [
-				{
-					id: "3B029871225103CE"
-					item: "powah:furnator_hardened"
-					type: "item"
-				}
-			]
-			title: "Hardened Furnator"
-			x: -0.1d
-			y: -2.4d
-		}
-		{
-			dependencies: ["7F338A7D6F1AE0EF"]
-			description: ["Now the sun pays for the lights and the furnace."]
-			id: "7F29D34702297564"
-			optional: true
-			rewards: [
-				{
-					count: 2
-					id: "55B18736B4A13D8B"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 32
-					id: "74906FBC5A0C1CAA"
-					item: "minecraft:charcoal"
-					type: "item"
-				}
-				{
-					id: "1328B162305AACD3"
-					type: "xp"
-					xp: 30
-				}
-			]
-			tasks: [
-				{
-					id: "1BFDB85F093C3EF1"
-					item: "powah:solar_panel_hardened"
-					type: "item"
-				}
-			]
-			title: "Hardened Solar Panel"
-			x: 1.65d
-			y: -2.4d
-		}
-		{
-			dependencies: ["7F29D34702297564"]
-			description: ["Lava has never been this useful."]
-			id: "58B3C1050ABF3636"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "128B2431BCFABD7D"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 4
-					id: "7CE38802FE953E10"
-					item: "minecraft:blaze_powder"
-					type: "item"
-				}
-				{
-					id: "53B190F21CD579EB"
-					type: "xp"
-					xp: 15
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "11FB79C5622749D9"
-					item: "powah:magmator_hardened"
-					type: "item"
-				}
-			]
-			title: "Hardened Magmator"
-			x: 1.65d
-			y: -3.7d
-		}
-		{
-			dependencies: ["7F29D34702297564"]
-			description: ["Same heat, better plates."]
-			id: "1795D4B20567DF3C"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "113C3E575350E90A"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 8
-					id: "563F57F0C70511A3"
-					item: "thermal:apatite"
-					type: "item"
-				}
-				{
-					id: "79EA8288009EECF8"
-					type: "xp"
-					xp: 15
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "33F643EEF7F497EF"
-					item: "powah:thermo_generator_hardened"
-					type: "item"
-				}
-			]
-			title: "Hardened Thermo Generator"
-			x: 1.65d
-			y: -1.1d
-		}
-		{
-			dependencies: ["7F29D34702297564"]
-			description: ["For long trips."]
-			id: "5B6A38DEDFA8FF28"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "58C6F38FF7A18847"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 8
-					id: "3521242B399E2E8F"
-					item: "mysticalagriculture:inferium_essence"
-					type: "item"
-				}
-				{
-					id: "507A4AB348A29AD8"
-					type: "xp"
-					xp: 15
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "530F5629B44AABA8"
-					item: "powah:battery_hardened"
-					type: "item"
-				}
-			]
-			title: "Hardened Battery"
-			x: 2.9d
-			y: -3.7d
-		}
-		{
-			dependencies: ["7F338A7D6F1AE0EF"]
-			description: ["Crystals stop being a test of patience."]
-			id: "5437DDC9B72C6D49"
-			optional: true
-			rewards: [
-				{
-					count: 2
-					id: "394A932C660894B2"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 4
-					id: "73AFD5E8550B23E4"
-					item: "botania:fertilizer"
-					type: "item"
-				}
-				{
-					id: "5F6686689E41FBBB"
-					type: "xp"
-					xp: 30
-				}
-			]
-			tasks: [
-				{
-					id: "5EA8EDC5F295232B"
-					item: "powah:energizing_rod_hardened"
-					count: 2L
-					type: "item"
-				}
-			]
-			title: "Hardened Rods"
-			x: 4.65d
-			y: -2.4d
-		}
-		{
-			dependencies: ["7F2798D1A5F4ED2E"]
-			description: ["Steel dust and raw ore still need heat."]
-			id: "1D8247239AEF41E4"
-			optional: true
-			rewards: [
-				{
-					count: 2
-					id: "14ED57AE20141425"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 4
-					id: "1726B86321BE78A3"
-					item: "minecraft:obsidian"
-					type: "item"
-				}
-				{
-					id: "3A14F97107F39D50"
-					type: "xp"
-					xp: 30
-				}
-			]
-			tasks: [
-				{
-					id: "557ACE2C3DE112E9"
-					item: "ironfurnaces:gold_furnace"
-					count: 2L
-					type: "item"
-				}
-			]
-			title: "Golden Furnaces"
-			x: -3.6d
-			y: 3.6d
+			x: -0.53d
+			y: 0.6d
 		}
 		{
 			dependencies: ["7F2798D1A5F4ED2E"]
@@ -773,9 +263,9 @@
 					type: "item"
 				}
 				{
-					count: 16
+					count: 3
 					id: "30BEFD87D34381C6"
-					item: "minecraft:redstone"
+					item: "minecraft:emerald"
 					type: "item"
 				}
 				{
@@ -792,8 +282,8 @@
 				}
 			]
 			title: "Diamond Furnace"
-			x: -3.6d
-			y: 4.8d
+			x: -0.18d
+			y: -3.0d
 		}
 		{
 			dependencies: ["7F2798D1A5F4ED2E"]
@@ -808,9 +298,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 2
 					id: "5F09DBD23B97AC8E"
-					item: "thermal:phytogro"
+					item: "minecraft:paper"
 					type: "item"
 				}
 				{
@@ -827,47 +317,12 @@
 				}
 			]
 			title: "Emerald Furnace"
-			x: -2.2d
-			y: 3.6d
+			x: -0.18d
+			y: -1.8d
 		}
 		{
 			dependencies: ["7F2798D1A5F4ED2E"]
-			description: ["Dark, heavy and ridiculously quick."]
-			id: "5BC81395F2AF1C06"
-			optional: true
-			rewards: [
-				{
-					count: 2
-					id: "3D9E0930D24A1F09"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 8
-					id: "3E56C38E4DF862A8"
-					item: "minecraft:glowstone_dust"
-					type: "item"
-				}
-				{
-					id: "321EFF9D825B49DF"
-					type: "xp"
-					xp: 30
-				}
-			]
-			tasks: [
-				{
-					id: "7E1FC3B8D05DB434"
-					item: "ironfurnaces:obsidian_furnace"
-					type: "item"
-				}
-			]
-			title: "Obsidian Furnace"
-			x: -2.2d
-			y: 4.8d
-		}
-		{
-			dependencies: ["7F2798D1A5F4ED2E"]
-			description: ["Turns one furnace into six."]
+			description: ["Turns one furnace into six. It goes into the slots of an upgraded furnace."]
 			id: "143095486EB456C3"
 			optional: true
 			rewards: [
@@ -878,9 +333,9 @@
 					type: "item"
 				}
 				{
-					count: 4
+					count: 6
 					id: "5524D8F6F48F981F"
-					item: "minecraft:golden_carrot"
+					item: "minecraft:string"
 					type: "item"
 				}
 				{
@@ -897,8 +352,8 @@
 				}
 			]
 			title: "Factory Augment"
-			x: -0.8d
-			y: 3.6d
+			x: 1.22d
+			y: -3.0d
 		}
 		{
 			dependencies: ["7F2798D1A5F4ED2E"]
@@ -913,9 +368,9 @@
 					type: "item"
 				}
 				{
-					count: 4
+					count: 3
 					id: "5A738956FA7FACFC"
-					item: "minecraft:experience_bottle"
+					item: "thermal:quartz_dust"
 					type: "item"
 				}
 				{
@@ -933,8 +388,8 @@
 				}
 			]
 			title: "Hazmat Fabric"
-			x: -3.6d
-			y: -4.8d
+			x: -0.18d
+			y: 1.8d
 		}
 		{
 			dependencies: ["7F2798D1A5F4ED2E"]
@@ -951,7 +406,7 @@
 				{
 					count: 8
 					id: "36D8F41FFBC40F70"
-					item: "thermal:sulfur"
+					item: "mysticalagriculture:inferium_essence"
 					type: "item"
 				}
 				{
@@ -969,44 +424,8 @@
 				}
 			]
 			title: "Reinforced Glass"
-			x: -3.6d
-			y: -3.6d
-		}
-		{
-			dependencies: ["7F2798D1A5F4ED2E"]
-			description: ["Sulfur, niter and coal make the gunpowder."]
-			id: "3E871F82ED51A385"
-			optional: true
-			rewards: [
-				{
-					count: 2
-					id: "54EAC1E19C961F15"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 8
-					id: "5F56F8D53B301DEF"
-					item: "thermal:niter"
-					type: "item"
-				}
-				{
-					id: "10D88F1D32C2E824"
-					type: "xp"
-					xp: 30
-				}
-			]
-			tasks: [
-				{
-					id: "18F47573E79039E3"
-					item: "minecraft:tnt"
-					count: 4L
-					type: "item"
-				}
-			]
-			title: "Controlled Demolition"
-			x: -2.2d
-			y: -4.8d
+			x: -0.18d
+			y: 3.0d
 		}
 		{
 			dependencies: ["567C6750CF8B98FA"]
@@ -1039,26 +458,13 @@
 			tasks: [
 				{
 					id: "7E50856FD3B7E156"
-					item: {
-						Count: 1b
-						id: "itemfilters:tag"
-						tag: {
-							value: "forge:ingots/steel"
-						}
-					}
-					title: "Any Steel Ingot"
-					count: 16L
-					type: "item"
-				}
-				{
-					id: "7A5A719757FEDA79"
-					item: "powah:capacitor_hardened"
-					type: "item"
+					type: "checkmark"
+					title: "Chapter complete"
 				}
 			]
 			title: "Made of Steel"
-			x: 7.25d
-			y: 0.0d
+			x: 3.83d
+			y: -0.6d
 		}
 	]
 	subtitle: ["The metal that carries the next act."]

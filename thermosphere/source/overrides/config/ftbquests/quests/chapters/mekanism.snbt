@@ -10,7 +10,12 @@
 	quests: [
 		{
 			dependencies: ["70678459954065DE"]
-			description: ["This one needs the Thermal Core. Everything else in Mekanism begins here."]
+			description: [
+				"It needs the Thermal Core. Everything else in Mekanism begins here, so watch it make something."
+				""
+				"&6How it works&r"
+				"Left slot: redstone or coal, it fills the bar. Then the metal. Iron with redstone gives Infused Alloy, osmium with redstone gives a Basic Circuit."
+			]
 			id: "181A8C32D38F76F2"
 			rewards: [
 				{
@@ -35,9 +40,13 @@
 			size: 1.5d
 			tasks: [
 				{
-					id: "343AD8590025F878"
-					item: "mekanism:metallurgic_infuser"
-					type: "item"
+					id: "767FA7D04669DE11"
+					icon: "mekanism:metallurgic_infuser"
+					observe_type: 2
+					timer: 0L
+					title: "Look at a running Metallurgic Infuser"
+					to_observe: "mekanism:metallurgic_infuser[active=true]"
+					type: "observation"
 				}
 			]
 			title: "Metallurgic Infuser"
@@ -56,9 +65,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 2
 					id: "571FF4E0A9AA1EC8"
-					item: "minecraft:golden_carrot"
+					item: "mekanism:alloy_infused"
 					type: "item"
 				}
 				{
@@ -89,7 +98,7 @@
 		}
 		{
 			dependencies: ["1BCD048C93717E78"]
-			description: ["Iron and redstone."]
+			description: ["Iron and redstone. Put redstone in the side slot of the Metallurgic Infuser. Enriched redstone lasts eight times longer."]
 			id: "3348876983F1B2BA"
 			rewards: [
 				{
@@ -99,9 +108,8 @@
 					type: "item"
 				}
 				{
-					count: 16
 					id: "525E9E8F62092B70"
-					item: "mysticalagriculture:inferium_essence"
+					item: "mekanism:basic_control_circuit"
 					type: "item"
 				}
 				{
@@ -125,7 +133,7 @@
 		}
 		{
 			dependencies: ["3348876983F1B2BA"]
-			description: ["Osmium and redstone."]
+			description: ["Osmium and redstone. The same machine as the alloy. Every other Mekanism block asks for one."]
 			id: "567D59D8F272C9DD"
 			rewards: [
 				{
@@ -135,9 +143,9 @@
 					type: "item"
 				}
 				{
-					count: 2
+					count: 12
 					id: "184297CF8A6F6203"
-					item: "minecraft:redstone_block"
+					item: "thermal:steel_ingot"
 					type: "item"
 				}
 				{
@@ -161,50 +169,12 @@
 		}
 		{
 			dependencies: ["567D59D8F272C9DD"]
-			description: ["Your induction smelter already does this. The infuser can too."]
-			id: "1A167EF0A4DD6990"
-			rewards: [
-				{
-					count: 3
-					id: "5E6759CC529B8B4C"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 4
-					id: "7872FC017668F0A6"
-					item: "minecraft:glowstone"
-					type: "item"
-				}
-				{
-					id: "572BBFDAA34CDE3B"
-					type: "xp"
-					xp: 40
-				}
+			description: [
+				"The base of every machine."
+				""
+				"&6How it works&r"
+				"Every machine has a tab for its sides. Colours are roles: red input, blue output, green energy. Turn on Auto-Eject and machines pass items to each other."
 			]
-			size: 1.25d
-			tasks: [
-				{
-					id: "5AF107275F20C878"
-					item: {
-						Count: 1b
-						id: "itemfilters:tag"
-						tag: {
-							value: "forge:ingots/steel"
-						}
-					}
-					title: "Any Steel Ingot"
-					count: 16L
-					type: "item"
-				}
-			]
-			title: "Steel, Again"
-			x: -4.0d
-			y: -0.6d
-		}
-		{
-			dependencies: ["1A167EF0A4DD6990"]
-			description: ["The base of every machine."]
 			id: "716C35965C8C7D67"
 			rewards: [
 				{
@@ -214,9 +184,8 @@
 					type: "item"
 				}
 				{
-					count: 8
 					id: "7EDFABC92E36935C"
-					item: "thermal:cinnabar"
+					item: "mekanism:basic_control_circuit"
 					type: "item"
 				}
 				{
@@ -235,7 +204,7 @@
 				}
 			]
 			title: "Steel Casing"
-			x: -2.25d
+			x: -4.0d
 			y: -0.6d
 		}
 		{
@@ -251,9 +220,8 @@
 					type: "item"
 				}
 				{
-					count: 2
 					id: "3DB145DE9FA651D3"
-					item: "minecraft:blaze_rod"
+					item: "mekanism:basic_control_circuit"
 					type: "item"
 				}
 				{
@@ -270,7 +238,7 @@
 				}
 			]
 			title: "Configurator"
-			x: -0.5d
+			x: -2.25d
 			y: -0.6d
 		}
 		{
@@ -285,9 +253,9 @@
 					type: "item"
 				}
 				{
-					count: 32
+					count: 8
 					id: "19AC00446AE89335"
-					item: "minecraft:quartz"
+					item: "minecraft:golden_carrot"
 					type: "item"
 				}
 				{
@@ -299,13 +267,17 @@
 			size: 1.25d
 			tasks: [
 				{
-					id: "1691BA47F9162C8D"
-					item: "mekanism:enrichment_chamber"
-					type: "item"
+					id: "5A5F81FE069CFF92"
+					icon: "mekanism:enrichment_chamber"
+					observe_type: 2
+					timer: 0L
+					title: "Look at a running Enrichment Chamber"
+					to_observe: "mekanism:enrichment_chamber[active=true]"
+					type: "observation"
 				}
 			]
 			title: "Enrichment Chamber"
-			x: -0.35d
+			x: -2.1d
 			y: 0.6d
 		}
 		{
@@ -321,9 +293,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 3
 					id: "7464AC46C0FDD5AC"
-					item: "ae2:sky_stone_block"
+					item: "mekanism:alloy_infused"
 					type: "item"
 				}
 				{
@@ -340,82 +312,12 @@
 				}
 			]
 			title: "Crusher"
-			x: -0.35d
+			x: -2.1d
 			y: 1.8d
 		}
 		{
 			dependencies: ["716C35965C8C7D67"]
-			description: ["Boring and necessary."]
-			id: "5092BD741C0ABB5D"
-			optional: true
-			rewards: [
-				{
-					count: 2
-					id: "382503EC890CECD1"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 2
-					id: "3B88E5C6788A1B53"
-					item: "mysticalagriculture:mystical_fertilizer"
-					type: "item"
-				}
-				{
-					id: "709982C28A9A3E05"
-					type: "xp"
-					xp: 40
-				}
-			]
-			tasks: [
-				{
-					id: "1BCAED2BF3C46E9B"
-					item: "mekanism:energized_smelter"
-					type: "item"
-				}
-			]
-			title: "Energized Smelter"
-			x: 1.05d
-			y: 0.6d
-		}
-		{
-			dependencies: ["716C35965C8C7D67"]
-			description: ["Turns dust back into ore. Sounds silly, sometimes is not."]
-			id: "37AACB89B7597363"
-			optional: true
-			rewards: [
-				{
-					count: 2
-					id: "3E7339C72E9E39EE"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 8
-					id: "565BCFD2E2D9F1E5"
-					item: "minecraft:slime_ball"
-					type: "item"
-				}
-				{
-					id: "15CDD00EB0F7BC8E"
-					type: "xp"
-					xp: 40
-				}
-			]
-			tasks: [
-				{
-					id: "33BAD80298FA4376"
-					item: "mekanism:combiner"
-					type: "item"
-				}
-			]
-			title: "Combiner"
-			x: 1.05d
-			y: 1.8d
-		}
-		{
-			dependencies: ["716C35965C8C7D67"]
-			description: ["For refined materials."]
+			description: ["For refined materials. It squeezes osmium into dust and makes refined obsidian ingots."]
 			id: "77A18F9EA11F235C"
 			optional: true
 			rewards: [
@@ -426,9 +328,8 @@
 					type: "item"
 				}
 				{
-					count: 2
 					id: "1424E6026070E3D6"
-					item: "minecraft:lapis_block"
+					item: "mekanism:ingot_refined_obsidian"
 					type: "item"
 				}
 				{
@@ -445,47 +346,12 @@
 				}
 			]
 			title: "Osmium Compressor"
-			x: 2.45d
+			x: -0.7d
 			y: 0.6d
 		}
 		{
 			dependencies: ["716C35965C8C7D67"]
-			description: ["Yet another sawmill, and a fine one."]
-			id: "5378971F847A18C7"
-			optional: true
-			rewards: [
-				{
-					count: 2
-					id: "55AB907425FEC2D6"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 8
-					id: "736C85A0A2CD8E4A"
-					item: "ae2:certus_quartz_crystal"
-					type: "item"
-				}
-				{
-					id: "383A1B6B7C3564C3"
-					type: "xp"
-					xp: 40
-				}
-			]
-			tasks: [
-				{
-					id: "50C12F61E1E0B6BA"
-					item: "mekanism:precision_sawmill"
-					type: "item"
-				}
-			]
-			title: "Precision Sawmill"
-			x: 2.45d
-			y: 1.8d
-		}
-		{
-			dependencies: ["716C35965C8C7D67"]
-			description: ["Automatic crafting inside one block."]
+			description: ["Automatic crafting inside one block. Give it a crafting formula and it repeats that one recipe on its own."]
 			id: "140E219B1C5E2F26"
 			optional: true
 			rewards: [
@@ -496,9 +362,9 @@
 					type: "item"
 				}
 				{
-					count: 4
+					count: 3
 					id: "109614B8CE3F0B47"
-					item: "minecraft:ender_pearl"
+					item: "mekanism:alloy_infused"
 					type: "item"
 				}
 				{
@@ -515,12 +381,12 @@
 				}
 			]
 			title: "Formulaic Assemblicator"
-			x: 3.85d
-			y: 0.6d
+			x: -0.7d
+			y: 1.8d
 		}
 		{
 			dependencies: ["567D59D8F272C9DD"]
-			description: ["Second level of everything."]
+			description: ["Second level of everything. A basic circuit between two infused alloys."]
 			id: "1D3A63062D94B635"
 			rewards: [
 				{
@@ -530,9 +396,8 @@
 					type: "item"
 				}
 				{
-					count: 6
 					id: "1B9D46AB13E897BF"
-					item: "minecraft:experience_bottle"
+					item: "mekanism:alloy_reinforced"
 					type: "item"
 				}
 				{
@@ -556,7 +421,7 @@
 		}
 		{
 			dependencies: ["1D3A63062D94B635"]
-			description: ["Diamond dust makes it better."]
+			description: ["Diamond dust makes it better. Infuse the red alloy with diamond, in the same machine."]
 			id: "799685F21A27FED3"
 			optional: true
 			rewards: [
@@ -567,9 +432,8 @@
 					type: "item"
 				}
 				{
-					count: 8
 					id: "5CBDACADDD7E5C11"
-					item: "minecraft:golden_carrot"
+					item: "mekanism:advanced_control_circuit"
 					type: "item"
 				}
 				{
@@ -592,7 +456,7 @@
 		}
 		{
 			dependencies: ["799685F21A27FED3"]
-			description: ["Third level."]
+			description: ["Third level. Tier installers and better cables start here."]
 			id: "32A2FADAE1901146"
 			optional: true
 			rewards: [
@@ -603,9 +467,8 @@
 					type: "item"
 				}
 				{
-					count: 16
 					id: "5BAC9F18F9F0C502"
-					item: "mysticalagriculture:inferium_essence"
+					item: "mekanism:alloy_atomic"
 					type: "item"
 				}
 				{
@@ -628,7 +491,7 @@
 		}
 		{
 			dependencies: ["32A2FADAE1901146"]
-			description: ["Refined obsidian makes it best."]
+			description: ["Refined obsidian makes it best. This one infuses refined obsidian dust."]
 			id: "3F1EAC11BCAF7747"
 			optional: true
 			rewards: [
@@ -639,9 +502,8 @@
 					type: "item"
 				}
 				{
-					count: 2
 					id: "3616F3A97E0CE604"
-					item: "minecraft:redstone_block"
+					item: "mekanism:elite_control_circuit"
 					type: "item"
 				}
 				{
@@ -664,7 +526,7 @@
 		}
 		{
 			dependencies: ["3F1EAC11BCAF7747"]
-			description: ["Fourth and last."]
+			description: ["Fourth and last. You need several for the Digital Miner and the reactors."]
 			id: "515D9A2DDBDDB167"
 			optional: true
 			rewards: [
@@ -675,9 +537,8 @@
 					type: "item"
 				}
 				{
-					count: 4
 					id: "32DC9D4A82021452"
-					item: "minecraft:glowstone"
+					item: "mekanism:basic_control_circuit"
 					type: "item"
 				}
 				{
@@ -710,9 +571,8 @@
 					type: "item"
 				}
 				{
-					count: 8
 					id: "7CDAA4CCD9439CE6"
-					item: "thermal:cinnabar"
+					item: "mekanism:basic_smelting_factory"
 					type: "item"
 				}
 				{
@@ -745,9 +605,9 @@
 					type: "item"
 				}
 				{
-					count: 2
+					count: 6
 					id: "736D3BEA60F29A5F"
-					item: "minecraft:blaze_rod"
+					item: "mekanism:alloy_infused"
 					type: "item"
 				}
 				{
@@ -789,7 +649,12 @@
 		}
 		{
 			dependencies: ["1EF7A3C2C02950F2"]
-			description: ["Eight of each fit into a machine."]
+			description: [
+				"Eight of each fit into a machine."
+				""
+				"&6How it works&r"
+				"Speed upgrades cost a lot of power. For each pair of speed upgrades add energy upgrades, or your cables will not keep up."
+			]
 			id: "776C5EC89F756D05"
 			optional: true
 			rewards: [
@@ -800,9 +665,8 @@
 					type: "item"
 				}
 				{
-					count: 32
 					id: "12069943CA92054C"
-					item: "minecraft:quartz"
+					item: "mekanism:ingot_refined_obsidian"
 					type: "item"
 				}
 				{
@@ -830,44 +694,8 @@
 			y: -1.8d
 		}
 		{
-			dependencies: ["776C5EC89F756D05"]
-			description: ["For the love of your ears."]
-			id: "72CB838DCAB1C0B9"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "71C93BD2925188DD"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 8
-					id: "3115C9865F0C9B16"
-					item: "ae2:sky_stone_block"
-					type: "item"
-				}
-				{
-					id: "51AE1AC418F10D7F"
-					type: "xp"
-					xp: 20
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "32AA0C19DB8459AD"
-					item: "mekanism:upgrade_muffling"
-					type: "item"
-				}
-			]
-			title: "Muffling"
-			x: 8.4d
-			y: -3.1d
-		}
-		{
 			dependencies: ["77A18F9EA11F235C"]
-			description: ["Heavy, purple and almost indestructible."]
+			description: ["Heavy, purple and almost indestructible. Diamond infused into obsidian dust, then compressed with osmium."]
 			id: "3EC15C7546BF82C6"
 			optional: true
 			rewards: [
@@ -878,9 +706,8 @@
 					type: "item"
 				}
 				{
-					count: 2
 					id: "7FD7B39CA1500312"
-					item: "mysticalagriculture:mystical_fertilizer"
+					item: "mekanism:ingot_refined_glowstone"
 					type: "item"
 				}
 				{
@@ -898,8 +725,8 @@
 				}
 			]
 			title: "Refined Obsidian"
-			x: 4.35d
-			y: 1.8d
+			x: 1.2d
+			y: 0.6d
 		}
 		{
 			dependencies: ["3EC15C7546BF82C6"]
@@ -914,9 +741,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 6
 					id: "3325B9E53B901C7F"
-					item: "minecraft:slime_ball"
+					item: "thermal:steel_ingot"
 					type: "item"
 				}
 				{
@@ -934,8 +761,8 @@
 				}
 			]
 			title: "Refined Glowstone"
-			x: 6.1d
-			y: 1.8d
+			x: 2.95d
+			y: 0.6d
 		}
 		{
 			dependencies: ["716C35965C8C7D67"]
@@ -950,9 +777,9 @@
 					type: "item"
 				}
 				{
-					count: 2
+					count: 6
 					id: "32475590C4891364"
-					item: "minecraft:lapis_block"
+					item: "thermal:steel_ingot"
 					type: "item"
 				}
 				{
@@ -969,77 +796,7 @@
 				}
 			]
 			title: "Energy Cube"
-			x: -0.35d
-			y: -4.2d
-		}
-		{
-			dependencies: ["716C35965C8C7D67"]
-			description: ["One type, thousands of pieces."]
-			id: "5DAD2CC739F62E6A"
-			optional: true
-			rewards: [
-				{
-					count: 2
-					id: "582B36343AB5B0A1"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 8
-					id: "19274C50FD1662E1"
-					item: "ae2:certus_quartz_crystal"
-					type: "item"
-				}
-				{
-					id: "3D86DF89F2E53A4F"
-					type: "xp"
-					xp: 40
-				}
-			]
-			tasks: [
-				{
-					id: "7205C650D43A0EE0"
-					item: "mekanism:basic_bin"
-					type: "item"
-				}
-			]
-			title: "Bin"
-			x: -0.35d
-			y: -3.0d
-		}
-		{
-			dependencies: ["716C35965C8C7D67"]
-			description: ["Also works as a bucket."]
-			id: "72E23DF4BB067539"
-			optional: true
-			rewards: [
-				{
-					count: 2
-					id: "3F87FF0A3E40F2A6"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 4
-					id: "562EC918F0E30FD3"
-					item: "minecraft:ender_pearl"
-					type: "item"
-				}
-				{
-					id: "33005A0982C9D9D3"
-					type: "xp"
-					xp: 40
-				}
-			]
-			tasks: [
-				{
-					id: "7153006041B06A2B"
-					item: "mekanism:basic_fluid_tank"
-					type: "item"
-				}
-			]
-			title: "Fluid Tank"
-			x: 1.05d
+			x: -2.1d
 			y: -4.2d
 		}
 		{
@@ -1055,9 +812,9 @@
 					type: "item"
 				}
 				{
-					count: 6
+					count: 2
 					id: "7BEE0186A1270D87"
-					item: "minecraft:experience_bottle"
+					item: "mekanism:basic_control_circuit"
 					type: "item"
 				}
 				{
@@ -1075,7 +832,7 @@
 				}
 			]
 			title: "Universal Cable"
-			x: 1.05d
+			x: -2.1d
 			y: -3.0d
 		}
 		{
@@ -1091,9 +848,8 @@
 					type: "item"
 				}
 				{
-					count: 8
 					id: "145BD95C30E56BD6"
-					item: "minecraft:golden_carrot"
+					item: "mekanism:basic_control_circuit"
 					type: "item"
 				}
 				{
@@ -1111,12 +867,12 @@
 				}
 			]
 			title: "Logistical Transporter"
-			x: 2.45d
+			x: -0.7d
 			y: -4.2d
 		}
 		{
 			dependencies: ["716C35965C8C7D67"]
-			description: ["Colour codes and filters."]
+			description: ["Colour codes and filters. Attach it to a chest and give every item type its own colour."]
 			id: "5D53E2DF8808AC4D"
 			optional: true
 			rewards: [
@@ -1127,9 +883,9 @@
 					type: "item"
 				}
 				{
-					count: 16
+					count: 2
 					id: "7E00286CE973B810"
-					item: "mysticalagriculture:inferium_essence"
+					item: "mekanism:alloy_infused"
 					type: "item"
 				}
 				{
@@ -1146,43 +902,8 @@
 				}
 			]
 			title: "Logistical Sorter"
-			x: 2.45d
+			x: -0.7d
 			y: -3.0d
-		}
-		{
-			dependencies: ["716C35965C8C7D67"]
-			description: ["Lava next to it, fuel inside."]
-			id: "5AFF8F370E12E6FB"
-			optional: true
-			rewards: [
-				{
-					count: 2
-					id: "349D05B2D5FB082B"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 2
-					id: "3B100902B9371526"
-					item: "minecraft:redstone_block"
-					type: "item"
-				}
-				{
-					id: "33DE69AB1DC00268"
-					type: "xp"
-					xp: 40
-				}
-			]
-			tasks: [
-				{
-					id: "1C06D22D0C5BB651"
-					item: "mekanismgenerators:heat_generator"
-					type: "item"
-				}
-			]
-			title: "Heat Generator"
-			x: -0.35d
-			y: 3.0d
 		}
 		{
 			dependencies: ["716C35965C8C7D67"]
@@ -1197,9 +918,9 @@
 					type: "item"
 				}
 				{
-					count: 4
+					count: 2
 					id: "3EAD497DC8BD1B7B"
-					item: "minecraft:glowstone"
+					item: "mekanism:alloy_infused"
 					type: "item"
 				}
 				{
@@ -1210,19 +931,22 @@
 			]
 			tasks: [
 				{
-					id: "3CA6CB9FDF04D17C"
-					item: "mekanismgenerators:wind_generator"
-					count: 2L
-					type: "item"
+					id: "330727F9A21D56BF"
+					icon: "mekanismgenerators:wind_generator"
+					observe_type: 2
+					timer: 0L
+					title: "Look at a running Wind Generator"
+					to_observe: "mekanismgenerators:wind_generator[active=true]"
+					type: "observation"
 				}
 			]
 			title: "Wind Generator"
-			x: -0.35d
-			y: 4.2d
+			x: -2.1d
+			y: 3.0d
 		}
 		{
 			dependencies: ["716C35965C8C7D67"]
-			description: ["Free, until sunset."]
+			description: ["Free, until sunset. Good for a single machine far away from the grid."]
 			id: "1761DC712622FFCB"
 			optional: true
 			rewards: [
@@ -1233,9 +957,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 2
 					id: "1E564C972A297EDD"
-					item: "thermal:cinnabar"
+					item: "mekanism:alloy_infused"
 					type: "item"
 				}
 				{
@@ -1252,42 +976,7 @@
 				}
 			]
 			title: "Solar Generator"
-			x: 1.05d
-			y: 3.0d
-		}
-		{
-			dependencies: ["716C35965C8C7D67"]
-			description: ["Crush your plants and burn them."]
-			id: "347C440D5B4C46A9"
-			optional: true
-			rewards: [
-				{
-					count: 2
-					id: "59E0911CB6754C53"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 2
-					id: "5FF85D7584EEDF2A"
-					item: "minecraft:blaze_rod"
-					type: "item"
-				}
-				{
-					id: "531BA05C275DFD86"
-					type: "xp"
-					xp: 40
-				}
-			]
-			tasks: [
-				{
-					id: "5A138674F5013B74"
-					item: "mekanismgenerators:bio_generator"
-					type: "item"
-				}
-			]
-			title: "Bio Generator"
-			x: 1.05d
+			x: -2.1d
 			y: 4.2d
 		}
 		{
@@ -1303,9 +992,9 @@
 					type: "item"
 				}
 				{
-					count: 32
+					count: 16
 					id: "581EF010733F5A36"
-					item: "minecraft:quartz"
+					item: "mysticalagriculture:inferium_essence"
 					type: "item"
 				}
 				{
@@ -1322,46 +1011,11 @@
 				}
 			]
 			title: "Gas Burning"
-			x: 2.45d
+			x: -0.7d
 			y: 3.0d
 		}
 		{
 			dependencies: ["3348876983F1B2BA"]
-			description: ["The battery of all batteries."]
-			id: "1F2C04955C521CBA"
-			optional: true
-			rewards: [
-				{
-					count: 2
-					id: "3AD918E3D3A1915D"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 8
-					id: "79CDFBD453FC5953"
-					item: "ae2:sky_stone_block"
-					type: "item"
-				}
-				{
-					id: "7296F32339E5916C"
-					type: "xp"
-					xp: 40
-				}
-			]
-			tasks: [
-				{
-					id: "1BE32B02BCD63A9A"
-					item: "mekanism:energy_tablet"
-					type: "item"
-				}
-			]
-			title: "Energy Tablet"
-			x: -5.6d
-			y: 1.8d
-		}
-		{
-			dependencies: ["1F2C04955C521CBA"]
 			description: ["Every tool in one, with modes."]
 			id: "7D400B0927FF1B8C"
 			optional: true
@@ -1375,7 +1029,7 @@
 				{
 					count: 2
 					id: "77EB1BDAE05E6244"
-					item: "mysticalagriculture:mystical_fertilizer"
+					item: "minecraft:redstone_block"
 					type: "item"
 				}
 				{
@@ -1394,11 +1048,11 @@
 			]
 			title: "Atomic Disassembler"
 			x: -5.6d
-			y: 0.5d
+			y: -3.0d
 		}
 		{
-			dependencies: ["1F2C04955C521CBA"]
-			description: ["Runs on hydrogen."]
+			dependencies: ["3348876983F1B2BA"]
+			description: ["Runs on hydrogen. Fill it with hydrogen from the Electrolytic Separator. The mode key switches to hover."]
 			id: "127A2080051EACE1"
 			optional: true
 			rewards: [
@@ -1409,9 +1063,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 4
 					id: "19A3016FD6515A20"
-					item: "minecraft:slime_ball"
+					item: "minecraft:glowstone"
 					type: "item"
 				}
 				{
@@ -1430,79 +1084,7 @@
 			]
 			title: "Jetpack"
 			x: -5.6d
-			y: 3.1d
-		}
-		{
-			dependencies: ["1F2C04955C521CBA"]
-			description: ["You can fall off the island, just not hurt yourself. The void still counts."]
-			id: "7B68FE47EA9FFDEC"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "5A2FD455CD7B880B"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 2
-					id: "7FEAEFCA0D4935FF"
-					item: "minecraft:lapis_block"
-					type: "item"
-				}
-				{
-					id: "14CB4099A2A4064B"
-					type: "xp"
-					xp: 20
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "5A52E90F974ACFAD"
-					item: "mekanism:free_runners"
-					type: "item"
-				}
-			]
-			title: "Free Runners"
-			x: -4.35d
-			y: 0.5d
-		}
-		{
-			dependencies: ["1F2C04955C521CBA"]
-			description: ["Lists every tag of an item. Pack makers love it."]
-			id: "5EDA896400FCBFAD"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "5FB18EE51EF6828D"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 8
-					id: "77223A384882B119"
-					item: "ae2:certus_quartz_crystal"
-					type: "item"
-				}
-				{
-					id: "1C537A66722C8BBE"
-					type: "xp"
-					xp: 20
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "745ED03AB65C0BC9"
-					item: "mekanism:dictionary"
-					type: "item"
-				}
-			]
-			title: "Dictionary"
-			x: -4.35d
-			y: 3.1d
+			y: -1.8d
 		}
 		{
 			dependencies: [
@@ -1538,20 +1120,8 @@
 			tasks: [
 				{
 					id: "7E1A07012D1C5C9C"
-					item: "mekanism:enrichment_chamber"
-					type: "item"
-				}
-				{
-					id: "594BBE746FF151DF"
-					item: "mekanism:steel_casing"
-					count: 4L
-					type: "item"
-				}
-				{
-					id: "525E1E16F1510755"
-					item: "mekanism:advanced_control_circuit"
-					count: 4L
-					type: "item"
+					type: "checkmark"
+					title: "Chapter complete"
 				}
 			]
 			title: "Factory Floor"

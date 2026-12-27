@@ -20,9 +20,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 3
 					id: "3DB1BD5A6D462296"
-					item: "ae2:certus_quartz_crystal"
+					item: "ae2:quartz_bricks"
 					type: "item"
 				}
 				{
@@ -92,9 +92,8 @@
 					type: "item"
 				}
 				{
-					count: 6
 					id: "5608F71D941405C9"
-					item: "minecraft:experience_bottle"
+					item: "ae2:charged_certus_quartz_crystal"
 					type: "item"
 				}
 				{
@@ -117,7 +116,7 @@
 		}
 		{
 			dependencies: ["58AF4D563474F265"]
-			description: ["It buzzes."]
+			description: ["It buzzes. Put normal certus into a powered Charger. You throw it into water for fluix."]
 			id: "5A015BDE43877E85"
 			rewards: [
 				{
@@ -127,9 +126,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 6
 					id: "7671FBBEDC2E8155"
-					item: "minecraft:golden_carrot"
+					item: "minecraft:experience_bottle"
 					type: "item"
 				}
 				{
@@ -153,7 +152,12 @@
 		}
 		{
 			dependencies: ["5A015BDE43877E85"]
-			description: ["Charged certus, redstone and quartz in water. They want to be together."]
+			description: [
+				"Charged certus, redstone and quartz in water. They want to be together."
+				""
+				"&6How it works&r"
+				"Drop one charged certus, one redstone and one quartz in the same block of water."
+			]
 			id: "715A65DD361558C3"
 			rewards: [
 				{
@@ -163,9 +167,9 @@
 					type: "item"
 				}
 				{
-					count: 16
+					count: 2
 					id: "33EE75B010F00EB1"
-					item: "mysticalagriculture:inferium_essence"
+					item: "minecraft:sticky_piston"
 					type: "item"
 				}
 				{
@@ -189,43 +193,13 @@
 		}
 		{
 			dependencies: ["715A65DD361558C3"]
-			description: ["For a charger with no power. Good exercise."]
-			id: "7E6AB5F4BFCE3B88"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "30DC816CA57D8F03"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 2
-					id: "5E53ECFF3CF8D4DD"
-					item: "minecraft:redstone_block"
-					type: "item"
-				}
-				{
-					id: "301A8E03EA59228D"
-					type: "xp"
-					xp: 20
-				}
+			description: [
+				"Throw charged certus and a certus block into water. Look at the block it makes."
+				""
+				"&6How it works&r"
+				"Charged certus and a certus block in water make a damaged budding block. More charged certus makes it better."
+				"Break only full clusters, never the budding block itself. Budding blocks slowly wear out, so keep a few."
 			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "5F44C5E89A642229"
-					item: "ae2:crank"
-					type: "item"
-				}
-			]
-			title: "Crank"
-			x: -4.0d
-			y: 0.45d
-		}
-		{
-			dependencies: ["715A65DD361558C3"]
-			description: ["Drop charged certus and a certus block into water. It grows crystals on every open side."]
 			id: "538C6A39FC34CC64"
 			optional: true
 			rewards: [
@@ -236,9 +210,9 @@
 					type: "item"
 				}
 				{
-					count: 4
+					count: 8
 					id: "12DC6800859FD8AA"
-					item: "minecraft:glowstone"
+					item: "ae2:quartz_cluster"
 					type: "item"
 				}
 				{
@@ -249,29 +223,13 @@
 			]
 			tasks: [
 				{
-					id: "702E987D60CAFA12"
-					item: {
-						Count: 1b
-						id: "itemfilters:or"
-						tag: {
-							items: [
-								{
-									Count: 1b
-									id: "ae2:damaged_budding_quartz"
-								}
-								{
-									Count: 1b
-									id: "ae2:chipped_budding_quartz"
-								}
-								{
-									Count: 1b
-									id: "ae2:flawed_budding_quartz"
-								}
-							]
-						}
-					}
-					title: "Any of These"
-					type: "item"
+					id: "56D7C9803C1117D7"
+					icon: "ae2:damaged_budding_quartz"
+					observe_type: 0
+					timer: 0L
+					title: "Look at: Damaged Budding Certus Quartz"
+					to_observe: "ae2:damaged_budding_quartz"
+					type: "observation"
 				}
 			]
 			title: "Budding Quartz"
@@ -291,9 +249,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 2
 					id: "3EA6844356ED12AE"
-					item: "thermal:cinnabar"
+					item: "ae2:quartz_glass"
 					type: "item"
 				}
 				{
@@ -343,9 +301,8 @@
 					type: "item"
 				}
 				{
-					count: 2
 					id: "13C3748A08E9E002"
-					item: "minecraft:blaze_rod"
+					item: "ae2cs:resonating_processor"
 					type: "item"
 				}
 				{
@@ -356,51 +313,18 @@
 			]
 			tasks: [
 				{
-					id: "3AB83B677E22E3C2"
-					item: "ae2:growth_accelerator"
-					count: 2L
-					type: "item"
+					id: "7D9A10E1D1564040"
+					icon: "ae2:growth_accelerator"
+					observe_type: 2
+					timer: 0L
+					title: "Look at: Growth Accelerator"
+					to_observe: "ae2:growth_accelerator[powered=true]"
+					type: "observation"
 				}
 			]
 			title: "Growth Accelerator"
 			x: 1.4d
 			y: 1.75d
-		}
-		{
-			dependencies: ["1AC3B82F06CBD9E1"]
-			description: ["Growth Tiers adds four stronger versions."]
-			id: "31C8CAE4DA62CBA1"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "726CAAAD2033B478"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 32
-					id: "37E647BB0EE06768"
-					item: "minecraft:quartz"
-					type: "item"
-				}
-				{
-					id: "3897DC119CACA040"
-					type: "xp"
-					xp: 20
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "7A04E9637681A927"
-					item: "ae2growthtiers:advanced_growth_accelerator"
-					type: "item"
-				}
-			]
-			title: "Better Accelerators"
-			x: 1.4d
-			y: 0.45d
 		}
 		{
 			dependencies: ["1AC3B82F06CBD9E1"]
@@ -415,9 +339,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 3
 					id: "14120500B149B229"
-					item: "ae2:sky_stone_block"
+					item: "ae2:certus_quartz_dust"
 					type: "item"
 				}
 				{
@@ -452,7 +376,7 @@
 				{
 					count: 2
 					id: "1DE00C8F11523254"
-					item: "mysticalagriculture:mystical_fertilizer"
+					item: "ae2cs:purified_certus_quartz_crystal"
 					type: "item"
 				}
 				{
@@ -487,9 +411,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 2
 					id: "5DCF6576CCEA2AC6"
-					item: "minecraft:slime_ball"
+					item: "minecraft:sticky_piston"
 					type: "item"
 				}
 				{
@@ -512,42 +436,6 @@
 			y: 3.05d
 		}
 		{
-			dependencies: ["7B9CE4936F06B971"]
-			description: ["A crusher that only understands crystals."]
-			id: "33BC4B52157CB9B3"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "5BA0CCF0BBDEA54E"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 2
-					id: "156EB023BB7F4A5B"
-					item: "minecraft:lapis_block"
-					type: "item"
-				}
-				{
-					id: "587E9DC02AA3A59B"
-					type: "xp"
-					xp: 20
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "5477FB392CDD89C7"
-					item: "ae2cs:crystal_pulverizer"
-					type: "item"
-				}
-			]
-			title: "Pulverized Science"
-			x: 4.4d
-			y: 0.45d
-		}
-		{
 			dependencies: ["715A65DD361558C3"]
 			description: ["It prints circuits. Four of them make a line."]
 			id: "1573FC63AA964452"
@@ -559,9 +447,8 @@
 					type: "item"
 				}
 				{
-					count: 8
 					id: "79CD6ABD574C69A1"
-					item: "ae2:certus_quartz_crystal"
+					item: "ae2:calculation_processor_press"
 					type: "item"
 				}
 				{
@@ -573,9 +460,13 @@
 			size: 1.25d
 			tasks: [
 				{
-					id: "5462BEF087CA6D72"
-					item: "ae2:inscriber"
-					type: "item"
+					id: "18F2A4F84B3D22C9"
+					icon: "ae2:inscriber"
+					observe_type: 0
+					timer: 0L
+					title: "Look at: Inscriber"
+					to_observe: "ae2:inscriber"
+					type: "observation"
 				}
 			]
 			title: "Inscriber"
@@ -594,9 +485,9 @@
 					type: "item"
 				}
 				{
-					count: 4
+					count: 8
 					id: "13861E4EF9DDCD66"
-					item: "minecraft:ender_pearl"
+					item: "minecraft:golden_carrot"
 					type: "item"
 				}
 				{
@@ -644,9 +535,8 @@
 					type: "item"
 				}
 				{
-					count: 6
 					id: "5EE55C78F4848127"
-					item: "minecraft:experience_bottle"
+					item: "ae2:printed_silicon"
 					type: "item"
 				}
 				{
@@ -687,9 +577,8 @@
 					type: "item"
 				}
 				{
-					count: 8
 					id: "596D2B22B472F50D"
-					item: "minecraft:golden_carrot"
+					item: "ae2:logic_processor"
 					type: "item"
 				}
 				{
@@ -713,7 +602,7 @@
 		}
 		{
 			dependencies: ["1BE45A0110F96220"]
-			description: ["Gold on silicon."]
+			description: ["Gold on silicon. Print silicon and gold in the Inscriber, then press both with redstone."]
 			id: "35695D5E1146CAB3"
 			rewards: [
 				{
@@ -723,9 +612,8 @@
 					type: "item"
 				}
 				{
-					count: 16
 					id: "79861CD3FA8CE7F9"
-					item: "mysticalagriculture:inferium_essence"
+					item: "ae2:calculation_processor"
 					type: "item"
 				}
 				{
@@ -749,7 +637,7 @@
 		}
 		{
 			dependencies: ["35695D5E1146CAB3"]
-			description: ["Certus on silicon."]
+			description: ["Certus on silicon. The middle layer needs a certus crystal."]
 			id: "54F73EC81D681BF3"
 			rewards: [
 				{
@@ -759,9 +647,8 @@
 					type: "item"
 				}
 				{
-					count: 2
 					id: "12785CD745A4B7F3"
-					item: "minecraft:redstone_block"
+					item: "ae2:engineering_processor"
 					type: "item"
 				}
 				{
@@ -785,7 +672,15 @@
 		}
 		{
 			dependencies: ["54F73EC81D681BF3"]
-			description: ["Diamond on silicon. One of these goes into your third core."]
+			description: [
+				"Diamond on silicon. One of these goes into your third core."
+				""
+				"&6How it works&r"
+				"1. Print: press on top, diamond in the middle. For logic use gold, for calculation use certus."
+				"2. Print silicon with the silicon press."
+				"3. Printed circuit on top, redstone in the middle, printed silicon below."
+				"Four inscribers, one for each press, pass items to each other if you set their sides."
+			]
 			id: "560A912D62C8FAC4"
 			rewards: [
 				{
@@ -795,9 +690,9 @@
 					type: "item"
 				}
 				{
-					count: 4
+					count: 16
 					id: "30DDB76366D81814"
-					item: "minecraft:glowstone"
+					item: "mysticalagriculture:inferium_essence"
 					type: "item"
 				}
 				{
@@ -832,9 +727,8 @@
 					type: "item"
 				}
 				{
-					count: 8
 					id: "10C3B6FAB3036F57"
-					item: "thermal:cinnabar"
+					item: "ae2:cable_interface"
 					type: "item"
 				}
 				{
@@ -870,7 +764,7 @@
 				{
 					count: 2
 					id: "505284B6B868F375"
-					item: "minecraft:blaze_rod"
+					item: "minecraft:redstone_block"
 					type: "item"
 				}
 				{
@@ -892,117 +786,8 @@
 			y: -1.85d
 		}
 		{
-			dependencies: ["1573FC63AA964452"]
-			description: ["Four at a time."]
-			id: "72E93E53A84BE4BA"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "34684049E1F93D3D"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 32
-					id: "582B38E41B86EDDD"
-					item: "minecraft:quartz"
-					type: "item"
-				}
-				{
-					id: "5C5AA54E4A09EBBA"
-					type: "xp"
-					xp: 20
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "17A58F480B828EFC"
-					item: "expatternprovider:ex_charger"
-					type: "item"
-				}
-			]
-			title: "Extended Charger"
-			x: 1.2d
-			y: -3.05d
-		}
-		{
 			dependencies: ["50851FC034163B93"]
-			description: ["A wrench that knows about cables."]
-			id: "7B5E4C93CF8B2A00"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "598C4805FCCD8630"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 8
-					id: "7AF6691C541A75D0"
-					item: "ae2:sky_stone_block"
-					type: "item"
-				}
-				{
-					id: "52D3A05C922B7CAF"
-					type: "xp"
-					xp: 20
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "388508052F46FCA0"
-					item: "ae2:certus_quartz_wrench"
-					type: "item"
-				}
-			]
-			title: "Quartz Tools"
-			x: -7.35d
-			y: -0.65d
-		}
-		{
-			dependencies: ["50851FC034163B93"]
-			description: ["Moves energy between networks and nothing else."]
-			id: "3101732710036CD9"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "76D1411C2CB527C5"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 2
-					id: "1009D128A0C130BF"
-					item: "mysticalagriculture:mystical_fertilizer"
-					type: "item"
-				}
-				{
-					id: "5F220870D4B2EC56"
-					type: "xp"
-					xp: 20
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "16E7DD3B0AFFE583"
-					item: "ae2:quartz_fiber"
-					count: 4L
-					type: "item"
-				}
-			]
-			title: "Quartz Fibre"
-			x: -7.35d
-			y: 0.55d
-		}
-		{
-			dependencies: ["50851FC034163B93"]
-			description: ["Meteor rock without the meteor."]
+			description: ["Meteor rock without the meteor. The ME Controller is made of it."]
 			id: "3F477C2D38FF4E43"
 			optional: true
 			rewards: [
@@ -1013,9 +798,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 4
 					id: "1FCAD6CB95E2F9A2"
-					item: "minecraft:slime_ball"
+					item: "minecraft:glowstone"
 					type: "item"
 				}
 				{
@@ -1034,8 +819,8 @@
 				}
 			]
 			title: "Sky Stone"
-			x: -5.95d
-			y: -0.65d
+			x: -7.35d
+			y: 0.55d
 		}
 		{
 			dependencies: [
@@ -1072,21 +857,8 @@
 			tasks: [
 				{
 					id: "7EEDC8ABA15C89CA"
-					item: "ae2:engineering_processor"
-					count: 4L
-					type: "item"
-				}
-				{
-					id: "554E13586FB01847"
-					item: "ae2:logic_processor"
-					count: 4L
-					type: "item"
-				}
-				{
-					id: "19C4170047955A3B"
-					item: "ae2:calculation_processor"
-					count: 4L
-					type: "item"
+					type: "checkmark"
+					title: "Chapter complete"
 				}
 			]
 			title: "Digital Dawn"

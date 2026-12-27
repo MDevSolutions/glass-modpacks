@@ -20,9 +20,9 @@
 					type: "item"
 				}
 				{
-					count: 4
+					count: 3
 					id: "1F0A1B692088BD67"
-					item: "minecraft:glowstone"
+					item: "minecraft:crafting_table"
 					type: "item"
 				}
 				{
@@ -42,12 +42,19 @@
 				}
 			]
 			title: "Molecular Assembler"
-			x: -11.88d
-			y: 0.05d
+			x: -11.0d
+			y: 1.25d
 		}
 		{
 			dependencies: ["57D92095CFBFF470"]
-			description: ["Holds patterns and gives work to its neighbours."]
+			description: [
+				"Holds patterns and gives work to its neighbours."
+				""
+				"&6How it works&r"
+				"1. Make a pattern in the encoding terminal."
+				"2. Put it in the provider."
+				"3. The provider must touch a Molecular Assembler. For machines it touches the machine instead."
+			]
 			id: "7959FDB7E667817C"
 			rewards: [
 				{
@@ -57,9 +64,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 9
 					id: "19499D050445037B"
-					item: "thermal:cinnabar"
+					item: "minecraft:glowstone_dust"
 					type: "item"
 				}
 				{
@@ -78,12 +85,12 @@
 				}
 			]
 			title: "Pattern Provider"
-			x: -10.12d
-			y: 0.05d
+			x: -9.25d
+			y: 1.25d
 		}
 		{
 			dependencies: ["7959FDB7E667817C"]
-			description: ["You will need more. Always."]
+			description: ["You will need more. Always. Keep a few stacks in the network. The terminal takes them from there."]
 			id: "3C73A1C1DFD5D7CE"
 			rewards: [
 				{
@@ -93,9 +100,8 @@
 					type: "item"
 				}
 				{
-					count: 2
 					id: "54CBD15D3DAF8E01"
-					item: "minecraft:blaze_rod"
+					item: "ae2:crafting_terminal"
 					type: "item"
 				}
 				{
@@ -114,8 +120,8 @@
 				}
 			]
 			title: "Blank Patterns"
-			x: -8.38d
-			y: 0.05d
+			x: -7.5d
+			y: 1.25d
 		}
 		{
 			dependencies: ["3C73A1C1DFD5D7CE"]
@@ -129,9 +135,8 @@
 					type: "item"
 				}
 				{
-					count: 32
 					id: "192D1872BE07E9F3"
-					item: "minecraft:quartz"
+					item: "ae2:crafting_pattern"
 					type: "item"
 				}
 				{
@@ -149,12 +154,12 @@
 				}
 			]
 			title: "Encoding Terminal"
-			x: -6.62d
-			y: 0.05d
+			x: -5.75d
+			y: 1.25d
 		}
 		{
 			dependencies: ["7CEDAD7DFDE5047E"]
-			description: ["Something simple. Planks, for example."]
+			description: ["Something simple. Planks, for example. Set the recipe in the Pattern Terminal, press the arrow, then put it in a provider."]
 			id: "30E0313623D033EF"
 			rewards: [
 				{
@@ -164,9 +169,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 3
 					id: "7B53C5171F419EAC"
-					item: "ae2:sky_stone_block"
+					item: "ae2:calculation_processor"
 					type: "item"
 				}
 				{
@@ -184,12 +189,17 @@
 				}
 			]
 			title: "First Pattern"
-			x: -4.88d
-			y: 0.05d
+			x: -4.0d
+			y: 1.25d
 		}
 		{
 			dependencies: ["30E0313623D033EF"]
-			description: ["The body of a crafting processor. It must be a filled box."]
+			description: [
+				"The body of a crafting processor. It must be a filled box."
+				""
+				"&6How it works&r"
+				"A crafting processor is a completely filled box. At least one block has to be crafting storage. No holes, no L shapes. When it is right, the blocks change their look."
+			]
 			id: "15E6429921E981A3"
 			rewards: [
 				{
@@ -199,9 +209,8 @@
 					type: "item"
 				}
 				{
-					count: 2
 					id: "16D608C088321BAA"
-					item: "mysticalagriculture:mystical_fertilizer"
+					item: "ae2:cell_component_1k"
 					type: "item"
 				}
 				{
@@ -220,12 +229,12 @@
 				}
 			]
 			title: "Crafting Unit"
-			x: -3.12d
-			y: 0.05d
+			x: -2.25d
+			y: 1.25d
 		}
 		{
 			dependencies: ["15E6429921E981A3"]
-			description: ["Memory for the job."]
+			description: ["Memory for the job. A CPU has to be a solid box. This is the smallest part that makes it work."]
 			id: "376BBA1655AE3460"
 			rewards: [
 				{
@@ -235,9 +244,8 @@
 					type: "item"
 				}
 				{
-					count: 8
 					id: "3F2762B13FC22F7C"
-					item: "minecraft:slime_ball"
+					item: "ae2:crafting_unit"
 					type: "item"
 				}
 				{
@@ -256,12 +264,12 @@
 				}
 			]
 			title: "Crafting Storage"
-			x: -1.38d
-			y: 0.05d
+			x: -0.5d
+			y: 1.25d
 		}
 		{
 			dependencies: ["376BBA1655AE3460"]
-			description: ["Click a grey item in the terminal and say how many."]
+			description: ["Look at a finished crafting processor. Then click a grey item in the terminal and say how many."]
 			id: "32E32240C2ADFE9A"
 			rewards: [
 				{
@@ -273,7 +281,7 @@
 				{
 					count: 2
 					id: "32D58625044EDA24"
-					item: "minecraft:lapis_block"
+					item: "ae2:crafting_accelerator"
 					type: "item"
 				}
 				{
@@ -285,15 +293,18 @@
 			size: 1.25d
 			tasks: [
 				{
-					id: "3335064ADB059B7A"
-					item: "ae2:molecular_assembler"
-					count: 4L
-					type: "item"
+					id: "70279CBA0A5FCA6A"
+					icon: "ae2:1k_crafting_storage"
+					observe_type: 2
+					timer: 0L
+					title: "Look at a finished 1k Crafting Storage"
+					to_observe: "ae2:1k_crafting_storage[formed=true]"
+					type: "observation"
 				}
 			]
 			title: "First Order"
-			x: 0.38d
-			y: 0.05d
+			x: 1.25d
+			y: 1.25d
 		}
 		{
 			dependencies: ["376BBA1655AE3460"]
@@ -308,9 +319,8 @@
 					type: "item"
 				}
 				{
-					count: 8
 					id: "30F4E35BDCAD370C"
-					item: "ae2:certus_quartz_crystal"
+					item: "ae2:cell_component_4k"
 					type: "item"
 				}
 				{
@@ -328,12 +338,12 @@
 				}
 			]
 			title: "Co-Processor"
-			x: 0.53d
-			y: 1.25d
+			x: 1.4d
+			y: 2.45d
 		}
 		{
 			dependencies: ["1F9C22009198FE91"]
-			description: ["Room for bigger plans."]
+			description: ["Room for bigger plans. You can mix sizes in one CPU. Only the sum counts."]
 			id: "3A5B790DFE0E607A"
 			optional: true
 			rewards: [
@@ -344,9 +354,8 @@
 					type: "item"
 				}
 				{
-					count: 4
 					id: "76A317FDF581E8A8"
-					item: "minecraft:ender_pearl"
+					item: "ae2:cell_component_16k"
 					type: "item"
 				}
 				{
@@ -363,8 +372,8 @@
 				}
 			]
 			title: "4k Storage"
-			x: 2.28d
-			y: 1.25d
+			x: 3.15d
+			y: 2.45d
 		}
 		{
 			dependencies: ["3A5B790DFE0E607A"]
@@ -379,9 +388,8 @@
 					type: "item"
 				}
 				{
-					count: 6
 					id: "3C7EAA7926DC51A4"
-					item: "minecraft:experience_bottle"
+					item: "ae2:crafting_unit"
 					type: "item"
 				}
 				{
@@ -399,8 +407,8 @@
 				}
 			]
 			title: "16k Storage"
-			x: 4.03d
-			y: 1.25d
+			x: 4.9d
+			y: 2.45d
 		}
 		{
 			dependencies: ["19D900F61778EE79"]
@@ -415,9 +423,8 @@
 					type: "item"
 				}
 				{
-					count: 8
 					id: "18F7F034CA26F794"
-					item: "minecraft:golden_carrot"
+					item: "ae2:crafting_unit"
 					type: "item"
 				}
 				{
@@ -434,46 +441,11 @@
 				}
 			]
 			title: "64k Storage"
-			x: 5.77d
-			y: 1.25d
+			x: 6.65d
+			y: 2.45d
 		}
 		{
 			dependencies: ["3AD73746E27CFAB1"]
-			description: ["You can order a second one while waiting."]
-			id: "7A4E27D2D46DA677"
-			optional: true
-			rewards: [
-				{
-					count: 2
-					id: "71F25A27B03C5FB9"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 16
-					id: "517C0B257E4AA85B"
-					item: "mysticalagriculture:inferium_essence"
-					type: "item"
-				}
-				{
-					id: "3B9EEE2523C9D08E"
-					type: "xp"
-					xp: 40
-				}
-			]
-			tasks: [
-				{
-					id: "12CCFED9A299C038"
-					item: "ae2:256k_crafting_storage"
-					type: "item"
-				}
-			]
-			title: "256k Storage"
-			x: 7.52d
-			y: 1.25d
-		}
-		{
-			dependencies: ["7A4E27D2D46DA677"]
 			description: ["So you can stare at the progress."]
 			id: "5FCACC46CEEEF0AD"
 			optional: true
@@ -485,9 +457,9 @@
 					type: "item"
 				}
 				{
-					count: 2
+					count: 16
 					id: "52E4BF82C9CE99F3"
-					item: "minecraft:redstone_block"
+					item: "thermal:signalum_nugget"
 					type: "item"
 				}
 				{
@@ -504,48 +476,17 @@
 				}
 			]
 			title: "Crafting Monitor"
-			x: 9.27d
-			y: 1.25d
-		}
-		{
-			dependencies: ["5FCACC46CEEEF0AD"]
-			description: ["Four co-processors in one block. Compact and pricey."]
-			id: "38BEA8E135588FFA"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "39D60876AAD58F70"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 4
-					id: "3E79C8D3F66D51E6"
-					item: "minecraft:glowstone"
-					type: "item"
-				}
-				{
-					id: "3C6EB64B7F9DD69A"
-					type: "xp"
-					xp: 20
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "5A46F757747CE0E1"
-					item: "extendedae_plus:4x_crafting_accelerator"
-					type: "item"
-				}
-			]
-			title: "Many Threads"
-			x: 9.27d
-			y: -0.05d
+			x: 8.4d
+			y: 2.45d
 		}
 		{
 			dependencies: ["30E0313623D033EF"]
-			description: ["Tells the network what goes into a machine and what comes back."]
+			description: [
+				"Tells the network what goes into a machine and what comes back."
+				""
+				"&6How it works&r"
+				"Example, bronze: provider on the smelter, input 3 copper and 1 tin, output 4 bronze. Let the smelter push the result back into the provider. AE2 waits for it."
+			]
 			id: "3473A3607958D5B3"
 			rewards: [
 				{
@@ -555,9 +496,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 4
 					id: "53ED0468D332096E"
-					item: "thermal:cinnabar"
+					item: "minecraft:glowstone"
 					type: "item"
 				}
 				{
@@ -575,12 +516,12 @@
 				}
 			]
 			title: "Processing Pattern"
-			x: -2.97d
+			x: -2.1d
 			y: -1.15d
 		}
 		{
 			dependencies: ["30E0313623D033EF"]
-			description: ["Provider touches the machine, the machine outputs back into the provider."]
+			description: ["A production order: one stack of signalum, made by the network. The provider touches the smelter, and the smelter outputs back into the provider."]
 			id: "7EF7A15D4944ECE5"
 			optional: true
 			rewards: [
@@ -591,9 +532,9 @@
 					type: "item"
 				}
 				{
-					count: 2
+					count: 3
 					id: "5AD3B7207C006A6C"
-					item: "minecraft:blaze_rod"
+					item: "ae2:logic_processor"
 					type: "item"
 				}
 				{
@@ -605,23 +546,18 @@
 			tasks: [
 				{
 					id: "1BF65647B74E22DD"
-					item: "thermal:machine_smelter"
-					count: 2L
-					type: "item"
-				}
-				{
-					id: "3773543C67119822"
-					item: "ae2:pattern_provider"
+					item: "thermal:signalum_ingot"
+					count: 64L
 					type: "item"
 				}
 			]
 			title: "Alloys on Demand"
-			x: -1.22d
-			y: -1.15d
+			x: -2.1d
+			y: 0.05d
 		}
 		{
 			dependencies: ["30E0313623D033EF"]
-			description: ["One press per die. Rename them and you will thank yourself."]
+			description: ["A production order for your presses. One press for each die, and name them, so you can tell them apart."]
 			id: "361F33AB1B4F3A2D"
 			optional: true
 			rewards: [
@@ -632,9 +568,9 @@
 					type: "item"
 				}
 				{
-					count: 32
+					count: 3
 					id: "5711B36F8D44BCDB"
-					item: "minecraft:quartz"
+					item: "ae2:logic_processor"
 					type: "item"
 				}
 				{
@@ -646,18 +582,38 @@
 			tasks: [
 				{
 					id: "729196B669DD90D4"
-					item: "thermal:machine_press"
-					count: 2L
+					item: {
+						Count: 1b
+						id: "itemfilters:tag"
+						tag: {
+							value: "forge:plates/steel"
+						}
+					}
+					title: "Any Steel Plate"
+					count: 32L
+					type: "item"
+				}
+				{
+					id: "7AC2C720DCED5075"
+					item: {
+						Count: 1b
+						id: "itemfilters:tag"
+						tag: {
+							value: "forge:gears/electrum"
+						}
+					}
+					title: "Any Electrum Gear"
+					count: 16L
 					type: "item"
 				}
 			]
 			title: "Plates and Gears"
-			x: 0.53d
+			x: -0.7d
 			y: -1.15d
 		}
 		{
 			dependencies: ["30E0313623D033EF"]
-			description: ["Automate this and AE2 builds itself."]
+			description: ["A production order that would take an hour by hand. Automate this and AE2 builds itself."]
 			id: "5325B66BFE55EEF7"
 			optional: true
 			rewards: [
@@ -668,9 +624,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 2
 					id: "51271ABD8590F87C"
-					item: "ae2:sky_stone_block"
+					item: "ae2:crafting_accelerator"
 					type: "item"
 				}
 				{
@@ -682,144 +638,26 @@
 			tasks: [
 				{
 					id: "566B1F8F04C33E0D"
-					item: "ae2:inscriber"
-					count: 4L
+					item: "ae2:logic_processor"
+					count: 32L
+					type: "item"
+				}
+				{
+					id: "13CEB776A2B6EFCE"
+					item: "ae2:calculation_processor"
+					count: 32L
+					type: "item"
+				}
+				{
+					id: "19970E8EA6CD327F"
+					item: "ae2:engineering_processor"
+					count: 32L
 					type: "item"
 				}
 			]
 			title: "Processors on Demand"
-			x: 2.28d
-			y: -1.15d
-		}
-		{
-			dependencies: ["30E0313623D033EF"]
-			description: ["Turn it on when recipes must not mix."]
-			id: "32AB3EE286FCB6BE"
-			optional: true
-			rewards: [
-				{
-					count: 2
-					id: "13E95CAAA65AFB6D"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 2
-					id: "326F8B8C9DEFA1D2"
-					item: "mysticalagriculture:mystical_fertilizer"
-					type: "item"
-				}
-				{
-					id: "5B8AC52D4CF9D6C6"
-					type: "xp"
-					xp: 40
-				}
-			]
-			tasks: [
-				{
-					id: "5F4E63A1A21C56D4"
-					item: "ae2:pattern_provider"
-					count: 4L
-					type: "item"
-				}
-			]
-			title: "Blocking Mode"
-			x: 4.03d
-			y: -1.15d
-		}
-		{
-			dependencies: ["32AB3EE286FCB6BE"]
-			description: ["A small network inside a big one. Advanced, elegant, optional."]
-			id: "5A5AA6609B24FCFE"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "3C6045A240339E54"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 8
-					id: "1C5A0134D52E1932"
-					item: "minecraft:slime_ball"
-					type: "item"
-				}
-				{
-					id: "7CB43D799C16F716"
-					type: "xp"
-					xp: 20
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "3BB43A9242B4142E"
-					item: "ae2:interface"
-					count: 2L
-					type: "item"
-				}
-				{
-					id: "549F286714592EDE"
-					item: "ae2:storage_bus"
-					type: "item"
-				}
-			]
-			title: "Subnetworks"
-			x: 4.03d
-			y: -2.45d
-		}
-		{
-			dependencies: ["32AB3EE286FCB6BE"]
-			description: ["They have patterns too."]
-			id: "59A2166A6246CADB"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "7E7755E737E63976"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 2
-					id: "7268D6BA1B1E74BD"
-					item: "minecraft:lapis_block"
-					type: "item"
-				}
-				{
-					id: "752D02A5FD1CB951"
-					type: "xp"
-					xp: 20
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "1DB2E942090DE2C8"
-					item: {
-						Count: 1b
-						id: "itemfilters:or"
-						tag: {
-							items: [
-								{
-									Count: 1b
-									id: "ae2:smithing_table_pattern"
-								}
-								{
-									Count: 1b
-									id: "ae2:stonecutting_pattern"
-								}
-							]
-						}
-					}
-					title: "Any of These"
-					type: "item"
-				}
-			]
-			title: "Smithing and Stonecutting"
-			x: 4.03d
-			y: 0.15d
+			x: -0.7d
+			y: 0.05d
 		}
 		{
 			dependencies: ["32E32240C2ADFE9A"]
@@ -834,9 +672,8 @@
 					type: "item"
 				}
 				{
-					count: 8
 					id: "5690C638C9DB5C70"
-					item: "ae2:certus_quartz_crystal"
+					item: "ae2:logic_processor"
 					type: "item"
 				}
 				{
@@ -853,12 +690,12 @@
 				}
 			]
 			title: "Requester"
-			x: 2.28d
-			y: 3.65d
+			x: 3.15d
+			y: 1.25d
 		}
 		{
 			dependencies: ["5E0A0BBC59CE87B0"]
-			description: ["All requesters in one list."]
+			description: ["All requesters in one list. Change amounts here instead of running around the base."]
 			id: "5328B6B481E93ED4"
 			optional: true
 			rewards: [
@@ -869,9 +706,8 @@
 					type: "item"
 				}
 				{
-					count: 4
 					id: "1DCB81B1BFD0D4DC"
-					item: "minecraft:ender_pearl"
+					item: "ae2:cable_pattern_provider"
 					type: "item"
 				}
 				{
@@ -888,12 +724,12 @@
 				}
 			]
 			title: "Requester Terminal"
-			x: 4.03d
-			y: 3.65d
+			x: 4.9d
+			y: 1.25d
 		}
 		{
 			dependencies: ["5328B6B481E93ED4"]
-			description: ["All providers in one list."]
+			description: ["All providers in one list. Rename your providers on an anvil and this list becomes readable."]
 			id: "7BEC3EC069BB697A"
 			optional: true
 			rewards: [
@@ -904,9 +740,8 @@
 					type: "item"
 				}
 				{
-					count: 6
 					id: "7450F3E5BFF71E7B"
-					item: "minecraft:experience_bottle"
+					item: "ae2:cable_pattern_provider"
 					type: "item"
 				}
 				{
@@ -923,60 +758,8 @@
 				}
 			]
 			title: "Pattern Access"
-			x: 5.77d
-			y: 3.65d
-		}
-		{
-			dependencies: ["7BEC3EC069BB697A"]
-			description: ["Providers borrow the name of the machine they touch."]
-			id: "10E17A2D4BC0A23F"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "3824ECF30FBFB45E"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 8
-					id: "51A03C6E886B4733"
-					item: "minecraft:golden_carrot"
-					type: "item"
-				}
-				{
-					id: "7DD063E883E36B3E"
-					type: "xp"
-					xp: 20
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "55CD356B42EBD773"
-					item: {
-						Count: 1b
-						id: "itemfilters:or"
-						tag: {
-							items: [
-								{
-									Count: 1b
-									id: "ae2:name_press"
-								}
-								{
-									Count: 1b
-									id: "minecraft:anvil"
-								}
-							]
-						}
-					}
-					title: "Any of These"
-					type: "item"
-				}
-			]
-			title: "Name Your Machines"
-			x: 5.77d
-			y: 2.35d
+			x: 6.65d
+			y: 1.25d
 		}
 		{
 			dependencies: ["7959FDB7E667817C"]
@@ -991,9 +774,8 @@
 					type: "item"
 				}
 				{
-					count: 16
 					id: "3ADC2E047900D42B"
-					item: "mysticalagriculture:inferium_essence"
+					item: "ae2:engineering_processor"
 					type: "item"
 				}
 				{
@@ -1010,48 +792,12 @@
 				}
 			]
 			title: "Extended Provider"
-			x: -8.22d
-			y: -2.35d
+			x: -7.35d
+			y: -1.15d
 		}
 		{
 			dependencies: ["1575E385356B7882"]
-			description: ["Same idea."]
-			id: "581E3440B1E95B21"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "30F5CD70CA3D68C0"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 2
-					id: "7A700426B83AB8E9"
-					item: "minecraft:redstone_block"
-					type: "item"
-				}
-				{
-					id: "3406625486C2D24F"
-					type: "xp"
-					xp: 20
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "1988BE95C5A38C69"
-					item: "expatternprovider:ex_interface"
-					type: "item"
-				}
-			]
-			title: "Extended Interface"
-			x: -8.22d
-			y: -3.65d
-		}
-		{
-			dependencies: ["1575E385356B7882"]
-			description: ["Eight jobs at once."]
+			description: ["Eight jobs at once. One of these replaces a whole ring of normal assemblers."]
 			id: "1E84B7377A537F04"
 			optional: true
 			rewards: [
@@ -1062,9 +808,8 @@
 					type: "item"
 				}
 				{
-					count: 4
 					id: "7DC42269169709A8"
-					item: "minecraft:glowstone"
+					item: "ae2:logic_processor"
 					type: "item"
 				}
 				{
@@ -1081,8 +826,8 @@
 				}
 			]
 			title: "Extended Assembler"
-			x: -6.47d
-			y: -2.35d
+			x: -5.6d
+			y: -1.15d
 		}
 		{
 			dependencies: ["1E84B7377A537F04"]
@@ -1097,9 +842,8 @@
 					type: "item"
 				}
 				{
-					count: 8
 					id: "19BA348D63601C5A"
-					item: "thermal:cinnabar"
+					item: "ae2:engineering_processor"
 					type: "item"
 				}
 				{
@@ -1117,12 +861,12 @@
 				}
 			]
 			title: "Pattern Modifier"
-			x: -6.47d
-			y: -3.65d
+			x: -5.6d
+			y: -2.45d
 		}
 		{
 			dependencies: ["1E84B7377A537F04"]
-			description: ["Two points, no cable."]
+			description: ["Two points, no cable. Link both ends with the wireless tool. It uses power by distance."]
 			id: "1038FF87C3080EB8"
 			optional: true
 			rewards: [
@@ -1133,9 +877,8 @@
 					type: "item"
 				}
 				{
-					count: 2
 					id: "5DC05D6E16065F3F"
-					item: "minecraft:blaze_rod"
+					item: "ae2cs:simple_processor"
 					type: "item"
 				}
 				{
@@ -1154,80 +897,8 @@
 				}
 			]
 			title: "Wireless Connector"
-			x: -6.47d
-			y: -1.05d
-		}
-		{
-			dependencies: ["1E84B7377A537F04"]
-			description: ["Prints whole blocks of circuits."]
-			id: "174C12780F551736"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "7E693F0525119D3C"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 32
-					id: "72A33FDF356EC394"
-					item: "minecraft:quartz"
-					type: "item"
-				}
-				{
-					id: "5E23CE4FD3FEEEE6"
-					type: "xp"
-					xp: 20
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "7144267ABFC6CF48"
-					item: "expatternprovider:circuit_cutter"
-					type: "item"
-				}
-			]
-			title: "Circuit Cutter"
-			x: -5.22d
-			y: -3.65d
-		}
-		{
-			dependencies: ["1E84B7377A537F04"]
-			description: ["A cheap one for small jobs. Crystal Science."]
-			id: "555477F274B3881C"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "7E9DDAB7FC0078AB"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 8
-					id: "782B8043AF28C8F3"
-					item: "ae2:sky_stone_block"
-					type: "item"
-				}
-				{
-					id: "3362CFE317C33944"
-					type: "xp"
-					xp: 20
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "5BE43947D765A593"
-					item: "ae2cs:simple_pattern_provider"
-					type: "item"
-				}
-			]
-			title: "Simple Provider"
-			x: -5.22d
-			y: -1.05d
+			x: -5.6d
+			y: 0.15d
 		}
 		{
 			dependencies: ["32E32240C2ADFE9A"]
@@ -1242,9 +913,9 @@
 					type: "item"
 				}
 				{
-					count: 2
+					count: 8
 					id: "5A9F4643B427719D"
-					item: "mysticalagriculture:mystical_fertilizer"
+					item: "thermal:cinnabar"
 					type: "item"
 				}
 				{
@@ -1262,45 +933,8 @@
 				}
 			]
 			title: "Mirror Provider"
-			x: 2.28d
-			y: -3.55d
-		}
-		{
-			dependencies: ["32E32240C2ADFE9A"]
-			description: ["An emitter with a crafting card orders for you."]
-			id: "54154EFC79810B0D"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "5309AE54DE91F452"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 8
-					id: "368019309F048070"
-					item: "minecraft:slime_ball"
-					type: "item"
-				}
-				{
-					id: "5BCA9C1AEEDA9143"
-					type: "xp"
-					xp: 20
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "32DD37D6147CE70F"
-					item: "ae2:level_emitter"
-					count: 2L
-					type: "item"
-				}
-			]
-			title: "Level Maintainer"
-			x: 2.28d
-			y: -2.35d
+			x: 3.15d
+			y: 0.05d
 		}
 		{
 			dependencies: [
@@ -1342,26 +976,13 @@
 			tasks: [
 				{
 					id: "165673AD15EE1A85"
-					item: "ae2:pattern_provider"
-					count: 4L
-					type: "item"
-				}
-				{
-					id: "1FC51C7BFC41237E"
-					item: "ae2:molecular_assembler"
-					count: 4L
-					type: "item"
-				}
-				{
-					id: "1704052C216EF1EF"
-					item: "ae2:crafting_unit"
-					count: 8L
-					type: "item"
+					type: "checkmark"
+					title: "Chapter complete"
 				}
 			]
 			title: "Say the Word"
-			x: 11.88d
-			y: -0.55d
+			x: 11.0d
+			y: 0.05d
 		}
 	]
 	subtitle: ["Ask for it, and it appears."]

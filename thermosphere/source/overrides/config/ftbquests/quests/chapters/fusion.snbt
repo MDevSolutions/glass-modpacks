@@ -13,7 +13,17 @@
 				"32D1C75FCB37D223"
 				"380F6AA6281BC645"
 			]
-			description: ["The fusion reactor wants fuel that a fission reactor helps to make. Read the warnings."]
+			description: [
+				"The fusion reactor wants fuel that a fission reactor helps to make. Read the warnings."
+				""
+				"&6How it works&r"
+				"Read this before you switch it on:"
+				"1. A box of casing with glass. Inside, columns of fuel assemblies, each with a control rod assembly on top."
+				"2. Four ports: water in, steam out, fuel in, waste out."
+				"3. Set the burn rate to 0.1 and watch it for a while."
+				"4. Give the waste a barrel. A reactor with full waste or no water melts."
+				"Build it far away from your base."
+			]
 			id: "721163BF25E96610"
 			rewards: [
 				{
@@ -23,9 +33,9 @@
 					type: "item"
 				}
 				{
-					count: 2
+					count: 3
 					id: "1C1B2D5BFAE4AE95"
-					item: "minecraft:echo_shard"
+					item: "mekanismgenerators:fusion_reactor_frame"
 					type: "item"
 				}
 				{
@@ -51,8 +61,8 @@
 				}
 			]
 			title: "Fission, First"
-			x: -9.07d
-			y: -0.55d
+			x: -8.45d
+			y: -1.15d
 		}
 		{
 			dependencies: ["721163BF25E96610"]
@@ -67,9 +77,9 @@
 					type: "item"
 				}
 				{
-					count: 16
+					count: 3
 					id: "77648C9E4A762FB9"
-					item: "minecraft:glowstone"
+					item: "mekanismgenerators:fission_reactor_casing"
 					type: "item"
 				}
 				{
@@ -93,8 +103,8 @@
 				}
 			]
 			title: "Fuel Assemblies"
-			x: -7.32d
-			y: -0.55d
+			x: -6.7d
+			y: -1.15d
 		}
 		{
 			dependencies: ["565AE6D00C3FA836"]
@@ -109,9 +119,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 2
 					id: "3EEC595CE6FEED5B"
-					item: "minecraft:lapis_block"
+					item: "minecraft:echo_shard"
 					type: "item"
 				}
 				{
@@ -122,20 +132,18 @@
 			]
 			tasks: [
 				{
-					id: "7978C8144BF44157"
-					item: "mekanismgenerators:fission_reactor_port"
-					count: 4L
-					type: "item"
-				}
-				{
-					id: "393C68D259F6C206"
-					item: "mekanismgenerators:fission_reactor_logic_adapter"
-					type: "item"
+					id: "526208C98DE5F1BB"
+					icon: "mekanismgenerators:fission_reactor_port"
+					observe_type: 0
+					timer: 0L
+					title: "Look at: Fission Reactor Port"
+					to_observe: "mekanismgenerators:fission_reactor_port"
+					type: "observation"
 				}
 			]
 			title: "Fission Ports"
-			x: -5.57d
-			y: -0.55d
+			x: -4.95d
+			y: -1.15d
 		}
 		{
 			dependencies: ["55C5FBEC3E5EF223"]
@@ -150,9 +158,9 @@
 					type: "item"
 				}
 				{
-					count: 16
+					count: 6
 					id: "51627FA72DC5AD94"
-					item: "minecraft:experience_bottle"
+					item: "thermal:lead_ingot"
 					type: "item"
 				}
 				{
@@ -163,14 +171,18 @@
 			]
 			tasks: [
 				{
-					id: "3F7448323D8DAC8E"
-					item: "mekanism:isotopic_centrifuge"
-					type: "item"
+					id: "7C19C9D3BB5A6F0A"
+					icon: "mekanism:isotopic_centrifuge"
+					observe_type: 2
+					timer: 0L
+					title: "Look at a running Isotopic Centrifuge"
+					to_observe: "mekanism:isotopic_centrifuge[active=true]"
+					type: "observation"
 				}
 			]
 			title: "Fissile Fuel"
-			x: -3.82d
-			y: -0.55d
+			x: -3.2d
+			y: -1.15d
 		}
 		{
 			dependencies: ["141866DFE07F550B"]
@@ -185,9 +197,9 @@
 					type: "item"
 				}
 				{
-					count: 2
+					count: 4
 					id: "16DB9BB4A20CE741"
-					item: "minecraft:golden_apple"
+					item: "thermal:lead_ingot"
 					type: "item"
 				}
 				{
@@ -205,12 +217,12 @@
 				}
 			]
 			title: "Nuclear Waste"
-			x: -2.07d
-			y: -0.55d
+			x: -1.45d
+			y: -1.15d
 		}
 		{
 			dependencies: ["1A7F9105CC9F3FDB"]
-			description: ["Fashion for the careful."]
+			description: ["Fashion for the careful. Wear all four pieces before you touch nuclear waste."]
 			id: "37ADB945628EB777"
 			optional: true
 			rewards: [
@@ -221,9 +233,8 @@
 					type: "item"
 				}
 				{
-					count: 4
 					id: "53B5EE0B7FA2117E"
-					item: "minecraft:diamond"
+					item: "mekanism:elite_control_circuit"
 					type: "item"
 				}
 				{
@@ -255,48 +266,12 @@
 				}
 			]
 			title: "Hazmat"
-			x: -0.32d
-			y: -0.55d
-		}
-		{
-			dependencies: ["37ADB945628EB777"]
-			description: ["If it clicks fast, walk fast."]
-			id: "57ABCF893E2C2DFC"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "7FFE922F165341A1"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 8
-					id: "19BBC395DF5AA341"
-					item: "minecraft:emerald"
-					type: "item"
-				}
-				{
-					id: "35DFE40823300745"
-					type: "xp"
-					xp: 30
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "7A40F564D56494ED"
-					item: "mekanism:geiger_counter"
-					type: "item"
-				}
-			]
-			title: "Geiger Counter"
-			x: -0.32d
-			y: -1.85d
+			x: 0.3d
+			y: -1.15d
 		}
 		{
 			dependencies: ["1A7F9105CC9F3FDB"]
-			description: ["Waste and sunlight make polonium."]
+			description: ["Waste and sunlight make polonium. It needs open sky above. Pipe the waste in at the bottom."]
 			id: "708C1C2462E1FBD1"
 			optional: true
 			rewards: [
@@ -307,9 +282,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 16
 					id: "781DF709724F375A"
-					item: "mysticalagriculture:mystical_fertilizer"
+					item: "minecraft:glowstone"
 					type: "item"
 				}
 				{
@@ -320,14 +295,18 @@
 			]
 			tasks: [
 				{
-					id: "31ACFFFDEFF3B197"
-					item: "mekanism:solar_neutron_activator"
-					type: "item"
+					id: "38E70E6D297FD924"
+					icon: "mekanism:solar_neutron_activator"
+					observe_type: 2
+					timer: 0L
+					title: "Look at a running Solar Neutron Activator"
+					to_observe: "mekanism:solar_neutron_activator[active=true]"
+					type: "observation"
 				}
 			]
 			title: "Solar Neutron Activator"
-			x: -0.17d
-			y: 0.65d
+			x: 0.45d
+			y: 0.05d
 		}
 		{
 			dependencies: ["708C1C2462E1FBD1"]
@@ -342,8 +321,9 @@
 					type: "item"
 				}
 				{
+					count: 6
 					id: "3CA8CE2DD3C7FDFE"
-					item: "minecraft:netherite_scrap"
+					item: "thermal:bronze_nugget"
 					type: "item"
 				}
 				{
@@ -360,12 +340,12 @@
 				}
 			]
 			title: "Polonium Pellet"
-			x: 1.58d
-			y: 0.65d
+			x: 2.2d
+			y: 0.05d
 		}
 		{
 			dependencies: ["1C945E7EDD96B499"]
-			description: ["The second most expensive."]
+			description: ["The second most expensive. The Isotopic Centrifuge turns waste into plutonium. The Reaction Chamber adds water and fluorite."]
 			id: "16343A43107F681E"
 			optional: true
 			rewards: [
@@ -376,9 +356,9 @@
 					type: "item"
 				}
 				{
-					count: 16
+					count: 12
 					id: "362CE05E741D3516"
-					item: "minecraft:ender_pearl"
+					item: "thermal:steel_ingot"
 					type: "item"
 				}
 				{
@@ -395,64 +375,8 @@
 				}
 			]
 			title: "Plutonium Pellet"
-			x: 3.33d
-			y: 0.65d
-		}
-		{
-			dependencies: ["16343A43107F681E"]
-			description: ["More Machine has room sized versions."]
-			id: "1FB5D7B4F7D47511"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "59B48853F5CDB65D"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 2
-					id: "11109EE13C8CF25D"
-					item: "minecraft:echo_shard"
-					type: "item"
-				}
-				{
-					id: "11FB7AF65FF3BCB1"
-					type: "xp"
-					xp: 30
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "152A07E8E49C06E3"
-					item: {
-						Count: 1b
-						id: "itemfilters:or"
-						tag: {
-							items: [
-								{
-									Count: 1b
-									id: "mekmm:large_solar_neutron_activator"
-								}
-								{
-									Count: 1b
-									id: "mekmm:large_chemical_infuser"
-								}
-								{
-									Count: 1b
-									id: "mekmm:large_electrolytic_separator"
-								}
-							]
-						}
-					}
-					title: "Any of These"
-					type: "item"
-				}
-			]
-			title: "Large Machines"
-			x: 3.33d
-			y: -0.65d
+			x: 3.95d
+			y: 0.05d
 		}
 		{
 			dependencies: ["721163BF25E96610"]
@@ -467,9 +391,9 @@
 					type: "item"
 				}
 				{
-					count: 16
+					count: 9
 					id: "519734E65FBEB9AC"
-					item: "minecraft:glowstone"
+					item: "mekanism:alloy_infused"
 					type: "item"
 				}
 				{
@@ -493,12 +417,12 @@
 				}
 			]
 			title: "Turbine Casing"
-			x: -7.17d
-			y: -2.95d
+			x: -6.55d
+			y: -2.35d
 		}
 		{
 			dependencies: ["5F4DF87D67598BEE"]
-			description: ["Two blades on every rotor."]
+			description: ["Two blades on every rotor. Rotors stand in one column in the middle of the turbine."]
 			id: "3F37AB4008D844C4"
 			optional: true
 			rewards: [
@@ -509,9 +433,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 3
 					id: "74E4F83363E83455"
-					item: "minecraft:lapis_block"
+					item: "mekanism:alloy_infused"
 					type: "item"
 				}
 				{
@@ -535,8 +459,8 @@
 				}
 			]
 			title: "Rotor and Blades"
-			x: -5.42d
-			y: -2.95d
+			x: -4.8d
+			y: -2.35d
 		}
 		{
 			dependencies: ["3F37AB4008D844C4"]
@@ -551,9 +475,9 @@
 					type: "item"
 				}
 				{
-					count: 16
+					count: 12
 					id: "7ADF5EB01F509954"
-					item: "minecraft:experience_bottle"
+					item: "thermal:steel_ingot"
 					type: "item"
 				}
 				{
@@ -588,45 +512,8 @@
 				}
 			]
 			title: "Upper Half"
-			x: -3.67d
-			y: -2.95d
-		}
-		{
-			dependencies: ["323FD8854014507F"]
-			description: ["Gets the water back."]
-			id: "1DE089CC1D2577B5"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "32855E382249F383"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 2
-					id: "77C81A6A0EB1A96A"
-					item: "minecraft:golden_apple"
-					type: "item"
-				}
-				{
-					id: "7BBBDF7ACD536AA7"
-					type: "xp"
-					xp: 30
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "5422D87880D11971"
-					item: "mekanismgenerators:saturating_condenser"
-					count: 2L
-					type: "item"
-				}
-			]
-			title: "Condenser"
-			x: -3.67d
-			y: -4.25d
+			x: -3.05d
+			y: -2.35d
 		}
 		{
 			dependencies: ["323FD8854014507F"]
@@ -641,9 +528,9 @@
 					type: "item"
 				}
 				{
-					count: 4
+					count: 3
 					id: "387AB69F4034A0BE"
-					item: "minecraft:diamond"
+					item: "mekanismgenerators:fusion_reactor_frame"
 					type: "item"
 				}
 				{
@@ -668,12 +555,17 @@
 				}
 			]
 			title: "Boiler"
-			x: -3.67d
-			y: -1.65d
+			x: -3.05d
+			y: -3.65d
 		}
 		{
 			dependencies: ["721163BF25E96610"]
-			description: ["This is why you made the Reactor Core."]
+			description: [
+				"This is why you made the Reactor Core."
+				""
+				"&6How it works&r"
+				"The controller sits in the middle of the top. The recipe viewer shows the whole shape. Ports are for fuel, water, steam and power, and the Laser Focus Matrix goes in the middle of one side."
+			]
 			id: "70526E3D7C6EB25E"
 			rewards: [
 				{
@@ -683,9 +575,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 12
 					id: "52959706719FF4BF"
-					item: "minecraft:emerald"
+					item: "mekanism:alloy_atomic"
 					type: "item"
 				}
 				{
@@ -703,8 +595,8 @@
 				}
 			]
 			title: "Fusion Controller"
-			x: -7.17d
-			y: 1.85d
+			x: -6.55d
+			y: 0.05d
 		}
 		{
 			dependencies: ["70526E3D7C6EB25E"]
@@ -718,9 +610,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 2
 					id: "3CEE7004E11A6212"
-					item: "mysticalagriculture:mystical_fertilizer"
+					item: "mekanism:ultimate_control_circuit"
 					type: "item"
 				}
 				{
@@ -739,8 +631,8 @@
 				}
 			]
 			title: "Reactor Frame"
-			x: -5.42d
-			y: 1.85d
+			x: -4.8d
+			y: 0.05d
 		}
 		{
 			dependencies: ["7A32EAE449BAC8A9"]
@@ -755,7 +647,7 @@
 				}
 				{
 					id: "1710AF66167D4007"
-					item: "minecraft:netherite_scrap"
+					item: "mekanismgenerators:fusion_reactor_frame"
 					type: "item"
 				}
 				{
@@ -779,47 +671,11 @@
 				}
 			]
 			title: "Ports and Lenses"
-			x: -3.67d
-			y: 1.85d
+			x: -3.05d
+			y: 0.05d
 		}
 		{
 			dependencies: ["35543C00AF645776"]
-			description: ["You will want to see this."]
-			id: "76FC7A39D3EFE7A8"
-			optional: true
-			rewards: [
-				{
-					count: 2
-					id: "7A0BF143183A69D7"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 16
-					id: "3845C253CC7C0A3A"
-					item: "minecraft:ender_pearl"
-					type: "item"
-				}
-				{
-					id: "58CF06C7F409F03B"
-					type: "xp"
-					xp: 60
-				}
-			]
-			tasks: [
-				{
-					id: "3AD8E272599949A5"
-					item: "mekanismgenerators:reactor_glass"
-					count: 32L
-					type: "item"
-				}
-			]
-			title: "Reactor Glass"
-			x: -1.92d
-			y: 1.85d
-		}
-		{
-			dependencies: ["76FC7A39D3EFE7A8"]
 			description: ["Redstone when it is hot enough."]
 			id: "319F8A3C3CAB30D3"
 			optional: true
@@ -831,9 +687,9 @@
 					type: "item"
 				}
 				{
-					count: 2
+					count: 3
 					id: "14D7932001345089"
-					item: "minecraft:echo_shard"
+					item: "mekanism:alloy_infused"
 					type: "item"
 				}
 				{
@@ -850,8 +706,8 @@
 				}
 			]
 			title: "Logic Adapter"
-			x: -0.17d
-			y: 1.85d
+			x: -1.3d
+			y: 0.05d
 		}
 		{
 			dependencies: ["70526E3D7C6EB25E"]
@@ -866,9 +722,9 @@
 					type: "item"
 				}
 				{
-					count: 16
+					count: 8
 					id: "343C5D80B17697B6"
-					item: "minecraft:glowstone"
+					item: "minecraft:lapis_block"
 					type: "item"
 				}
 				{
@@ -891,48 +747,12 @@
 				}
 			]
 			title: "Deuterium"
-			x: -5.27d
-			y: 3.05d
+			x: -4.65d
+			y: 1.25d
 		}
 		{
 			dependencies: ["11F0A8D5A202A1CD"]
-			description: ["Lithium from brine, sunlight, waiting."]
-			id: "1457089052343DBF"
-			optional: true
-			rewards: [
-				{
-					count: 2
-					id: "377C8BA411C3F23F"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 8
-					id: "156A984F05D2AED1"
-					item: "minecraft:lapis_block"
-					type: "item"
-				}
-				{
-					id: "7CDA6288A9E68B7B"
-					type: "xp"
-					xp: 60
-				}
-			]
-			tasks: [
-				{
-					id: "186CE7A0D9BBC134"
-					item: "mekanism:solar_neutron_activator"
-					count: 2L
-					type: "item"
-				}
-			]
-			title: "Tritium"
-			x: -3.52d
-			y: 3.05d
-		}
-		{
-			dependencies: ["1457089052343DBF"]
-			description: ["One to one."]
+			description: ["Deuterium from heavy water, tritium from lithium and sunlight. Mix them one to one and watch the infuser work."]
 			id: "39FD95872CC7A5AB"
 			optional: true
 			rewards: [
@@ -956,19 +776,27 @@
 			]
 			tasks: [
 				{
-					id: "7D8B0D998DC1E624"
-					item: "mekanism:chemical_infuser"
-					count: 2L
-					type: "item"
+					id: "1FA809BFAA8EA454"
+					icon: "mekanism:chemical_infuser"
+					observe_type: 2
+					timer: 0L
+					title: "Look at a running Chemical Infuser"
+					to_observe: "mekanism:chemical_infuser[active=true]"
+					type: "observation"
 				}
 			]
 			title: "D-T Fuel"
-			x: -1.77d
-			y: 3.05d
+			x: -2.9d
+			y: 1.25d
 		}
 		{
 			dependencies: ["39FD95872CC7A5AB"]
-			description: ["Fill it with D-T fuel. It is the match."]
+			description: [
+				"Fill it with D-T fuel. It is the match."
+				""
+				"&6How it works&r"
+				"Fill it with D-T fuel in a chemical tank or infuser until it is full, then put it into the slot of the controller."
+			]
 			id: "70755EC6515B0073"
 			optional: true
 			rewards: [
@@ -979,9 +807,9 @@
 					type: "item"
 				}
 				{
-					count: 2
+					count: 3
 					id: "1EC98DEBE0C653C5"
-					item: "minecraft:golden_apple"
+					item: "mekanismgenerators:fusion_reactor_frame"
 					type: "item"
 				}
 				{
@@ -998,12 +826,12 @@
 				}
 			]
 			title: "Hohlraum"
-			x: -0.02d
-			y: 3.05d
+			x: -1.15d
+			y: 1.25d
 		}
 		{
 			dependencies: ["35543C00AF645776"]
-			description: ["Several of them."]
+			description: ["Several of them. Point several at one amplifier. It collects the shot that starts the fusion."]
 			id: "5CEE10759C4E3248"
 			optional: true
 			rewards: [
@@ -1014,9 +842,9 @@
 					type: "item"
 				}
 				{
-					count: 4
+					count: 2
 					id: "536F9171B120858C"
-					item: "minecraft:diamond"
+					item: "minecraft:golden_apple"
 					type: "item"
 				}
 				{
@@ -1034,12 +862,17 @@
 				}
 			]
 			title: "Laser"
-			x: -1.77d
-			y: 4.25d
+			x: -1.15d
+			y: 2.45d
 		}
 		{
 			dependencies: ["5CEE10759C4E3248"]
-			description: ["Collects the light and lets it go at once."]
+			description: [
+				"Collects the light and lets it go at once."
+				""
+				"&6How it works&r"
+				"Aim the lasers at the amplifier and the amplifier at the focus matrix. Set it to fire on redstone. Fill it almost completely before you fire once."
+			]
 			id: "59E333C575FFDEA2"
 			optional: true
 			rewards: [
@@ -1050,9 +883,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 3
 					id: "79320FB9C9E44196"
-					item: "minecraft:emerald"
+					item: "mekanismgenerators:fusion_reactor_frame"
 					type: "item"
 				}
 				{
@@ -1069,12 +902,12 @@
 				}
 			]
 			title: "Laser Amplifier"
-			x: -0.02d
-			y: 4.25d
+			x: 0.6d
+			y: 2.45d
 		}
 		{
 			dependencies: ["59E333C575FFDEA2"]
-			description: ["Hohlraum in, amplifier full, redstone on. Stand well back."]
+			description: ["Hohlraum in, amplifier full, redstone on. Stand well back, then look at a burning star."]
 			id: "596E619AE0BE716D"
 			optional: true
 			rewards: [
@@ -1085,9 +918,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 3
 					id: "15B23070FACAA293"
-					item: "mysticalagriculture:mystical_fertilizer"
+					item: "mekanism:sps_casing"
 					type: "item"
 				}
 				{
@@ -1098,19 +931,18 @@
 			]
 			tasks: [
 				{
-					id: "76697B76053AF252"
-					item: "mekanism:laser_amplifier"
-					type: "item"
-				}
-				{
-					id: "330B60EDCD129CA3"
-					item: "mekanismgenerators:hohlraum"
-					type: "item"
+					id: "35D007E021AA65E7"
+					icon: "mekanismgenerators:fusion_reactor_controller"
+					observe_type: 2
+					timer: 0L
+					title: "Look at a running Fusion Reactor Controller"
+					to_observe: "mekanismgenerators:fusion_reactor_controller[active=true]"
+					type: "observation"
 				}
 			]
 			title: "Ignition"
-			x: 1.73d
-			y: 4.25d
+			x: 2.35d
+			y: 2.45d
 		}
 		{
 			dependencies: ["70526E3D7C6EB25E"]
@@ -1125,8 +957,9 @@
 					type: "item"
 				}
 				{
+					count: 4
 					id: "3DF441E058F13EC0"
-					item: "minecraft:netherite_scrap"
+					item: "minecraft:diamond"
 					type: "item"
 				}
 				{
@@ -1137,27 +970,18 @@
 			]
 			tasks: [
 				{
-					id: "526465C1AFAE2D21"
-					item: "mekanism:sps_casing"
-					count: 32L
-					type: "item"
-				}
-				{
-					id: "5ED8F8F537C7FC8F"
-					item: "mekanism:sps_port"
-					count: 4L
-					type: "item"
-				}
-				{
-					id: "1D7A27F71B3EC3FC"
-					item: "mekanism:supercharged_coil"
-					count: 4L
-					type: "item"
+					id: "380CC69004E2EF88"
+					icon: "mekanism:sps_port"
+					observe_type: 2
+					timer: 0L
+					title: "Look at a running SPS Port"
+					to_observe: "mekanism:sps_port[active=true]"
+					type: "observation"
 				}
 			]
 			title: "SPS"
-			x: -5.27d
-			y: 0.65d
+			x: -4.65d
+			y: 3.65d
 		}
 		{
 			dependencies: ["16DC7CA34D25806C"]
@@ -1172,9 +996,9 @@
 					type: "item"
 				}
 				{
-					count: 16
+					count: 3
 					id: "734DC7B53CEBD4DA"
-					item: "minecraft:ender_pearl"
+					item: "mekanism:alloy_atomic"
 					type: "item"
 				}
 				{
@@ -1191,8 +1015,8 @@
 				}
 			]
 			title: "Antimatter"
-			x: -3.52d
-			y: 0.65d
+			x: -2.9d
+			y: 3.65d
 		}
 		{
 			dependencies: ["59DF8A2610715900"]
@@ -1207,9 +1031,9 @@
 					type: "item"
 				}
 				{
-					count: 2
+					count: 6
 					id: "72475780326DDCEF"
-					item: "minecraft:echo_shard"
+					item: "thermal:bronze_nugget"
 					type: "item"
 				}
 				{
@@ -1220,18 +1044,22 @@
 			]
 			tasks: [
 				{
-					id: "58C12943340C0F79"
-					item: "mekanism:antiprotonic_nucleosynthesizer"
-					type: "item"
+					id: "305B2AE24D63B076"
+					icon: "mekanism:antiprotonic_nucleosynthesizer"
+					observe_type: 2
+					timer: 0L
+					title: "Look at a running Antiprotonic Nucleosynthesizer"
+					to_observe: "mekanism:antiprotonic_nucleosynthesizer[active=true]"
+					type: "observation"
 				}
 			]
 			title: "Nucleosynthesizer"
-			x: -1.77d
-			y: 0.65d
+			x: -1.15d
+			y: 3.65d
 		}
 		{
 			dependencies: ["1C945E7EDD96B499"]
-			description: ["For your armour."]
+			description: ["For your armour. Craft one for each module and install them at the Modification Station."]
 			id: "15611BDF2C55DA45"
 			optional: true
 			rewards: [
@@ -1242,9 +1070,8 @@
 					type: "item"
 				}
 				{
-					count: 16
 					id: "519F3F988578A0E4"
-					item: "minecraft:glowstone"
+					item: "mekanism:ultimate_control_circuit"
 					type: "item"
 				}
 				{
@@ -1262,12 +1089,12 @@
 				}
 			]
 			title: "Module Base"
-			x: 3.48d
-			y: 1.85d
+			x: 4.1d
+			y: 1.25d
 		}
 		{
 			dependencies: ["15611BDF2C55DA45"]
-			description: ["The best suit in Mekanism."]
+			description: ["The best suit in Mekanism. Modules decide what it can do. Radiation shielding is a good first choice."]
 			id: "5DDFB77CABB3DA59"
 			optional: true
 			rewards: [
@@ -1278,9 +1105,8 @@
 					type: "item"
 				}
 				{
-					count: 8
 					id: "5F980AAB1217540F"
-					item: "minecraft:lapis_block"
+					item: "mekanism:ultimate_control_circuit"
 					type: "item"
 				}
 				{
@@ -1321,12 +1147,12 @@
 				}
 			]
 			title: "MekaSuit"
-			x: 5.23d
-			y: 1.85d
+			x: 5.85d
+			y: 1.25d
 		}
 		{
 			dependencies: ["5DDFB77CABB3DA59"]
-			description: ["One tool, thirty modules."]
+			description: ["One tool, thirty modules. Energy units make it fast. Vein mining is a module too."]
 			id: "72037A5140C1FE70"
 			optional: true
 			rewards: [
@@ -1337,9 +1163,9 @@
 					type: "item"
 				}
 				{
-					count: 16
+					count: 2
 					id: "7C29BA6B446B0878"
-					item: "minecraft:experience_bottle"
+					item: "mekanism:alloy_atomic"
 					type: "item"
 				}
 				{
@@ -1357,12 +1183,12 @@
 				}
 			]
 			title: "Meka-Tool"
-			x: 5.23d
-			y: 0.55d
+			x: 5.85d
+			y: -0.05d
 		}
 		{
 			dependencies: ["5DDFB77CABB3DA59"]
-			description: ["Fly. For real."]
+			description: ["Fly. For real. It only works in the chest piece, and it uses a lot of power."]
 			id: "34C00851F685942D"
 			optional: true
 			rewards: [
@@ -1373,9 +1199,9 @@
 					type: "item"
 				}
 				{
-					count: 2
+					count: 8
 					id: "7781D5007D6444F9"
-					item: "minecraft:golden_apple"
+					item: "minecraft:emerald"
 					type: "item"
 				}
 				{
@@ -1393,86 +1219,8 @@
 				}
 			]
 			title: "Gravitational Unit"
-			x: 5.23d
-			y: 3.15d
-		}
-		{
-			dependencies: ["5DDFB77CABB3DA59"]
-			description: ["Where modules go in."]
-			id: "725F20857B395BE4"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "56C4A0A0490FDF78"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 4
-					id: "762B5570EDD8F68A"
-					item: "minecraft:diamond"
-					type: "item"
-				}
-				{
-					id: "7425BEA0CD36269D"
-					type: "xp"
-					xp: 30
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "5FB524C8C7DB097E"
-					item: "mekanism:modification_station"
-					type: "item"
-				}
-			]
-			title: "Modification Station"
-			x: 6.48d
-			y: 0.55d
-		}
-		{
-			dependencies: ["5DDFB77CABB3DA59"]
-			description: ["Doors between your islands."]
-			id: "7EDBCAF18B60BD07"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "77749516CABD2D4E"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 8
-					id: "3A4658E2EC8BAFC3"
-					item: "minecraft:emerald"
-					type: "item"
-				}
-				{
-					id: "52D7A0F199E87EF8"
-					type: "xp"
-					xp: 30
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "3430B0A16C83CED2"
-					item: "mekanism:teleporter"
-					type: "item"
-				}
-				{
-					id: "141DCF5E62A3CC81"
-					item: "mekanism:teleporter_frame"
-					count: 9L
-					type: "item"
-				}
-			]
-			title: "Teleporter"
-			x: 6.48d
-			y: 3.15d
+			x: 5.85d
+			y: 2.55d
 		}
 		{
 			dependencies: [
@@ -1508,25 +1256,13 @@
 			tasks: [
 				{
 					id: "56163590DEAE8A80"
-					item: "mekanismgenerators:fusion_reactor_controller"
-					type: "item"
-				}
-				{
-					id: "7BBAE4E4DF81B2BF"
-					item: "mekanismgenerators:fusion_reactor_frame"
-					count: 24L
-					type: "item"
-				}
-				{
-					id: "7E6DB8496D2628BD"
-					item: "mekanismgenerators:fusion_reactor_port"
-					count: 2L
-					type: "item"
+					type: "checkmark"
+					title: "Chapter complete"
 				}
 			]
 			title: "Star in a Box"
-			x: 9.07d
-			y: 1.85d
+			x: 8.45d
+			y: 0.05d
 		}
 	]
 	subtitle: ["Build a star. Keep it in a box."]

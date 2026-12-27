@@ -51,8 +51,8 @@
 				}
 			]
 			title: "Act Four"
-			x: -12.75d
-			y: 0.65d
+			x: -11.88d
+			y: -0.6d
 		}
 		{
 			dependencies: [
@@ -86,8 +86,8 @@
 				}
 			]
 			title: "Pick a Path"
-			x: -11.0d
-			y: 0.65d
+			x: -10.12d
+			y: -0.6d
 		}
 		{
 			dependencies: ["1014D9D802D065FE"]
@@ -131,8 +131,8 @@
 				}
 			]
 			title: "Digital Core"
-			x: -9.25d
-			y: 0.65d
+			x: -8.38d
+			y: -0.6d
 		}
 		{
 			dependencies: ["1113A940869C58D5"]
@@ -167,8 +167,8 @@
 				}
 			]
 			title: "Yellorium"
-			x: -7.5d
-			y: 0.65d
+			x: -6.62d
+			y: -0.6d
 		}
 		{
 			dependencies: ["17480DAACF241F46"]
@@ -182,9 +182,9 @@
 					type: "item"
 				}
 				{
-					count: 4
+					count: 3
 					id: "77F1D563C417A783"
-					item: "minecraft:blaze_rod"
+					item: "minecraft:sand"
 					type: "item"
 				}
 				{
@@ -203,12 +203,18 @@
 				}
 			]
 			title: "Graphite"
-			x: -5.75d
-			y: 0.65d
+			x: -4.88d
+			y: -0.6d
 		}
 		{
 			dependencies: ["53A48265F235B087"]
-			description: ["The smallest useful reactor is five by five by five. The smallest possible one is three."]
+			description: [
+				"The smallest useful reactor is five by five by five. The smallest possible one is three."
+				""
+				"&6How it works&r"
+				"A good first reactor is five by five by five outside."
+				"Edges and corners must be casing. Ports, controller, tap and glass go into the walls."
+			]
 			id: "5C51F92D0910FEEA"
 			rewards: [
 				{
@@ -218,9 +224,8 @@
 					type: "item"
 				}
 				{
-					count: 4
 					id: "7E7349CDB4FBDE41"
-					item: "minecraft:emerald"
+					item: "minecraft:comparator"
 					type: "item"
 				}
 				{
@@ -239,8 +244,8 @@
 				}
 			]
 			title: "Reactor Casing"
-			x: -4.0d
-			y: 0.65d
+			x: -3.12d
+			y: -0.6d
 		}
 		{
 			dependencies: ["5C51F92D0910FEEA"]
@@ -254,9 +259,9 @@
 					type: "item"
 				}
 				{
-					count: 4
+					count: 5
 					id: "14E50B1C56FB1B20"
-					item: "minecraft:redstone_block"
+					item: "bigreactors:graphite_ingot"
 					type: "item"
 				}
 				{
@@ -268,18 +273,28 @@
 			size: 1.25d
 			tasks: [
 				{
-					id: "55A9734F3438E7EC"
-					item: "bigreactors:basic_reactorcontroller"
-					type: "item"
+					id: "5ED6D2E4E7CFB47C"
+					icon: "bigreactors:basic_reactorcontroller"
+					observe_type: 0
+					timer: 0L
+					title: "Look at: Reactor Controller (Basic)"
+					to_observe: "bigreactors:basic_reactorcontroller"
+					type: "observation"
 				}
 			]
 			title: "Reactor Controller"
-			x: -2.25d
-			y: 0.65d
+			x: -1.38d
+			y: -0.6d
 		}
 		{
 			dependencies: ["755F4E15298C91EF"]
-			description: ["A column from floor to ceiling."]
+			description: [
+				"A column from floor to ceiling."
+				""
+				"&6How it works&r"
+				"Inside, a rod has to go from the floor to the ceiling. On top of each column, in the roof, sits a Control Rod."
+				"Leave space around the rods and fill it with graphite."
+			]
 			id: "76F85FF8C4CE724B"
 			rewards: [
 				{
@@ -289,8 +304,9 @@
 					type: "item"
 				}
 				{
+					count: 3
 					id: "5FE62D88A4E19B9A"
-					item: "minecraft:ghast_tear"
+					item: "bigreactors:basic_reactorcasing"
 					type: "item"
 				}
 				{
@@ -309,12 +325,17 @@
 				}
 			]
 			title: "Fuel Rods"
-			x: -0.5d
-			y: 0.65d
+			x: 0.38d
+			y: -0.6d
 		}
 		{
 			dependencies: ["76F85FF8C4CE724B"]
-			description: ["One on top of each column. Lower it to save fuel."]
+			description: [
+				"One on top of each column. Lower it to save fuel."
+				""
+				"&6How it works&r"
+				"Push the rods in to about 70 percent. You lose some power and save most of the fuel."
+			]
 			id: "5473BC686C4BCE37"
 			rewards: [
 				{
@@ -324,9 +345,9 @@
 					type: "item"
 				}
 				{
-					count: 16
+					count: 6
 					id: "31572C854CB3BF18"
-					item: "minecraft:obsidian"
+					item: "bigreactors:basic_reactorcasing"
 					type: "item"
 				}
 				{
@@ -344,12 +365,17 @@
 				}
 			]
 			title: "Control Rod"
-			x: 1.25d
-			y: 0.65d
+			x: 2.12d
+			y: -0.6d
 		}
 		{
 			dependencies: ["5473BC686C4BCE37"]
-			description: ["One for fuel, one for waste."]
+			description: [
+				"One for fuel, one for waste."
+				""
+				"&6How it works&r"
+				"Set one to input and give it yellorium ingots. Set the other to output for cyanite. Then open the controller and switch the reactor on."
+			]
 			id: "382121B9BD09F85B"
 			rewards: [
 				{
@@ -359,9 +385,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 3
 					id: "5134C307009F3B77"
-					item: "minecraft:experience_bottle"
+					item: "bigreactors:basic_reactorcasing"
 					type: "item"
 				}
 				{
@@ -380,8 +406,8 @@
 				}
 			]
 			title: "Access Ports"
-			x: 3.0d
-			y: 0.65d
+			x: 3.88d
+			y: -0.6d
 		}
 		{
 			dependencies: ["382121B9BD09F85B"]
@@ -395,7 +421,7 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 12
 					id: "10ACE454AEE2DD12"
 					item: "bigreactors:graphite_ingot"
 					type: "item"
@@ -431,44 +457,8 @@
 				}
 			]
 			title: "Power Tap"
-			x: 4.75d
-			y: 0.65d
-		}
-		{
-			dependencies: ["755F4E15298C91EF"]
-			description: ["You will want to see it glow."]
-			id: "3D8B7B27151E6EFF"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "13E6DCE85D12372A"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					id: "1364CFFE487C28D4"
-					item: "minecraft:golden_apple"
-					type: "item"
-				}
-				{
-					id: "107DB7701696F8F7"
-					type: "xp"
-					xp: 25
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "3ABD805D5079A40B"
-					item: "bigreactors:basic_reactorglass"
-					count: 16L
-					type: "item"
-				}
-			]
-			title: "Reactor Glass"
-			x: -0.35d
-			y: 1.85d
+			x: 5.62d
+			y: -0.6d
 		}
 		{
 			dependencies: ["755F4E15298C91EF"]
@@ -485,7 +475,7 @@
 				{
 					count: 2
 					id: "7FD7B8BE485AF43B"
-					item: "minecraft:diamond"
+					item: "minecraft:white_wool"
 					type: "item"
 				}
 				{
@@ -503,48 +493,12 @@
 				}
 			]
 			title: "Redstone Port"
-			x: -0.35d
-			y: 3.05d
+			x: 0.53d
+			y: 0.6d
 		}
 		{
 			dependencies: ["755F4E15298C91EF"]
-			description: ["Charges your tools at the reactor. Cosy."]
-			id: "1C34D69C3D966883"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "31777C95FF6AF049"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 8
-					id: "769E1FCE6E6054C0"
-					item: "minecraft:ender_pearl"
-					type: "item"
-				}
-				{
-					id: "106D3D1A5879E4CD"
-					type: "xp"
-					xp: 25
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "19DF8A1872E75353"
-					item: "bigreactors:basic_reactorchargingportfe"
-					type: "item"
-				}
-			]
-			title: "Charging Port"
-			x: 1.05d
-			y: 1.85d
-		}
-		{
-			dependencies: ["755F4E15298C91EF"]
-			description: ["For ports and patience."]
+			description: ["For ports and patience. Sneak and click to pick up a reactor block. Click a port to switch between in and out."]
 			id: "145EDF1614AA2788"
 			optional: true
 			rewards: [
@@ -555,9 +509,9 @@
 					type: "item"
 				}
 				{
-					count: 4
+					count: 16
 					id: "5DA096AA2D0D66E3"
-					item: "mysticalagriculture:mystical_fertilizer"
+					item: "bigreactors:graphite_ingot"
 					type: "item"
 				}
 				{
@@ -574,8 +528,8 @@
 				}
 			]
 			title: "Reactor Wrench"
-			x: 1.05d
-			y: 3.05d
+			x: 0.53d
+			y: 1.8d
 		}
 		{
 			dependencies: ["76F85FF8C4CE724B"]
@@ -590,9 +544,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 12
 					id: "34F6D8D1F690E4B6"
-					item: "thermal:rich_slag"
+					item: "bigreactors:graphite_ingot"
 					type: "item"
 				}
 				{
@@ -610,163 +564,11 @@
 				}
 			]
 			title: "Something Between"
-			x: 1.4d
-			y: -1.75d
-		}
-		{
-			dependencies: ["724A5E788AE98954"]
-			description: ["Better."]
-			id: "1E1DED4F37A66B39"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "784869F75AC2E465"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 4
-					id: "55A7C3B1D96BE230"
-					item: "minecraft:blaze_rod"
-					type: "item"
-				}
-				{
-					id: "3E4C1A74712BE373"
-					type: "xp"
-					xp: 25
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "74AD03BC0257BFD1"
-					item: "minecraft:diamond_block"
-					count: 2L
-					type: "item"
-				}
-			]
-			title: "Diamond Moderator"
-			x: 1.4d
-			y: -3.05d
-		}
-		{
-			dependencies: ["724A5E788AE98954"]
-			description: ["Resonant ender from Thermal is one of the best early ones."]
-			id: "13D2B754B807F242"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "35D967FE8DE67A73"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 4
-					id: "544D4621D766D650"
-					item: "minecraft:emerald"
-					type: "item"
-				}
-				{
-					id: "75FFF1E4522D4D06"
-					type: "xp"
-					xp: 25
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "54642040EC84C255"
-					item: "thermal:ender_bucket"
-					type: "item"
-				}
-			]
-			title: "Ender Moderator"
-			x: 1.4d
-			y: -0.45d
-		}
-		{
-			dependencies: ["724A5E788AE98954"]
-			description: ["Gold is not bad either."]
-			id: "1F6C8B4BA9324439"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "1FAAFE2CD1E70353"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 4
-					id: "1412CAF216791D20"
-					item: "minecraft:redstone_block"
-					type: "item"
-				}
-				{
-					id: "7170ADEBD3A2428D"
-					type: "xp"
-					xp: 25
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "13D9EFBAC0923A71"
-					item: {
-						Count: 1b
-						id: "itemfilters:tag"
-						tag: {
-							value: "forge:storage_blocks/gold"
-						}
-					}
-					title: "Any Gold Storage Block"
-					count: 2L
-					type: "item"
-				}
-			]
-			title: "Cryotheum Dreams"
-			x: 2.65d
-			y: -3.05d
+			x: 2.28d
+			y: -1.8d
 		}
 		{
 			dependencies: ["101D773B3CF8EAA5"]
-			description: ["Four columns apart from each other do more than four together."]
-			id: "74EBC670F6DB5785"
-			optional: true
-			rewards: [
-				{
-					count: 2
-					id: "390284D0599AF24E"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					id: "5055D89C65EAB19A"
-					item: "minecraft:ghast_tear"
-					type: "item"
-				}
-				{
-					id: "38C487847F1F71BA"
-					type: "xp"
-					xp: 50
-				}
-			]
-			tasks: [
-				{
-					id: "570BF4B8848D51E0"
-					item: "bigreactors:basic_reactorcontrolrod"
-					count: 4L
-					type: "item"
-				}
-			]
-			title: "Fuel Efficiency"
-			x: 6.65d
-			y: 0.65d
-		}
-		{
-			dependencies: ["74EBC670F6DB5785"]
 			description: ["Seven by seven by seven, if you have room."]
 			id: "5F6906BF2CBB1A4D"
 			optional: true
@@ -778,9 +580,9 @@
 					type: "item"
 				}
 				{
-					count: 16
+					count: 6
 					id: "79138B70FF31A609"
-					item: "minecraft:obsidian"
+					item: "thermal:cured_rubber"
 					type: "item"
 				}
 				{
@@ -798,8 +600,8 @@
 				}
 			]
 			title: "Bigger Box"
-			x: 8.4d
-			y: 0.65d
+			x: 7.52d
+			y: -0.6d
 		}
 		{
 			dependencies: ["5F6906BF2CBB1A4D"]
@@ -814,9 +616,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 2
 					id: "54A279C3973A0E2D"
-					item: "minecraft:experience_bottle"
+					item: "fluxnetworks:flux_dust"
 					type: "item"
 				}
 				{
@@ -834,8 +636,8 @@
 				}
 			]
 			title: "Somewhere to Put It"
-			x: 10.15d
-			y: 0.65d
+			x: 9.27d
+			y: -0.6d
 		}
 		{
 			dependencies: ["382121B9BD09F85B"]
@@ -850,9 +652,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 2
 					id: "113B736B2179262B"
-					item: "bigreactors:graphite_ingot"
+					item: "fluxnetworks:flux_dust"
 					type: "item"
 				}
 				{
@@ -870,43 +672,8 @@
 				}
 			]
 			title: "Cyanite"
-			x: 4.9d
-			y: -0.55d
-		}
-		{
-			dependencies: ["1FE1A7ADBBDEA6BD"]
-			description: ["Two blocks last for hours."]
-			id: "3061F3C456A88298"
-			optional: true
-			rewards: [
-				{
-					count: 2
-					id: "1CECB340704DF615"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					id: "78B10CCB1151E071"
-					item: "minecraft:golden_apple"
-					type: "item"
-				}
-				{
-					id: "75D6550B29D4AE12"
-					type: "xp"
-					xp: 50
-				}
-			]
-			tasks: [
-				{
-					id: "5083EB80371B3D96"
-					item: "bigreactors:yellorium_block"
-					count: 2L
-					type: "item"
-				}
-			]
-			title: "Fuel Reserve"
-			x: 6.65d
-			y: -0.55d
+			x: 5.77d
+			y: -1.8d
 		}
 		{
 			dependencies: ["1113A940869C58D5"]
@@ -921,9 +688,9 @@
 					type: "item"
 				}
 				{
-					count: 2
+					count: 4
 					id: "72210BD0724F03AB"
-					item: "minecraft:diamond"
+					item: "minecraft:blaze_rod"
 					type: "item"
 				}
 				{
@@ -941,8 +708,8 @@
 				}
 			]
 			title: "Flux Dust"
-			x: -7.35d
-			y: 1.85d
+			x: -6.47d
+			y: 0.6d
 		}
 		{
 			dependencies: [
@@ -951,7 +718,7 @@
 				"5473BC686C4BCE37"
 			]
 			description: [
-				"The lights stay on now. All of them."
+				"Two cyanite ingots are the proof: only a reactor that really burned fuel leaves them behind. The lights stay on now."
 				""
 				"&7Opens: Turbines \\& Fuels, Power Grid, Industrial Farm, Extended Network, Blood \\& Sacrifice&r"
 			]
@@ -979,25 +746,14 @@
 			tasks: [
 				{
 					id: "5E79FD756272A320"
-					item: "bigreactors:basic_reactorcontroller"
-					type: "item"
-				}
-				{
-					id: "50C4E08131350738"
-					item: "bigreactors:basic_reactorcasing"
-					count: 32L
-					type: "item"
-				}
-				{
-					id: "101FA0C4E1F67480"
 					item: "bigreactors:cyanite_ingot"
 					count: 2L
 					type: "item"
 				}
 			]
 			title: "It Hums"
-			x: 12.75d
-			y: 0.65d
+			x: 11.88d
+			y: -0.6d
 		}
 	]
 	subtitle: ["A box full of glowing metal, on purpose."]

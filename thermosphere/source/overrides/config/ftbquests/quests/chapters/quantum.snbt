@@ -25,9 +25,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 3
 					id: "5E5DF7E8B45B3EA4"
-					item: "mysticalagriculture:mystical_fertilizer"
+					item: "ae2:fluix_dust"
 					type: "item"
 				}
 				{
@@ -47,12 +47,12 @@
 				}
 			]
 			title: "Quantum Infused Dust"
-			x: -7.5d
-			y: -0.65d
+			x: -6.62d
+			y: 0.65d
 		}
 		{
 			dependencies: ["10828D4C82487EE2"]
-			description: ["A cauldron for networks."]
+			description: ["A cauldron for networks. Water, power and up to three items go in. Quantum alloy starts here."]
 			id: "17674D97B797FC26"
 			optional: true
 			rewards: [
@@ -64,7 +64,7 @@
 				}
 				{
 					id: "79BAA5B3640C703C"
-					item: "minecraft:netherite_scrap"
+					item: "advanced_ae:quantum_processor"
 					type: "item"
 				}
 				{
@@ -81,8 +81,8 @@
 				}
 			]
 			title: "Reaction Chamber"
-			x: -5.75d
-			y: -0.65d
+			x: -4.88d
+			y: 0.65d
 		}
 		{
 			dependencies: ["17674D97B797FC26"]
@@ -97,9 +97,8 @@
 					type: "item"
 				}
 				{
-					count: 16
 					id: "5058ADE4C2362D15"
-					item: "minecraft:ender_pearl"
+					item: "advanced_ae:quantum_alloy"
 					type: "item"
 				}
 				{
@@ -117,45 +116,8 @@
 				}
 			]
 			title: "Quantum Processor"
-			x: -4.0d
-			y: -0.65d
-		}
-		{
-			dependencies: ["120C07D819A46219"]
-			description: ["Feed the condenser, break the result."]
-			id: "709BF06C1345FAD6"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "7A1026F7381DEB69"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 2
-					id: "7AA871D351E0E823"
-					item: "minecraft:echo_shard"
-					type: "item"
-				}
-				{
-					id: "185B2349A6B7BF10"
-					type: "xp"
-					xp: 30
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "70E552DCBB500FEC"
-					item: "advanced_ae:shattered_singularity"
-					count: 4L
-					type: "item"
-				}
-			]
-			title: "Shattered Singularity"
-			x: -4.0d
-			y: -1.95d
+			x: -3.12d
+			y: 0.65d
 		}
 		{
 			dependencies: ["120C07D819A46219"]
@@ -170,9 +132,8 @@
 					type: "item"
 				}
 				{
-					count: 16
 					id: "72CFE7D8A567093D"
-					item: "minecraft:glowstone"
+					item: "advanced_ae:quantum_alloy_plate"
 					type: "item"
 				}
 				{
@@ -190,8 +151,8 @@
 				}
 			]
 			title: "Quantum Alloy"
-			x: -2.25d
-			y: -0.65d
+			x: -1.38d
+			y: 0.65d
 		}
 		{
 			dependencies: ["160D2669549BBC21"]
@@ -206,9 +167,8 @@
 					type: "item"
 				}
 				{
-					count: 8
 					id: "5438D6906770C4F3"
-					item: "minecraft:lapis_block"
+					item: "ae2:logic_processor"
 					type: "item"
 				}
 				{
@@ -226,8 +186,8 @@
 				}
 			]
 			title: "Alloy Plate"
-			x: -0.5d
-			y: -0.65d
+			x: 0.38d
+			y: 0.65d
 		}
 		{
 			dependencies: ["120C07D819A46219"]
@@ -242,9 +202,8 @@
 					type: "item"
 				}
 				{
-					count: 16
 					id: "580AB3CDBA534168"
-					item: "minecraft:experience_bottle"
+					item: "ae2:engineering_processor"
 					type: "item"
 				}
 				{
@@ -277,12 +236,12 @@
 				}
 			]
 			title: "Advanced Provider"
-			x: -2.1d
-			y: 1.75d
+			x: -1.22d
+			y: -0.55d
 		}
 		{
 			dependencies: ["1F794CA874EDDB71"]
-			description: ["Where you choose those sides."]
+			description: ["Where you choose those sides. Each input can go to a different side of the machine."]
 			id: "75591CF1ED7E5954"
 			optional: true
 			rewards: [
@@ -293,9 +252,8 @@
 					type: "item"
 				}
 				{
-					count: 2
 					id: "7FF8150D47C1EE23"
-					item: "minecraft:golden_apple"
+					item: "ae2:logic_processor"
 					type: "item"
 				}
 				{
@@ -312,12 +270,12 @@
 				}
 			]
 			title: "Advanced Encoder"
-			x: -0.35d
-			y: 1.75d
+			x: 0.53d
+			y: -0.55d
 		}
 		{
 			dependencies: ["75591CF1ED7E5954"]
-			description: ["Both. At once."]
+			description: ["Both. At once. One channel does the work of two."]
 			id: "1B5838BB66247576"
 			optional: true
 			rewards: [
@@ -328,9 +286,9 @@
 					type: "item"
 				}
 				{
-					count: 4
+					count: 3
 					id: "54DD5FA656F98A65"
-					item: "minecraft:diamond"
+					item: "advanced_ae:quantum_processor"
 					type: "item"
 				}
 				{
@@ -348,84 +306,17 @@
 				}
 			]
 			title: "Import Export Bus"
-			x: -0.35d
-			y: 0.45d
-		}
-		{
-			dependencies: ["75591CF1ED7E5954"]
-			description: ["Keeps a number, not a flood."]
-			id: "1DABC911CABD9FBD"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "5CDCDA58E594203D"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 8
-					id: "7D02681DAE96901C"
-					item: "minecraft:emerald"
-					type: "item"
-				}
-				{
-					id: "7F6D09D3843243CF"
-					type: "xp"
-					xp: 30
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "790C6ABF26610159"
-					item: "advanced_ae:stock_export_bus_part"
-					type: "item"
-				}
-			]
-			title: "Stock Export Bus"
-			x: -0.35d
-			y: 3.05d
-		}
-		{
-			dependencies: ["75591CF1ED7E5954"]
-			description: ["How much per second? This much per second."]
-			id: "171C26C66726DB7B"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "3DEE755AEDD7D0AF"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 8
-					id: "33ED4425F075ED74"
-					item: "mysticalagriculture:mystical_fertilizer"
-					type: "item"
-				}
-				{
-					id: "39EB4FC92146E41C"
-					type: "xp"
-					xp: 30
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "7165D6AB023EAC20"
-					item: "advanced_ae:throughput_monitor"
-					type: "item"
-				}
-			]
-			title: "Throughput Monitor"
-			x: 0.9d
-			y: 0.45d
+			x: 0.53d
+			y: -1.85d
 		}
 		{
 			dependencies: ["120C07D819A46219"]
-			description: ["A crafting processor that runs many jobs in one block."]
+			description: [
+				"A crafting processor that runs many jobs in one block."
+				""
+				"&6How it works&r"
+				"The computer is a filled box: structure blocks outside, units inside, and exactly one core. The core alone also works as a small one."
+			]
 			id: "37873585F8753768"
 			optional: true
 			rewards: [
@@ -436,8 +327,9 @@
 					type: "item"
 				}
 				{
+					count: 8
 					id: "78D67822AFF09B72"
-					item: "minecraft:netherite_scrap"
+					item: "mysticalagriculture:mystical_fertilizer"
 					type: "item"
 				}
 				{
@@ -461,8 +353,8 @@
 				}
 			]
 			title: "Quantum Unit"
-			x: -2.1d
-			y: -1.85d
+			x: -1.22d
+			y: 1.85d
 		}
 		{
 			dependencies: ["37873585F8753768"]
@@ -477,9 +369,9 @@
 					type: "item"
 				}
 				{
-					count: 16
+					count: 2
 					id: "769229310EC074EB"
-					item: "minecraft:ender_pearl"
+					item: "advanced_ae:quantum_storage_component"
 					type: "item"
 				}
 				{
@@ -490,18 +382,22 @@
 			]
 			tasks: [
 				{
-					id: "1974AAF8FAA028C5"
-					item: "advanced_ae:quantum_core"
-					type: "item"
+					id: "1CD2C57710863753"
+					icon: "advanced_ae:quantum_core"
+					observe_type: 2
+					timer: 0L
+					title: "Look at a finished Quantum Computer Core"
+					to_observe: "advanced_ae:quantum_core[formed=true]"
+					type: "observation"
 				}
 			]
 			title: "Quantum Core"
-			x: -0.35d
-			y: -1.85d
+			x: 0.53d
+			y: 1.85d
 		}
 		{
 			dependencies: ["7CCDCD4F1C40A251"]
-			description: ["More memory inside."]
+			description: ["More memory inside. It goes inside the quantum computer, not into a normal CPU."]
 			id: "31C5B12CC11D9DA7"
 			optional: true
 			rewards: [
@@ -512,9 +408,9 @@
 					type: "item"
 				}
 				{
-					count: 2
+					count: 3
 					id: "1ED83950E0CBC708"
-					item: "minecraft:echo_shard"
+					item: "advanced_ae:quantum_processor"
 					type: "item"
 				}
 				{
@@ -531,12 +427,12 @@
 				}
 			]
 			title: "Quantum Storage"
-			x: 1.4d
-			y: -1.85d
+			x: 2.28d
+			y: 1.85d
 		}
 		{
 			dependencies: ["31C5B12CC11D9DA7"]
-			description: ["More threads."]
+			description: ["More threads. Fill the free places in the box with them."]
 			id: "72549E056847DE2C"
 			optional: true
 			rewards: [
@@ -547,9 +443,9 @@
 					type: "item"
 				}
 				{
-					count: 16
+					count: 2
 					id: "331A710EEA1A324B"
-					item: "minecraft:glowstone"
+					item: "advanced_ae:quantum_processor"
 					type: "item"
 				}
 				{
@@ -567,12 +463,12 @@
 				}
 			]
 			title: "Quantum Accelerator"
-			x: 3.15d
-			y: -1.85d
+			x: 4.03d
+			y: 1.85d
 		}
 		{
 			dependencies: ["72549E056847DE2C"]
-			description: ["Multiplies the accelerators."]
+			description: ["Multiplies the accelerators. Each computer has room for only one."]
 			id: "756BA16C3C05FBC0"
 			optional: true
 			rewards: [
@@ -583,9 +479,8 @@
 					type: "item"
 				}
 				{
-					count: 8
 					id: "16558A73CB0DF445"
-					item: "minecraft:lapis_block"
+					item: "ae2:cell_component_64k"
 					type: "item"
 				}
 				{
@@ -603,12 +498,12 @@
 				}
 			]
 			title: "Multithreader"
-			x: 3.15d
-			y: -3.15d
+			x: 4.03d
+			y: 0.55d
 		}
 		{
 			dependencies: ["72549E056847DE2C"]
-			description: ["Multiplies the storage."]
+			description: ["Multiplies the storage. Each computer has room for only one."]
 			id: "7E0ACD0BED049F7D"
 			optional: true
 			rewards: [
@@ -619,9 +514,8 @@
 					type: "item"
 				}
 				{
-					count: 16
 					id: "5DC807E665137DA3"
-					item: "minecraft:experience_bottle"
+					item: "ae2:cell_component_64k"
 					type: "item"
 				}
 				{
@@ -639,43 +533,8 @@
 				}
 			]
 			title: "Entangler"
-			x: 3.15d
-			y: -0.55d
-		}
-		{
-			dependencies: ["72549E056847DE2C"]
-			description: ["You are ordering whole acts at once now."]
-			id: "161C46DFD7DF181D"
-			optional: true
-			rewards: [
-				{
-					count: 2
-					id: "3E7A036C8BB64246"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 2
-					id: "14C96F7D76F2F154"
-					item: "minecraft:golden_apple"
-					type: "item"
-				}
-				{
-					id: "143573848B8D556A"
-					type: "xp"
-					xp: 60
-				}
-			]
-			tasks: [
-				{
-					id: "32317122E1EBDA40"
-					item: "advanced_ae:quantum_storage_256"
-					type: "item"
-				}
-			]
-			title: "Bigger Memory"
-			x: 4.9d
-			y: -1.85d
+			x: 4.03d
+			y: 3.15d
 		}
 		{
 			dependencies: ["7CCDCD4F1C40A251"]
@@ -690,9 +549,9 @@
 					type: "item"
 				}
 				{
-					count: 4
+					count: 3
 					id: "7AE74A01CBD55539"
-					item: "minecraft:diamond"
+					item: "advanced_ae:quantum_processor"
 					type: "item"
 				}
 				{
@@ -709,48 +568,12 @@
 				}
 			]
 			title: "Quantum Crafter"
-			x: 1.55d
-			y: -3.05d
-		}
-		{
-			dependencies: ["537990987DA5F7C9"]
-			description: ["All crafters in one list."]
-			id: "1BD1A9A97FB8FF07"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "192D9D7DE4382516"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 8
-					id: "16590C8994342501"
-					item: "minecraft:emerald"
-					type: "item"
-				}
-				{
-					id: "789DEE55523181B6"
-					type: "xp"
-					xp: 30
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "11A383519D2025A2"
-					item: "advanced_ae:quantum_crafter_terminal"
-					type: "item"
-				}
-			]
-			title: "Quantum Terminal"
-			x: 1.55d
-			y: -4.35d
+			x: 2.43d
+			y: 3.05d
 		}
 		{
 			dependencies: ["160D2669549BBC21"]
-			description: ["Cards for the suit."]
+			description: ["Cards for the suit. Every quantum card starts from one."]
 			id: "319C3BA006A7ED3D"
 			optional: true
 			rewards: [
@@ -761,9 +584,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 2
 					id: "7682503F269A2CF0"
-					item: "mysticalagriculture:mystical_fertilizer"
+					item: "advanced_ae:quantum_processor"
 					type: "item"
 				}
 				{
@@ -781,12 +604,12 @@
 				}
 			]
 			title: "Upgrade Base"
-			x: -0.35d
-			y: 4.15d
+			x: 0.53d
+			y: -2.95d
 		}
 		{
 			dependencies: ["319C3BA006A7ED3D"]
-			description: ["Armour as a network device."]
+			description: ["Armour as a network device. It takes its power from your network, so there is nothing to charge."]
 			id: "57A629D091A556DC"
 			optional: true
 			rewards: [
@@ -797,8 +620,9 @@
 					type: "item"
 				}
 				{
+					count: 3
 					id: "7EB1E4A92FE5DB9C"
-					item: "minecraft:netherite_scrap"
+					item: "minecraft:redstone"
 					type: "item"
 				}
 				{
@@ -839,12 +663,12 @@
 				}
 			]
 			title: "Quantum Armour"
-			x: 1.4d
-			y: 4.15d
+			x: 2.28d
+			y: -2.95d
 		}
 		{
 			dependencies: ["57A629D091A556DC"]
-			description: ["Speed first."]
+			description: ["Speed first. Then the flight card, and gravity is a setting."]
 			id: "70D7BB14CC834BB0"
 			optional: true
 			rewards: [
@@ -855,9 +679,8 @@
 					type: "item"
 				}
 				{
-					count: 16
 					id: "7FDB846C71007013"
-					item: "minecraft:ender_pearl"
+					item: "ae2:crafting_accelerator"
 					type: "item"
 				}
 				{
@@ -895,84 +718,12 @@
 				}
 			]
 			title: "Flight"
-			x: 1.4d
-			y: 2.85d
+			x: 2.28d
+			y: -4.25d
 		}
 		{
 			dependencies: ["57A629D091A556DC"]
-			description: ["The network cooks for you."]
-			id: "1555291D9FD38CD6"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "72DFF47D1CCAB592"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 2
-					id: "1DA4D9008FFC0CF9"
-					item: "minecraft:echo_shard"
-					type: "item"
-				}
-				{
-					id: "7CB7A04EB39FF829"
-					type: "xp"
-					xp: 30
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "1ABB6D24C6DA6E35"
-					item: "advanced_ae:auto_feeding_card"
-					type: "item"
-				}
-			]
-			title: "Auto Feeding"
-			x: 1.4d
-			y: 5.45d
-		}
-		{
-			dependencies: ["57A629D091A556DC"]
-			description: ["A bath in magma."]
-			id: "59B8BDCE9BC521A4"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "3F0D84ABD563371A"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 16
-					id: "562CBE68023CDE3C"
-					item: "minecraft:glowstone"
-					type: "item"
-				}
-				{
-					id: "52A0C6EA21DB674F"
-					type: "xp"
-					xp: 30
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "75D672D42D232035"
-					item: "advanced_ae:lava_immunity_card"
-					type: "item"
-				}
-			]
-			title: "Lava Immunity"
-			x: 2.65d
-			y: 2.85d
-		}
-		{
-			dependencies: ["57A629D091A556DC"]
-			description: ["Your inventory refills itself."]
+			description: ["Your inventory refills itself. Pick the items and amounts in the armour menu."]
 			id: "7FACD904BF6BD3D6"
 			optional: true
 			rewards: [
@@ -983,9 +734,8 @@
 					type: "item"
 				}
 				{
-					count: 8
 					id: "1804A9B2A4F328A8"
-					item: "minecraft:lapis_block"
+					item: "ae2:crafting_accelerator"
 					type: "item"
 				}
 				{
@@ -1003,8 +753,8 @@
 				}
 			]
 			title: "Auto Stock"
-			x: 2.65d
-			y: 5.45d
+			x: 2.28d
+			y: -1.65d
 		}
 		{
 			dependencies: ["10828D4C82487EE2"]
@@ -1019,9 +769,8 @@
 					type: "item"
 				}
 				{
-					count: 16
 					id: "3511A3934CF9B619"
-					item: "minecraft:experience_bottle"
+					item: "neoecoae:superconducting_processor"
 					type: "item"
 				}
 				{
@@ -1054,101 +803,12 @@
 				}
 			]
 			title: "Many Co-Processors"
-			x: -5.6d
-			y: 1.75d
-		}
-		{
-			dependencies: ["50C28D186FF348F1"]
-			description: ["Sixty-four."]
-			id: "7938614DDD7B49A2"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "7112A27C448203D9"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 2
-					id: "38158A2B7C75120E"
-					item: "minecraft:golden_apple"
-					type: "item"
-				}
-				{
-					id: "14B5C47C5D597FC5"
-					type: "xp"
-					xp: 30
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "7F9DE175E3074865"
-					item: {
-						Count: 1b
-						id: "itemfilters:or"
-						tag: {
-							items: [
-								{
-									Count: 1b
-									id: "extendedae_plus:64x_crafting_accelerator"
-								}
-								{
-									Count: 1b
-									id: "mae2:64x_crafting_accelerator"
-								}
-							]
-						}
-					}
-					title: "Any of These"
-					type: "item"
-				}
-			]
-			title: "Even More"
-			x: -5.6d
-			y: 0.45d
-		}
-		{
-			dependencies: ["50C28D186FF348F1"]
-			description: ["The assembler matrix, but for people without limits."]
-			id: "32402D627840C10A"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "7E9CBCB82C9BE9D0"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 4
-					id: "5F195EF89F2E48A0"
-					item: "minecraft:diamond"
-					type: "item"
-				}
-				{
-					id: "5D2B4AB6D30D05E9"
-					type: "xp"
-					xp: 30
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "7F074C96297D1919"
-					item: "extendedae_plus:super_assembler_matrix_frame"
-					count: 4L
-					type: "item"
-				}
-			]
-			title: "Super Matrix"
-			x: -5.6d
-			y: 3.05d
+			x: -4.72d
+			y: 1.85d
 		}
 		{
 			dependencies: ["10828D4C82487EE2"]
-			description: ["Second ECO alloy."]
+			description: ["Second ECO alloy. The computer and storage blocks of the ECO line need it."]
 			id: "7BB60170C03D910B"
 			optional: true
 			rewards: [
@@ -1159,9 +819,8 @@
 					type: "item"
 				}
 				{
-					count: 8
 					id: "14E04E4B5FBBC5BF"
-					item: "minecraft:emerald"
+					item: "neoecoae:superconducting_processor"
 					type: "item"
 				}
 				{
@@ -1179,12 +838,12 @@
 				}
 			]
 			title: "Tungsten"
-			x: -5.6d
-			y: -5.45d
+			x: -4.72d
+			y: 4.25d
 		}
 		{
 			dependencies: ["7BB60170C03D910B"]
-			description: ["As cold as it sounds."]
+			description: ["As cold as it sounds. Print it like any other processor, with its own press."]
 			id: "1A71D1D6E0EB1363"
 			optional: true
 			rewards: [
@@ -1195,9 +854,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 3
 					id: "11965A989615A74D"
-					item: "mysticalagriculture:mystical_fertilizer"
+					item: "neoecoae:storage_casing"
 					type: "item"
 				}
 				{
@@ -1215,12 +874,12 @@
 				}
 			]
 			title: "Superconducting Processor"
-			x: -3.85d
-			y: -5.45d
+			x: -2.98d
+			y: 4.25d
 		}
 		{
 			dependencies: ["1A71D1D6E0EB1363"]
-			description: ["For the giant cells."]
+			description: ["For the giant cells. It is part of the ECO storage box, so normal drives do not replace it."]
 			id: "777D6FF6C27D0234"
 			optional: true
 			rewards: [
@@ -1249,8 +908,8 @@
 				}
 			]
 			title: "ECO Drive"
-			x: -2.1d
-			y: -5.45d
+			x: -1.22d
+			y: 4.25d
 		}
 		{
 			dependencies: ["777D6FF6C27D0234"]
@@ -1265,9 +924,8 @@
 					type: "item"
 				}
 				{
-					count: 16
 					id: "723D359EF75091EB"
-					item: "minecraft:ender_pearl"
+					item: "neoecoae:crafting_system_l4"
 					type: "item"
 				}
 				{
@@ -1278,14 +936,18 @@
 			]
 			tasks: [
 				{
-					id: "5E908FEA1C0F8604"
-					item: "neoecoae:computation_system_l4"
-					type: "item"
+					id: "5A15C05AF27A4576"
+					icon: "neoecoae:computation_system_l4"
+					observe_type: 2
+					timer: 0L
+					title: "Look at a finished ECO - C4 Extensible Computation Subsystem Controller"
+					to_observe: "neoecoae:computation_system_l4[formed=true]"
+					type: "observation"
 				}
 			]
 			title: "Computation System"
-			x: -0.35d
-			y: -5.45d
+			x: 0.53d
+			y: 4.25d
 		}
 		{
 			dependencies: ["15019F4E0B471CA8"]
@@ -1300,9 +962,9 @@
 					type: "item"
 				}
 				{
-					count: 2
+					count: 16
 					id: "58FA094572210EFE"
-					item: "minecraft:echo_shard"
+					item: "minecraft:ender_pearl"
 					type: "item"
 				}
 				{
@@ -1319,8 +981,8 @@
 				}
 			]
 			title: "Crafting System"
-			x: 1.4d
-			y: -5.45d
+			x: 2.28d
+			y: 4.25d
 		}
 		{
 			dependencies: [
@@ -1353,19 +1015,13 @@
 			tasks: [
 				{
 					id: "730790C8091C13E8"
-					item: "advanced_ae:quantum_core"
-					type: "item"
-				}
-				{
-					id: "79203853E040325E"
-					item: "advanced_ae:quantum_processor"
-					count: 8L
-					type: "item"
+					type: "checkmark"
+					title: "Chapter complete"
 				}
 			]
 			title: "Observed"
-			x: 7.5d
-			y: -0.05d
+			x: 6.62d
+			y: 0.65d
 		}
 	]
 	subtitle: ["Computers that finish before you ask."]

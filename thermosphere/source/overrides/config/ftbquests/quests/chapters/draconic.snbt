@@ -24,9 +24,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 16
 					id: "3374FF1673AD6273"
-					item: "minecraft:diamond"
+					item: "draconicevolution:draconium_nugget"
 					type: "item"
 				}
 				{
@@ -46,12 +46,12 @@
 				}
 			]
 			title: "Draconium"
-			x: -13.45d
-			y: 0.05d
+			x: -12.82d
+			y: 0.65d
 		}
 		{
 			dependencies: ["7F8E2A4F22B23176"]
-			description: ["They need a hot furnace."]
+			description: ["They need a hot furnace. Dust from the ore or from seeds, smelted like any metal."]
 			id: "5871FB0D62B59B11"
 			rewards: [
 				{
@@ -61,9 +61,9 @@
 					type: "item"
 				}
 				{
-					count: 2
+					count: 6
 					id: "15254A0D29295915"
-					item: "minecraft:netherite_scrap"
+					item: "minecraft:gold_ingot"
 					type: "item"
 				}
 				{
@@ -82,12 +82,12 @@
 				}
 			]
 			title: "Draconium Ingots"
-			x: -11.7d
-			y: 0.05d
+			x: -11.07d
+			y: 0.65d
 		}
 		{
 			dependencies: ["5871FB0D62B59B11"]
-			description: ["The smallest of four."]
+			description: ["The smallest of four. You need a stack of them before this chapter ends."]
 			id: "304A33BA7031EAF1"
 			rewards: [
 				{
@@ -97,9 +97,9 @@
 					type: "item"
 				}
 				{
-					count: 2
+					count: 3
 					id: "389F4E837E4B8173"
-					item: "minecraft:emerald_block"
+					item: "draconicevolution:draconium_ingot"
 					type: "item"
 				}
 				{
@@ -118,12 +118,12 @@
 				}
 			]
 			title: "Draconium Core"
-			x: -9.95d
-			y: 0.05d
+			x: -9.32d
+			y: 0.65d
 		}
 		{
 			dependencies: ["304A33BA7031EAF1"]
-			description: ["Nether star inside."]
+			description: ["Nether star inside. It is the key to the first tier of tools, storage and injectors."]
 			id: "7978758404EDD9C6"
 			rewards: [
 				{
@@ -133,8 +133,9 @@
 					type: "item"
 				}
 				{
+					count: 2
 					id: "19440C437A32A73B"
-					item: "minecraft:nether_star"
+					item: "minecraft:diamond"
 					type: "item"
 				}
 				{
@@ -152,118 +153,12 @@
 				}
 			]
 			title: "Wyvern Core"
-			x: -8.2d
-			y: 0.05d
+			x: -7.57d
+			y: 0.65d
 		}
 		{
 			dependencies: ["7978758404EDD9C6"]
-			description: ["A chest with a furnace in its belly."]
-			id: "50C4BD4D806DF8CA"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "1A79DD713C667ABC"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					id: "51D0CD43F22A06BC"
-					item: "minecraft:enchanted_golden_apple"
-					type: "item"
-				}
-				{
-					id: "33C444C90FA5A44B"
-					type: "xp"
-					xp: 35
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "38812AA25B0F715E"
-					item: "draconicevolution:draconium_chest"
-					type: "item"
-				}
-			]
-			title: "Charged Chest"
-			x: -8.2d
-			y: -1.25d
-		}
-		{
-			dependencies: ["7978758404EDD9C6"]
-			description: ["Swings a sword forever."]
-			id: "159B1199FB5013AF"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "707B922F5B0E275E"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 32
-					id: "7E09B91DE50272B2"
-					item: "minecraft:experience_bottle"
-					type: "item"
-				}
-				{
-					id: "762D3116F8389B51"
-					type: "xp"
-					xp: 35
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "58E20EDA337D41C3"
-					item: "draconicevolution:grinder"
-					type: "item"
-				}
-			]
-			title: "Grinder"
-			x: -8.2d
-			y: 1.35d
-		}
-		{
-			dependencies: ["7978758404EDD9C6"]
-			description: ["Tiny but honest."]
-			id: "5289C39F7C769F25"
-			optional: true
-			rewards: [
-				{
-					count: 2
-					id: "19DA869C22EA1AEC"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 4
-					id: "78DE3BBC6900B34E"
-					item: "minecraft:golden_apple"
-					type: "item"
-				}
-				{
-					id: "151BFC907313DEDF"
-					type: "xp"
-					xp: 70
-				}
-			]
-			tasks: [
-				{
-					id: "16A590477C092D56"
-					item: "draconicevolution:generator"
-					type: "item"
-				}
-			]
-			title: "Generator"
-			x: -6.45d
-			y: 0.05d
-		}
-		{
-			dependencies: ["5289C39F7C769F25"]
-			description: ["Teleport with a list."]
+			description: ["Teleport with a list. The advanced one remembers several places."]
 			id: "13B1E0C8E1175669"
 			optional: true
 			rewards: [
@@ -274,9 +169,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 3
 					id: "19FF9C8B4238DA60"
-					item: "minecraft:diamond"
+					item: "botania:life_essence"
 					type: "item"
 				}
 				{
@@ -293,8 +188,8 @@
 				}
 			]
 			title: "Dislocator"
-			x: -4.7d
-			y: 0.05d
+			x: -5.82d
+			y: 0.65d
 		}
 		{
 			dependencies: ["7F8E2A4F22B23176"]
@@ -308,9 +203,9 @@
 					type: "item"
 				}
 				{
-					count: 2
+					count: 8
 					id: "5BDF4A61070240EB"
-					item: "minecraft:netherite_scrap"
+					item: "minecraft:diamond"
 					type: "item"
 				}
 				{
@@ -329,12 +224,12 @@
 				}
 			]
 			title: "Portal Frame"
-			x: -11.55d
-			y: 2.45d
+			x: -10.92d
+			y: 1.85d
 		}
 		{
 			dependencies: ["3B44F85FB9DFF213"]
-			description: ["Build the ring from the inside, so all frames face the middle."]
+			description: ["Build the ring from the inside, so all frames face the middle. Fill it with twelve eyes and jump."]
 			id: "34C1CBE28297BBFD"
 			rewards: [
 				{
@@ -346,7 +241,7 @@
 				{
 					count: 2
 					id: "378B1D6942FF242A"
-					item: "minecraft:emerald_block"
+					item: "minecraft:netherite_scrap"
 					type: "item"
 				}
 				{
@@ -358,15 +253,16 @@
 			size: 1.25d
 			tasks: [
 				{
-					id: "55ED4BD7E37043DA"
-					item: "minecraft:ender_eye"
-					count: 12L
-					type: "item"
+					id: "7392F1F96D635D26"
+					dimension: "minecraft:the_end"
+					icon: "minecraft:ender_eye"
+					title: "Enter the End"
+					type: "dimension"
 				}
 			]
 			title: "Twelve Eyes"
-			x: -9.8d
-			y: 2.45d
+			x: -9.17d
+			y: 1.85d
 		}
 		{
 			dependencies: ["34C1CBE28297BBFD"]
@@ -380,8 +276,9 @@
 					type: "item"
 				}
 				{
+					count: 2
 					id: "5223259E5756D47E"
-					item: "minecraft:nether_star"
+					item: "minecraft:emerald_block"
 					type: "item"
 				}
 				{
@@ -393,19 +290,21 @@
 			size: 1.25d
 			tasks: [
 				{
-					id: "5464A1D19F584F14"
-					item: "minecraft:dragon_breath"
-					count: 4L
-					type: "item"
+					id: "14E88249D5AD97F8"
+					entity: "minecraft:ender_dragon"
+					icon: "minecraft:iron_sword"
+					title: "Defeat the Ender Dragon"
+					type: "kill"
+					value: 1L
 				}
 			]
 			title: "The Dragon"
-			x: -8.05d
-			y: 2.45d
+			x: -7.42d
+			y: 1.85d
 		}
 		{
 			dependencies: ["5A8BAFF43C90517B"]
-			description: ["Every dragon has one."]
+			description: ["Every dragon has one. Kill the dragon and pick it up from the ground. Four end crystals on the portal call her back."]
 			id: "7956BF51C51E42C5"
 			rewards: [
 				{
@@ -416,7 +315,7 @@
 				}
 				{
 					id: "7A19B214806C17E2"
-					item: "minecraft:enchanted_golden_apple"
+					item: "minecraft:nether_star"
 					type: "item"
 				}
 				{
@@ -434,12 +333,12 @@
 				}
 			]
 			title: "Dragon Heart"
-			x: -6.3d
-			y: 2.45d
+			x: -5.67d
+			y: 1.85d
 		}
 		{
 			dependencies: ["7956BF51C51E42C5"]
-			description: ["For the shelf."]
+			description: ["For the shelf. It teleports when you touch it. Dig below it, place a torch and let it fall."]
 			id: "7E41768691726D07"
 			optional: true
 			rewards: [
@@ -450,9 +349,8 @@
 					type: "item"
 				}
 				{
-					count: 32
 					id: "53DA93134EAEDED5"
-					item: "minecraft:experience_bottle"
+					item: "minecraft:enchanted_golden_apple"
 					type: "item"
 				}
 				{
@@ -469,8 +367,8 @@
 				}
 			]
 			title: "Dragon Egg"
-			x: -4.55d
-			y: 2.45d
+			x: -3.92d
+			y: 1.85d
 		}
 		{
 			dependencies: ["7E41768691726D07"]
@@ -485,9 +383,9 @@
 					type: "item"
 				}
 				{
-					count: 4
+					count: 2
 					id: "5988DEF97AA349C9"
-					item: "minecraft:golden_apple"
+					item: "minecraft:diamond"
 					type: "item"
 				}
 				{
@@ -521,8 +419,8 @@
 				}
 			]
 			title: "Elytra"
-			x: -2.8d
-			y: 2.45d
+			x: -2.17d
+			y: 1.85d
 		}
 		{
 			dependencies: ["7978758404EDD9C6"]
@@ -536,7 +434,7 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 3
 					id: "389F88117EBC62D1"
 					item: "minecraft:diamond"
 					type: "item"
@@ -550,18 +448,27 @@
 			size: 1.25d
 			tasks: [
 				{
-					id: "311D58598D915115"
-					item: "draconicevolution:crafting_core"
-					type: "item"
+					id: "3F314C7194536726"
+					icon: "draconicevolution:crafting_core"
+					observe_type: 0
+					timer: 0L
+					title: "Look at: Fusion Crafting Core"
+					to_observe: "draconicevolution:crafting_core"
+					type: "observation"
 				}
 			]
 			title: "Crafting Core"
-			x: -6.3d
-			y: -1.15d
+			x: -5.67d
+			y: -0.55d
 		}
 		{
 			dependencies: ["36B8B7919610A05B"]
-			description: ["All of them face the core, a few blocks away."]
+			description: [
+				"All of them face the core, a few blocks away."
+				""
+				"&6How it works&r"
+				"Place them on any side of the core, all facing it, with at least one free block between. The catalyst goes into the core, everything else into the injectors. All injectors must be of the needed tier."
+			]
 			id: "7550EE4551D94061"
 			rewards: [
 				{
@@ -571,9 +478,9 @@
 					type: "item"
 				}
 				{
-					count: 2
+					count: 32
 					id: "7859489848FBEBEA"
-					item: "minecraft:netherite_scrap"
+					item: "minecraft:experience_bottle"
 					type: "item"
 				}
 				{
@@ -592,8 +499,8 @@
 				}
 			]
 			title: "Injectors"
-			x: -4.55d
-			y: -1.15d
+			x: -3.92d
+			y: -0.55d
 		}
 		{
 			dependencies: ["7550EE4551D94061"]
@@ -607,9 +514,9 @@
 					type: "item"
 				}
 				{
-					count: 2
+					count: 3
 					id: "59E7533ABD227063"
-					item: "minecraft:emerald_block"
+					item: "draconicevolution:draconium_ingot"
 					type: "item"
 				}
 				{
@@ -628,12 +535,12 @@
 				}
 			]
 			title: "Wyvern Injectors"
-			x: -2.8d
-			y: -1.15d
+			x: -2.17d
+			y: -0.55d
 		}
 		{
 			dependencies: ["5FD75164CB487115"]
-			description: ["For storage and tools."]
+			description: ["For storage and tools. You can also use it as a battery between two tiers."]
 			id: "7F0A7AE2459368AC"
 			rewards: [
 				{
@@ -643,8 +550,9 @@
 					type: "item"
 				}
 				{
+					count: 3
 					id: "53F234AEBB3DF04C"
-					item: "minecraft:nether_star"
+					item: "minecraft:redstone"
 					type: "item"
 				}
 				{
@@ -662,8 +570,8 @@
 				}
 			]
 			title: "Wyvern Energy Core"
-			x: -1.05d
-			y: -1.15d
+			x: -0.42d
+			y: -0.55d
 		}
 		{
 			dependencies: ["7F0A7AE2459368AC"]
@@ -677,8 +585,9 @@
 					type: "item"
 				}
 				{
+					count: 4
 					id: "3D9EB543605228A3"
-					item: "minecraft:enchanted_golden_apple"
+					item: "minecraft:golden_apple"
 					type: "item"
 				}
 				{
@@ -697,8 +606,8 @@
 				}
 			]
 			title: "Awakened Draconium"
-			x: 0.7d
-			y: -1.15d
+			x: 1.33d
+			y: -0.55d
 		}
 		{
 			dependencies: ["3DFC13C8180408E0"]
@@ -712,9 +621,9 @@
 					type: "item"
 				}
 				{
-					count: 32
+					count: 8
 					id: "1760D0801D279C0C"
-					item: "minecraft:experience_bottle"
+					item: "minecraft:diamond"
 					type: "item"
 				}
 				{
@@ -732,12 +641,12 @@
 				}
 			]
 			title: "Awakened Core"
-			x: 2.45d
-			y: -1.15d
+			x: 3.08d
+			y: -0.55d
 		}
 		{
 			dependencies: ["721B177E8C8CF18E"]
-			description: ["Third tier."]
+			description: ["Third tier. You need them for chaotic recipes and for the strongest gear."]
 			id: "5D9B21320D8D1A51"
 			optional: true
 			rewards: [
@@ -748,9 +657,9 @@
 					type: "item"
 				}
 				{
-					count: 4
+					count: 5
 					id: "3B5BFCDAC7E4CC69"
-					item: "minecraft:golden_apple"
+					item: "draconicevolution:draconium_ingot"
 					type: "item"
 				}
 				{
@@ -768,12 +677,17 @@
 				}
 			]
 			title: "Awakened Injectors"
-			x: 4.2d
-			y: -1.15d
+			x: 4.82d
+			y: -0.55d
 		}
 		{
 			dependencies: ["7978758404EDD9C6"]
-			description: ["A multiblock battery that starts huge and ends beyond numbers."]
+			description: [
+				"A multiblock battery that starts huge and ends beyond numbers."
+				""
+				"&6How it works&r"
+				"Place the core and four stabilizers. Its window has a build guide that shows a ghost of every tier."
+			]
 			id: "1024B0C9F654DAFB"
 			optional: true
 			rewards: [
@@ -784,9 +698,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 6
 					id: "72A3844C3CBCB357"
-					item: "minecraft:diamond"
+					item: "draconicevolution:draconium_ingot"
 					type: "item"
 				}
 				{
@@ -797,20 +711,18 @@
 			]
 			tasks: [
 				{
-					id: "56F92A55587FEDCE"
-					item: "draconicevolution:energy_core"
-					type: "item"
-				}
-				{
-					id: "3447C18B5C126121"
-					item: "draconicevolution:energy_core_stabilizer"
-					count: 4L
-					type: "item"
+					id: "5237AAB304E22E47"
+					icon: "draconicevolution:energy_core"
+					observe_type: 0
+					timer: 0L
+					title: "Look at: Energy Core"
+					to_observe: "draconicevolution:energy_core"
+					type: "observation"
 				}
 			]
 			title: "Energy Core"
-			x: -6.3d
-			y: -3.55d
+			x: -5.67d
+			y: 3.05d
 		}
 		{
 			dependencies: ["1024B0C9F654DAFB"]
@@ -825,9 +737,8 @@
 					type: "item"
 				}
 				{
-					count: 2
 					id: "17A7E030BD9EB7E4"
-					item: "minecraft:netherite_scrap"
+					item: "minecraft:comparator"
 					type: "item"
 				}
 				{
@@ -845,8 +756,8 @@
 				}
 			]
 			title: "Energy Pylons"
-			x: -4.55d
-			y: -3.55d
+			x: -3.92d
+			y: 3.05d
 		}
 		{
 			dependencies: ["372B42FA6ABEE3ED"]
@@ -861,9 +772,9 @@
 					type: "item"
 				}
 				{
-					count: 2
+					count: 3
 					id: "1FE993CD55EC7743"
-					item: "minecraft:emerald_block"
+					item: "minecraft:redstone"
 					type: "item"
 				}
 				{
@@ -880,89 +791,8 @@
 				}
 			]
 			title: "Flux Gate"
-			x: -2.8d
-			y: -3.55d
-		}
-		{
-			dependencies: ["16D6D9D04E159C01"]
-			description: ["The same for liquids."]
-			id: "7F99E37DD285BAA2"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "131EA268B84BDCB9"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					id: "3724BA4E28AED8DF"
-					item: "minecraft:nether_star"
-					type: "item"
-				}
-				{
-					id: "3C4FDED3F88036C4"
-					type: "xp"
-					xp: 35
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "12F57E01ECE739BD"
-					item: "draconicevolution:fluid_gate"
-					type: "item"
-				}
-			]
-			title: "Fluid Gate"
-			x: -2.8d
-			y: -4.85d
-		}
-		{
-			dependencies: ["16D6D9D04E159C01"]
-			description: ["Draconic's own wireless power."]
-			id: "5A47BE774EABA815"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "38528271780A566B"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					id: "59A7023C19AB9542"
-					item: "minecraft:enchanted_golden_apple"
-					type: "item"
-				}
-				{
-					id: "7709CE5DD2D7358C"
-					type: "xp"
-					xp: 35
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "3EE90B502FF38771"
-					item: "draconicevolution:basic_io_crystal"
-					count: 2L
-					type: "item"
-				}
-				{
-					id: "535AABA66E06896E"
-					item: "draconicevolution:basic_relay_crystal"
-					type: "item"
-				}
-				{
-					id: "311D59B57CB34F84"
-					item: "draconicevolution:crystal_binder"
-					type: "item"
-				}
-			]
-			title: "Crystals"
-			x: -2.8d
-			y: -2.25d
+			x: -2.17d
+			y: 3.05d
 		}
 		{
 			dependencies: ["7F0A7AE2459368AC"]
@@ -977,9 +807,9 @@
 					type: "item"
 				}
 				{
-					count: 32
+					count: 2
 					id: "1BDEDF107D443AEC"
-					item: "minecraft:experience_bottle"
+					item: "minecraft:netherite_scrap"
 					type: "item"
 				}
 				{
@@ -997,12 +827,12 @@
 				}
 			]
 			title: "Module Core"
-			x: 0.85d
-			y: -2.35d
+			x: 1.48d
+			y: -1.75d
 		}
 		{
 			dependencies: ["7ACDD3C9E7FD4559"]
-			description: ["First tier."]
+			description: ["First tier. Open its module grid and place modules like puzzle pieces."]
 			id: "7333E65FECDE957C"
 			optional: true
 			rewards: [
@@ -1013,9 +843,9 @@
 					type: "item"
 				}
 				{
-					count: 4
+					count: 2
 					id: "39FE6CE15C9B09C0"
-					item: "minecraft:golden_apple"
+					item: "minecraft:emerald_block"
 					type: "item"
 				}
 				{
@@ -1056,8 +886,8 @@
 				}
 			]
 			title: "Wyvern Tool"
-			x: 2.6d
-			y: -2.35d
+			x: 3.23d
+			y: -1.75d
 		}
 		{
 			dependencies: ["7333E65FECDE957C"]
@@ -1072,7 +902,7 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 2
 					id: "38BE164680E49553"
 					item: "minecraft:diamond"
 					type: "item"
@@ -1091,12 +921,12 @@
 				}
 			]
 			title: "Wyvern Chestpiece"
-			x: 4.35d
-			y: -2.35d
+			x: 4.98d
+			y: -1.75d
 		}
 		{
 			dependencies: ["5FBEF74D80EFF5BD"]
-			description: ["A shield above your health."]
+			description: ["A shield above your health. It goes into the armour grid. Shield capacity modules make it larger."]
 			id: "1632C9F521591F5D"
 			optional: true
 			rewards: [
@@ -1107,9 +937,9 @@
 					type: "item"
 				}
 				{
-					count: 2
+					count: 3
 					id: "7E36E4D25A561828"
-					item: "minecraft:netherite_scrap"
+					item: "draconicevolution:draconium_ingot"
 					type: "item"
 				}
 				{
@@ -1131,99 +961,12 @@
 				}
 			]
 			title: "Shield Control"
-			x: 6.1d
-			y: -2.35d
+			x: 6.73d
+			y: -1.75d
 		}
 		{
 			dependencies: ["1632C9F521591F5D"]
-			description: ["Without it, nothing runs."]
-			id: "7FBED9AF8B2756FC"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "11A916B4D9E1E109"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 2
-					id: "7E7B20F131ECE07A"
-					item: "minecraft:emerald_block"
-					type: "item"
-				}
-				{
-					id: "16A19D826FBA3B2E"
-					type: "xp"
-					xp: 35
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "1DFAAF267E0B499B"
-					item: "draconicevolution:item_wyvern_energy"
-					type: "item"
-				}
-			]
-			title: "Energy Module"
-			x: 6.1d
-			y: -3.65d
-		}
-		{
-			dependencies: ["1632C9F521591F5D"]
-			description: ["Faster."]
-			id: "1F0BDD4D4C031631"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "3DD2DFC3EF344D58"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					id: "3A59A464D3263062"
-					item: "minecraft:nether_star"
-					type: "item"
-				}
-				{
-					id: "729CF54E203F4643"
-					type: "xp"
-					xp: 35
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "59A515BF3E39B561"
-					item: {
-						Count: 1b
-						id: "itemfilters:or"
-						tag: {
-							items: [
-								{
-									Count: 1b
-									id: "draconicevolution:item_wyvern_speed"
-								}
-								{
-									Count: 1b
-									id: "draconicevolution:item_draconium_speed"
-								}
-							]
-						}
-					}
-					title: "Any of These"
-					type: "item"
-				}
-			]
-			title: "Speed Module"
-			x: 6.1d
-			y: -1.05d
-		}
-		{
-			dependencies: ["1632C9F521591F5D"]
-			description: ["Up again."]
+			description: ["Up again. It goes into the module grid of the chestpiece."]
 			id: "55D5B190DBF51241"
 			optional: true
 			rewards: [
@@ -1234,8 +977,9 @@
 					type: "item"
 				}
 				{
+					count: 2
 					id: "5F9586AD23FD44CC"
-					item: "minecraft:enchanted_golden_apple"
+					item: "packageddraconic:marked_draconium_injector"
 					type: "item"
 				}
 				{
@@ -1269,12 +1013,12 @@
 				}
 			]
 			title: "Flight Module"
-			x: 7.35d
-			y: -3.65d
+			x: 6.73d
+			y: -3.05d
 		}
 		{
 			dependencies: ["1632C9F521591F5D"]
-			description: ["Second tier."]
+			description: ["Second tier. The grid is bigger. Modules from the old tool can move over."]
 			id: "5490A43F569D179D"
 			optional: true
 			rewards: [
@@ -1285,9 +1029,8 @@
 					type: "item"
 				}
 				{
-					count: 32
 					id: "3F70E7E26D8BC00A"
-					item: "minecraft:experience_bottle"
+					item: "minecraft:nether_star"
 					type: "item"
 				}
 				{
@@ -1328,12 +1071,12 @@
 				}
 			]
 			title: "Draconic Tool"
-			x: 9.1d
-			y: -2.35d
+			x: 8.48d
+			y: -1.75d
 		}
 		{
 			dependencies: ["5490A43F569D179D"]
-			description: ["You survive almost everything now."]
+			description: ["You survive almost everything now. Give it shield modules and energy first, then speed."]
 			id: "76AA5C7BE11606BD"
 			optional: true
 			rewards: [
@@ -1344,9 +1087,9 @@
 					type: "item"
 				}
 				{
-					count: 4
+					count: 2
 					id: "31F92A18F7FD2734"
-					item: "minecraft:golden_apple"
+					item: "packageddraconic:marked_draconium_injector"
 					type: "item"
 				}
 				{
@@ -1363,8 +1106,8 @@
 				}
 			]
 			title: "Draconic Chestpiece"
-			x: 10.85d
-			y: -2.35d
+			x: 10.23d
+			y: -1.75d
 		}
 		{
 			dependencies: ["36B8B7919610A05B"]
@@ -1379,9 +1122,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 2
 					id: "7F4F9A31FFC992FD"
-					item: "minecraft:diamond"
+					item: "packageddraconic:marked_draconium_injector"
 					type: "item"
 				}
 				{
@@ -1398,8 +1141,8 @@
 				}
 			]
 			title: "Packaged Fusion"
-			x: -4.4d
-			y: 1.25d
+			x: -3.77d
+			y: 0.65d
 		}
 		{
 			dependencies: ["743C0738453EE702"]
@@ -1414,9 +1157,8 @@
 					type: "item"
 				}
 				{
-					count: 2
 					id: "1BAE53A912CBC13B"
-					item: "minecraft:netherite_scrap"
+					item: "minecraft:enchanted_golden_apple"
 					type: "item"
 				}
 				{
@@ -1434,12 +1176,12 @@
 				}
 			]
 			title: "Marked Injectors"
-			x: -2.65d
-			y: 1.25d
+			x: -2.02d
+			y: 0.65d
 		}
 		{
 			dependencies: ["721B177E8C8CF18E"]
-			description: ["Four, all facing the core."]
+			description: ["Four, all facing the core. Leave a few blocks of air between them and the core."]
 			id: "580D5CB937069270"
 			optional: true
 			rewards: [
@@ -1450,9 +1192,9 @@
 					type: "item"
 				}
 				{
-					count: 2
+					count: 32
 					id: "7DDE477E21F1EB75"
-					item: "minecraft:emerald_block"
+					item: "minecraft:experience_bottle"
 					type: "item"
 				}
 				{
@@ -1470,12 +1212,12 @@
 				}
 			]
 			title: "Reactor Stabilizers"
-			x: 4.35d
-			y: 0.05d
+			x: 4.98d
+			y: 0.65d
 		}
 		{
 			dependencies: ["580D5CB937069270"]
-			description: ["One below."]
+			description: ["One below. It keeps the containment field up. If it loses power, run."]
 			id: "37A066EEE1AFE564"
 			optional: true
 			rewards: [
@@ -1486,8 +1228,9 @@
 					type: "item"
 				}
 				{
+					count: 4
 					id: "1C61017219197659"
-					item: "minecraft:nether_star"
+					item: "minecraft:golden_apple"
 					type: "item"
 				}
 				{
@@ -1504,8 +1247,8 @@
 				}
 			]
 			title: "Reactor Injector"
-			x: 6.1d
-			y: 0.05d
+			x: 6.73d
+			y: 0.65d
 		}
 		{
 			dependencies: ["37A066EEE1AFE564"]
@@ -1520,8 +1263,9 @@
 					type: "item"
 				}
 				{
+					count: 8
 					id: "3DFFC5F9365372A5"
-					item: "minecraft:enchanted_golden_apple"
+					item: "minecraft:diamond"
 					type: "item"
 				}
 				{
@@ -1538,8 +1282,8 @@
 				}
 			]
 			title: "Reactor Core"
-			x: 7.85d
-			y: 0.05d
+			x: 8.48d
+			y: 0.65d
 		}
 		{
 			dependencies: ["700CC645CCEEC196"]
@@ -1554,9 +1298,9 @@
 					type: "item"
 				}
 				{
-					count: 32
+					count: 2
 					id: "1A4C181F6262B0D7"
-					item: "minecraft:experience_bottle"
+					item: "minecraft:netherite_scrap"
 					type: "item"
 				}
 				{
@@ -1568,138 +1312,17 @@
 			shape: "circle"
 			tasks: [
 				{
-					id: "5C58D7CBF5688535"
-					item: {
-						Count: 1b
-						id: "itemfilters:or"
-						tag: {
-							items: [
-								{
-									Count: 1b
-									id: "draconicevolution:chaos_shard"
-								}
-								{
-									Count: 1b
-									id: "draconicevolution:small_chaos_frag"
-								}
-							]
-						}
-					}
-					title: "Any of These"
-					type: "item"
+					id: "19B7249BC57119E7"
+					entity: "draconicevolution:draconic_guardian"
+					icon: "minecraft:iron_sword"
+					title: "Defeat the Chaos Guardian"
+					type: "kill"
+					value: 1L
 				}
 			]
 			title: "Chaos Shard"
-			x: 7.85d
-			y: -1.25d
-		}
-		{
-			dependencies: ["304A33BA7031EAF1"]
-			description: ["Weather and time on a button."]
-			id: "165B9CA16EDFF056"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "5F06117754C3D00E"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 4
-					id: "371BF2A1EBD668D2"
-					item: "minecraft:golden_apple"
-					type: "item"
-				}
-				{
-					id: "7BDE7DA3DE1AA77F"
-					type: "xp"
-					xp: 35
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "1C03F920C6EC0382"
-					item: "draconicevolution:celestial_manipulator"
-					type: "item"
-				}
-			]
-			title: "Celestial Manipulator"
-			x: -8.05d
-			y: 3.65d
-		}
-		{
-			dependencies: ["304A33BA7031EAF1"]
-			description: ["Four tiers, no conditions."]
-			id: "104D3295EE9AE06E"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "7F408B33568B6DE0"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 8
-					id: "569B9258986D501B"
-					item: "minecraft:diamond"
-					type: "item"
-				}
-				{
-					id: "125F22329FFE991D"
-					type: "xp"
-					xp: 35
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "1A1D2CAFDC5E17D0"
-					item: "draconicevolution:stabilized_spawner"
-					type: "item"
-				}
-			]
-			title: "Stabilized Spawner"
-			x: -8.05d
-			y: 4.85d
-		}
-		{
-			dependencies: ["304A33BA7031EAF1"]
-			description: ["You collect magnets by now."]
-			id: "71693FB116717E03"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "156623B770A58145"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 2
-					id: "77245CFA6ED50A2B"
-					item: "minecraft:netherite_scrap"
-					type: "item"
-				}
-				{
-					id: "327B9397F45E8EE6"
-					type: "xp"
-					xp: 35
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "3F9F13F97FACE388"
-					item: "draconicevolution:magnet"
-					type: "item"
-				}
-			]
-			title: "Magnet"
-			x: -6.65d
-			y: 3.65d
+			x: 8.48d
+			y: -0.65d
 		}
 		{
 			dependencies: [
@@ -1735,18 +1358,12 @@
 			tasks: [
 				{
 					id: "50DC51477ADE1A3A"
-					item: "draconicevolution:awakened_core"
-					type: "item"
-				}
-				{
-					id: "3AC00B2F144B8763"
-					item: "draconicevolution:draconium_ingot"
-					count: 32L
-					type: "item"
+					type: "checkmark"
+					title: "Chapter complete"
 				}
 			]
 			title: "Awakened"
-			x: 13.45d
+			x: 12.82d
 			y: 0.65d
 		}
 	]

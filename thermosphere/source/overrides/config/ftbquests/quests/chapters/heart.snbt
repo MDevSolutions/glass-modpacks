@@ -20,9 +20,9 @@
 					type: "item"
 				}
 				{
-					count: 2
+					count: 6
 					id: "7AA2CB073B9E1248"
-					item: "minecraft:netherite_scrap"
+					item: "minecraft:glowstone_dust"
 					type: "item"
 				}
 				{
@@ -58,12 +58,12 @@
 				}
 			]
 			title: "The Last Act"
-			x: -12.82d
-			y: 1.25d
+			x: -11.07d
+			y: 0.65d
 		}
 		{
 			dependencies: ["3ACB227C064DFF76"]
-			description: ["The powder behind all components."]
+			description: ["The powder behind all components. Craft a stack. Every component takes one."]
 			id: "13A093C773EE62C9"
 			rewards: [
 				{
@@ -73,9 +73,9 @@
 					type: "item"
 				}
 				{
-					count: 2
+					count: 3
 					id: "5DC424410AC5E387"
-					item: "minecraft:emerald_block"
+					item: "extendedcrafting:black_iron_slate"
 					type: "item"
 				}
 				{
@@ -94,12 +94,12 @@
 				}
 			]
 			title: "Luminessence"
-			x: -11.07d
-			y: 1.25d
+			x: -9.32d
+			y: 0.65d
 		}
 		{
 			dependencies: ["13A093C773EE62C9"]
-			description: ["First tier."]
+			description: ["First tier. Component and ingot make a catalyst, and catalysts make tables."]
 			id: "1F34F67693C52DB4"
 			rewards: [
 				{
@@ -109,8 +109,9 @@
 					type: "item"
 				}
 				{
+					count: 2
 					id: "14652CAE30948860"
-					item: "minecraft:nether_star"
+					item: "minecraft:crafting_table"
 					type: "item"
 				}
 				{
@@ -134,8 +135,8 @@
 				}
 			]
 			title: "Basic Components"
-			x: -9.32d
-			y: 1.25d
+			x: -7.57d
+			y: 0.65d
 		}
 		{
 			dependencies: ["1F34F67693C52DB4"]
@@ -149,8 +150,9 @@
 					type: "item"
 				}
 				{
+					count: 6
 					id: "5FCB6685FBB7788D"
-					item: "minecraft:enchanted_golden_apple"
+					item: "minecraft:gold_ingot"
 					type: "item"
 				}
 				{
@@ -168,12 +170,12 @@
 				}
 			]
 			title: "Basic Table"
-			x: -7.57d
-			y: 1.25d
+			x: -5.82d
+			y: 0.65d
 		}
 		{
 			dependencies: ["36DC20527BC14D47"]
-			description: ["Second tier."]
+			description: ["Second tier. Gold in place of iron."]
 			id: "10F61ABF6A4F85A6"
 			rewards: [
 				{
@@ -183,9 +185,9 @@
 					type: "item"
 				}
 				{
-					count: 32
+					count: 2
 					id: "7EFD1730C3648245"
-					item: "minecraft:experience_bottle"
+					item: "extendedcrafting:basic_table"
 					type: "item"
 				}
 				{
@@ -209,12 +211,12 @@
 				}
 			]
 			title: "Advanced Components"
-			x: -5.82d
-			y: 1.25d
+			x: -4.07d
+			y: 0.65d
 		}
 		{
 			dependencies: ["10F61ABF6A4F85A6"]
-			description: ["Five by five."]
+			description: ["Five by five. Its recipes are too big for a normal grid."]
 			id: "1B7899D205185F6B"
 			rewards: [
 				{
@@ -224,9 +226,9 @@
 					type: "item"
 				}
 				{
-					count: 4
+					count: 3
 					id: "5BFFD94928B851E9"
-					item: "minecraft:golden_apple"
+					item: "minecraft:diamond"
 					type: "item"
 				}
 				{
@@ -244,12 +246,12 @@
 				}
 			]
 			title: "Advanced Table"
-			x: -4.07d
-			y: 1.25d
+			x: -2.32d
+			y: 0.65d
 		}
 		{
 			dependencies: ["1B7899D205185F6B"]
-			description: ["Third tier."]
+			description: ["Third tier. Diamond level. The seven by seven table needs them."]
 			id: "3CAEDCEC86551078"
 			rewards: [
 				{
@@ -259,9 +261,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 2
 					id: "3390482716FFB952"
-					item: "minecraft:diamond"
+					item: "extendedcrafting:advanced_table"
 					type: "item"
 				}
 				{
@@ -285,8 +287,8 @@
 				}
 			]
 			title: "Elite Components"
-			x: -2.32d
-			y: 1.25d
+			x: -0.57d
+			y: 0.65d
 		}
 		{
 			dependencies: ["3CAEDCEC86551078"]
@@ -300,9 +302,9 @@
 					type: "item"
 				}
 				{
-					count: 2
+					count: 3
 					id: "3FB1BDEACE3226CF"
-					item: "minecraft:netherite_scrap"
+					item: "minecraft:emerald"
 					type: "item"
 				}
 				{
@@ -320,12 +322,12 @@
 				}
 			]
 			title: "Elite Table"
-			x: -0.57d
-			y: 1.25d
+			x: 1.18d
+			y: 0.65d
 		}
 		{
 			dependencies: ["52194296A1521C15"]
-			description: ["Fourth tier."]
+			description: ["Fourth tier. Emerald level, for the nine by nine table."]
 			id: "144EBE3C1F73D14E"
 			rewards: [
 				{
@@ -337,7 +339,7 @@
 				{
 					count: 2
 					id: "55F225A11C82FEA3"
-					item: "minecraft:emerald_block"
+					item: "extendedcrafting:elite_table"
 					type: "item"
 				}
 				{
@@ -361,8 +363,8 @@
 				}
 			]
 			title: "Ultimate Components"
-			x: 1.18d
-			y: 1.25d
+			x: 2.93d
+			y: 0.65d
 		}
 		{
 			dependencies: ["144EBE3C1F73D14E"]
@@ -376,8 +378,9 @@
 					type: "item"
 				}
 				{
+					count: 2
 					id: "786A8331A1CDB70F"
-					item: "minecraft:nether_star"
+					item: "minecraft:netherite_scrap"
 					type: "item"
 				}
 				{
@@ -389,18 +392,27 @@
 			size: 1.25d
 			tasks: [
 				{
-					id: "195D15171292BE59"
-					item: "extendedcrafting:ultimate_table"
-					type: "item"
+					id: "799EAEA50FEFF43F"
+					icon: "extendedcrafting:ultimate_table"
+					observe_type: 0
+					timer: 0L
+					title: "Look at: Ultimate Crafting Table"
+					to_observe: "extendedcrafting:ultimate_table"
+					type: "observation"
 				}
 			]
 			title: "Ultimate Table"
-			x: 2.93d
-			y: 1.25d
+			x: 4.68d
+			y: 0.65d
 		}
 		{
 			dependencies: ["1B7899D205185F6B"]
-			description: ["Presses a thousand ingots into one point. Start this early and let the network feed it."]
+			description: [
+				"Presses a thousand ingots into one point. Start this early and let the network feed it."
+				""
+				"&6How it works&r"
+				"Put the Ultimate Catalyst in and pipe one material. A singularity takes one thousand of it. Build three or four compressors and let AE2 feed them while you do the rest of the chapter."
+			]
 			id: "7D49D8484DDFEC79"
 			rewards: [
 				{
@@ -410,8 +422,9 @@
 					type: "item"
 				}
 				{
+					count: 2
 					id: "7A290734968ED004"
-					item: "minecraft:enchanted_golden_apple"
+					item: "minecraft:emerald_block"
 					type: "item"
 				}
 				{
@@ -423,52 +436,21 @@
 			size: 1.25d
 			tasks: [
 				{
-					id: "5F28BEEFB3F32ED5"
-					item: "extendedcrafting:compressor"
-					type: "item"
+					id: "7D544D253D6D3F48"
+					icon: "extendedcrafting:compressor"
+					observe_type: 0
+					timer: 0L
+					title: "Look at: Quantum Compressor"
+					to_observe: "extendedcrafting:compressor"
+					type: "observation"
 				}
 			]
 			title: "Quantum Compressor"
-			x: -2.17d
-			y: 2.45d
+			x: -0.42d
+			y: 1.85d
 		}
 		{
 			dependencies: ["7D49D8484DDFEC79"]
-			description: ["It is not used up."]
-			id: "5A689897F75BE4C4"
-			rewards: [
-				{
-					count: 3
-					id: "1AF9F5026F752EC7"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 32
-					id: "1F16DCD51A1799CA"
-					item: "minecraft:experience_bottle"
-					type: "item"
-				}
-				{
-					id: "756FDDD7EDD059D4"
-					type: "xp"
-					xp: 70
-				}
-			]
-			size: 1.25d
-			tasks: [
-				{
-					id: "356EE8F7EBCD8720"
-					item: "extendedcrafting:ultimate_catalyst"
-					type: "item"
-				}
-			]
-			title: "Compressor Catalyst"
-			x: -0.42d
-			y: 2.45d
-		}
-		{
-			dependencies: ["5A689897F75BE4C4"]
 			description: ["Iron is a good start. A thousand sounds like a lot, until you look into your storage."]
 			id: "33E79F1E37049878"
 			rewards: [
@@ -479,9 +461,8 @@
 					type: "item"
 				}
 				{
-					count: 4
 					id: "3215A7CB59633692"
-					item: "minecraft:golden_apple"
+					item: "minecraft:nether_star"
 					type: "item"
 				}
 				{
@@ -500,11 +481,11 @@
 			]
 			title: "First Singularity"
 			x: 1.33d
-			y: 2.45d
+			y: 1.85d
 		}
 		{
 			dependencies: ["33E79F1E37049878"]
-			description: ["Copper, gold, redstone."]
+			description: ["Copper, gold, redstone. Throw blocks into the Compressor. It needs power and an ultimate catalyst."]
 			id: "3E0DA446A8A23643"
 			rewards: [
 				{
@@ -514,9 +495,8 @@
 					type: "item"
 				}
 				{
-					count: 8
 					id: "37E21827F9B6B345"
-					item: "minecraft:diamond"
+					item: "minecraft:enchanted_golden_apple"
 					type: "item"
 				}
 				{
@@ -536,11 +516,11 @@
 			]
 			title: "Three of Nine"
 			x: 3.08d
-			y: 2.45d
+			y: 1.85d
 		}
 		{
 			dependencies: ["3E0DA446A8A23643"]
-			description: ["Tin, electrum, steel."]
+			description: ["Tin, electrum, steel. Your seeds make these while you do something else."]
 			id: "1536DDECE82A0DFB"
 			rewards: [
 				{
@@ -550,9 +530,9 @@
 					type: "item"
 				}
 				{
-					count: 2
+					count: 32
 					id: "5C8ABA5A13A8B2B4"
-					item: "minecraft:netherite_scrap"
+					item: "minecraft:experience_bottle"
 					type: "item"
 				}
 				{
@@ -571,8 +551,8 @@
 				}
 			]
 			title: "Six of Nine"
-			x: 4.82d
-			y: 2.45d
+			x: 4.83d
+			y: 1.85d
 		}
 		{
 			dependencies: ["1536DDECE82A0DFB"]
@@ -586,9 +566,9 @@
 					type: "item"
 				}
 				{
-					count: 2
+					count: 4
 					id: "781ABF7FC791D164"
-					item: "minecraft:emerald_block"
+					item: "minecraft:golden_apple"
 					type: "item"
 				}
 				{
@@ -608,11 +588,11 @@
 			]
 			title: "Nine of Nine"
 			x: 6.57d
-			y: 2.45d
+			y: 1.85d
 		}
 		{
 			dependencies: ["3ACB227C064DFF76"]
-			description: ["Act V, on demand."]
+			description: ["Act V, on demand. Order it from the network and check that nothing is missing."]
 			id: "16AD429322479156"
 			rewards: [
 				{
@@ -622,8 +602,9 @@
 					type: "item"
 				}
 				{
+					count: 8
 					id: "1834A196DF3F06F9"
-					item: "minecraft:nether_star"
+					item: "minecraft:diamond"
 					type: "item"
 				}
 				{
@@ -642,8 +623,8 @@
 				}
 			]
 			title: "From the Workshop"
-			x: -10.92d
-			y: -1.15d
+			x: -9.17d
+			y: -1.75d
 		}
 		{
 			dependencies: ["3ACB227C064DFF76"]
@@ -657,8 +638,9 @@
 					type: "item"
 				}
 				{
+					count: 2
 					id: "500F85059891178D"
-					item: "minecraft:enchanted_golden_apple"
+					item: "minecraft:netherite_scrap"
 					type: "item"
 				}
 				{
@@ -677,12 +659,12 @@
 				}
 			]
 			title: "From the Reactor"
-			x: -10.92d
-			y: 0.05d
+			x: -9.17d
+			y: -0.55d
 		}
 		{
 			dependencies: ["3ACB227C064DFF76"]
-			description: ["Fusion crafting."]
+			description: ["Fusion crafting. Two wyvern cores and awakened draconium around a nether star."]
 			id: "561F5AED2AB4FA38"
 			rewards: [
 				{
@@ -692,9 +674,9 @@
 					type: "item"
 				}
 				{
-					count: 32
+					count: 2
 					id: "56BD972B005D0079"
-					item: "minecraft:experience_bottle"
+					item: "minecraft:emerald_block"
 					type: "item"
 				}
 				{
@@ -713,8 +695,8 @@
 				}
 			]
 			title: "From the Dragon"
-			x: -9.52d
-			y: -1.15d
+			x: -7.77d
+			y: -1.75d
 		}
 		{
 			dependencies: ["3ACB227C064DFF76"]
@@ -728,9 +710,8 @@
 					type: "item"
 				}
 				{
-					count: 4
 					id: "5C34B74CECF2B252"
-					item: "minecraft:golden_apple"
+					item: "minecraft:nether_star"
 					type: "item"
 				}
 				{
@@ -748,12 +729,12 @@
 				}
 			]
 			title: "From its Chest"
-			x: -9.52d
-			y: 0.05d
+			x: -7.77d
+			y: -0.55d
 		}
 		{
 			dependencies: ["3ACB227C064DFF76"]
-			description: ["Predicted by a machine."]
+			description: ["Predicted by a machine. Set the Loot Fabricator to stars, or use the Wither farm."]
 			id: "355EE81A20656EEC"
 			rewards: [
 				{
@@ -763,9 +744,8 @@
 					type: "item"
 				}
 				{
-					count: 8
 					id: "75768B3EFECF6CF0"
-					item: "minecraft:diamond"
+					item: "minecraft:enchanted_golden_apple"
 					type: "item"
 				}
 				{
@@ -784,8 +764,8 @@
 				}
 			]
 			title: "From the Simulation"
-			x: -8.12d
-			y: -1.15d
+			x: -6.37d
+			y: -1.75d
 		}
 		{
 			dependencies: ["3ACB227C064DFF76"]
@@ -799,9 +779,9 @@
 					type: "item"
 				}
 				{
-					count: 2
+					count: 32
 					id: "5EEC049D2E5727EA"
-					item: "minecraft:netherite_scrap"
+					item: "minecraft:experience_bottle"
 					type: "item"
 				}
 				{
@@ -827,241 +807,8 @@
 				}
 			]
 			title: "From Magic or Farm"
-			x: -8.12d
-			y: 0.05d
-		}
-		{
-			dependencies: ["36DC20527BC14D47"]
-			description: ["Slow, but it glows."]
-			id: "146C98E359516309"
-			optional: true
-			rewards: [
-				{
-					count: 2
-					id: "1EC898C1391BF054"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 2
-					id: "7C6443726E561AEB"
-					item: "minecraft:emerald_block"
-					type: "item"
-				}
-				{
-					id: "5C60D0B11716063E"
-					type: "xp"
-					xp: 70
-				}
-			]
-			tasks: [
-				{
-					id: "5F8DD15B9963C176"
-					item: "extendedcrafting:ender_crafter"
-					type: "item"
-				}
-				{
-					id: "3E0B997C37DC4A81"
-					item: "extendedcrafting:ender_alternator"
-					count: 4L
-					type: "item"
-				}
-			]
-			title: "Ender Crafter"
-			x: -5.67d
-			y: -1.15d
-		}
-		{
-			dependencies: ["146C98E359516309"]
-			description: ["Fast and hungry."]
-			id: "1699E2297ABEB519"
-			optional: true
-			rewards: [
-				{
-					count: 2
-					id: "70D9F5659580D7E0"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					id: "54429E976C281B05"
-					item: "minecraft:nether_star"
-					type: "item"
-				}
-				{
-					id: "3D0C7FC4CDB94703"
-					type: "xp"
-					xp: 70
-				}
-			]
-			tasks: [
-				{
-					id: "5396E0CC19F7CC2A"
-					item: "extendedcrafting:flux_crafter"
-					type: "item"
-				}
-				{
-					id: "5066140142125B9E"
-					item: "extendedcrafting:flux_alternator"
-					count: 4L
-					type: "item"
-				}
-			]
-			title: "Flux Crafter"
-			x: -3.92d
-			y: -1.15d
-		}
-		{
-			dependencies: ["1699E2297ABEB519"]
-			description: ["Pedestals again. Tradition matters."]
-			id: "72F96484AF85E82B"
-			optional: true
-			rewards: [
-				{
-					count: 2
-					id: "15E5E7E0541D046A"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					id: "3AC8C7638E3A18D6"
-					item: "minecraft:enchanted_golden_apple"
-					type: "item"
-				}
-				{
-					id: "1244EA11A92B151D"
-					type: "xp"
-					xp: 70
-				}
-			]
-			tasks: [
-				{
-					id: "5AA821C0628A3369"
-					item: "extendedcrafting:crafting_core"
-					type: "item"
-				}
-				{
-					id: "35C287D559EC6C48"
-					item: "extendedcrafting:pedestal"
-					count: 8L
-					type: "item"
-				}
-			]
-			title: "Combination Crafting"
-			x: -2.17d
-			y: -1.15d
-		}
-		{
-			dependencies: ["72F96484AF85E82B"]
-			description: ["A pair of odd stars."]
-			id: "5EF59ECFD63178B2"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "3E3B1F2F812E219E"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 32
-					id: "5EFFB52F1A340036"
-					item: "minecraft:experience_bottle"
-					type: "item"
-				}
-				{
-					id: "526A8F8E0F99701E"
-					type: "xp"
-					xp: 35
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "5BC7C2FAF93F1841"
-					item: "extendedcrafting:ender_star"
-					type: "item"
-				}
-				{
-					id: "7C778F4B55AC32CF"
-					item: "extendedcrafting:flux_star"
-					type: "item"
-				}
-			]
-			title: "Ender Star"
-			x: -2.17d
-			y: -2.45d
-		}
-		{
-			dependencies: ["72F96484AF85E82B"]
-			description: ["Pretty and rather pointless."]
-			id: "5F2681C9148F715B"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "1690B59F6C3787F3"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 4
-					id: "165BC7B58D3A5B12"
-					item: "minecraft:golden_apple"
-					type: "item"
-				}
-				{
-					id: "7D04ADAB9596E46B"
-					type: "xp"
-					xp: 35
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "72954399B33974B8"
-					item: "extendedcrafting:crystaltine_ingot"
-					type: "item"
-				}
-			]
-			title: "Crystaltine"
-			x: -2.17d
-			y: 0.15d
-		}
-		{
-			dependencies: ["72F96484AF85E82B"]
-			description: ["A workbench for travellers."]
-			id: "7A3FCB38400A9F6F"
-			optional: true
-			rewards: [
-				{
-					count: 2
-					id: "3A32F87EA6682DE7"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 8
-					id: "1442119C107A73E5"
-					item: "minecraft:diamond"
-					type: "item"
-				}
-				{
-					id: "56676BE16F3E9613"
-					type: "xp"
-					xp: 70
-				}
-			]
-			tasks: [
-				{
-					id: "78CF3184C36641D9"
-					item: "extendedcrafting:handheld_table"
-					type: "item"
-				}
-			]
-			title: "Handheld Table"
-			x: -0.42d
-			y: -1.15d
+			x: -6.37d
+			y: -0.55d
 		}
 		{
 			dependencies: ["52194296A1521C15"]
@@ -1076,9 +823,8 @@
 					type: "item"
 				}
 				{
-					count: 2
 					id: "7964036251B8488E"
-					item: "minecraft:netherite_scrap"
+					item: "extendedcrafting:ultimate_auto_table"
 					type: "item"
 				}
 				{
@@ -1111,8 +857,8 @@
 				}
 			]
 			title: "Packaged Crafting"
-			x: 1.33d
-			y: 0.05d
+			x: 3.08d
+			y: -0.55d
 		}
 		{
 			dependencies: ["173D7BD9D3A58F3D"]
@@ -1127,9 +873,8 @@
 					type: "item"
 				}
 				{
-					count: 2
 					id: "761BDE58FEAC1161"
-					item: "minecraft:emerald_block"
+					item: "extendedcrafting:crystaltine_component"
 					type: "item"
 				}
 				{
@@ -1162,8 +907,8 @@
 				}
 			]
 			title: "Table Provider"
-			x: 3.08d
-			y: 0.05d
+			x: 4.83d
+			y: -0.55d
 		}
 		{
 			dependencies: ["368C7BE42B3E6E64"]
@@ -1179,7 +924,7 @@
 				}
 				{
 					id: "1B0C83679EA9769A"
-					item: "minecraft:nether_star"
+					item: "angelring:diamond_ring"
 					type: "item"
 				}
 				{
@@ -1212,8 +957,8 @@
 				}
 			]
 			title: "Auto Table"
-			x: 4.82d
-			y: 0.05d
+			x: 6.57d
+			y: -0.55d
 		}
 		{
 			dependencies: [
@@ -1226,7 +971,12 @@
 				"355EE81A20656EEC"
 				"31182215DB187C85"
 			]
-			description: ["It beats. You came here with a tree and some dirt, and now the void has a heart. Thank you for playing."]
+			description: [
+				"It beats. You came here with a tree and some dirt, and now the void has a heart. Thank you for playing."
+				""
+				"&6How it works&r"
+				"You need the Ultimate Table. The recipe viewer can place all ingredients if they are in your inventory."
+			]
 			id: "3772774337175642"
 			rewards: [
 				{
@@ -1263,7 +1013,7 @@
 			]
 			title: "Heart of the Void"
 			x: 9.18d
-			y: 0.05d
+			y: -0.55d
 		}
 		{
 			dependencies: ["3772774337175642"]
@@ -1294,7 +1044,7 @@
 			]
 			title: "Look Around"
 			x: 11.07d
-			y: 0.05d
+			y: -0.55d
 		}
 		{
 			dependencies: ["77558626F6FA0544"]
@@ -1309,8 +1059,9 @@
 					type: "item"
 				}
 				{
+					count: 4
 					id: "7CBAD78E308709A3"
-					item: "minecraft:enchanted_golden_apple"
+					item: "minecraft:golden_apple"
 					type: "item"
 				}
 				{
@@ -1349,101 +1100,10 @@
 			]
 			title: "Creative Flight"
 			x: 11.07d
-			y: -1.25d
+			y: -1.85d
 		}
 		{
 			dependencies: ["77558626F6FA0544"]
-			description: ["Or the loud way."]
-			id: "3C77137A9497CF43"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "3B2E3AF3E32FE227"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 32
-					id: "3F88B3D09BD51FC5"
-					item: "minecraft:experience_bottle"
-					type: "item"
-				}
-				{
-					id: "16E7B31CCC438CA3"
-					type: "xp"
-					xp: 35
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "7071F5FC50B4CF1B"
-					item: "ironjetpacks:jetpack"
-					type: "item"
-				}
-			]
-			title: "Ultimate Jetpack"
-			x: 11.07d
-			y: 1.35d
-		}
-		{
-			dependencies: ["77558626F6FA0544"]
-			description: ["A few things exist only because they can. That is a good reason too."]
-			id: "3D1FC4A45FE22762"
-			optional: true
-			rewards: [
-				{
-					count: 2
-					id: "1D044A9249AA6E1E"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 4
-					id: "77DF26E5C94CD907"
-					item: "minecraft:golden_apple"
-					type: "item"
-				}
-				{
-					id: "3B49E743A8FBAA32"
-					type: "xp"
-					xp: 70
-				}
-			]
-			tasks: [
-				{
-					id: "5719BDE7272847B4"
-					item: {
-						Count: 1b
-						id: "itemfilters:or"
-						tag: {
-							items: [
-								{
-									Count: 1b
-									id: "minecraft:dragon_egg"
-								}
-								{
-									Count: 1b
-									id: "extendedcrafting:the_ultimate_ingot"
-								}
-								{
-									Count: 1b
-									id: "mysticalagradditions:creative_essence"
-								}
-							]
-						}
-					}
-					title: "Any of These"
-					type: "item"
-				}
-			]
-			title: "Something Pointless"
-			x: 12.82d
-			y: 0.05d
-		}
-		{
-			dependencies: ["3D1FC4A45FE22762"]
 			description: ["Put it all in a frame."]
 			id: "7CCF88B2EC022B6B"
 			optional: true
@@ -1501,8 +1161,8 @@
 				}
 			]
 			title: "Trophy Room"
-			x: 12.82d
-			y: -1.25d
+			x: 11.07d
+			y: 0.75d
 		}
 	]
 	subtitle: ["Everything you built, in one recipe."]

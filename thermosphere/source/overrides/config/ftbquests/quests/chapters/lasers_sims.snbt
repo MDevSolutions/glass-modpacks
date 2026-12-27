@@ -24,9 +24,9 @@
 					type: "item"
 				}
 				{
-					count: 16
+					count: 2
 					id: "1B29026DB9B32421"
-					item: "minecraft:ender_pearl"
+					item: "industrialforegoing:plastic"
 					type: "item"
 				}
 				{
@@ -46,8 +46,8 @@
 				}
 			]
 			title: "Machine Frames"
-			x: -8.45d
-			y: -2.35d
+			x: -7.25d
+			y: 0.65d
 		}
 		{
 			dependencies: ["5DA4E849AD21BAE5"]
@@ -61,9 +61,9 @@
 					type: "item"
 				}
 				{
-					count: 2
+					count: 6
 					id: "716A85BDD9BF2785"
-					item: "minecraft:echo_shard"
+					item: "industrialforegoing:plastic"
 					type: "item"
 				}
 				{
@@ -75,18 +75,27 @@
 			size: 1.25d
 			tasks: [
 				{
-					id: "52BFA2DC905476D6"
-					item: "industrialforegoing:ore_laser_base"
-					type: "item"
+					id: "1E37B341D2417FAB"
+					icon: "industrialforegoing:ore_laser_base"
+					observe_type: 0
+					timer: 0L
+					title: "Look at: Ore Laser Base"
+					to_observe: "industrialforegoing:ore_laser_base"
+					type: "observation"
 				}
 			]
 			title: "Ore Laser Base"
-			x: -6.7d
-			y: -2.35d
+			x: -5.5d
+			y: 0.65d
 		}
 		{
 			dependencies: ["3924A8B7C67E460D"]
-			description: ["Two blocks away from the base, one on each side."]
+			description: [
+				"Two blocks away from the base, one on each side."
+				""
+				"&6How it works&r"
+				"Place the base, then drills two blocks away on each side, facing it. The base and the drills need power. The height set in the base decides which ores are possible."
+			]
 			id: "3CC74BFE8D75F8DC"
 			optional: true
 			rewards: [
@@ -97,9 +106,9 @@
 					type: "item"
 				}
 				{
-					count: 16
+					count: 2
 					id: "7F65C863FAA81587"
-					item: "minecraft:glowstone"
+					item: "industrialforegoing:laser_lens0"
 					type: "item"
 				}
 				{
@@ -117,8 +126,8 @@
 				}
 			]
 			title: "Laser Drills"
-			x: -4.95d
-			y: -2.35d
+			x: -3.75d
+			y: 0.65d
 		}
 		{
 			dependencies: ["3CC74BFE8D75F8DC"]
@@ -133,9 +142,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 2
 					id: "5BC3D20C090A53D8"
-					item: "minecraft:lapis_block"
+					item: "industrialforegoing:plastic"
 					type: "item"
 				}
 				{
@@ -177,108 +186,11 @@
 				}
 			]
 			title: "Lenses"
-			x: -3.2d
-			y: -2.35d
+			x: -2.0d
+			y: 0.65d
 		}
 		{
 			dependencies: ["1CA76C9AE19EB336"]
-			description: ["Six fit into one base."]
-			id: "741B4AB09682865B"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "1E66FFF96FB94AA5"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 16
-					id: "36B46661DFE78F42"
-					item: "minecraft:experience_bottle"
-					type: "item"
-				}
-				{
-					id: "1A059B8C794C1210"
-					type: "xp"
-					xp: 30
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "3A2D32545F415F6E"
-					item: {
-						Count: 1b
-						id: "itemfilters:or"
-						tag: {
-							items: [
-								{
-									Count: 1b
-									id: "industrialforegoing:laser_lens11"
-								}
-								{
-									Count: 1b
-									id: "industrialforegoing:laser_lens3"
-								}
-								{
-									Count: 1b
-									id: "industrialforegoing:laser_lens15"
-								}
-								{
-									Count: 1b
-									id: "industrialforegoing:laser_lens13"
-								}
-							]
-						}
-					}
-					title: "Any of These"
-					count: 2L
-					type: "item"
-				}
-			]
-			title: "More Lenses"
-			x: -3.2d
-			y: -3.65d
-		}
-		{
-			dependencies: ["1CA76C9AE19EB336"]
-			description: ["The base looks at the depth you set, not at where it stands."]
-			id: "330E7388001580B3"
-			optional: true
-			rewards: [
-				{
-					count: 2
-					id: "3AD37030393BB1CB"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 2
-					id: "1E2C4B96BC2E72CD"
-					item: "minecraft:golden_apple"
-					type: "item"
-				}
-				{
-					id: "1BBAB1D77D25F4F7"
-					type: "xp"
-					xp: 60
-				}
-			]
-			tasks: [
-				{
-					id: "3361231207BC1BC1"
-					item: "industrialforegoing:ore_laser_base"
-					count: 2L
-					type: "item"
-				}
-			]
-			title: "Depth Matters"
-			x: -1.45d
-			y: -2.35d
-		}
-		{
-			dependencies: ["330E7388001580B3"]
 			description: ["The fluid laser pulls gas from a Wither below. It has opinions about it."]
 			id: "5D3F1CC53F599AC4"
 			optional: true
@@ -290,9 +202,9 @@
 					type: "item"
 				}
 				{
-					count: 4
+					count: 2
 					id: "502A6D1C07BD003C"
-					item: "minecraft:diamond"
+					item: "industrialforegoing:plastic"
 					type: "item"
 				}
 				{
@@ -309,131 +221,8 @@
 				}
 			]
 			title: "Ether Gas"
-			x: 0.3d
-			y: -2.35d
-		}
-		{
-			dependencies: ["5D3F1CC53F599AC4"]
-			description: ["More drills, more ore."]
-			id: "59EB9555DC0176C1"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "7DC501914394E7EC"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 8
-					id: "3F7982F94A562D1F"
-					item: "minecraft:emerald"
-					type: "item"
-				}
-				{
-					id: "1B5711345D391E08"
-					type: "xp"
-					xp: 30
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "72DBCE58CBA18F6F"
-					item: "industrialforegoing:laser_drill"
-					count: 8L
-					type: "item"
-				}
-			]
-			title: "Mineral Rain"
-			x: 0.3d
-			y: -3.65d
-		}
-		{
-			dependencies: ["5D3F1CC53F599AC4"]
-			description: ["Ether makes the best frame."]
-			id: "71EDB3BB0297A1E6"
-			optional: true
-			rewards: [
-				{
-					count: 2
-					id: "56A4FD07F2F2FB5B"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 8
-					id: "74FB9663616BCAC3"
-					item: "mysticalagriculture:mystical_fertilizer"
-					type: "item"
-				}
-				{
-					id: "31DD6CB4236FC0C7"
-					type: "xp"
-					xp: 60
-				}
-			]
-			tasks: [
-				{
-					id: "722B6E350F232EAD"
-					item: "industrialforegoing:machine_frame_supreme"
-					type: "item"
-				}
-			]
-			title: "Supreme Frame"
-			x: 2.05d
-			y: -2.35d
-		}
-		{
-			dependencies: ["71EDB3BB0297A1E6"]
-			description: ["For the drills."]
-			id: "7C43CFC008BFF240"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "7F28A1F720CF5E04"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					id: "7F82FBFAEFADBF21"
-					item: "minecraft:netherite_scrap"
-					type: "item"
-				}
-				{
-					id: "13B49B9434676958"
-					type: "xp"
-					xp: 30
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "3A4DDBC9FD3E905B"
-					item: {
-						Count: 1b
-						id: "itemfilters:or"
-						tag: {
-							items: [
-								{
-									Count: 1b
-									id: "mifa:speed_addon_4"
-								}
-								{
-									Count: 1b
-									id: "industrialforegoing:speed_addon_2"
-								}
-							]
-						}
-					}
-					title: "Any of These"
-					type: "item"
-				}
-			]
-			title: "Top Speed"
-			x: 2.05d
-			y: -3.65d
+			x: -0.25d
+			y: 0.65d
 		}
 		{
 			dependencies: ["3924A8B7C67E460D"]
@@ -448,9 +237,9 @@
 					type: "item"
 				}
 				{
-					count: 16
+					count: 6
 					id: "3DC9E8C5520FDEA1"
-					item: "minecraft:ender_pearl"
+					item: "industrialforegoing:plastic"
 					type: "item"
 				}
 				{
@@ -467,12 +256,12 @@
 				}
 			]
 			title: "Soul Laser"
-			x: -4.8d
-			y: 0.05d
+			x: -3.6d
+			y: 1.85d
 		}
 		{
 			dependencies: ["76B675D2E5442865"]
-			description: ["They glow and they whisper."]
+			description: ["They glow and they whisper. They connect the Nexus with its machines and carry nothing else."]
 			id: "3D303DA4840F2769"
 			optional: true
 			rewards: [
@@ -483,9 +272,9 @@
 					type: "item"
 				}
 				{
-					count: 2
+					count: 3
 					id: "3DC9C922704CB5FF"
-					item: "minecraft:echo_shard"
+					item: "minecraft:obsidian"
 					type: "item"
 				}
 				{
@@ -503,44 +292,8 @@
 				}
 			]
 			title: "Soul Pipes"
-			x: -3.05d
-			y: 0.05d
-		}
-		{
-			dependencies: ["3D303DA4840F2769"]
-			description: ["Speeds up whatever it touches."]
-			id: "1B1D70FBC507C01C"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "79458A9686105EB0"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 16
-					id: "7BFAFB9D76DDDF1E"
-					item: "minecraft:glowstone"
-					type: "item"
-				}
-				{
-					id: "723D00F417877A5A"
-					type: "xp"
-					xp: 30
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "1C6B23692DFEF5B5"
-					item: "industrialforegoingsouls:soul_surge"
-					type: "item"
-				}
-			]
-			title: "Soul Surge"
-			x: -3.05d
-			y: -1.25d
+			x: -1.85d
+			y: 1.85d
 		}
 		{
 			dependencies: ["5DA4E849AD21BAE5"]
@@ -554,9 +307,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 16
 					id: "31DC12358516C0F2"
-					item: "minecraft:lapis_block"
+					item: "minecraft:ender_pearl"
 					type: "item"
 				}
 				{
@@ -574,12 +327,17 @@
 				}
 			]
 			title: "Deep Learner"
-			x: -6.55d
-			y: 1.25d
+			x: -5.35d
+			y: -0.55d
 		}
 		{
 			dependencies: ["13EA24AF39B81898"]
-			description: ["Attach a blank one to a monster by clicking it."]
+			description: [
+				"Attach a blank one to a monster by clicking it."
+				""
+				"&6How it works&r"
+				"Hold the Deep Learner with the model inside and kill that monster. The first tier needs only a few kills. Later the Simulation Chamber trains the model for you."
+			]
 			id: "1C4F856A21992849"
 			rewards: [
 				{
@@ -589,9 +347,9 @@
 					type: "item"
 				}
 				{
-					count: 16
+					count: 12
 					id: "76017E51531D13E2"
-					item: "minecraft:experience_bottle"
+					item: "minecraft:glass_pane"
 					type: "item"
 				}
 				{
@@ -609,12 +367,12 @@
 				}
 			]
 			title: "Data Model"
-			x: -4.8d
-			y: 1.25d
+			x: -3.6d
+			y: -0.55d
 		}
 		{
 			dependencies: ["1C4F856A21992849"]
-			description: ["Food for the simulation."]
+			description: ["Food for the simulation. The Simulation Chamber uses one per run."]
 			id: "72EC64E040F64553"
 			rewards: [
 				{
@@ -626,7 +384,7 @@
 				{
 					count: 2
 					id: "30442762E4841D93"
-					item: "minecraft:golden_apple"
+					item: "minecraft:lapis_lazuli"
 					type: "item"
 				}
 				{
@@ -645,8 +403,8 @@
 				}
 			]
 			title: "Prediction Matrix"
-			x: -3.05d
-			y: 1.25d
+			x: -1.85d
+			y: -0.55d
 		}
 		{
 			dependencies: ["72EC64E040F64553"]
@@ -660,9 +418,9 @@
 					type: "item"
 				}
 				{
-					count: 4
+					count: 2
 					id: "5B681E8233C2B11E"
-					item: "minecraft:diamond"
+					item: "minecraft:echo_shard"
 					type: "item"
 				}
 				{
@@ -674,14 +432,18 @@
 			size: 1.25d
 			tasks: [
 				{
-					id: "531193F5EA9DC2B5"
-					item: "hostilenetworks:sim_chamber"
-					type: "item"
+					id: "1AF87B7B58A678C6"
+					icon: "hostilenetworks:sim_chamber"
+					observe_type: 0
+					timer: 0L
+					title: "Look at: Simulation Chamber"
+					to_observe: "hostilenetworks:sim_chamber"
+					type: "observation"
 				}
 			]
 			title: "Simulation Chamber"
-			x: -1.3d
-			y: 1.25d
+			x: -0.1d
+			y: -0.55d
 		}
 		{
 			dependencies: ["7A663460E7613608"]
@@ -696,9 +458,8 @@
 					type: "item"
 				}
 				{
-					count: 8
 					id: "796780B291D22D65"
-					item: "minecraft:emerald"
+					item: "minecraft:diamond"
 					type: "item"
 				}
 				{
@@ -716,8 +477,8 @@
 				}
 			]
 			title: "Predictions"
-			x: 0.45d
-			y: 1.25d
+			x: 1.65d
+			y: -0.55d
 		}
 		{
 			dependencies: ["184D18DC8154BBC1"]
@@ -732,9 +493,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 3
 					id: "7C3C04C7BACEFDDD"
-					item: "mysticalagriculture:mystical_fertilizer"
+					item: "minecraft:end_stone"
 					type: "item"
 				}
 				{
@@ -745,18 +506,22 @@
 			]
 			tasks: [
 				{
-					id: "7AF13D71B415AD32"
-					item: "hostilenetworks:loot_fabricator"
-					type: "item"
+					id: "355F25DA855618AB"
+					icon: "hostilenetworks:loot_fabricator"
+					observe_type: 0
+					timer: 0L
+					title: "Look at: Loot Fabricator"
+					to_observe: "hostilenetworks:loot_fabricator"
+					type: "observation"
 				}
 			]
 			title: "Loot Fabricator"
-			x: 2.2d
-			y: 1.25d
+			x: 3.4d
+			y: -0.55d
 		}
 		{
 			dependencies: ["51AAF27FD3D168D0"]
-			description: ["Blaze rods without blazes."]
+			description: ["Blaze rods without blazes. The Loot Fabricator turns them into the drop that you select."]
 			id: "1FB10B47F34963A3"
 			optional: true
 			rewards: [
@@ -767,8 +532,9 @@
 					type: "item"
 				}
 				{
+					count: 3
 					id: "785BEDAC12A768CD"
-					item: "minecraft:netherite_scrap"
+					item: "minecraft:end_stone"
 					type: "item"
 				}
 				{
@@ -787,8 +553,8 @@
 				}
 			]
 			title: "Nether Predictions"
-			x: 2.2d
-			y: -0.05d
+			x: 3.4d
+			y: -1.85d
 		}
 		{
 			dependencies: ["51AAF27FD3D168D0"]
@@ -805,7 +571,7 @@
 				{
 					count: 16
 					id: "73AF864408E46462"
-					item: "minecraft:ender_pearl"
+					item: "minecraft:glowstone"
 					type: "item"
 				}
 				{
@@ -824,48 +590,12 @@
 				}
 			]
 			title: "End Predictions"
-			x: 2.2d
-			y: 2.55d
+			x: 3.4d
+			y: 0.75d
 		}
 		{
 			dependencies: ["51AAF27FD3D168D0"]
-			description: ["Models get better by themselves inside the chamber."]
-			id: "3780110CCEA65352"
-			optional: true
-			rewards: [
-				{
-					count: 2
-					id: "7073078231028D57"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 2
-					id: "3396F17AFA3F98BA"
-					item: "minecraft:echo_shard"
-					type: "item"
-				}
-				{
-					id: "7C824DC54B16F95B"
-					type: "xp"
-					xp: 60
-				}
-			]
-			tasks: [
-				{
-					id: "3A531D3B2A4B9E81"
-					item: "hostilenetworks:sim_chamber"
-					count: 2L
-					type: "item"
-				}
-			]
-			title: "Superior Model"
-			x: 3.95d
-			y: 1.25d
-		}
-		{
-			dependencies: ["3780110CCEA65352"]
-			description: ["A Wither model never breaks your windows."]
+			description: ["A production order from the simulation. A Wither model never breaks your windows."]
 			id: "334B9FEFAF7E4AA3"
 			optional: true
 			rewards: [
@@ -876,9 +606,9 @@
 					type: "item"
 				}
 				{
-					count: 16
+					count: 8
 					id: "5C38F1AEAE41E282"
-					item: "minecraft:glowstone"
+					item: "minecraft:lapis_block"
 					type: "item"
 				}
 				{
@@ -892,13 +622,13 @@
 				{
 					id: "17DCC365439D815A"
 					item: "minecraft:nether_star"
-					count: 8L
+					count: 16L
 					type: "item"
 				}
 			]
 			title: "Nether Star Line"
-			x: 3.95d
-			y: -0.05d
+			x: 4.65d
+			y: -1.85d
 		}
 		{
 			dependencies: ["5DA4E849AD21BAE5"]
@@ -913,9 +643,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 16
 					id: "1F96497959A182F6"
-					item: "minecraft:lapis_block"
+					item: "minecraft:experience_bottle"
 					type: "item"
 				}
 				{
@@ -926,125 +656,22 @@
 			]
 			tasks: [
 				{
-					id: "10E936E68FD6DB96"
-					item: "mekanism:digital_miner"
-					type: "item"
+					id: "1CDCCD344C431EBE"
+					icon: "mekanism:digital_miner"
+					observe_type: 2
+					timer: 0L
+					title: "Look at a running Digital Miner"
+					to_observe: "mekanism:digital_miner[active=true]"
+					type: "observation"
 				}
 			]
 			title: "Digital Miner"
-			x: -6.55d
-			y: -1.15d
-		}
-		{
-			dependencies: ["5DA4E849AD21BAE5"]
-			description: ["Enchants with liquid experience."]
-			id: "7CD2239C7B0AC47E"
-			optional: true
-			rewards: [
-				{
-					count: 2
-					id: "58D82DE366E6D1F4"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 16
-					id: "71706640C7E1178E"
-					item: "minecraft:experience_bottle"
-					type: "item"
-				}
-				{
-					id: "5A9B55B94D9D734A"
-					type: "xp"
-					xp: 60
-				}
-			]
-			tasks: [
-				{
-					id: "50235353F8C85F11"
-					item: "industrialforegoing:enchantment_factory"
-					type: "item"
-				}
-			]
-			title: "Enchantment Factory"
-			x: -6.55d
-			y: -3.55d
+			x: -5.35d
+			y: 1.85d
 		}
 		{
 			dependencies: ["184D18DC8154BBC1"]
-			description: ["Act VII starts to look possible."]
-			id: "78289C0AD9194BFD"
-			optional: true
-			rewards: [
-				{
-					count: 2
-					id: "385FA8F521321155"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 2
-					id: "5885AACF8DE0FC44"
-					item: "minecraft:golden_apple"
-					type: "item"
-				}
-				{
-					id: "7124180BCD73DDC0"
-					type: "xp"
-					xp: 60
-				}
-			]
-			tasks: [
-				{
-					id: "5F7769CEF1FABDD8"
-					item: "minecraft:nether_star"
-					count: 16L
-					type: "item"
-				}
-			]
-			title: "Star Reserve"
-			x: 2.35d
-			y: 3.65d
-		}
-		{
-			dependencies: ["78289C0AD9194BFD"]
-			description: ["For whoever still likes the old way."]
-			id: "7537B2024E3A0B06"
-			optional: true
-			rewards: [
-				{
-					count: 2
-					id: "1BA013D55F87944A"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 4
-					id: "5425D0964CF50441"
-					item: "minecraft:diamond"
-					type: "item"
-				}
-				{
-					id: "7C47CAA8C338B04F"
-					type: "xp"
-					xp: 60
-				}
-			]
-			tasks: [
-				{
-					id: "7BDB61961FAAA244"
-					item: "minecraft:wither_skeleton_skull"
-					count: 8L
-					type: "item"
-				}
-			]
-			title: "Skulls"
-			x: 4.1d
-			y: 3.65d
-		}
-		{
-			dependencies: ["7537B2024E3A0B06"]
-			description: ["No End city required."]
+			description: ["No End city required. Choose the drop in the menu of the Loot Fabricator."]
 			id: "5FB3A0F95984AE03"
 			optional: true
 			rewards: [
@@ -1055,9 +682,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 2
 					id: "1F8EF6D5149F4709"
-					item: "minecraft:emerald"
+					item: "minecraft:golden_apple"
 					type: "item"
 				}
 				{
@@ -1081,59 +708,8 @@
 				}
 			]
 			title: "Rare Drops"
-			x: 5.85d
-			y: 3.65d
-		}
-		{
-			dependencies: ["5D3F1CC53F599AC4"]
-			description: ["Late generators for late problems."]
-			id: "3FB88094A55C6429"
-			optional: true
-			rewards: [
-				{
-					count: 2
-					id: "710DD0D651C5FB56"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 8
-					id: "1138035E13C518C7"
-					item: "mysticalagriculture:mystical_fertilizer"
-					type: "item"
-				}
-				{
-					id: "3E48B075E91E048A"
-					type: "xp"
-					xp: 60
-				}
-			]
-			tasks: [
-				{
-					id: "582BE3328534268D"
-					item: {
-						Count: 1b
-						id: "itemfilters:or"
-						tag: {
-							items: [
-								{
-									Count: 1b
-									id: "industrialforegoing:mycelial_netherstar"
-								}
-								{
-									Count: 1b
-									id: "industrialforegoing:mycelial_ender"
-								}
-							]
-						}
-					}
-					title: "Any of These"
-					type: "item"
-				}
-			]
-			title: "Ether Stock"
-			x: 2.2d
-			y: -1.15d
+			x: 3.55d
+			y: 1.85d
 		}
 		{
 			dependencies: [
@@ -1169,29 +745,13 @@
 			tasks: [
 				{
 					id: "383A858AB18D4CE3"
-					item: "industrialforegoing:ore_laser_base"
-					type: "item"
-				}
-				{
-					id: "1A5A7D23B843ECFB"
-					item: "industrialforegoing:laser_drill"
-					count: 4L
-					type: "item"
-				}
-				{
-					id: "725D6290E9609334"
-					item: "hostilenetworks:sim_chamber"
-					type: "item"
-				}
-				{
-					id: "12AD74DA47B74704"
-					item: "hostilenetworks:loot_fabricator"
-					type: "item"
+					type: "checkmark"
+					title: "Chapter complete"
 				}
 			]
 			title: "Theory and Practice"
-			x: 8.45d
-			y: -0.55d
+			x: 7.25d
+			y: 0.05d
 		}
 	]
 	subtitle: ["Ore from light, loot from maths."]

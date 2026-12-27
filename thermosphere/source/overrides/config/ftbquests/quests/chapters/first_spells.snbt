@@ -47,7 +47,7 @@
 			]
 			title: "Worn Notebook"
 			x: -8.28d
-			y: -2.1d
+			y: -1.5d
 		}
 		{
 			dependencies: ["1338DB9216141EDF"]
@@ -62,9 +62,9 @@
 					type: "item"
 				}
 				{
-					count: 6
+					count: 3
 					id: "58361EF2FAA7CF74"
-					item: "minecraft:cooked_beef"
+					item: "minecraft:gold_ingot"
 					type: "item"
 				}
 				{
@@ -90,7 +90,7 @@
 			]
 			title: "Strange Saplings"
 			x: -6.53d
-			y: -2.1d
+			y: -1.5d
 		}
 		{
 			dependencies: ["5CF8151C42C345D2"]
@@ -105,9 +105,9 @@
 					type: "item"
 				}
 				{
-					count: 2
+					count: 5
 					id: "1BA7FB862729C277"
-					item: "minecraft:experience_bottle"
+					item: "ars_nouveau:archwood_planks"
 					type: "item"
 				}
 				{
@@ -126,7 +126,7 @@
 			]
 			title: "Source Gem"
 			x: -4.78d
-			y: -2.1d
+			y: -1.5d
 		}
 		{
 			dependencies: ["56C17D66A94379F7"]
@@ -141,9 +141,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 3
 					id: "7944A0F4A1D8BDAD"
-					item: "minecraft:quartz"
+					item: "ars_nouveau:source_gem"
 					type: "item"
 				}
 				{
@@ -161,7 +161,7 @@
 			]
 			title: "Imbuement Chamber"
 			x: -3.03d
-			y: -2.1d
+			y: -1.5d
 		}
 		{
 			dependencies: ["5AA05EDA6984E2A8"]
@@ -196,11 +196,11 @@
 			]
 			title: "Source Gem Block"
 			x: -1.28d
-			y: -2.1d
+			y: -1.5d
 		}
 		{
 			dependencies: ["5AA05EDA6984E2A8"]
-			description: ["Magic comes in jars here."]
+			description: ["Magic comes in jars here. Every magic machine takes Source from jars nearby. No pipes needed."]
 			id: "78C5E6750810D321"
 			optional: true
 			rewards: [
@@ -211,9 +211,9 @@
 					type: "item"
 				}
 				{
-					count: 16
+					count: 2
 					id: "3907CE8F53DEC975"
-					item: "minecraft:bone_meal"
+					item: "minecraft:glass"
 					type: "item"
 				}
 				{
@@ -231,11 +231,11 @@
 			]
 			title: "Source Jar"
 			x: -1.12d
-			y: -0.9d
+			y: -0.3d
 		}
 		{
 			dependencies: ["78C5E6750810D321"]
-			description: ["Plants growing nearby fill your jars. Put it in your wheat field."]
+			description: ["Put an Agronomic Sourcelink beside a jar in your wheat field. Look at the jar when the first drops are in it."]
 			id: "56021B602538874B"
 			optional: true
 			rewards: [
@@ -246,9 +246,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 9
 					id: "74269DC8F512A879"
-					item: "minecraft:iron_bars"
+					item: "minecraft:gold_ingot"
 					type: "item"
 				}
 				{
@@ -259,14 +259,18 @@
 			]
 			tasks: [
 				{
-					id: "50AC3E88FF4CB24D"
-					item: "ars_nouveau:agronomic_sourcelink"
-					type: "item"
+					id: "7642C95B990E6B44"
+					icon: "ars_nouveau:source_jar"
+					observe_type: 2
+					timer: 0L
+					title: "Look at: Source Jar"
+					to_observe: "ars_nouveau:source_jar[fill=1]"
+					type: "observation"
 				}
 			]
 			title: "Growing Source"
 			x: 0.62d
-			y: -0.9d
+			y: -0.3d
 		}
 		{
 			dependencies: ["56021B602538874B"]
@@ -281,9 +285,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 9
 					id: "137F1E86B53F42E1"
-					item: "minecraft:paper"
+					item: "minecraft:gold_ingot"
 					type: "item"
 				}
 				{
@@ -302,115 +306,7 @@
 			]
 			title: "Fire Source"
 			x: 0.62d
-			y: -2.2d
-		}
-		{
-			dependencies: ["56021B602538874B"]
-			description: ["Drinks potions from a cauldron nearby."]
-			id: "7D6A1C9A926B7B8C"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "1856185D3EA4B9EE"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 4
-					id: "782700E4FFB71FA8"
-					item: "minecraft:leather"
-					type: "item"
-				}
-				{
-					id: "755B31E3085B4008"
-					type: "xp"
-					xp: 10
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "56AD574E7A86D199"
-					item: "ars_nouveau:alchemical_sourcelink"
-					type: "item"
-				}
-			]
-			title: "Potion Source"
-			x: 0.62d
-			y: 0.4d
-		}
-		{
-			dependencies: ["56021B602538874B"]
-			description: ["Feeds on food. Your kitchen makes too much anyway."]
-			id: "1821344F86943D5D"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "7BE7D07140D5347E"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 16
-					id: "749330BB8941FB06"
-					item: "minecraft:charcoal"
-					type: "item"
-				}
-				{
-					id: "3685DBE97E9006BB"
-					type: "xp"
-					xp: 10
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "5FA74248FE61AB2A"
-					item: "ars_nouveau:mycelial_sourcelink"
-					type: "item"
-				}
-			]
-			title: "Mushroom Source"
-			x: 1.88d
-			y: -2.2d
-		}
-		{
-			dependencies: ["56021B602538874B"]
-			description: ["Collects from things being born and dying around it."]
-			id: "365C0AF660498770"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "70245D49B0AF0B87"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 4
-					id: "79890CB1AEEDCAC6"
-					item: "minecraft:slime_ball"
-					type: "item"
-				}
-				{
-					id: "1CDD1D3B16E44C4C"
-					type: "xp"
-					xp: 10
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "1EFAC0385D821ADC"
-					item: "ars_nouveau:vitalic_sourcelink"
-					type: "item"
-				}
-			]
-			title: "Life and Death"
-			x: 1.88d
-			y: 0.4d
+			y: -1.6d
 		}
 		{
 			dependencies: ["56021B602538874B"]
@@ -425,9 +321,9 @@
 					type: "item"
 				}
 				{
-					count: 32
+					count: 6
 					id: "31AEEA1BE4663A40"
-					item: "minecraft:oak_planks"
+					item: "minecraft:cooked_beef"
 					type: "item"
 				}
 				{
@@ -445,12 +341,19 @@
 				}
 			]
 			title: "Relay"
-			x: 3.62d
-			y: -0.9d
+			x: 2.38d
+			y: -0.3d
 		}
 		{
-			dependencies: ["3EF177E00076FE93"]
-			description: ["The tool for connecting things."]
+			dependencies: [
+				"3EF177E00076FE93"
+				"16E07E9C979FEB5B"
+			]
+			description: [
+				"The tool for connecting things."
+				""
+				"&7Needs the Electric Core.&r"
+			]
 			id: "1BF7A4AE059957CD"
 			optional: true
 			rewards: [
@@ -461,9 +364,8 @@
 					type: "item"
 				}
 				{
-					count: 8
 					id: "382C4745C58898AB"
-					item: "minecraft:lapis_lazuli"
+					item: "minecraft:book"
 					type: "item"
 				}
 				{
@@ -480,8 +382,8 @@
 				}
 			]
 			title: "Dominion Wand"
-			x: 5.38d
-			y: -0.9d
+			x: 4.12d
+			y: -0.3d
 		}
 		{
 			dependencies: ["56C17D66A94379F7"]
@@ -496,9 +398,9 @@
 					type: "item"
 				}
 				{
-					count: 4
+					count: 2
 					id: "1452437456DBBD2D"
-					item: "minecraft:amethyst_shard"
+					item: "ars_nouveau:red_archwood_log"
 					type: "item"
 				}
 				{
@@ -516,7 +418,7 @@
 			]
 			title: "Novice Spell Book"
 			x: -2.88d
-			y: -5.1d
+			y: -4.5d
 		}
 		{
 			dependencies: ["5F91EFB8AF5A83FE"]
@@ -531,9 +433,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 2
 					id: "192EE77BA9564B76"
-					item: "powah:dielectric_paste"
+					item: "minecraft:experience_bottle"
 					type: "item"
 				}
 				{
@@ -551,7 +453,7 @@
 			]
 			title: "Scribe's Table"
 			x: -1.12d
-			y: -5.1d
+			y: -4.5d
 		}
 		{
 			dependencies: ["16BD9680E2793C2E"]
@@ -566,9 +468,9 @@
 					type: "item"
 				}
 				{
-					count: 18
+					count: 8
 					id: "705579AAE73E89B9"
-					item: "minecraft:iron_nugget"
+					item: "minecraft:quartz"
 					type: "item"
 				}
 				{
@@ -586,43 +488,7 @@
 			]
 			title: "Break"
 			x: 0.62d
-			y: -5.1d
-		}
-		{
-			dependencies: ["5C13E62816BA3784"]
-			description: ["Simple. Effective. Rude."]
-			id: "3B38D8FAA694BA7F"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "16CD69570752A742"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 8
-					id: "56D7752FC69FFFC0"
-					item: "minecraft:redstone"
-					type: "item"
-				}
-				{
-					id: "35B9965816C70D50"
-					type: "xp"
-					xp: 10
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "1E1D86188510208B"
-					item: "ars_nouveau:glyph_harm"
-					type: "item"
-				}
-			]
-			title: "Harm"
-			x: 0.62d
-			y: -6.4d
+			y: -4.5d
 		}
 		{
 			dependencies: ["5C13E62816BA3784"]
@@ -637,9 +503,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 3
 					id: "37B92AE5720F63E4"
-					item: "minecraft:dried_kelp"
+					item: "minecraft:gold_ingot"
 					type: "item"
 				}
 				{
@@ -658,11 +524,11 @@
 			]
 			title: "Projectile"
 			x: 0.62d
-			y: -3.8d
+			y: -5.8d
 		}
 		{
 			dependencies: ["5C13E62816BA3784"]
-			description: ["Nobody needs buckets."]
+			description: ["Nobody needs buckets. Put it on a spell with Touch and you can fill a cauldron anywhere."]
 			id: "33C82106C377CE53"
 			optional: true
 			rewards: [
@@ -673,9 +539,9 @@
 					type: "item"
 				}
 				{
-					count: 6
+					count: 3
 					id: "58E244B8F9DD6323"
-					item: "minecraft:cooked_beef"
+					item: "minecraft:gold_ingot"
 					type: "item"
 				}
 				{
@@ -693,12 +559,12 @@
 				}
 			]
 			title: "Conjure Water"
-			x: 1.88d
-			y: -6.4d
+			x: 0.62d
+			y: -3.2d
 		}
 		{
 			dependencies: ["5C13E62816BA3784"]
-			description: ["The void fears this combination."]
+			description: ["The void fears this combination. Cast both in one spell, and a jump between islands stops being scary."]
 			id: "18AAE192EA53954A"
 			optional: true
 			rewards: [
@@ -709,9 +575,9 @@
 					type: "item"
 				}
 				{
-					count: 2
+					count: 3
 					id: "590A0CB1B6BFF444"
-					item: "minecraft:experience_bottle"
+					item: "minecraft:gold_ingot"
 					type: "item"
 				}
 				{
@@ -735,7 +601,7 @@
 			]
 			title: "Leap and Slowfall"
 			x: 1.88d
-			y: -3.8d
+			y: -5.8d
 		}
 		{
 			dependencies: ["5C13E62816BA3784"]
@@ -750,9 +616,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 3
 					id: "1FD1A376C96951FF"
-					item: "minecraft:quartz"
+					item: "minecraft:gold_ingot"
 					type: "item"
 				}
 				{
@@ -770,12 +636,12 @@
 				}
 			]
 			title: "Harvest"
-			x: 3.12d
-			y: -6.4d
+			x: 1.88d
+			y: -3.2d
 		}
 		{
 			dependencies: ["5C13E62816BA3784"]
-			description: ["Bigger, wider, better."]
+			description: ["Bigger, wider, better. Augments go right after the effect they should change."]
 			id: "3FDD9551312A5FDC"
 			optional: true
 			rewards: [
@@ -786,9 +652,9 @@
 					type: "item"
 				}
 				{
-					count: 16
+					count: 3
 					id: "392A0CC377AA8C91"
-					item: "minecraft:bone_meal"
+					item: "minecraft:gold_ingot"
 					type: "item"
 				}
 				{
@@ -812,43 +678,7 @@
 			]
 			title: "Amplify and AoE"
 			x: 3.12d
-			y: -3.8d
-		}
-		{
-			dependencies: ["5C13E62816BA3784"]
-			description: ["No more torches."]
-			id: "1A3FAF9C2F21AA6F"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "7228E052F9E4BA21"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 8
-					id: "32791B64F53FDD49"
-					item: "minecraft:iron_bars"
-					type: "item"
-				}
-				{
-					id: "18FC0CC155976BC0"
-					type: "xp"
-					xp: 10
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "70B6F9B754B2A2CB"
-					item: "ars_nouveau:glyph_light"
-					type: "item"
-				}
-			]
-			title: "Magelight"
-			x: 4.38d
-			y: -6.4d
+			y: -5.8d
 		}
 		{
 			dependencies: ["5CF8151C42C345D2"]
@@ -863,9 +693,8 @@
 					type: "item"
 				}
 				{
-					count: 8
 					id: "3BA7F538A7A221E1"
-					item: "minecraft:paper"
+					item: "ars_nouveau:earth_essence"
 					type: "item"
 				}
 				{
@@ -876,50 +705,18 @@
 			]
 			tasks: [
 				{
-					id: "1DBB2DEA1D89543B"
-					item: "ars_nouveau:ritual_brazier"
-					type: "item"
+					id: "5CF5A02DCA308C0E"
+					icon: "ars_nouveau:ritual_brazier"
+					observe_type: 0
+					timer: 0L
+					title: "Look at: Ritual Brazier"
+					to_observe: "ars_nouveau:ritual_brazier"
+					type: "observation"
 				}
 			]
 			title: "Ritual Brazier"
 			x: -4.62d
-			y: 0.3d
-		}
-		{
-			dependencies: ["11800CD1D52BDF06"]
-			description: ["Skip the night without a bed."]
-			id: "5BA2B4C21D05666F"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "5622B8304636B726"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 4
-					id: "3E16B321B78260A9"
-					item: "minecraft:leather"
-					type: "item"
-				}
-				{
-					id: "198B0C5DA93987C8"
-					type: "xp"
-					xp: 10
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "5660F7E6D505BDF1"
-					item: "ars_nouveau:ritual_sunrise"
-					type: "item"
-				}
-			]
-			title: "Sunrise"
-			x: -4.62d
-			y: -1.0d
+			y: 0.9d
 		}
 		{
 			dependencies: ["11800CD1D52BDF06"]
@@ -934,9 +731,9 @@
 					type: "item"
 				}
 				{
-					count: 16
+					count: 3
 					id: "7A89253423A97C71"
-					item: "minecraft:charcoal"
+					item: "ars_nouveau:drygmy_shard"
 					type: "item"
 				}
 				{
@@ -955,7 +752,7 @@
 			]
 			title: "Overgrowth"
 			x: -4.62d
-			y: 1.6d
+			y: -0.4d
 		}
 		{
 			dependencies: ["11800CD1D52BDF06"]
@@ -970,9 +767,8 @@
 					type: "item"
 				}
 				{
-					count: 4
 					id: "748C5D02069630BB"
-					item: "minecraft:slime_ball"
+					item: "ars_nouveau:earth_essence"
 					type: "item"
 				}
 				{
@@ -990,8 +786,8 @@
 				}
 			]
 			title: "Call the Animals"
-			x: -3.38d
-			y: -1.0d
+			x: -4.62d
+			y: 2.2d
 		}
 		{
 			dependencies: ["11800CD1D52BDF06"]
@@ -1006,9 +802,9 @@
 					type: "item"
 				}
 				{
-					count: 32
+					count: 12
 					id: "53028D9208D111B4"
-					item: "minecraft:oak_planks"
+					item: "ars_nouveau:sourcestone"
 					type: "item"
 				}
 				{
@@ -1025,8 +821,8 @@
 				}
 			]
 			title: "Island in a Bottle"
-			x: -1.62d
-			y: 0.3d
+			x: -2.88d
+			y: 0.9d
 		}
 		{
 			dependencies: ["78C5E6750810D321"]
@@ -1041,9 +837,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 3
 					id: "75A8153786B9E272"
-					item: "minecraft:lapis_lazuli"
+					item: "minecraft:gold_nugget"
 					type: "item"
 				}
 				{
@@ -1062,11 +858,18 @@
 			]
 			title: "Arcane Pedestals"
 			x: 0.78d
-			y: 2.7d
+			y: 2.1d
 		}
 		{
-			dependencies: ["555AE2C9007611AE"]
-			description: ["The heart of the workshop. Core below, apparatus above."]
+			dependencies: [
+				"555AE2C9007611AE"
+				"16E07E9C979FEB5B"
+			]
+			description: [
+				"The heart of the workshop. Core below, apparatus above."
+				""
+				"&7Needs the Electric Core.&r"
+			]
 			id: "1A3DE71503AA2953"
 			optional: true
 			rewards: [
@@ -1077,9 +880,8 @@
 					type: "item"
 				}
 				{
-					count: 4
 					id: "779D91FDD6BD0F03"
-					item: "minecraft:amethyst_shard"
+					item: "ars_nouveau:apprentice_spell_book"
 					type: "item"
 				}
 				{
@@ -1090,23 +892,22 @@
 			]
 			tasks: [
 				{
-					id: "3B67F2BD0555A629"
-					item: "ars_nouveau:enchanting_apparatus"
-					type: "item"
-				}
-				{
-					id: "3A2D8BFD78D920DC"
-					item: "ars_nouveau:arcane_core"
-					type: "item"
+					id: "39B46006A4B71157"
+					icon: "ars_nouveau:enchanting_apparatus"
+					observe_type: 0
+					timer: 0L
+					title: "Look at: Enchanting Apparatus"
+					to_observe: "ars_nouveau:enchanting_apparatus"
+					type: "observation"
 				}
 			]
 			title: "Enchanting Apparatus"
 			x: 2.53d
-			y: 2.7d
+			y: 2.1d
 		}
 		{
 			dependencies: ["1A3DE71503AA2953"]
-			description: ["Cast more often."]
+			description: ["Cast more often. Wear it in a curio slot. Better books and armour raise the maximum too."]
 			id: "3F21C12FFF1C64A2"
 			optional: true
 			rewards: [
@@ -1117,9 +918,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 16
 					id: "3611E9DFFBC58271"
-					item: "powah:dielectric_paste"
+					item: "minecraft:bone_meal"
 					type: "item"
 				}
 				{
@@ -1138,43 +939,7 @@
 			]
 			title: "Mana Regeneration"
 			x: 2.53d
-			y: 1.4d
-		}
-		{
-			dependencies: ["1A3DE71503AA2953"]
-			description: ["Cast bigger."]
-			id: "3A9F9E9481BDDC95"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "7F85BDB6DF125F69"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 18
-					id: "387E8A699F70635D"
-					item: "minecraft:iron_nugget"
-					type: "item"
-				}
-				{
-					id: "78415D6455BAD48B"
-					type: "xp"
-					xp: 10
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "3735A92FA5685A13"
-					item: "ars_nouveau:amulet_of_mana_boost"
-					type: "item"
-				}
-			]
-			title: "Mana Boost"
-			x: 2.53d
-			y: 4.0d
+			y: 0.8d
 		}
 		{
 			dependencies: ["1A3DE71503AA2953"]
@@ -1191,7 +956,7 @@
 				{
 					count: 8
 					id: "5903DA8E133AEC00"
-					item: "minecraft:redstone"
+					item: "minecraft:iron_bars"
 					type: "item"
 				}
 				{
@@ -1210,8 +975,8 @@
 				}
 			]
 			title: "Magebloom"
-			x: 3.78d
-			y: 1.4d
+			x: 2.53d
+			y: 3.4d
 		}
 		{
 			dependencies: ["1A3DE71503AA2953"]
@@ -1228,7 +993,7 @@
 				{
 					count: 8
 					id: "3E5C2E0782034DD1"
-					item: "minecraft:dried_kelp"
+					item: "minecraft:paper"
 					type: "item"
 				}
 				{
@@ -1265,8 +1030,8 @@
 				}
 			]
 			title: "Robes"
-			x: 5.53d
-			y: 2.7d
+			x: 4.28d
+			y: 2.1d
 		}
 		{
 			dependencies: ["1A3DE71503AA2953"]
@@ -1281,9 +1046,9 @@
 					type: "item"
 				}
 				{
-					count: 6
+					count: 4
 					id: "57FF84AD680825DE"
-					item: "minecraft:cooked_beef"
+					item: "minecraft:leather"
 					type: "item"
 				}
 				{
@@ -1301,7 +1066,7 @@
 			]
 			title: "Starbuncle"
 			x: 4.42d
-			y: 5.1d
+			y: 4.5d
 		}
 		{
 			dependencies: ["5311D4417406C2FD"]
@@ -1316,9 +1081,8 @@
 					type: "item"
 				}
 				{
-					count: 2
 					id: "78B2F056214DAC99"
-					item: "minecraft:experience_bottle"
+					item: "ars_nouveau:apprentice_spell_book"
 					type: "item"
 				}
 				{
@@ -1337,7 +1101,7 @@
 			]
 			title: "Whirlisprig"
 			x: 4.42d
-			y: 3.8d
+			y: 3.2d
 		}
 		{
 			dependencies: ["5311D4417406C2FD"]
@@ -1352,9 +1116,8 @@
 					type: "item"
 				}
 				{
-					count: 8
 					id: "149BF994E5908C4B"
-					item: "minecraft:quartz"
+					item: "ars_nouveau:apprentice_spell_book"
 					type: "item"
 				}
 				{
@@ -1373,7 +1136,7 @@
 			]
 			title: "Drygmy"
 			x: 4.42d
-			y: 6.4d
+			y: 5.8d
 		}
 		{
 			dependencies: ["5311D4417406C2FD"]
@@ -1388,9 +1151,8 @@
 					type: "item"
 				}
 				{
-					count: 16
 					id: "1972939198E612ED"
-					item: "minecraft:bone_meal"
+					item: "ars_nouveau:apprentice_spell_book"
 					type: "item"
 				}
 				{
@@ -1409,7 +1171,7 @@
 			]
 			title: "Wixie"
 			x: 5.67d
-			y: 3.8d
+			y: 3.2d
 		}
 		{
 			dependencies: ["5311D4417406C2FD"]
@@ -1424,9 +1186,8 @@
 					type: "item"
 				}
 				{
-					count: 8
 					id: "587EB39EAE9BEBD9"
-					item: "minecraft:iron_bars"
+					item: "ars_nouveau:apprentice_spell_book"
 					type: "item"
 				}
 				{
@@ -1446,7 +1207,7 @@
 			]
 			title: "Warp Scroll"
 			x: 5.67d
-			y: 6.4d
+			y: 5.8d
 		}
 		{
 			dependencies: [

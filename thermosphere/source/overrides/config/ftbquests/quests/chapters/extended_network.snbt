@@ -20,9 +20,8 @@
 					type: "item"
 				}
 				{
-					count: 4
 					id: "1662B5FDE234FE2A"
-					item: "minecraft:emerald"
+					item: "megacells:accumulation_processor"
 					type: "item"
 				}
 				{
@@ -41,8 +40,8 @@
 				}
 			]
 			title: "MEGA Housing"
-			x: -6.55d
-			y: -0.65d
+			x: -5.75d
+			y: 0.65d
 		}
 		{
 			dependencies: ["156AD734473F3EC6"]
@@ -56,9 +55,8 @@
 					type: "item"
 				}
 				{
-					count: 4
 					id: "73E2283C05247DCD"
-					item: "minecraft:redstone_block"
+					item: "megacells:cell_component_1m"
 					type: "item"
 				}
 				{
@@ -77,12 +75,12 @@
 				}
 			]
 			title: "Accumulation Processor"
-			x: -4.8d
-			y: -0.65d
+			x: -4.0d
+			y: 0.65d
 		}
 		{
 			dependencies: ["786684C6C838EB75"]
-			description: ["One million bytes."]
+			description: ["One million bytes. The housing is new, so a normal cell housing does not fit."]
 			id: "1FA192E68A8C13CC"
 			rewards: [
 				{
@@ -93,7 +91,7 @@
 				}
 				{
 					id: "3BB947C1233CC7E6"
-					item: "minecraft:ghast_tear"
+					item: "megacells:cell_component_4m"
 					type: "item"
 				}
 				{
@@ -111,12 +109,12 @@
 				}
 			]
 			title: "1M Cell"
-			x: -3.05d
-			y: -0.65d
+			x: -2.25d
+			y: 0.65d
 		}
 		{
 			dependencies: ["1FA192E68A8C13CC"]
-			description: ["Four."]
+			description: ["Four. Four times the space, and still one slot in the drive."]
 			id: "7BB0784DC6EB243A"
 			optional: true
 			rewards: [
@@ -127,9 +125,8 @@
 					type: "item"
 				}
 				{
-					count: 16
 					id: "39645049113C7C54"
-					item: "minecraft:obsidian"
+					item: "megacells:cell_component_16m"
 					type: "item"
 				}
 				{
@@ -146,12 +143,12 @@
 				}
 			]
 			title: "4M Cell"
-			x: -1.3d
-			y: -0.65d
+			x: -0.5d
+			y: 0.65d
 		}
 		{
 			dependencies: ["7BB0784DC6EB243A"]
-			description: ["Sixteen."]
+			description: ["Sixteen. Use it for cobblestone, essence and everything else your farms never stop making."]
 			id: "3D682A38A85E3535"
 			optional: true
 			rewards: [
@@ -162,9 +159,8 @@
 					type: "item"
 				}
 				{
-					count: 8
 					id: "1955E04721A0723D"
-					item: "minecraft:experience_bottle"
+					item: "megacells:bulk_cell_component"
 					type: "item"
 				}
 				{
@@ -181,80 +177,11 @@
 				}
 			]
 			title: "16M Cell"
-			x: 0.45d
-			y: -0.65d
+			x: 1.25d
+			y: 0.65d
 		}
 		{
 			dependencies: ["3D682A38A85E3535"]
-			description: ["Sixty-four."]
-			id: "315CD0133BC01B6D"
-			optional: true
-			rewards: [
-				{
-					count: 2
-					id: "1839D299F210A71C"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 8
-					id: "7FD7D521AAAB4A09"
-					item: "bigreactors:graphite_ingot"
-					type: "item"
-				}
-				{
-					id: "595E763C86C45B62"
-					type: "xp"
-					xp: 50
-				}
-			]
-			tasks: [
-				{
-					id: "366ACE0761D0DAAD"
-					item: "megacells:item_storage_cell_64m"
-					type: "item"
-				}
-			]
-			title: "64M Cell"
-			x: 2.2d
-			y: -0.65d
-		}
-		{
-			dependencies: ["315CD0133BC01B6D"]
-			description: ["More than you will ever own. Challenge accepted."]
-			id: "140BFC35187D3DBF"
-			optional: true
-			rewards: [
-				{
-					count: 2
-					id: "775AB17708425668"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					id: "7D702B4F35C0202F"
-					item: "minecraft:golden_apple"
-					type: "item"
-				}
-				{
-					id: "32AF51B1533D9420"
-					type: "xp"
-					xp: 50
-				}
-			]
-			tasks: [
-				{
-					id: "7E459900C44CDA34"
-					item: "megacells:item_storage_cell_256m"
-					type: "item"
-				}
-			]
-			title: "256M Cell"
-			x: 3.95d
-			y: -0.65d
-		}
-		{
-			dependencies: ["140BFC35187D3DBF"]
 			description: ["One type, no limit. Perfect for cobblestone, again."]
 			id: "7E83142ED4EA106C"
 			optional: true
@@ -266,9 +193,8 @@
 					type: "item"
 				}
 				{
-					count: 2
 					id: "3AEEC9766B0BE67A"
-					item: "minecraft:diamond"
+					item: "megacells:accumulation_processor"
 					type: "item"
 				}
 				{
@@ -286,12 +212,12 @@
 				}
 			]
 			title: "Bulk Cell"
-			x: 3.95d
-			y: -1.95d
+			x: 1.25d
+			y: -0.65d
 		}
 		{
-			dependencies: ["140BFC35187D3DBF"]
-			description: ["Moves whole mountains."]
+			dependencies: ["3D682A38A85E3535"]
+			description: ["Moves whole mountains. More slots than the normal one, with larger stacks in each."]
 			id: "7B65749AB0B25D86"
 			optional: true
 			rewards: [
@@ -302,9 +228,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 3
 					id: "1C7545D348F197F8"
-					item: "minecraft:ender_pearl"
+					item: "ae2:crafting_unit"
 					type: "item"
 				}
 				{
@@ -322,8 +248,8 @@
 				}
 			]
 			title: "MEGA Interface"
-			x: 3.95d
-			y: 0.65d
+			x: 1.25d
+			y: 1.95d
 		}
 		{
 			dependencies: ["786684C6C838EB75"]
@@ -338,9 +264,8 @@
 					type: "item"
 				}
 				{
-					count: 4
 					id: "5D95DADDE1E52A08"
-					item: "mysticalagriculture:mystical_fertilizer"
+					item: "megacells:cell_component_1m"
 					type: "item"
 				}
 				{
@@ -351,19 +276,22 @@
 			]
 			tasks: [
 				{
-					id: "5999D5FDB553FF48"
-					item: "megacells:mega_crafting_unit"
-					count: 4L
-					type: "item"
+					id: "10A119890A39E6C8"
+					icon: "megacells:mega_crafting_unit"
+					observe_type: 2
+					timer: 0L
+					title: "Look at a finished MEGA Crafting Unit"
+					to_observe: "megacells:mega_crafting_unit[formed=true]"
+					type: "observation"
 				}
 			]
 			title: "MEGA Crafting Units"
-			x: -2.9d
-			y: 0.55d
+			x: -2.1d
+			y: 3.05d
 		}
 		{
 			dependencies: ["1A50AD89AD3CDF3D"]
-			description: ["Big jobs."]
+			description: ["Big jobs. It fits into any crafting CPU, also beside the normal blocks."]
 			id: "3726DFB6F1D8AEE3"
 			optional: true
 			rewards: [
@@ -374,9 +302,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 2
 					id: "349C4AD12BE2EB37"
-					item: "thermal:rich_slag"
+					item: "megacells:mega_crafting_unit"
 					type: "item"
 				}
 				{
@@ -393,12 +321,12 @@
 				}
 			]
 			title: "MEGA Storage"
-			x: -1.15d
-			y: 0.55d
+			x: -0.35d
+			y: 3.05d
 		}
 		{
 			dependencies: ["3726DFB6F1D8AEE3"]
-			description: ["Four threads each."]
+			description: ["Four threads each. More threads mean more machines busy at the same time."]
 			id: "7B43C392C5240F1D"
 			optional: true
 			rewards: [
@@ -409,9 +337,8 @@
 					type: "item"
 				}
 				{
-					count: 4
 					id: "34989EEDB0AB3F9A"
-					item: "minecraft:blaze_rod"
+					item: "megacells:accumulation_processor"
 					type: "item"
 				}
 				{
@@ -429,12 +356,12 @@
 				}
 			]
 			title: "MEGA Co-Processor"
-			x: 0.6d
-			y: 0.55d
+			x: 1.4d
+			y: 3.05d
 		}
 		{
 			dependencies: ["7B43C392C5240F1D"]
-			description: ["Eighteen patterns, big batches."]
+			description: ["Eighteen patterns, big batches. Use it for the machines you order from most."]
 			id: "5F05A6D04BF06C09"
 			optional: true
 			rewards: [
@@ -445,9 +372,9 @@
 					type: "item"
 				}
 				{
-					count: 4
+					count: 3
 					id: "1B0AC811B4BFF005"
-					item: "minecraft:emerald"
+					item: "minecraft:lapis_lazuli"
 					type: "item"
 				}
 				{
@@ -464,8 +391,8 @@
 				}
 			]
 			title: "MEGA Provider"
-			x: 2.35d
-			y: 0.55d
+			x: 3.15d
+			y: 3.05d
 		}
 		{
 			dependencies: ["786684C6C838EB75"]
@@ -480,9 +407,8 @@
 					type: "item"
 				}
 				{
-					count: 4
 					id: "13D9148CEB1272F9"
-					item: "minecraft:redstone_block"
+					item: "expatternprovider:assembler_matrix_wall"
 					type: "item"
 				}
 				{
@@ -493,25 +419,22 @@
 			]
 			tasks: [
 				{
-					id: "5A86D270208B61BB"
-					item: "expatternprovider:assembler_matrix_frame"
-					count: 8L
-					type: "item"
-				}
-				{
-					id: "1B42C3D4BE9556AB"
-					item: "expatternprovider:assembler_matrix_wall"
-					count: 8L
-					type: "item"
+					id: "3CD1CB0DB62FABCD"
+					icon: "expatternprovider:assembler_matrix_frame"
+					observe_type: 2
+					timer: 0L
+					title: "Look at: Assembler Matrix Frame"
+					to_observe: "expatternprovider:assembler_matrix_frame[powered=true]"
+					type: "observation"
 				}
 			]
 			title: "Matrix Frame"
-			x: -2.9d
-			y: -1.85d
+			x: -2.1d
+			y: -0.55d
 		}
 		{
 			dependencies: ["3895E9CDB7BDC0D9"]
-			description: ["Crafters, patterns, speed."]
+			description: ["Crafters, patterns, speed. Build a hollow box from the wall blocks and fill it with these three."]
 			id: "103468EE2D642C56"
 			optional: true
 			rewards: [
@@ -522,8 +445,9 @@
 					type: "item"
 				}
 				{
+					count: 3
 					id: "3CB0FB17C388E17B"
-					item: "minecraft:ghast_tear"
+					item: "appflux:harden_insulating_resin"
 					type: "item"
 				}
 				{
@@ -550,44 +474,8 @@
 				}
 			]
 			title: "Matrix Core"
-			x: -1.15d
-			y: -1.85d
-		}
-		{
-			dependencies: ["103468EE2D642C56"]
-			description: ["All three. From Extended AE Plus."]
-			id: "30F7261E64EBABBF"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "7D6D7A41D0DB7D55"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 16
-					id: "120E4059048B5EB8"
-					item: "minecraft:obsidian"
-					type: "item"
-				}
-				{
-					id: "3E20A6B0D19B543B"
-					type: "xp"
-					xp: 25
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "39F6F85769FE9DD9"
-					item: "extendedae_plus:assembler_matrix_hybrid_plus"
-					type: "item"
-				}
-			]
-			title: "Hybrid Core"
-			x: -1.15d
-			y: -3.15d
+			x: -0.35d
+			y: -0.55d
 		}
 		{
 			dependencies: ["156AD734473F3EC6"]
@@ -602,9 +490,8 @@
 					type: "item"
 				}
 				{
-					count: 8
 					id: "7ABF699C8F80767E"
-					item: "minecraft:experience_bottle"
+					item: "appflux:energy_processor"
 					type: "item"
 				}
 				{
@@ -621,12 +508,12 @@
 				}
 			]
 			title: "Flux Cells"
-			x: -4.65d
-			y: 1.75d
+			x: -3.85d
+			y: -2.95d
 		}
 		{
 			dependencies: ["156AD734473F3EC6"]
-			description: ["Powers everything beside the network."]
+			description: ["Powers everything beside the network. Give the grid power through one block and take it out through another."]
 			id: "7AB2F7DA405AF828"
 			optional: true
 			rewards: [
@@ -637,9 +524,8 @@
 					type: "item"
 				}
 				{
-					count: 8
 					id: "107F8E1D247EAE62"
-					item: "bigreactors:graphite_ingot"
+					item: "ae2:cell_component_1k"
 					type: "item"
 				}
 				{
@@ -657,12 +543,12 @@
 				}
 			]
 			title: "Flux Accessor"
-			x: -4.65d
-			y: 2.95d
+			x: -3.85d
+			y: -1.75d
 		}
 		{
 			dependencies: ["156AD734473F3EC6"]
-			description: ["Providers that also send flux."]
+			description: ["Providers that also send flux. One cable for channels, items and power."]
 			id: "55CF9345B951745C"
 			optional: true
 			rewards: [
@@ -674,7 +560,7 @@
 				}
 				{
 					id: "516AB22AB7CB9ACB"
-					item: "minecraft:golden_apple"
+					item: "ae2:cell_component_1k"
 					type: "item"
 				}
 				{
@@ -692,12 +578,12 @@
 				}
 			]
 			title: "Induction Card"
-			x: -3.25d
-			y: 1.75d
+			x: -2.45d
+			y: -2.95d
 		}
 		{
 			dependencies: ["156AD734473F3EC6"]
-			description: ["Mekanism gases in your terminal."]
+			description: ["Mekanism gases in your terminal. Buses and interfaces can move gases too, once the cell is in a drive."]
 			id: "5972B50FEB29A196"
 			optional: true
 			rewards: [
@@ -708,9 +594,8 @@
 					type: "item"
 				}
 				{
-					count: 2
 					id: "3A02F67E3E6AB21B"
-					item: "minecraft:diamond"
+					item: "ae2:cell_component_1k"
 					type: "item"
 				}
 				{
@@ -727,12 +612,12 @@
 				}
 			]
 			title: "Chemical Cells"
-			x: -3.25d
-			y: 2.95d
+			x: -2.45d
+			y: -1.75d
 		}
 		{
 			dependencies: ["156AD734473F3EC6"]
-			description: ["Ars source in your terminal."]
+			description: ["Ars source in your terminal. One jar at the network is enough. Everything else reads from the cell."]
 			id: "7D3470A9F28A3D2E"
 			optional: true
 			rewards: [
@@ -743,9 +628,8 @@
 					type: "item"
 				}
 				{
-					count: 8
 					id: "338429963BBE00B5"
-					item: "minecraft:ender_pearl"
+					item: "ae2:cell_component_1k"
 					type: "item"
 				}
 				{
@@ -762,8 +646,8 @@
 				}
 			]
 			title: "Source Cells"
-			x: -1.85d
-			y: 1.75d
+			x: -1.05d
+			y: -2.95d
 		}
 		{
 			dependencies: ["156AD734473F3EC6"]
@@ -778,9 +662,8 @@
 					type: "item"
 				}
 				{
-					count: 4
 					id: "7DFBB8003998A181"
-					item: "mysticalagriculture:mystical_fertilizer"
+					item: "ae2:calculation_processor"
 					type: "item"
 				}
 				{
@@ -797,84 +680,12 @@
 				}
 			]
 			title: "Mana Cells"
-			x: -1.85d
-			y: 2.95d
+			x: -1.05d
+			y: -1.75d
 		}
 		{
 			dependencies: ["156AD734473F3EC6"]
-			description: ["A pool that is part of the network."]
-			id: "1AAF1C357D78E4A8"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "563B958C6F8D391A"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 8
-					id: "518D3DDA11A4DDF5"
-					item: "thermal:rich_slag"
-					type: "item"
-				}
-				{
-					id: "318BC5BB4616936B"
-					type: "xp"
-					xp: 25
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "3CDF5748B13687E2"
-					item: "appbot:fluix_mana_pool"
-					type: "item"
-				}
-			]
-			title: "Fluix Mana Pool"
-			x: -0.45d
-			y: 1.75d
-		}
-		{
-			dependencies: ["156AD734473F3EC6"]
-			description: ["Even blood. BM Addon."]
-			id: "746504BBDB56B452"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "5D7A5BB6A7194810"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 4
-					id: "1A3C362B58E74B72"
-					item: "minecraft:blaze_rod"
-					type: "item"
-				}
-				{
-					id: "7640152F28B201CD"
-					type: "xp"
-					xp: 25
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "5E3F4E5A648A5B18"
-					item: "bmaddon:life_essence_cell_component_1m"
-					type: "item"
-				}
-			]
-			title: "Life Essence Cell"
-			x: -0.45d
-			y: 2.95d
-		}
-		{
-			dependencies: ["156AD734473F3EC6"]
-			description: ["Eight times quicker."]
+			description: ["Eight times quicker. Swap them in where one bus cannot keep up."]
 			id: "577103005186DD44"
 			optional: true
 			rewards: [
@@ -885,9 +696,9 @@
 					type: "item"
 				}
 				{
-					count: 4
+					count: 2
 					id: "3537E0FC2BFFC178"
-					item: "minecraft:emerald"
+					item: "ae2:fluix_dust"
 					type: "item"
 				}
 				{
@@ -909,83 +720,12 @@
 				}
 			]
 			title: "Extended Buses"
-			x: -4.65d
-			y: -4.25d
+			x: -3.85d
+			y: -4.15d
 		}
 		{
 			dependencies: ["577103005186DD44"]
-			description: ["Everything with that tag."]
-			id: "53C10244DF0589C0"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "5A08C3D23C8DD0E2"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 4
-					id: "7925EE38827FB726"
-					item: "minecraft:redstone_block"
-					type: "item"
-				}
-				{
-					id: "7539CD6AB68EAD4E"
-					type: "xp"
-					xp: 25
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "76141AB11A75261A"
-					item: "expatternprovider:tag_export_bus"
-					type: "item"
-				}
-			]
-			title: "Tag Export"
-			x: -4.65d
-			y: -5.55d
-		}
-		{
-			dependencies: ["577103005186DD44"]
-			description: ["Exactly this many."]
-			id: "5898A882B880D6F2"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "78BDA2309F2C57D8"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					id: "7FE543D1B278AC15"
-					item: "minecraft:ghast_tear"
-					type: "item"
-				}
-				{
-					id: "171F9E5CD76A3B71"
-					type: "xp"
-					xp: 25
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "127B6C02B1EF43CA"
-					item: "expatternprovider:precise_export_bus"
-					type: "item"
-				}
-			]
-			title: "Precise Export"
-			x: -4.65d
-			y: -2.95d
-		}
-		{
-			dependencies: ["577103005186DD44"]
-			description: ["Twenty cells in one block."]
+			description: ["Twenty cells in one block. It still takes only one channel."]
 			id: "36AAEBEFB4EF8D2C"
 			optional: true
 			rewards: [
@@ -996,9 +736,9 @@
 					type: "item"
 				}
 				{
-					count: 16
+					count: 4
 					id: "5B0F836205476D78"
-					item: "minecraft:obsidian"
+					item: "minecraft:emerald"
 					type: "item"
 				}
 				{
@@ -1015,48 +755,12 @@
 				}
 			]
 			title: "Extended Drive"
-			x: -2.9d
-			y: -4.25d
+			x: -2.1d
+			y: -4.15d
 		}
 		{
 			dependencies: ["36AAEBEFB4EF8D2C"]
-			description: ["Large stacks."]
-			id: "575ED5241AE67073"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "7D7798E26DA4D56D"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 8
-					id: "572D8F160987F80F"
-					item: "minecraft:experience_bottle"
-					type: "item"
-				}
-				{
-					id: "702077B6F3ADBBF6"
-					type: "xp"
-					xp: 25
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "73E298B105BB7183"
-					item: "expatternprovider:oversize_interface"
-					type: "item"
-				}
-			]
-			title: "Oversize Interface"
-			x: -2.9d
-			y: -5.55d
-		}
-		{
-			dependencies: ["36AAEBEFB4EF8D2C"]
-			description: ["Channels by radio."]
+			description: ["Channels by radio. Set one as master and others as slaves on the same frequency."]
 			id: "1B321BFC7DAB6546"
 			optional: true
 			rewards: [
@@ -1067,9 +771,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 3
 					id: "109C35639BB8FF07"
-					item: "bigreactors:graphite_ingot"
+					item: "thermal:lead_ingot"
 					type: "item"
 				}
 				{
@@ -1088,43 +792,8 @@
 				}
 			]
 			title: "Wireless Transceiver"
-			x: -2.9d
-			y: -2.95d
-		}
-		{
-			dependencies: ["36AAEBEFB4EF8D2C"]
-			description: ["Puts liquids and gases into cans, for recipes."]
-			id: "759D44F8AC5E1C6F"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "386704BB6BA4F415"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					id: "79AC932BB100C23C"
-					item: "minecraft:golden_apple"
-					type: "item"
-				}
-				{
-					id: "1F6E8D5EF79123FB"
-					type: "xp"
-					xp: 25
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "531F1E3E3F92AB86"
-					item: "expatternprovider:caner"
-					type: "item"
-				}
-			]
-			title: "Caner"
-			x: -1.65d
-			y: -5.55d
+			x: -2.1d
+			y: -5.45d
 		}
 		{
 			dependencies: ["156AD734473F3EC6"]
@@ -1139,9 +808,9 @@
 					type: "item"
 				}
 				{
-					count: 2
+					count: 3
 					id: "3A0EDE171EBF0987"
-					item: "minecraft:diamond"
+					item: "thermal:lead_ingot"
 					type: "item"
 				}
 				{
@@ -1158,44 +827,8 @@
 				}
 			]
 			title: "QIO Array"
-			x: -4.65d
-			y: 5.35d
-		}
-		{
-			dependencies: ["33705A1EE4BCD0E4"]
-			description: ["More room for the same chunk."]
-			id: "759E4F5C91BE8D5C"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "5E4069DED37B1EB8"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 8
-					id: "3EF318EC61EDD7BE"
-					item: "minecraft:ender_pearl"
-					type: "item"
-				}
-				{
-					id: "1B3D733362F09AA4"
-					type: "xp"
-					xp: 25
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "372AF03F00C5E642"
-					item: "mekanism:qio_drive_hyper_dense"
-					type: "item"
-				}
-			]
-			title: "Hyper Dense Drive"
-			x: -4.65d
-			y: 4.05d
+			x: -3.85d
+			y: 3.05d
 		}
 		{
 			dependencies: ["33705A1EE4BCD0E4"]
@@ -1210,9 +843,8 @@
 					type: "item"
 				}
 				{
-					count: 4
 					id: "570152D0768C8FEE"
-					item: "mysticalagriculture:mystical_fertilizer"
+					item: "neoecoae:superconducting_processor"
 					type: "item"
 				}
 				{
@@ -1246,8 +878,8 @@
 				}
 			]
 			title: "Dashboard"
-			x: -4.65d
-			y: 6.65d
+			x: -3.85d
+			y: 1.75d
 		}
 		{
 			dependencies: ["156AD734473F3EC6"]
@@ -1262,9 +894,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 4
 					id: "5B80738670DEE12F"
-					item: "thermal:rich_slag"
+					item: "minecraft:redstone_block"
 					type: "item"
 				}
 				{
@@ -1286,12 +918,12 @@
 				}
 			]
 			title: "Packager"
-			x: -4.65d
-			y: -6.65d
+			x: -3.85d
+			y: 4.25d
 		}
 		{
 			dependencies: ["5A03FB7CB98918F1"]
-			description: ["Writes them down."]
+			description: ["Writes them down. Set an extended table recipe here and write it on a recipe card."]
 			id: "3B72E57714DEE820"
 			optional: true
 			rewards: [
@@ -1302,9 +934,8 @@
 					type: "item"
 				}
 				{
-					count: 4
 					id: "101D410392EE5153"
-					item: "minecraft:blaze_rod"
+					item: "neoecoae:superconducting_processor"
 					type: "item"
 				}
 				{
@@ -1326,8 +957,8 @@
 				}
 			]
 			title: "Recipe Encoder"
-			x: -2.9d
-			y: -6.65d
+			x: -2.1d
+			y: 4.25d
 		}
 		{
 			dependencies: ["786684C6C838EB75"]
@@ -1342,9 +973,8 @@
 					type: "item"
 				}
 				{
-					count: 4
 					id: "7B6386D8CF0184C6"
-					item: "minecraft:emerald"
+					item: "minecraft:ghast_tear"
 					type: "item"
 				}
 				{
@@ -1362,12 +992,12 @@
 				}
 			]
 			title: "Aluminum Alloy"
-			x: -2.9d
-			y: 4.15d
+			x: -2.1d
+			y: 5.45d
 		}
 		{
 			dependencies: ["34C49AD07CC205CE"]
-			description: ["Grown and charged."]
+			description: ["Grown and charged. The machines of the ECO line are built from it."]
 			id: "75D17A52491DCE48"
 			optional: true
 			rewards: [
@@ -1378,9 +1008,8 @@
 					type: "item"
 				}
 				{
-					count: 4
 					id: "75D6CB948A304A55"
-					item: "minecraft:redstone_block"
+					item: "neoecoae:superconducting_processor"
 					type: "item"
 				}
 				{
@@ -1398,8 +1027,8 @@
 				}
 			]
 			title: "Energized Crystal"
-			x: -1.15d
-			y: 4.15d
+			x: -0.35d
+			y: 5.45d
 		}
 		{
 			dependencies: ["75D17A52491DCE48"]
@@ -1415,7 +1044,7 @@
 				}
 				{
 					id: "19B7318F72F8DC73"
-					item: "minecraft:ghast_tear"
+					item: "neoecoae:eco_cell_component_16m"
 					type: "item"
 				}
 				{
@@ -1432,12 +1061,12 @@
 				}
 			]
 			title: "Integrated Station"
-			x: 0.6d
-			y: 4.15d
+			x: 1.4d
+			y: 5.45d
 		}
 		{
 			dependencies: ["768922B3FC86CA85"]
-			description: ["For the ECO storage multiblock."]
+			description: ["For the ECO storage multiblock. You put it in the ECO Drive, which comes in Quantum Age."]
 			id: "16221D54BB1799F6"
 			optional: true
 			rewards: [
@@ -1467,8 +1096,8 @@
 				}
 			]
 			title: "16M ECO Cell"
-			x: 2.35d
-			y: 4.15d
+			x: 3.15d
+			y: 5.45d
 		}
 		{
 			dependencies: [
@@ -1504,19 +1133,13 @@
 			tasks: [
 				{
 					id: "76A1E3C988AAD67F"
-					item: "megacells:item_storage_cell_1m"
-					type: "item"
-				}
-				{
-					id: "581AF4464A7DA98D"
-					item: "megacells:accumulation_processor"
-					count: 4L
-					type: "item"
+					type: "checkmark"
+					title: "Chapter complete"
 				}
 			]
 			title: "Data Centre"
-			x: 6.55d
-			y: -0.65d
+			x: 5.75d
+			y: 0.65d
 		}
 	]
 	subtitle: ["When a drawer full of cells is not enough."]

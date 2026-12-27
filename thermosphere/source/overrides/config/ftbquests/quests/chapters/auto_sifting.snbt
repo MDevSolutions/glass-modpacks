@@ -20,9 +20,8 @@
 					type: "item"
 				}
 				{
-					count: 16
 					id: "37113CB6B27320EB"
-					item: "minecraft:charcoal"
+					item: "minecraft:hopper"
 					type: "item"
 				}
 				{
@@ -37,7 +36,7 @@
 				{
 					id: "5205393453245AB6"
 					item: "minecraft:iron_bars"
-					count: 16L
+					count: 8L
 					type: "item"
 				}
 				{
@@ -48,12 +47,21 @@
 				}
 			]
 			title: "Bars and Blocks"
-			x: -11.0d
-			y: 0.6d
+			x: -6.45d
+			y: 0.0d
 		}
 		{
 			dependencies: ["5ECD283A358CD84B"]
-			description: ["This is why you built a generator. Connect power, put a mesh in, drop gravel on top and walk away."]
+			description: [
+				"This is why you built a generator."
+				""
+				"&6How it works&r"
+				"1. Right-click it and place a mesh in the mesh slot."
+				"2. Put gravel, sand, dust or soul sand in, by hand or with a hopper on top."
+				"3. Give it power: a generator that touches it is enough."
+				"4. Take the loot out with a hopper or a pipe."
+				"A sieve with a full output stops working."
+			]
 			id: "78626CECBB360FEA"
 			rewards: [
 				{
@@ -63,9 +71,9 @@
 					type: "item"
 				}
 				{
-					count: 4
+					count: 8
 					id: "17D9A22CCD71ACD5"
-					item: "minecraft:slime_ball"
+					item: "minecraft:iron_ingot"
 					type: "item"
 				}
 				{
@@ -77,76 +85,21 @@
 			size: 1.25d
 			tasks: [
 				{
-					id: "35E92F8BDC520B5E"
-					item: "exdeorum:mechanical_sieve"
-					type: "item"
+					id: "1F64282CCEF5DDD7"
+					icon: "exdeorum:mechanical_sieve"
+					observe_type: 0
+					timer: 0L
+					title: "Look at: Mechanical Sieve"
+					to_observe: "exdeorum:mechanical_sieve"
+					type: "observation"
 				}
 			]
 			title: "Mechanical Sieve"
-			x: -9.25d
-			y: 0.6d
+			x: -4.7d
+			y: 0.0d
 		}
 		{
 			dependencies: ["78626CECBB360FEA"]
-			description: ["The machine takes the same meshes as the wooden sieve. Give it the best one you own. It never wears out."]
-			id: "57937205E710C63D"
-			rewards: [
-				{
-					count: 3
-					id: "35F47E25D3804036"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 32
-					id: "5ECBF978D1433A1D"
-					item: "minecraft:oak_planks"
-					type: "item"
-				}
-				{
-					id: "7EDB6764F1832B30"
-					type: "xp"
-					xp: 20
-				}
-			]
-			size: 1.25d
-			tasks: [
-				{
-					id: "7028E1CAF1B06C32"
-					item: {
-						Count: 1b
-						id: "itemfilters:or"
-						tag: {
-							items: [
-								{
-									Count: 1b
-									id: "exdeorum:flint_mesh"
-								}
-								{
-									Count: 1b
-									id: "exdeorum:iron_mesh"
-								}
-								{
-									Count: 1b
-									id: "exdeorum:golden_mesh"
-								}
-								{
-									Count: 1b
-									id: "exdeorum:diamond_mesh"
-								}
-							]
-						}
-					}
-					title: "Any of These"
-					type: "item"
-				}
-			]
-			title: "Its Own Mesh"
-			x: -7.5d
-			y: 0.6d
-		}
-		{
-			dependencies: ["57937205E710C63D"]
 			description: ["Take the output away or the machine stops. A full sieve is a lazy sieve."]
 			id: "1B91ECE5603A7DCB"
 			rewards: [
@@ -157,9 +110,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 4
 					id: "3C7697670221E8EE"
-					item: "minecraft:lapis_lazuli"
+					item: "minecraft:iron_ingot"
 					type: "item"
 				}
 				{
@@ -183,89 +136,11 @@
 				}
 			]
 			title: "Catch It"
-			x: -5.75d
-			y: 0.6d
+			x: -2.95d
+			y: 0.0d
 		}
 		{
 			dependencies: ["1B91ECE5603A7DCB"]
-			description: ["Made while you were doing something else. That is the whole idea."]
-			id: "1C9BDCED3E5B05D2"
-			rewards: [
-				{
-					count: 3
-					id: "1826C293B7C006B0"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 4
-					id: "1C12EB0798F54880"
-					item: "minecraft:amethyst_shard"
-					type: "item"
-				}
-				{
-					id: "3BE55C6D94E59A24"
-					type: "xp"
-					xp: 20
-				}
-			]
-			size: 1.25d
-			tasks: [
-				{
-					id: "1FE4D792713147FF"
-					item: "minecraft:iron_ingot"
-					count: 32L
-					type: "item"
-				}
-				{
-					id: "141187C42AF5B003"
-					item: "minecraft:copper_ingot"
-					count: 16L
-					type: "item"
-				}
-			]
-			title: "A Full Chest"
-			x: -4.0d
-			y: 0.6d
-		}
-		{
-			dependencies: ["1C9BDCED3E5B05D2"]
-			description: ["One for gravel, one for sand, one for dust."]
-			id: "524FD05D91CC6BEA"
-			rewards: [
-				{
-					count: 3
-					id: "7C14875F26575805"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 8
-					id: "118A426DA1A46ABD"
-					item: "powah:dielectric_paste"
-					type: "item"
-				}
-				{
-					id: "54879C55CF31842D"
-					type: "xp"
-					xp: 20
-				}
-			]
-			size: 1.25d
-			tasks: [
-				{
-					id: "5E467823F7A4B954"
-					item: "exdeorum:mechanical_sieve"
-					count: 3L
-					type: "item"
-				}
-			]
-			title: "Three in a Row"
-			x: -2.25d
-			y: 0.6d
-		}
-		{
-			dependencies: ["78626CECBB360FEA"]
 			description: ["Cobblestone goes in, gravel comes out."]
 			id: "3F4830752C495000"
 			rewards: [
@@ -276,9 +151,9 @@
 					type: "item"
 				}
 				{
-					count: 18
+					count: 16
 					id: "7F076CD155BB2064"
-					item: "minecraft:iron_nugget"
+					item: "minecraft:iron_ingot"
 					type: "item"
 				}
 				{
@@ -290,162 +165,22 @@
 			size: 1.25d
 			tasks: [
 				{
-					id: "5174BA7309463AA2"
-					item: "exdeorum:mechanical_hammer"
-					type: "item"
+					id: "74242C688DAFB546"
+					icon: "exdeorum:mechanical_hammer"
+					observe_type: 0
+					timer: 0L
+					title: "Look at: Mechanical Hammer"
+					to_observe: "exdeorum:mechanical_hammer"
+					type: "observation"
 				}
 			]
 			title: "Mechanical Hammer"
-			x: -7.35d
-			y: -0.6d
+			x: -1.2d
+			y: 0.0d
 		}
 		{
 			dependencies: ["3F4830752C495000"]
-			description: ["Two or three of them keep one sieve busy. More in a row turn gravel into sand and sand into dust."]
-			id: "17E4C530D144794D"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "7B0972D5E7FEE259"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 8
-					id: "5D639AA4EBFC6793"
-					item: "minecraft:redstone"
-					type: "item"
-				}
-				{
-					id: "5A002D74D7A91D96"
-					type: "xp"
-					xp: 10
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "53DAE3CD5424E1E5"
-					item: "exdeorum:mechanical_hammer"
-					count: 3L
-					type: "item"
-				}
-			]
-			title: "Hammer Line"
-			x: -7.35d
-			y: -1.9d
-		}
-		{
-			dependencies: ["78626CECBB360FEA"]
-			description: ["A cobblestone block above a hammer above a sieve. That is a complete ore factory in three blocks."]
-			id: "115D198807271ABD"
-			optional: true
-			rewards: [
-				{
-					count: 2
-					id: "11F938D0F483FD48"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 8
-					id: "561DB419F2F8F9D4"
-					item: "minecraft:dried_kelp"
-					type: "item"
-				}
-				{
-					id: "79E9BF081E3F728B"
-					type: "xp"
-					xp: 20
-				}
-			]
-			tasks: [
-				{
-					id: "7EE63E60EADB217A"
-					item: "cobblefordays:tier_2"
-					type: "item"
-				}
-			]
-			title: "Endless Input"
-			x: -5.6d
-			y: -0.6d
-		}
-		{
-			dependencies: ["78626CECBB360FEA"]
-			description: ["When you do feel like clicking: compressed blocks go into a compressed wooden sieve and drop nine times the loot. Machines do not take them."]
-			id: "51B5CDE414CCFA81"
-			optional: true
-			rewards: [
-				{
-					count: 2
-					id: "16CEC146AE5CBED9"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 6
-					id: "3911720100E928D1"
-					item: "minecraft:cooked_beef"
-					type: "item"
-				}
-				{
-					id: "177177E4F909247F"
-					type: "xp"
-					xp: 20
-				}
-			]
-			tasks: [
-				{
-					id: "77EEF74648C3433F"
-					item: "exdeorum:compressed_gravel"
-					count: 4L
-					type: "item"
-				}
-			]
-			title: "By Hand, but Better"
-			x: -3.85d
-			y: -0.6d
-		}
-		{
-			dependencies: ["51B5CDE414CCFA81"]
-			description: ["Efficiency on a mesh makes a mechanical sieve faster, and Fortune finds more. Worth your first levels."]
-			id: "37A4EC48C77B64BA"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "7C8A413752978206"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 2
-					id: "37D3EBD31AF35437"
-					item: "minecraft:experience_bottle"
-					type: "item"
-				}
-				{
-					id: "3AEF03948A96D304"
-					type: "xp"
-					xp: 10
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "1160A83BD3C091F8"
-					item: "minecraft:enchanting_table"
-					type: "item"
-				}
-			]
-			title: "Enchanted Mesh"
-			x: -3.85d
-			y: -1.9d
-		}
-		{
-			dependencies: ["1B91ECE5603A7DCB"]
-			description: ["They pull from one side and push to all the others. Sneak-click with a wrench to choose the side that pulls."]
+			description: ["They pull from one side and push to all the others."]
 			id: "196BF2B8694204F5"
 			rewards: [
 				{
@@ -455,9 +190,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 6
 					id: "3CADC26C52752ECE"
-					item: "minecraft:quartz"
+					item: "minecraft:iron_bars"
 					type: "item"
 				}
 				{
@@ -476,12 +211,246 @@
 				}
 			]
 			title: "Item Pipes"
-			x: -3.85d
-			y: 1.8d
+			x: 0.55d
+			y: 0.0d
 		}
 		{
-			dependencies: ["1B91ECE5603A7DCB"]
-			description: ["More items for every pull, and a filter slot."]
+			dependencies: ["196BF2B8694204F5"]
+			description: ["One for gravel and one for dust. Both run on a single iron generator."]
+			id: "524FD05D91CC6BEA"
+			rewards: [
+				{
+					count: 3
+					id: "7C14875F26575805"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "118A426DA1A46ABD"
+					item: "minecraft:charcoal"
+					type: "item"
+				}
+				{
+					id: "54879C55CF31842D"
+					type: "xp"
+					xp: 20
+				}
+			]
+			size: 1.25d
+			tasks: [
+				{
+					id: "5E467823F7A4B954"
+					item: "exdeorum:mechanical_sieve"
+					count: 2L
+					type: "item"
+				}
+			]
+			title: "Second Line"
+			x: 2.3d
+			y: 0.0d
+		}
+		{
+			dependencies: ["78626CECBB360FEA"]
+			description: ["The machine takes the same meshes as the wooden sieve, and it never wears them out."]
+			id: "13A2D84B01B31C56"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "70C9AA44C697AC5A"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "3584C60AAB5E26BF"
+					item: "minecraft:obsidian"
+					type: "item"
+				}
+				{
+					id: "17239F7978DDCAFB"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "713A38FE05692ABB"
+					item: {
+						Count: 1b
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "exdeorum:golden_mesh"
+								}
+								{
+									Count: 1b
+									id: "exdeorum:diamond_mesh"
+								}
+							]
+						}
+					}
+					title: "Any of These"
+					type: "item"
+				}
+			]
+			title: "Better Mesh"
+			x: -2.8d
+			y: 1.2d
+		}
+		{
+			dependencies: ["78626CECBB360FEA"]
+			description: [
+				"Worth your first levels."
+				""
+				"&6How it works&r"
+				"Efficiency makes a mechanical sieve faster. Fortune finds more. Both work on every mesh."
+			]
+			id: "3423E6F7C6A23384"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "5906F4A2850BB8D1"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "7B76F0A703716510"
+					item: "minecraft:cobblestone"
+					type: "item"
+				}
+				{
+					id: "529D3F7238758B4C"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "3531318A7B881E1A"
+					item: "minecraft:enchanting_table"
+					type: "item"
+				}
+			]
+			title: "Enchanted Mesh"
+			x: -2.8d
+			y: 2.4d
+		}
+		{
+			dependencies: ["78626CECBB360FEA"]
+			description: ["Four metals in one block, and you can see how much there is."]
+			id: "17BA6C8E46FBE555"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "366E36A9B90C0453"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "5193FB9CD78F615E"
+					item: "minecraft:cobblestone"
+					type: "item"
+				}
+				{
+					id: "1F7212622C75CCF3"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "115379CEA24BCD06"
+					item: "functionalstorage:oak_4"
+					count: 2L
+					type: "item"
+				}
+			]
+			title: "Metal Drawers"
+			x: -1.4d
+			y: 1.2d
+		}
+		{
+			dependencies: ["3F4830752C495000"]
+			description: ["A cobblestone block above a hammer above a sieve. That is a complete ore factory in three blocks."]
+			id: "115D198807271ABD"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "11F938D0F483FD48"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 11
+					id: "561DB419F2F8F9D4"
+					item: "minecraft:cobblestone"
+					type: "item"
+				}
+				{
+					id: "79E9BF081E3F728B"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "7EE63E60EADB217A"
+					item: "cobblefordays:tier_2"
+					type: "item"
+				}
+			]
+			title: "Endless Input"
+			x: 0.7d
+			y: -2.4d
+		}
+		{
+			dependencies: ["3F4830752C495000"]
+			description: ["Drops a block exactly where you want it."]
+			id: "56274692033BA797"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "7515B97D69CD70E4"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "1C5C8F6EE91004DC"
+					item: "minecraft:iron_nugget"
+					type: "item"
+				}
+				{
+					id: "3E5642FBAFB045CD"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "70ECAFE44F62C8C8"
+					item: "minecraft:dropper"
+					count: 2L
+					type: "item"
+				}
+			]
+			title: "Dropper Line"
+			x: 0.7d
+			y: -1.2d
+		}
+		{
+			dependencies: ["196BF2B8694204F5"]
+			description: ["More items for every pull, and a filter."]
 			id: "1802D53354D33531"
 			optional: true
 			rewards: [
@@ -494,7 +463,7 @@
 				{
 					count: 16
 					id: "15CE2CB70BF346C4"
-					item: "minecraft:bone_meal"
+					item: "minecraft:iron_ingot"
 					type: "item"
 				}
 				{
@@ -512,12 +481,12 @@
 				}
 			]
 			title: "Faster Pipes"
-			x: -2.1d
-			y: 1.8d
+			x: 2.45d
+			y: 1.2d
 		}
 		{
-			dependencies: ["1B91ECE5603A7DCB"]
-			description: ["Lava to your magmators, water to everything else."]
+			dependencies: ["196BF2B8694204F5"]
+			description: ["Lava and water without buckets. Set the pulling end with the pipe wrench, exactly like the energy pipe."]
 			id: "12F1022DE14AEF33"
 			optional: true
 			rewards: [
@@ -528,9 +497,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 3
 					id: "5CA49C713713DA5B"
-					item: "minecraft:iron_bars"
+					item: "minecraft:iron_ingot"
 					type: "item"
 				}
 				{
@@ -548,518 +517,59 @@
 				}
 			]
 			title: "Fluid Pipes"
-			x: -0.35d
-			y: 1.8d
+			x: 2.45d
+			y: 2.4d
 		}
 		{
-			dependencies: ["12F1022DE14AEF33"]
+			dependencies: ["196BF2B8694204F5"]
 			description: ["Items, fluids and power in one line. Tidy people love it."]
-			id: "551CFDF4A4B62BC2"
+			id: "74A1E7D3BFFCCE49"
 			optional: true
 			rewards: [
 				{
-					count: 1
-					id: "3AEF1ED6D14EFA64"
+					count: 2
+					id: "37244D6744C55A28"
 					item: "kubejs:thermo_coin"
 					type: "item"
 				}
 				{
-					count: 8
-					id: "3D6F4D68D95A7355"
-					item: "minecraft:paper"
+					count: 4
+					id: "15A67BEE483A8F31"
+					item: "minecraft:slime_ball"
 					type: "item"
 				}
 				{
-					id: "50E343BB2ECDA238"
+					id: "11F7623C923F38F0"
 					type: "xp"
-					xp: 10
+					xp: 20
 				}
 			]
-			shape: "circle"
 			tasks: [
 				{
-					id: "79A55848F20E1F77"
+					id: "18D252C1F86569E6"
 					item: "pipez:universal_pipe"
 					count: 2L
 					type: "item"
 				}
 			]
 			title: "Universal Pipe"
-			x: -0.35d
-			y: 0.5d
-		}
-		{
-			dependencies: ["12F1022DE14AEF33"]
-			description: ["Made for the job."]
-			id: "58B7D32029472596"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "547573D7D21E6E0C"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 4
-					id: "38C0B4F93C5A8BAE"
-					item: "minecraft:leather"
-					type: "item"
-				}
-				{
-					id: "13AE0874859257DC"
-					type: "xp"
-					xp: 10
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "1558D1A2B125B83B"
-					item: "pipez:wrench"
-					type: "item"
-				}
-			]
-			title: "Pipe Wrench"
-			x: -0.35d
-			y: 3.1d
-		}
-		{
-			dependencies: ["1C9BDCED3E5B05D2"]
-			description: ["Four metals in one block, and you can see how much there is."]
-			id: "19285029BD8D39EB"
-			optional: true
-			rewards: [
-				{
-					count: 2
-					id: "3084CE4B3EF45B61"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 16
-					id: "3D385AF22A574E0B"
-					item: "minecraft:charcoal"
-					type: "item"
-				}
-				{
-					id: "52F8E0890C3A3B8E"
-					type: "xp"
-					xp: 20
-				}
-			]
-			tasks: [
-				{
-					id: "36C2AFD585FAD3A4"
-					item: "functionalstorage:oak_4"
-					count: 2L
-					type: "item"
-				}
-			]
-			title: "Drawers for Metal"
-			x: -2.1d
-			y: -1.8d
-		}
-		{
-			dependencies: ["1C9BDCED3E5B05D2"]
-			description: ["Pipe everything into the controller and it sorts itself."]
-			id: "394400B1041980FA"
-			optional: true
-			rewards: [
-				{
-					count: 2
-					id: "1AF015263444A1BA"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 4
-					id: "12D878AAA27AF3B9"
-					item: "minecraft:slime_ball"
-					type: "item"
-				}
-				{
-					id: "5A55A7705CA1675B"
-					type: "xp"
-					xp: 20
-				}
-			]
-			tasks: [
-				{
-					id: "342ADE31FD4FEFD9"
-					item: "functionalstorage:storage_controller"
-					type: "item"
-				}
-			]
-			title: "One Address"
-			x: -2.1d
-			y: -0.6d
-		}
-		{
-			dependencies: ["1C9BDCED3E5B05D2"]
-			description: ["Four of them make an ore. Keep them, because later machines get much more out of an ore than a furnace does."]
-			id: "54B0447E26703292"
-			optional: true
-			rewards: [
-				{
-					count: 2
-					id: "107C6AC51B7A74DC"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 32
-					id: "1D7054F26EB155D9"
-					item: "minecraft:oak_planks"
-					type: "item"
-				}
-				{
-					id: "136940D6C64D056F"
-					type: "xp"
-					xp: 20
-				}
-			]
-			tasks: [
-				{
-					id: "11266187B3E8DB4D"
-					item: "exdeorum:iron_ore_chunk"
-					count: 64L
-					type: "item"
-				}
-			]
-			title: "Ore Chunks"
-			x: -0.7d
-			y: -1.8d
-		}
-		{
-			dependencies: ["524FD05D91CC6BEA"]
-			description: ["The next step up. It pushes its loot into the inventory below, and it takes upgrades. That is where the speed is."]
-			id: "5A9B2DAE728B2654"
-			optional: true
-			rewards: [
-				{
-					count: 2
-					id: "19074D75B5A77835"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 8
-					id: "36F69B20470024FC"
-					item: "minecraft:lapis_lazuli"
-					type: "item"
-				}
-				{
-					id: "7E4729581C008E4A"
-					type: "xp"
-					xp: 20
-				}
-			]
-			tasks: [
-				{
-					id: "37D9BCE10F8E4ED0"
-					item: "exmachinis:flux_sieve"
-					type: "item"
-				}
-			]
-			title: "Flux Sieve"
-			x: -0.35d
-			y: -0.6d
-		}
-		{
-			dependencies: ["524FD05D91CC6BEA"]
-			description: ["Turns ore chunks into ore blocks by itself. No more crafting grid."]
-			id: "799FB635B86DF129"
-			optional: true
-			rewards: [
-				{
-					count: 2
-					id: "10725226F2F17BDB"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 4
-					id: "51D0D10123E79350"
-					item: "minecraft:amethyst_shard"
-					type: "item"
-				}
-				{
-					id: "53B6750EF4C81E33"
-					type: "xp"
-					xp: 20
-				}
-			]
-			tasks: [
-				{
-					id: "78826A7B7F65C16F"
-					item: "exmachinis:flux_compactor"
-					type: "item"
-				}
-			]
-			title: "Flux Compactor"
-			x: 1.4d
-			y: -0.6d
-		}
-		{
-			dependencies: ["524FD05D91CC6BEA"]
-			description: ["A small stop between machines, so nothing jams."]
-			id: "12198CE2A8490014"
-			optional: true
-			rewards: [
-				{
-					count: 2
-					id: "703B7A39B113BB93"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 8
-					id: "7C7BEDF4878EA912"
-					item: "powah:dielectric_paste"
-					type: "item"
-				}
-				{
-					id: "7B9E5163B9200549"
-					type: "xp"
-					xp: 20
-				}
-			]
-			tasks: [
-				{
-					id: "1E6EB6138EFC5329"
-					item: "exmachinis:item_buffer"
-					type: "item"
-				}
-			]
-			title: "Item Buffer"
-			x: 3.15d
-			y: -0.6d
-		}
-		{
-			dependencies: ["524FD05D91CC6BEA"]
-			description: ["The next machine wants a good one inside."]
-			id: "7A3B8B61409A851D"
-			optional: true
-			rewards: [
-				{
-					count: 2
-					id: "3AA833ABC709F515"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 18
-					id: "187B19535475056B"
-					item: "minecraft:iron_nugget"
-					type: "item"
-				}
-				{
-					id: "3C3C26AF65B5D4BF"
-					type: "xp"
-					xp: 20
-				}
-			]
-			tasks: [
-				{
-					id: "7BC17E02296DBCFF"
-					item: "exdeorum:diamond_hammer"
-					type: "item"
-				}
-			]
-			title: "Diamond Head"
-			x: 4.9d
-			y: -0.6d
-		}
-		{
-			dependencies: ["524FD05D91CC6BEA"]
-			description: ["It takes from the inventory above and feeds the one in front. Give it upgrades too, or the sieves will wait for it."]
-			id: "11376EDE9AC94648"
-			optional: true
-			rewards: [
-				{
-					count: 2
-					id: "3D9DAD6EA360455A"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 8
-					id: "12354E54EB69FE50"
-					item: "minecraft:redstone"
-					type: "item"
-				}
-				{
-					id: "511604855668E948"
-					type: "xp"
-					xp: 20
-				}
-			]
-			tasks: [
-				{
-					id: "5E7032E36A86CDE7"
-					item: "exmachinis:flux_hammer"
-					type: "item"
-				}
-			]
-			title: "Flux Hammer"
-			x: 6.65d
-			y: -0.6d
-		}
-		{
-			dependencies: ["524FD05D91CC6BEA"]
-			description: ["Three of them in a flux sieve and it works on eight blocks at once. This is the moment metal stops being a problem."]
-			id: "78B6800648E392AA"
-			optional: true
-			rewards: [
-				{
-					count: 2
-					id: "161AB86D83E4ADBC"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 8
-					id: "3DFBC57CFD80F112"
-					item: "minecraft:dried_kelp"
-					type: "item"
-				}
-				{
-					id: "1D299AB9D15EF4D6"
-					type: "xp"
-					xp: 20
-				}
-			]
-			tasks: [
-				{
-					id: "189D2602047E00BF"
-					item: "exmachinis:gold_upgrade"
-					count: 3L
-					type: "item"
-				}
-			]
-			title: "Gold Upgrades"
-			x: 8.4d
-			y: -0.6d
-		}
-		{
-			dependencies: ["78B6800648E392AA"]
-			description: ["Lets redstone decide when it works."]
-			id: "58FB327747966E51"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "7983A2DFFCD45178"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 6
-					id: "590B2AE80B43EB4E"
-					item: "minecraft:cooked_beef"
-					type: "item"
-				}
-				{
-					id: "7D9B8A3EF54E6D8A"
-					type: "xp"
-					xp: 10
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "3AEC98FF2AA65B59"
-					item: "exmachinis:comparator_upgrade"
-					type: "item"
-				}
-			]
-			title: "Comparator Upgrade"
-			x: 8.4d
-			y: -1.9d
-		}
-		{
-			dependencies: ["3F4830752C495000"]
-			description: ["It notices when a block changes."]
-			id: "71BDE98A8D79E9DD"
-			optional: true
-			rewards: [
-				{
-					count: 2
-					id: "1C6F6219EFDBCBA3"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 2
-					id: "147670EACADDB080"
-					item: "minecraft:experience_bottle"
-					type: "item"
-				}
-				{
-					id: "74C5D45724AE7513"
-					type: "xp"
-					xp: 20
-				}
-			]
-			tasks: [
-				{
-					id: "702230CAF7F50D4C"
-					item: "minecraft:observer"
-					type: "item"
-				}
-			]
-			title: "Observer"
-			x: -5.45d
-			y: -1.8d
-		}
-		{
-			dependencies: ["71BDE98A8D79E9DD"]
-			description: ["Drops a block exactly where you want it."]
-			id: "728EAD6F798AC068"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "3AB72A415BF32775"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 8
-					id: "511D277CD2510199"
-					item: "minecraft:quartz"
-					type: "item"
-				}
-				{
-					id: "5A5880DA5AE83270"
-					type: "xp"
-					xp: 10
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "11E0195A079CB3FF"
-					item: "minecraft:dropper"
-					count: 2L
-					type: "item"
-				}
-			]
-			title: "Dropper Line"
-			x: -5.45d
-			y: -3.1d
+			x: 3.85d
+			y: 1.2d
 		}
 		{
 			dependencies: [
 				"524FD05D91CC6BEA"
-				"3F4830752C495000"
 				"196BF2B8694204F5"
+				"3F4830752C495000"
 			]
 			description: [
 				"Stone in one end, metal out of the other. You never have to click a sieve again."
 				""
-				"&7Opens: Energizing&r"
+				"&6How it works&r"
+				"A line that works: cobblestone generator, hopper, mechanical hammer, hopper, mechanical sieve, hopper, chest."
+				"Three hammers feed one sieve. Build a second line for dust, because you will always need more redstone."
+				""
+				"&7Opens: Circuitry&r"
 			]
 			id: "1211A9EF9E0F0EDF"
 			rewards: [
@@ -1085,25 +595,13 @@
 			tasks: [
 				{
 					id: "5892DE069C51433A"
-					item: "exdeorum:mechanical_sieve"
-					count: 2L
-					type: "item"
-				}
-				{
-					id: "3611AFD201EEFC9A"
-					item: "exdeorum:mechanical_hammer"
-					type: "item"
-				}
-				{
-					id: "76168391B078F26F"
-					item: "pipez:item_pipe"
-					count: 8L
-					type: "item"
+					type: "checkmark"
+					title: "Chapter complete"
 				}
 			]
 			title: "Ore Without Hands"
-			x: 11.0d
-			y: 0.6d
+			x: 6.45d
+			y: 0.0d
 		}
 	]
 	subtitle: ["Put your arm down. For good."]

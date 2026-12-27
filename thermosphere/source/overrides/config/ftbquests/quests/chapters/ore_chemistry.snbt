@@ -11,7 +11,14 @@
 		{
 			dependencies: ["511EE3949827AF58"]
 			description: [
-				"You already have this. Every step of the chapter adds one more ingot."
+				"Your enrichment chamber already doubles ore. Every step of this chapter adds one more ingot."
+				""
+				"&6How it works&r"
+				"x2: enrichment chamber."
+				"x3: purification chamber with oxygen, crusher, enrichment chamber."
+				"x4: injection chamber with hydrogen chloride in front of that."
+				"x5: dissolution chamber with sulfuric acid, washer, crystallizer in front of that."
+				"Each step feeds the one before it, so nothing you build here is wasted."
 				""
 				"&7This chapter is optional.&r"
 			]
@@ -25,12 +32,6 @@
 					type: "item"
 				}
 				{
-					count: 6
-					id: "5CBE78283BBE3D84"
-					item: "minecraft:experience_bottle"
-					type: "item"
-				}
-				{
 					id: "589598D94D4B4887"
 					type: "xp"
 					xp: 40
@@ -41,17 +42,22 @@
 			tasks: [
 				{
 					id: "37B11965583D32A4"
-					item: "mekanism:enrichment_chamber"
-					type: "item"
+					type: "checkmark"
+					title: "Ready"
 				}
 			]
 			title: "Two for One"
-			x: -14.65d
-			y: 0.0d
+			x: -13.78d
+			y: -1.2d
 		}
 		{
 			dependencies: ["7E5477193A83998C"]
-			description: ["Splits water into hydrogen and oxygen."]
+			description: [
+				"Splits water into hydrogen and oxygen."
+				""
+				"&6How it works&r"
+				"Water in, hydrogen on one side and oxygen on the other. Set the gas you do not need to Dumping Excess, or the machine stops when one tank is full."
+			]
 			id: "13FCB2C5BBA9A9DC"
 			optional: true
 			rewards: [
@@ -62,9 +68,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 6
 					id: "548024C168B8FD79"
-					item: "minecraft:golden_carrot"
+					item: "thermal:steel_ingot"
 					type: "item"
 				}
 				{
@@ -75,18 +81,22 @@
 			]
 			tasks: [
 				{
-					id: "5A8037D07B8592E1"
-					item: "mekanism:electrolytic_separator"
-					type: "item"
+					id: "5BEA6ECA4CAD4382"
+					icon: "mekanism:electrolytic_separator"
+					observe_type: 2
+					timer: 0L
+					title: "Look at a running Electrolytic Separator"
+					to_observe: "mekanism:electrolytic_separator[active=true]"
+					type: "observation"
 				}
 			]
 			title: "Electrolytic Separator"
-			x: -12.9d
-			y: 0.0d
+			x: -12.03d
+			y: -1.2d
 		}
 		{
 			dependencies: ["13FCB2C5BBA9A9DC"]
-			description: ["Gases need their own pipes."]
+			description: ["Gases need their own pipes. They look like pipes but never accept items or fluids."]
 			id: "1D37355AE46E427E"
 			optional: true
 			rewards: [
@@ -97,9 +107,9 @@
 					type: "item"
 				}
 				{
-					count: 16
+					count: 3
 					id: "11B850269C988C29"
-					item: "mysticalagriculture:inferium_essence"
+					item: "mekanism:ingot_osmium"
 					type: "item"
 				}
 				{
@@ -117,8 +127,8 @@
 				}
 			]
 			title: "Pressurized Tubes"
-			x: -11.15d
-			y: 0.0d
+			x: -10.28d
+			y: -1.2d
 		}
 		{
 			dependencies: ["1D37355AE46E427E"]
@@ -133,9 +143,8 @@
 					type: "item"
 				}
 				{
-					count: 2
 					id: "19789918880E7965"
-					item: "minecraft:redstone_block"
+					item: "mekanism:dirty_dust_iron"
 					type: "item"
 				}
 				{
@@ -152,8 +161,8 @@
 				}
 			]
 			title: "Chemical Tank"
-			x: -9.4d
-			y: 0.0d
+			x: -8.53d
+			y: -1.2d
 		}
 		{
 			dependencies: ["13FCB2C5BBA9A9DC"]
@@ -168,9 +177,8 @@
 					type: "item"
 				}
 				{
-					count: 4
 					id: "7BB9849510F9D5A2"
-					item: "minecraft:glowstone"
+					item: "mekanism:advanced_control_circuit"
 					type: "item"
 				}
 				{
@@ -181,18 +189,22 @@
 			]
 			tasks: [
 				{
-					id: "5D5EB87D866A0964"
-					item: "mekanism:purification_chamber"
-					type: "item"
+					id: "73E46CA8865020D0"
+					icon: "mekanism:purification_chamber"
+					observe_type: 2
+					timer: 0L
+					title: "Look at a running Purification Chamber"
+					to_observe: "mekanism:purification_chamber[active=true]"
+					type: "observation"
 				}
 			]
 			title: "Purification Chamber"
-			x: -11.0d
-			y: 1.2d
+			x: -10.12d
+			y: -0.0d
 		}
 		{
 			dependencies: ["553AA2710095EA74"]
-			description: ["Clumps go to the crusher."]
+			description: ["Clumps go to the crusher. Each crusher step turns one clump into one dirty dust. Then the enrichment chamber cleans it."]
 			id: "1721AF14B46AA2A6"
 			optional: true
 			rewards: [
@@ -203,9 +215,8 @@
 					type: "item"
 				}
 				{
-					count: 8
 					id: "159A70A053E9FA25"
-					item: "thermal:cinnabar"
+					item: "mekanism:dirty_dust_iron"
 					type: "item"
 				}
 				{
@@ -247,8 +258,8 @@
 				}
 			]
 			title: "Clumps"
-			x: -9.25d
-			y: 1.2d
+			x: -8.38d
+			y: -0.0d
 		}
 		{
 			dependencies: ["1721AF14B46AA2A6"]
@@ -263,9 +274,9 @@
 					type: "item"
 				}
 				{
-					count: 2
+					count: 6
 					id: "59D4D4A354C83E95"
-					item: "minecraft:blaze_rod"
+					item: "minecraft:experience_bottle"
 					type: "item"
 				}
 				{
@@ -307,12 +318,17 @@
 				}
 			]
 			title: "Triple"
-			x: -7.5d
-			y: 1.2d
+			x: -6.62d
+			y: -0.0d
 		}
 		{
 			dependencies: ["553AA2710095EA74"]
-			description: ["A tower that boils water down to brine. Sunshine helps."]
+			description: [
+				"A tower that boils water down to brine. Sunshine helps."
+				""
+				"&6How it works&r"
+				"A hollow tower with a base of four by four. The controller is in the wall, valves too. It is faster when it is higher and hotter."
+			]
 			id: "75BB6D88DCCD5661"
 			optional: true
 			rewards: [
@@ -323,9 +339,9 @@
 					type: "item"
 				}
 				{
-					count: 32
+					count: 8
 					id: "3C76F5F0575CD37F"
-					item: "minecraft:quartz"
+					item: "minecraft:golden_carrot"
 					type: "item"
 				}
 				{
@@ -348,8 +364,8 @@
 				}
 			]
 			title: "Thermal Evaporation"
-			x: -9.1d
-			y: 2.4d
+			x: -8.23d
+			y: 1.2d
 		}
 		{
 			dependencies: ["75BB6D88DCCD5661"]
@@ -364,9 +380,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 16
 					id: "565FF9413E4AC670"
-					item: "ae2:sky_stone_block"
+					item: "mysticalagriculture:inferium_essence"
 					type: "item"
 				}
 				{
@@ -384,8 +400,8 @@
 				}
 			]
 			title: "Salt"
-			x: -7.35d
-			y: 2.4d
+			x: -6.48d
+			y: 1.2d
 		}
 		{
 			dependencies: ["13AD9AFD521C008A"]
@@ -402,7 +418,7 @@
 				{
 					count: 2
 					id: "71596E6386BEA19B"
-					item: "mysticalagriculture:mystical_fertilizer"
+					item: "minecraft:redstone_block"
 					type: "item"
 				}
 				{
@@ -419,8 +435,8 @@
 				}
 			]
 			title: "Rotary Condensentrator"
-			x: -5.6d
-			y: 2.4d
+			x: -4.72d
+			y: 1.2d
 		}
 		{
 			dependencies: ["1ED32137AA2DDCA9"]
@@ -435,9 +451,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 4
 					id: "3D31152F4637497E"
-					item: "minecraft:slime_ball"
+					item: "minecraft:glowstone"
 					type: "item"
 				}
 				{
@@ -454,8 +470,8 @@
 				}
 			]
 			title: "Chlorine"
-			x: -3.85d
-			y: 2.4d
+			x: -2.97d
+			y: 1.2d
 		}
 		{
 			dependencies: ["7E05D5C14AA4840C"]
@@ -470,9 +486,9 @@
 					type: "item"
 				}
 				{
-					count: 2
+					count: 8
 					id: "70872EC5883B6C66"
-					item: "minecraft:lapis_block"
+					item: "thermal:cinnabar"
 					type: "item"
 				}
 				{
@@ -489,8 +505,8 @@
 				}
 			]
 			title: "Chemical Infuser"
-			x: -2.1d
-			y: 2.4d
+			x: -1.22d
+			y: 1.2d
 		}
 		{
 			dependencies: ["71618C25F3DF81AE"]
@@ -505,9 +521,8 @@
 					type: "item"
 				}
 				{
-					count: 8
 					id: "192D894CA8F6EA86"
-					item: "ae2:certus_quartz_crystal"
+					item: "mekanism:shard_iron"
 					type: "item"
 				}
 				{
@@ -518,14 +533,18 @@
 			]
 			tasks: [
 				{
-					id: "3EBB20E672B1C133"
-					item: "mekanism:chemical_injection_chamber"
-					type: "item"
+					id: "76745554C567C74C"
+					icon: "mekanism:chemical_injection_chamber"
+					observe_type: 2
+					timer: 0L
+					title: "Look at a running Chemical Injection Chamber"
+					to_observe: "mekanism:chemical_injection_chamber[active=true]"
+					type: "observation"
 				}
 			]
 			title: "Injection Chamber"
-			x: -0.35d
-			y: 2.4d
+			x: 0.53d
+			y: 1.2d
 		}
 		{
 			dependencies: ["7F9EF071A2B2D675"]
@@ -540,9 +559,8 @@
 					type: "item"
 				}
 				{
-					count: 4
 					id: "16D8CFEA3D40C99E"
-					item: "minecraft:ender_pearl"
+					item: "mekanism:chemical_washer"
 					type: "item"
 				}
 				{
@@ -584,8 +602,8 @@
 				}
 			]
 			title: "Shards"
-			x: 1.4d
-			y: 2.4d
+			x: 2.28d
+			y: 1.2d
 		}
 		{
 			dependencies: ["7F9EF071A2B2D675"]
@@ -600,9 +618,9 @@
 					type: "item"
 				}
 				{
-					count: 6
+					count: 2
 					id: "116CFE5B932C9E68"
-					item: "minecraft:experience_bottle"
+					item: "minecraft:blaze_rod"
 					type: "item"
 				}
 				{
@@ -627,53 +645,11 @@
 				}
 			]
 			title: "Sulfur"
-			x: 1.55d
-			y: 3.6d
+			x: 2.42d
+			y: 2.4d
 		}
 		{
 			dependencies: ["12484BD1057A9D73"]
-			description: ["Two oxidizing steps, then steam."]
-			id: "1E2651C4FCFFF67A"
-			optional: true
-			rewards: [
-				{
-					count: 2
-					id: "709A9FB55F6E9E45"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 8
-					id: "74C5E5E0AF970CBB"
-					item: "minecraft:golden_carrot"
-					type: "item"
-				}
-				{
-					id: "1ED52CCBD91CAFBF"
-					type: "xp"
-					xp: 40
-				}
-			]
-			tasks: [
-				{
-					id: "71073B49E3856ED9"
-					item: "mekanism:chemical_oxidizer"
-					count: 2L
-					type: "item"
-				}
-				{
-					id: "34ED14D8B06F73D3"
-					item: "mekanism:chemical_infuser"
-					count: 2L
-					type: "item"
-				}
-			]
-			title: "Sulfur Trioxide"
-			x: 3.3d
-			y: 3.6d
-		}
-		{
-			dependencies: ["1E2651C4FCFFF67A"]
 			description: ["Now you have acid. Please label it."]
 			id: "5F663CB5A0F7EB94"
 			optional: true
@@ -685,9 +661,9 @@
 					type: "item"
 				}
 				{
-					count: 16
+					count: 32
 					id: "1E3D438715112742"
-					item: "mysticalagriculture:inferium_essence"
+					item: "minecraft:quartz"
 					type: "item"
 				}
 				{
@@ -721,8 +697,8 @@
 				}
 			]
 			title: "Sulfuric Acid"
-			x: 5.05d
-			y: 3.6d
+			x: 4.17d
+			y: 2.4d
 		}
 		{
 			dependencies: ["5F663CB5A0F7EB94"]
@@ -737,9 +713,8 @@
 					type: "item"
 				}
 				{
-					count: 2
 					id: "16FC1E8081E8798F"
-					item: "minecraft:redstone_block"
+					item: "mekanism:chemical_washer"
 					type: "item"
 				}
 				{
@@ -750,14 +725,18 @@
 			]
 			tasks: [
 				{
-					id: "1127E4627F44FA82"
-					item: "mekanism:chemical_dissolution_chamber"
-					type: "item"
+					id: "108305A4D898A27B"
+					icon: "mekanism:chemical_dissolution_chamber"
+					observe_type: 2
+					timer: 0L
+					title: "Look at a running Chemical Dissolution Chamber"
+					to_observe: "mekanism:chemical_dissolution_chamber[active=true]"
+					type: "observation"
 				}
 			]
 			title: "Dissolution Chamber"
-			x: 6.8d
-			y: 3.6d
+			x: 5.92d
+			y: 2.4d
 		}
 		{
 			dependencies: ["1F4EA14F226F2D6A"]
@@ -772,9 +751,9 @@
 					type: "item"
 				}
 				{
-					count: 4
+					count: 3
 					id: "50CE66CA4F4D9B0B"
-					item: "minecraft:glowstone"
+					item: "mekanism:ingot_refined_obsidian"
 					type: "item"
 				}
 				{
@@ -791,8 +770,8 @@
 				}
 			]
 			title: "Chemical Washer"
-			x: 8.55d
-			y: 3.6d
+			x: 7.67d
+			y: 2.4d
 		}
 		{
 			dependencies: ["3B8B55567B64D115"]
@@ -807,9 +786,8 @@
 					type: "item"
 				}
 				{
-					count: 8
 					id: "5A64FA01C5A73356"
-					item: "thermal:cinnabar"
+					item: "mekanism:crystal_iron"
 					type: "item"
 				}
 				{
@@ -820,14 +798,18 @@
 			]
 			tasks: [
 				{
-					id: "77D434297675DD76"
-					item: "mekanism:chemical_crystallizer"
-					type: "item"
+					id: "7B0B7938E66569E2"
+					icon: "mekanism:chemical_crystallizer"
+					observe_type: 2
+					timer: 0L
+					title: "Look at a running Chemical Crystallizer"
+					to_observe: "mekanism:chemical_crystallizer[active=true]"
+					type: "observation"
 				}
 			]
 			title: "Crystallizer"
-			x: 10.3d
-			y: 3.6d
+			x: 9.42d
+			y: 2.4d
 		}
 		{
 			dependencies: ["16E301621B692F4A"]
@@ -842,9 +824,9 @@
 					type: "item"
 				}
 				{
-					count: 2
+					count: 8
 					id: "5A9B82B0A9DBB10E"
-					item: "minecraft:blaze_rod"
+					item: "ae2:sky_stone_block"
 					type: "item"
 				}
 				{
@@ -886,8 +868,8 @@
 				}
 			]
 			title: "Five Crystals"
-			x: 12.05d
-			y: 3.6d
+			x: 11.17d
+			y: 2.4d
 		}
 		{
 			dependencies: ["13FCB2C5BBA9A9DC"]
@@ -902,9 +884,9 @@
 					type: "item"
 				}
 				{
-					count: 32
+					count: 2
 					id: "7FDD9A81DEC359E5"
-					item: "minecraft:quartz"
+					item: "mysticalagriculture:mystical_fertilizer"
 					type: "item"
 				}
 				{
@@ -922,8 +904,8 @@
 				}
 			]
 			title: "Substrate"
-			x: -11.0d
-			y: -1.2d
+			x: -10.12d
+			y: -2.4d
 		}
 		{
 			dependencies: ["364DBF73147C80ED"]
@@ -940,7 +922,7 @@
 				{
 					count: 8
 					id: "74D7EE17C2732C3B"
-					item: "ae2:sky_stone_block"
+					item: "minecraft:slime_ball"
 					type: "item"
 				}
 				{
@@ -951,53 +933,21 @@
 			]
 			tasks: [
 				{
-					id: "1591EC1802897B2C"
-					item: "mekanism:pressurized_reaction_chamber"
-					type: "item"
+					id: "1D3C78491B5CC20A"
+					icon: "mekanism:pressurized_reaction_chamber"
+					observe_type: 2
+					timer: 0L
+					title: "Look at a running Pressurized Reaction Chamber"
+					to_observe: "mekanism:pressurized_reaction_chamber[active=true]"
+					type: "observation"
 				}
 			]
 			title: "Pressurized Reaction Chamber"
-			x: -9.25d
-			y: -1.2d
+			x: -8.38d
+			y: -2.4d
 		}
 		{
 			dependencies: ["5591EA51EF74F808"]
-			description: ["The best fuel of this act."]
-			id: "529F931AB3861300"
-			optional: true
-			rewards: [
-				{
-					count: 2
-					id: "528964CF1988D4EF"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 2
-					id: "3BB5D8F607231558"
-					item: "mysticalagriculture:mystical_fertilizer"
-					type: "item"
-				}
-				{
-					id: "15F5E2E28CE0AD30"
-					type: "xp"
-					xp: 40
-				}
-			]
-			tasks: [
-				{
-					id: "34A559E1537AACB1"
-					item: "mekanismgenerators:gas_burning_generator"
-					count: 2L
-					type: "item"
-				}
-			]
-			title: "Ethylene"
-			x: -7.5d
-			y: -1.2d
-		}
-		{
-			dependencies: ["529F931AB3861300"]
 			description: ["Plastic. Useful for suits and wings."]
 			id: "5D03ADB98196EC95"
 			optional: true
@@ -1009,9 +959,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 2
 					id: "18C17C599021AE3F"
-					item: "minecraft:slime_ball"
+					item: "minecraft:lapis_block"
 					type: "item"
 				}
 				{
@@ -1029,259 +979,7 @@
 				}
 			]
 			title: "HDPE Sheets"
-			x: -5.75d
-			y: -1.2d
-		}
-		{
-			dependencies: ["5D03ADB98196EC95"]
-			description: ["Nutritional paste. It is as good as it sounds."]
-			id: "79E9682F5CB7F5A9"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "3DBB34F5EAAA2E2D"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 2
-					id: "18AEABD7E7806AF9"
-					item: "minecraft:lapis_block"
-					type: "item"
-				}
-				{
-					id: "1E38B00714C06C4F"
-					type: "xp"
-					xp: 20
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "3BC44CE1F7922918"
-					item: "mekanism:canteen"
-					type: "item"
-				}
-			]
-			title: "Canteen"
-			x: -5.75d
-			y: -2.5d
-		}
-		{
-			dependencies: ["7E5477193A83998C"]
-			description: ["Turns rubbish into scrap. From More Machine."]
-			id: "76A15E6C1048EC7A"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "3030337C96DA659A"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 8
-					id: "1565FCF6C1DE6B8D"
-					item: "ae2:certus_quartz_crystal"
-					type: "item"
-				}
-				{
-					id: "7AE5D7D8E4E7C235"
-					type: "xp"
-					xp: 20
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "12EA7AF61E0BB4DA"
-					item: "mekmm:recycler"
-					type: "item"
-				}
-			]
-			title: "Recycler"
-			x: -12.75d
-			y: -3.6d
-		}
-		{
-			dependencies: ["7E5477193A83998C"]
-			description: ["Grows things with bio fuel and patience."]
-			id: "3D7851420E31266A"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "7EFD9666510C0515"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 4
-					id: "3B44DA7043A1063A"
-					item: "minecraft:ender_pearl"
-					type: "item"
-				}
-				{
-					id: "7055B7E49469FDA3"
-					type: "xp"
-					xp: 20
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "5054ED13815C98A7"
-					item: "mekmm:planting_station"
-					type: "item"
-				}
-			]
-			title: "Planting Station"
-			x: -12.75d
-			y: -2.4d
-		}
-		{
-			dependencies: ["7E5477193A83998C"]
-			description: ["Rods."]
-			id: "14E91840EA946AD3"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "795DE631292D918C"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 6
-					id: "55CB5AC445AC4D74"
-					item: "minecraft:experience_bottle"
-					type: "item"
-				}
-				{
-					id: "34DB8A86A9D9661D"
-					type: "xp"
-					xp: 20
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "568114E5516E1E77"
-					item: "mekmm:cnc_lathe"
-					type: "item"
-				}
-			]
-			title: "CNC Lathe"
-			x: -11.35d
-			y: -3.6d
-		}
-		{
-			dependencies: ["7E5477193A83998C"]
-			description: ["Plates."]
-			id: "5DF491F3AB9ED9F0"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "738ED377544049F5"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 8
-					id: "71417484470F2247"
-					item: "minecraft:golden_carrot"
-					type: "item"
-				}
-				{
-					id: "7D755420DA7AF9CD"
-					type: "xp"
-					xp: 20
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "1D757B66C3BA3AED"
-					item: "mekmm:cnc_rolling_mill"
-					type: "item"
-				}
-			]
-			title: "CNC Rolling Mill"
-			x: -11.35d
-			y: -2.4d
-		}
-		{
-			dependencies: ["7E5477193A83998C"]
-			description: ["Gears."]
-			id: "7B40705AC20476D1"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "5D5342E9019F0920"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 16
-					id: "5CBDC975C02630E9"
-					item: "mysticalagriculture:inferium_essence"
-					type: "item"
-				}
-				{
-					id: "34E87BE0D7460DF2"
-					type: "xp"
-					xp: 20
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "7B5AEBDDA61F1980"
-					item: "mekmm:cnc_stamper"
-					type: "item"
-				}
-			]
-			title: "CNC Stamper"
-			x: -9.95d
-			y: -3.6d
-		}
-		{
-			dependencies: ["7E5477193A83998C"]
-			description: ["Air is a resource too."]
-			id: "3E85307899AD9BDE"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "7A021727D312C541"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 2
-					id: "71AD1C87051D3CD3"
-					item: "minecraft:redstone_block"
-					type: "item"
-				}
-				{
-					id: "56A24FF1CAA849B2"
-					type: "xp"
-					xp: 20
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "35F5E9CC74737BB7"
-					item: "mekmm:ambient_gas_collector"
-					type: "item"
-				}
-			]
-			title: "Ambient Collector"
-			x: -9.95d
+			x: -6.62d
 			y: -2.4d
 		}
 		{
@@ -1315,23 +1013,13 @@
 			tasks: [
 				{
 					id: "78AADDFB91A03915"
-					item: "mekanism:purification_chamber"
-					type: "item"
-				}
-				{
-					id: "32F1753ACAE60FA8"
-					item: "mekanism:crusher"
-					type: "item"
-				}
-				{
-					id: "35789069B0DCAAC1"
-					item: "mekanism:enrichment_chamber"
-					type: "item"
+					type: "checkmark"
+					title: "Chapter complete"
 				}
 			]
 			title: "Chemist"
-			x: 14.65d
-			y: 0.0d
+			x: 13.78d
+			y: -1.2d
 		}
 	]
 	subtitle: ["Five ingots from a single ore, if you do not mind the smell."]

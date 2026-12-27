@@ -47,7 +47,7 @@
 			]
 			title: "Growing Up"
 			x: -5.75d
-			y: -0.6d
+			y: 0.55d
 		}
 		{
 			dependencies: ["51F5E319B2FC78E8"]
@@ -82,7 +82,7 @@
 			]
 			title: "Organic Compost"
 			x: -4.0d
-			y: -0.6d
+			y: 0.55d
 		}
 		{
 			dependencies: ["34A45311CF0E8828"]
@@ -117,11 +117,11 @@
 			]
 			title: "Rich Soil"
 			x: -2.25d
-			y: -0.6d
+			y: 0.55d
 		}
 		{
 			dependencies: ["3A8AB1B7C42BB819"]
-			description: ["Till it with any hoe."]
+			description: ["Till it with any hoe. Crops on it grow faster than on normal farmland."]
 			id: "1AA1A9E3EDA58543"
 			optional: true
 			rewards: [
@@ -152,7 +152,7 @@
 			]
 			title: "Rich Farmland"
 			x: -0.5d
-			y: -0.6d
+			y: 0.55d
 		}
 		{
 			dependencies: ["1AA1A9E3EDA58543"]
@@ -187,11 +187,11 @@
 			]
 			title: "Knife"
 			x: 1.25d
-			y: -0.6d
+			y: 0.55d
 		}
 		{
 			dependencies: ["559A1EFA45670D8B"]
-			description: ["For compost, mats and baskets."]
+			description: ["For compost, mats and baskets. Cut wheat or grass with a knife and it drops by itself."]
 			id: "7A56B96F39BC10C6"
 			optional: true
 			rewards: [
@@ -202,9 +202,8 @@
 					type: "item"
 				}
 				{
-					count: 4
 					id: "7C4D8BE0FB13659C"
-					item: "minecraft:amethyst_shard"
+					item: "minecraft:hopper"
 					type: "item"
 				}
 				{
@@ -223,43 +222,7 @@
 			]
 			title: "Straw"
 			x: 3.0d
-			y: -0.6d
-		}
-		{
-			dependencies: ["7A56B96F39BC10C6"]
-			description: ["It catches whatever falls in front of it."]
-			id: "3F0DCC0418118067"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "792F44E965E9598A"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 8
-					id: "774B6F0C619B376C"
-					item: "powah:dielectric_paste"
-					type: "item"
-				}
-				{
-					id: "5D70A636B9BB7649"
-					type: "xp"
-					xp: 10
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "3BBA8292DAC7009F"
-					item: "farmersdelight:basket"
-					type: "item"
-				}
-			]
-			title: "Basket"
-			x: 3.0d
-			y: -1.9d
+			y: 0.55d
 		}
 		{
 			dependencies: ["51F5E319B2FC78E8"]
@@ -274,9 +237,8 @@
 					type: "item"
 				}
 				{
-					count: 18
 					id: "30164DF8443D43D5"
-					item: "minecraft:iron_nugget"
+					item: "minecraft:hopper"
 					type: "item"
 				}
 				{
@@ -294,7 +256,7 @@
 			]
 			title: "Botany Pot"
 			x: -3.85d
-			y: 1.8d
+			y: -0.65d
 		}
 		{
 			dependencies: ["1A0FD163D67D5FAA"]
@@ -309,9 +271,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 3
 					id: "5294EBDA8AEF15E7"
-					item: "minecraft:redstone"
+					item: "minecraft:hopper"
 					type: "item"
 				}
 				{
@@ -322,14 +284,18 @@
 			]
 			tasks: [
 				{
-					id: "100857D00ABF4DAF"
-					item: "botanypots:terracotta_hopper_botany_pot"
-					type: "item"
+					id: "59F8C7B9EBA4FBAD"
+					icon: "botanypots:terracotta_hopper_botany_pot"
+					observe_type: 0
+					timer: 0L
+					title: "Look at: Hopper Botany Pot"
+					to_observe: "botanypots:terracotta_hopper_botany_pot"
+					type: "observation"
 				}
 			]
 			title: "Hopper Pot"
 			x: -2.1d
-			y: 1.8d
+			y: -0.65d
 		}
 		{
 			dependencies: ["166B3B8965DEE421"]
@@ -344,9 +310,8 @@
 					type: "item"
 				}
 				{
-					count: 8
 					id: "34349C1016CCD718"
-					item: "minecraft:dried_kelp"
+					item: "minecraft:ender_pearl"
 					type: "item"
 				}
 				{
@@ -365,11 +330,11 @@
 			]
 			title: "Pot Row"
 			x: -0.35d
-			y: 1.8d
+			y: -0.65d
 		}
 		{
 			dependencies: ["5C6221DB16B246DB"]
-			description: ["Faster, and it gives more."]
+			description: ["Faster, and it gives more. A hopper pot of any level drops the harvest into the chest below."]
 			id: "3657E5D0755CE098"
 			optional: true
 			rewards: [
@@ -380,9 +345,9 @@
 					type: "item"
 				}
 				{
-					count: 6
+					count: 4
 					id: "165D90E8C953D94D"
-					item: "minecraft:cooked_beef"
+					item: "minecraft:amethyst_shard"
 					type: "item"
 				}
 				{
@@ -400,11 +365,11 @@
 			]
 			title: "Elite Pot"
 			x: 1.4d
-			y: 1.8d
+			y: -0.65d
 		}
 		{
 			dependencies: ["3657E5D0755CE098"]
-			description: ["Same footprint, silly speed."]
+			description: ["Same footprint, silly speed. The best pot there is. Your mystical seeds will want one too."]
 			id: "7605EE33470CA143"
 			optional: true
 			rewards: [
@@ -415,9 +380,9 @@
 					type: "item"
 				}
 				{
-					count: 2
+					count: 8
 					id: "5AAE81668842C49A"
-					item: "minecraft:experience_bottle"
+					item: "minecraft:copper_ingot"
 					type: "item"
 				}
 				{
@@ -435,44 +400,7 @@
 			]
 			title: "Ultra Pot"
 			x: 3.15d
-			y: 1.8d
-		}
-		{
-			dependencies: ["7605EE33470CA143"]
-			description: ["Botany Trees lets a full oak grow in a pot. Say goodbye to your axe."]
-			id: "1A372166270CE6B5"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "3A22921F806DAF37"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 8
-					id: "5F3F983B746EE0DC"
-					item: "minecraft:quartz"
-					type: "item"
-				}
-				{
-					id: "101A5A3A9EED9CAC"
-					type: "xp"
-					xp: 10
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "754E68943BFC02EC"
-					item: "minecraft:oak_sapling"
-					count: 16L
-					type: "item"
-				}
-			]
-			title: "Tree in a Pot"
-			x: 3.15d
-			y: 0.5d
+			y: -0.65d
 		}
 		{
 			dependencies: ["7605EE33470CA143"]
@@ -487,9 +415,9 @@
 					type: "item"
 				}
 				{
-					count: 16
+					count: 18
 					id: "7D6B6AB72019F759"
-					item: "minecraft:bone_meal"
+					item: "minecraft:iron_nugget"
 					type: "item"
 				}
 				{
@@ -515,46 +443,10 @@
 			]
 			title: "Flower Pot"
 			x: 3.15d
-			y: 3.1d
+			y: -1.95d
 		}
 		{
 			dependencies: ["51F5E319B2FC78E8"]
-			description: ["Paper, sugar and rocket fuel."]
-			id: "543E84FA88175F60"
-			optional: true
-			rewards: [
-				{
-					count: 2
-					id: "3DD12596EC160FC9"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 8
-					id: "5A6AF996F20FE0B1"
-					item: "minecraft:iron_bars"
-					type: "item"
-				}
-				{
-					id: "1483E31A321702AF"
-					type: "xp"
-					xp: 20
-				}
-			]
-			tasks: [
-				{
-					id: "33B518DC1892F5E8"
-					item: "minecraft:sugar_cane"
-					count: 32L
-					type: "item"
-				}
-			]
-			title: "Sugar Cane Field"
-			x: -3.85d
-			y: -3.0d
-		}
-		{
-			dependencies: ["543E84FA88175F60"]
 			description: ["Sift for it. Fast wood, and scaffolding."]
 			id: "54352BAE6EA04C51"
 			optional: true
@@ -568,7 +460,7 @@
 				{
 					count: 8
 					id: "7E8E5096054E5963"
-					item: "minecraft:paper"
+					item: "minecraft:redstone"
 					type: "item"
 				}
 				{
@@ -586,47 +478,11 @@
 				}
 			]
 			title: "Bamboo"
-			x: -2.1d
-			y: -3.0d
+			x: -3.85d
+			y: -1.85d
 		}
 		{
 			dependencies: ["54352BAE6EA04C51"]
-			description: ["Green dye that also guards your door."]
-			id: "519F794E3D258317"
-			optional: true
-			rewards: [
-				{
-					count: 2
-					id: "12FF947FA9E55393"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 4
-					id: "31EDD8C5C9963AEF"
-					item: "minecraft:leather"
-					type: "item"
-				}
-				{
-					id: "3CB966ED9087B09D"
-					type: "xp"
-					xp: 20
-				}
-			]
-			tasks: [
-				{
-					id: "1FE8722950BA63F1"
-					item: "minecraft:cactus"
-					count: 8L
-					type: "item"
-				}
-			]
-			title: "Cactus"
-			x: -0.35d
-			y: -3.0d
-		}
-		{
-			dependencies: ["519F794E3D258317"]
 			description: ["Soul sand on your own island is enough."]
 			id: "3557FF2A4E7237DA"
 			optional: true
@@ -638,9 +494,9 @@
 					type: "item"
 				}
 				{
-					count: 16
+					count: 8
 					id: "3C2449F16A11E3AB"
-					item: "minecraft:charcoal"
+					item: "minecraft:dried_kelp"
 					type: "item"
 				}
 				{
@@ -659,131 +515,8 @@
 				}
 			]
 			title: "Nether Wart"
-			x: -0.35d
-			y: -4.3d
-		}
-		{
-			dependencies: ["519F794E3D258317"]
-			description: ["They grow next to the stem, so leave room."]
-			id: "5D2F0407DA9A39FF"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "5F7F3DA4FE2A9F24"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 4
-					id: "73563916520478A7"
-					item: "minecraft:slime_ball"
-					type: "item"
-				}
-				{
-					id: "3A1BEB9EC80DABF5"
-					type: "xp"
-					xp: 10
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "5F30A7132C150B57"
-					item: "minecraft:melon_slice"
-					count: 16L
-					type: "item"
-				}
-				{
-					id: "33AC812CB0E3BCC3"
-					item: "minecraft:pumpkin"
-					count: 4L
-					type: "item"
-				}
-			]
-			title: "Melons and Pumpkins"
-			x: -0.35d
-			y: -1.7d
-		}
-		{
-			dependencies: ["519F794E3D258317"]
-			description: ["It wants jungle wood."]
-			id: "3B815F3945EEDAA4"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "1D3C3AA6D42BD4CD"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 32
-					id: "76E3469368CB3540"
-					item: "minecraft:oak_planks"
-					type: "item"
-				}
-				{
-					id: "725A014D41D5EE19"
-					type: "xp"
-					xp: 10
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "58AD243D7C18A83D"
-					item: "minecraft:cocoa_beans"
-					count: 4L
-					type: "item"
-				}
-			]
-			title: "Cocoa"
-			x: 0.9d
-			y: -4.3d
-		}
-		{
-			dependencies: ["519F794E3D258317"]
-			description: ["Best grown on rich soil in the dark."]
-			id: "73350B973130B81B"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "7E65F0CA5F129786"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 8
-					id: "172DA68C569B6361"
-					item: "minecraft:lapis_lazuli"
-					type: "item"
-				}
-				{
-					id: "36A1E853F0CE034E"
-					type: "xp"
-					xp: 10
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "1FDC0A5159C25F97"
-					item: "minecraft:red_mushroom"
-					count: 4L
-					type: "item"
-				}
-				{
-					id: "524E91134CD30924"
-					item: "minecraft:brown_mushroom"
-					count: 4L
-					type: "item"
-				}
-			]
-			title: "Mushrooms"
-			x: 0.9d
-			y: -1.7d
+			x: -3.85d
+			y: -3.15d
 		}
 		{
 			dependencies: ["51F5E319B2FC78E8"]
@@ -798,9 +531,9 @@
 					type: "item"
 				}
 				{
-					count: 4
+					count: 6
 					id: "10A45757F8228E03"
-					item: "minecraft:amethyst_shard"
+					item: "minecraft:cooked_beef"
 					type: "item"
 				}
 				{
@@ -819,7 +552,7 @@
 			]
 			title: "Rice"
 			x: -3.85d
-			y: 4.2d
+			y: 2.95d
 		}
 		{
 			dependencies: ["54C73D7079FBA9BB"]
@@ -834,9 +567,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 2
 					id: "350AD41183FE7506"
-					item: "powah:dielectric_paste"
+					item: "minecraft:experience_bottle"
 					type: "item"
 				}
 				{
@@ -856,7 +589,7 @@
 			]
 			title: "Tomatoes"
 			x: -3.85d
-			y: 2.9d
+			y: 1.65d
 		}
 		{
 			dependencies: ["54C73D7079FBA9BB"]
@@ -871,9 +604,9 @@
 					type: "item"
 				}
 				{
-					count: 18
+					count: 8
 					id: "111A44D1185BD298"
-					item: "minecraft:iron_nugget"
+					item: "minecraft:quartz"
 					type: "item"
 				}
 				{
@@ -899,7 +632,7 @@
 			]
 			title: "Cabbage and Onion"
 			x: -3.85d
-			y: 5.5d
+			y: 4.25d
 		}
 		{
 			dependencies: ["54C73D7079FBA9BB"]
@@ -914,9 +647,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 16
 					id: "34FE6E07AF767D6D"
-					item: "minecraft:redstone"
+					item: "minecraft:bone_meal"
 					type: "item"
 				}
 				{
@@ -960,7 +693,7 @@
 			]
 			title: "Thermal Crops"
 			x: -2.6d
-			y: 2.9d
+			y: 1.65d
 		}
 		{
 			dependencies: ["51F5E319B2FC78E8"]
@@ -977,7 +710,7 @@
 				{
 					count: 8
 					id: "30111CE12FAF32E3"
-					item: "minecraft:dried_kelp"
+					item: "minecraft:iron_bars"
 					type: "item"
 				}
 				{
@@ -996,80 +729,7 @@
 			]
 			title: "Company"
 			x: -3.85d
-			y: -4.2d
-		}
-		{
-			dependencies: ["186458E63375E774"]
-			description: ["Pies, cakes and very cheap friends."]
-			id: "19335BFA951D7DF7"
-			optional: true
-			rewards: [
-				{
-					count: 2
-					id: "59A8A4298F7F0668"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 6
-					id: "3CB035A875985751"
-					item: "minecraft:cooked_beef"
-					type: "item"
-				}
-				{
-					id: "5565B2FA43FD595C"
-					type: "xp"
-					xp: 20
-				}
-			]
-			tasks: [
-				{
-					id: "14646B50AD7C7217"
-					item: "minecraft:egg"
-					count: 8L
-					type: "item"
-				}
-			]
-			title: "Chickens"
-			x: -2.1d
-			y: -4.2d
-		}
-		{
-			dependencies: ["19335BFA951D7DF7"]
-			description: ["Sails, beds, carpets."]
-			id: "384E59FC34CEB254"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "341CB44291EB5232"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 2
-					id: "1C4BD68FAC871165"
-					item: "minecraft:experience_bottle"
-					type: "item"
-				}
-				{
-					id: "5321F62E0D18291A"
-					type: "xp"
-					xp: 10
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "57AF034D873E3EAE"
-					item: "minecraft:white_wool"
-					count: 16L
-					type: "item"
-				}
-			]
-			title: "Wool"
-			x: -2.1d
-			y: -5.5d
+			y: -4.25d
 		}
 		{
 			dependencies: [
@@ -1106,20 +766,13 @@
 			tasks: [
 				{
 					id: "360502A1F6138521"
-					item: "botanypots:terracotta_hopper_botany_pot"
-					count: 2L
-					type: "item"
-				}
-				{
-					id: "1EF62A4CEEA2690C"
-					item: "minecraft:wheat"
-					count: 64L
-					type: "item"
+					type: "checkmark"
+					title: "Chapter complete"
 				}
 			]
 			title: "Self-Sufficient"
 			x: 5.75d
-			y: 0.6d
+			y: -0.05d
 		}
 	]
 	subtitle: ["Food, wood and flowers in one flower pot."]

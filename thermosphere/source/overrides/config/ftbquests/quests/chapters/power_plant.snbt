@@ -25,9 +25,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 2
 					id: "19C24C8F607AA951"
-					item: "thermal:sulfur"
+					item: "minecraft:iron_ingot"
 					type: "item"
 				}
 				{
@@ -47,119 +47,11 @@
 				}
 			]
 			title: "Dynamo Hall"
-			x: -5.83d
-			y: 0.65d
+			x: -4.08d
+			y: 1.25d
 		}
 		{
 			dependencies: ["58732913AA37706F"]
-			description: ["Put cells between the dynamos and the machines, and a busy minute no longer dims the lights."]
-			id: "509F72C8E406A3F5"
-			optional: true
-			rewards: [
-				{
-					count: 2
-					id: "13D021AEDB34BCEF"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 8
-					id: "39091FAE8D5649E2"
-					item: "thermal:niter"
-					type: "item"
-				}
-				{
-					id: "7BA08DE9B005F3E8"
-					type: "xp"
-					xp: 30
-				}
-			]
-			tasks: [
-				{
-					id: "16BDBB2A3F012A10"
-					item: "thermal:energy_cell"
-					count: 2L
-					type: "item"
-				}
-			]
-			title: "Big Battery"
-			x: -4.08d
-			y: 0.65d
-		}
-		{
-			dependencies: ["509F72C8E406A3F5"]
-			description: ["Dynamos take the same kits as machines."]
-			id: "5FED451027338568"
-			optional: true
-			rewards: [
-				{
-					count: 2
-					id: "5A1AB8198E546176"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 16
-					id: "14A1C0244A887204"
-					item: "minecraft:quartz"
-					type: "item"
-				}
-				{
-					id: "71B1D0BFC7C43A0B"
-					type: "xp"
-					xp: 30
-				}
-			]
-			tasks: [
-				{
-					id: "3FC3D2FDB2873C2A"
-					item: "thermal:upgrade_augment_1"
-					count: 2L
-					type: "item"
-				}
-			]
-			title: "Better Dynamos"
-			x: -2.33d
-			y: 0.65d
-		}
-		{
-			dependencies: ["5FED451027338568"]
-			description: ["One thick line through the middle, short branches to the sides."]
-			id: "72938A49623732A8"
-			optional: true
-			rewards: [
-				{
-					count: 2
-					id: "5DA9A2E8CBEBAA78"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 2
-					id: "79895C2C7F5D2BED"
-					item: "minecraft:ender_pearl"
-					type: "item"
-				}
-				{
-					id: "5CE21FF83A679700"
-					type: "xp"
-					xp: 30
-				}
-			]
-			tasks: [
-				{
-					id: "31615EFEAA6A3970"
-					item: "thermal:energy_duct"
-					count: 32L
-					type: "item"
-				}
-			]
-			title: "Main Line"
-			x: -0.58d
-			y: 0.65d
-		}
-		{
-			dependencies: ["72938A49623732A8"]
 			description: ["The dynamo stops burning fuel when nobody wants the power."]
 			id: "1FF1A765FA7442D7"
 			optional: true
@@ -171,9 +63,9 @@
 					type: "item"
 				}
 				{
-					count: 32
+					count: 2
 					id: "1AD233744E3834A2"
-					item: "minecraft:charcoal"
+					item: "minecraft:iron_ingot"
 					type: "item"
 				}
 				{
@@ -191,44 +83,8 @@
 				}
 			]
 			title: "Throttle"
-			x: -0.58d
-			y: -0.65d
-		}
-		{
-			dependencies: ["58732913AA37706F"]
-			description: ["Lava is free once your crucibles run by themselves."]
-			id: "5A193A7B25CB9661"
-			optional: true
-			rewards: [
-				{
-					count: 2
-					id: "5D61C943CEBAC8EB"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 4
-					id: "7A966ECB772705FE"
-					item: "minecraft:blaze_powder"
-					type: "item"
-				}
-				{
-					id: "5FC419D99DFC2236"
-					type: "xp"
-					xp: 30
-				}
-			]
-			tasks: [
-				{
-					id: "73D085C20236FAB1"
-					item: "thermal:dynamo_magmatic"
-					count: 2L
-					type: "item"
-				}
-			]
-			title: "Two Magmatic Dynamos"
-			x: -3.93d
-			y: 1.85d
+			x: -4.08d
+			y: -0.05d
 		}
 		{
 			dependencies: ["58732913AA37706F"]
@@ -243,9 +99,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 2
 					id: "72757E0F9C199A47"
-					item: "thermal:apatite"
+					item: "thermal_extra:amethyst_dust"
 					type: "item"
 				}
 				{
@@ -262,8 +118,8 @@
 				}
 			]
 			title: "Disenchantment Dynamo"
-			x: -3.93d
-			y: 3.05d
+			x: -2.18d
+			y: 0.65d
 		}
 		{
 			dependencies: ["58732913AA37706F"]
@@ -278,9 +134,8 @@
 					type: "item"
 				}
 				{
-					count: 8
 					id: "1D134F231AE60C3D"
-					item: "mysticalagriculture:inferium_essence"
+					item: "generatorgalore:diamond_generator"
 					type: "item"
 				}
 				{
@@ -297,84 +152,19 @@
 				}
 			]
 			title: "Frost Dynamo"
-			x: -2.53d
+			x: -2.18d
 			y: 1.85d
 		}
 		{
-			dependencies: ["58732913AA37706F"]
-			description: ["Feed it the gems your sieves keep finding."]
-			id: "7FAF124D7C6F5022"
-			optional: true
-			rewards: [
-				{
-					count: 2
-					id: "1F827CB88E535C5C"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 4
-					id: "51E2C0EC4DEFA459"
-					item: "botania:fertilizer"
-					type: "item"
-				}
-				{
-					id: "1E863993052A8F2E"
-					type: "xp"
-					xp: 30
-				}
+			dependencies: [
+				"58732913AA37706F"
+				"70678459954065DE"
 			]
-			tasks: [
-				{
-					id: "72DBD16B5DDDFB84"
-					item: "thermal:dynamo_lapidary"
-					count: 2L
-					type: "item"
-				}
+			description: [
+				"The next step after the diamond one. Still a single block."
+				""
+				"&7Needs the Thermal Core.&r"
 			]
-			title: "Gem Eater"
-			x: -2.53d
-			y: 3.05d
-		}
-		{
-			dependencies: ["58732913AA37706F"]
-			description: ["Hopper pots on one side, power on the other."]
-			id: "541017B19967A9BC"
-			optional: true
-			rewards: [
-				{
-					count: 2
-					id: "707DBC1E575E0DF4"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 4
-					id: "79F25AC885172064"
-					item: "minecraft:obsidian"
-					type: "item"
-				}
-				{
-					id: "74A236E882E2380F"
-					type: "xp"
-					xp: 30
-				}
-			]
-			tasks: [
-				{
-					id: "3A4154D7717A81D5"
-					item: "thermal:dynamo_gourmand"
-					count: 2L
-					type: "item"
-				}
-			]
-			title: "Leftovers"
-			x: -1.12d
-			y: 1.85d
-		}
-		{
-			dependencies: ["5FED451027338568"]
-			description: ["The next step after the diamond one. Still a single block."]
 			id: "7037A0E83B7EA9ED"
 			optional: true
 			rewards: [
@@ -385,9 +175,9 @@
 					type: "item"
 				}
 				{
-					count: 16
+					count: 3
 					id: "35EE180FF4534920"
-					item: "minecraft:redstone"
+					item: "minecraft:ender_pearl"
 					type: "item"
 				}
 				{
@@ -398,18 +188,29 @@
 			]
 			tasks: [
 				{
-					id: "702FAC3C10E798EF"
-					item: "generatorgalore:obsidian_generator"
-					type: "item"
+					id: "37AFBBBBE29378CE"
+					icon: "generatorgalore:obsidian_generator"
+					observe_type: 2
+					timer: 0L
+					title: "Look at a running Obsidian Generator"
+					to_observe: "generatorgalore:obsidian_generator[lit=true]"
+					type: "observation"
 				}
 			]
 			title: "Obsidian Generator"
-			x: -0.42d
-			y: -2.95d
+			x: -2.18d
+			y: -1.75d
 		}
 		{
-			dependencies: ["5FED451027338568"]
-			description: ["It burns the same coal, just far better."]
+			dependencies: [
+				"58732913AA37706F"
+				"1113A940869C58D5"
+			]
+			description: [
+				"It burns the same coal, just far better. It needs the Digital Core."
+				""
+				"&7Needs the Digital Core.&r"
+			]
 			id: "35711EEF01A9C92E"
 			optional: true
 			rewards: [
@@ -420,9 +221,8 @@
 					type: "item"
 				}
 				{
-					count: 8
 					id: "150B54B21CE8F77A"
-					item: "thermal:phytogro"
+					item: "generatorgalore:diamond_generator"
 					type: "item"
 				}
 				{
@@ -433,18 +233,29 @@
 			]
 			tasks: [
 				{
-					id: "1E3EEDE7F9F64085"
-					item: "generatorgalore:netherite_generator"
-					type: "item"
+					id: "1A7D7C2F5033635D"
+					icon: "generatorgalore:netherite_generator"
+					observe_type: 2
+					timer: 0L
+					title: "Look at a running Netherite Generator"
+					to_observe: "generatorgalore:netherite_generator[lit=true]"
+					type: "observation"
 				}
 			]
 			title: "Netherite Generator"
-			x: -0.42d
-			y: -1.75d
+			x: -2.18d
+			y: -0.55d
 		}
 		{
-			dependencies: ["5FED451027338568"]
-			description: ["For everyone with a villager, or a very good sieve."]
+			dependencies: [
+				"58732913AA37706F"
+				"70678459954065DE"
+			]
+			description: [
+				"For everyone with a villager, or a very good sieve."
+				""
+				"&7Needs the Thermal Core.&r"
+			]
 			id: "3FCE1B556B71FC4F"
 			optional: true
 			rewards: [
@@ -455,9 +266,8 @@
 					type: "item"
 				}
 				{
-					count: 8
 					id: "1E57D85051CDB701"
-					item: "minecraft:glowstone_dust"
+					item: "generatorgalore:obsidian_generator"
 					type: "item"
 				}
 				{
@@ -474,8 +284,8 @@
 				}
 			]
 			title: "Emerald Generator"
-			x: 0.97d
-			y: -2.95d
+			x: -0.78d
+			y: -1.75d
 		}
 		{
 			dependencies: ["7037A0E83B7EA9ED"]
@@ -490,9 +300,8 @@
 					type: "item"
 				}
 				{
-					count: 4
 					id: "70C0D538FBEDC189"
-					item: "minecraft:golden_carrot"
+					item: "generatorgalore:obsidian_generator"
 					type: "item"
 				}
 				{
@@ -503,18 +312,22 @@
 			]
 			tasks: [
 				{
-					id: "3B410BD7116E3240"
-					item: "generatorgalore:ender_generator"
-					type: "item"
+					id: "1FAEDF9F2B0A74F7"
+					icon: "generatorgalore:ender_generator"
+					observe_type: 2
+					timer: 0L
+					title: "Look at a running Ender Generator"
+					to_observe: "generatorgalore:ender_generator[lit=true]"
+					type: "observation"
 				}
 			]
 			title: "Ender Generator"
-			x: 1.47d
-			y: -1.75d
+			x: -0.28d
+			y: -0.55d
 		}
 		{
 			dependencies: ["7037A0E83B7EA9ED"]
-			description: ["It runs on enchanted books."]
+			description: ["It runs on enchanted books. Mob farms leave you with plenty of bad books. Burn them here."]
 			id: "1F9CE3D0E70E1D22"
 			optional: true
 			rewards: [
@@ -525,9 +338,9 @@
 					type: "item"
 				}
 				{
-					count: 4
+					count: 6
 					id: "351E9C4FD441215E"
-					item: "minecraft:experience_bottle"
+					item: "minecraft:amethyst_shard"
 					type: "item"
 				}
 				{
@@ -544,8 +357,8 @@
 				}
 			]
 			title: "Enchantment Generator"
-			x: 3.23d
-			y: -1.75d
+			x: 1.47d
+			y: -0.55d
 		}
 		{
 			dependencies: ["1F9CE3D0E70E1D22"]
@@ -560,9 +373,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 6
 					id: "1A6480CE946B96A0"
-					item: "thermal:sulfur"
+					item: "minecraft:amethyst_shard"
 					type: "item"
 				}
 				{
@@ -580,8 +393,8 @@
 				}
 			]
 			title: "Potion Generator"
-			x: 3.23d
-			y: -3.05d
+			x: 1.47d
+			y: -1.85d
 		}
 		{
 			dependencies: ["1F9CE3D0E70E1D22"]
@@ -598,7 +411,7 @@
 				{
 					count: 8
 					id: "59FD0F17027C71F9"
-					item: "thermal:niter"
+					item: "thermal:sulfur"
 					type: "item"
 				}
 				{
@@ -616,92 +429,11 @@
 				}
 			]
 			title: "Halitosis Generator"
-			x: 3.23d
-			y: -0.45d
+			x: 1.47d
+			y: 0.75d
 		}
 		{
-			dependencies: ["509F72C8E406A3F5"]
-			description: ["Put them on top of the hall. The roof was empty anyway."]
-			id: "35280A6687201842"
-			optional: true
-			rewards: [
-				{
-					count: 2
-					id: "3B5BE8EEDDC44B3C"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 16
-					id: "18A8BDE107F5D1A3"
-					item: "minecraft:quartz"
-					type: "item"
-				}
-				{
-					id: "51E98F96E16F9A15"
-					type: "xp"
-					xp: 30
-				}
-			]
-			tasks: [
-				{
-					id: "1F790B5A9A9AA0BD"
-					item: "powah:solar_panel_basic"
-					count: 8L
-					type: "item"
-				}
-			]
-			title: "Solar Roof"
-			x: -2.18d
-			y: -1.75d
-		}
-		{
-			dependencies: ["509F72C8E406A3F5"]
-			description: ["A power plant without a reserve is a countdown."]
-			id: "723F74246F850684"
-			optional: true
-			rewards: [
-				{
-					count: 2
-					id: "75154E62EE56FC8E"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 2
-					id: "5F7DBBA8A568F7A3"
-					item: "minecraft:ender_pearl"
-					type: "item"
-				}
-				{
-					id: "58A99026E4765A43"
-					type: "xp"
-					xp: 30
-				}
-			]
-			tasks: [
-				{
-					id: "5D412F7FFB035AAA"
-					item: "minecraft:charcoal"
-					count: 64L
-					type: "item"
-				}
-				{
-					id: "14FB85BEE4163A11"
-					item: "minecraft:coal"
-					count: 64L
-					type: "item"
-				}
-			]
-			title: "Fuel Store"
-			x: -2.18d
-			y: -0.55d
-		}
-		{
-			dependencies: [
-				"5FED451027338568"
-				"509F72C8E406A3F5"
-			]
+			dependencies: ["58732913AA37706F"]
 			description: ["This will carry you to the first reactor."]
 			id: "5B4856063CCDAF47"
 			optional: true
@@ -728,26 +460,13 @@
 			tasks: [
 				{
 					id: "195CF005E15A2596"
-					item: "thermal:dynamo_stirling"
-					count: 4L
-					type: "item"
-				}
-				{
-					id: "12718D1005079A57"
-					item: "thermal:energy_cell"
-					count: 2L
-					type: "item"
-				}
-				{
-					id: "562D27711F9D395F"
-					item: "thermal:upgrade_augment_1"
-					count: 2L
-					type: "item"
+					type: "checkmark"
+					title: "Chapter complete"
 				}
 			]
 			title: "Power to Spare"
-			x: 5.83d
-			y: 0.65d
+			x: 4.08d
+			y: 1.25d
 		}
 	]
 	subtitle: ["More flux than you think you need. You will need it."]

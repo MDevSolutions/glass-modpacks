@@ -1,0 +1,530 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "circuitry"
+	group: "7CAADF4AD9502F37"
+	icon: "kubejs:power_cell"
+	id: "1AAC66FFF7D32EEB"
+	order_index: 6
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["1211A9EF9E0F0EDF"]
+			description: ["Copper, redstone and a pinch of glowstone. It tingles."]
+			id: "100ADD3A4CD4C24B"
+			rewards: [
+				{
+					count: 3
+					id: "1087695FE07F588C"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5CBEC1449A99B693"
+					item: "kubejs:conductive_ingot"
+					type: "item"
+				}
+				{
+					id: "5312B9CB50BC0000"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "7209D67651C3E6EA"
+					item: "kubejs:conductive_blend"
+					count: 8L
+					type: "item"
+				}
+			]
+			title: "Conductive Blend"
+			x: -5.33d
+			y: 0.0d
+		}
+		{
+			dependencies: ["100ADD3A4CD4C24B"]
+			description: ["Any furnace will do. Do not lick the result."]
+			id: "3087BC0E0DB7278F"
+			rewards: [
+				{
+					count: 3
+					id: "3B3169A72AE2AD3B"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "5CC5E07A726982AF"
+					item: "minecraft:piston"
+					type: "item"
+				}
+				{
+					id: "12DA4985C8959A3E"
+					type: "xp"
+					xp: 20
+				}
+			]
+			size: 1.25d
+			tasks: [
+				{
+					id: "59DAF2C10EB7A374"
+					item: "kubejs:conductive_ingot"
+					count: 8L
+					type: "item"
+				}
+			]
+			title: "Conductive Ingots"
+			x: -3.58d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3087BC0E0DB7278F"]
+			description: [
+				"It squeezes things until they are something else."
+				""
+				"&6How it works&r"
+				"Place a chest below it, because it pushes its result downwards. Put conductive ingots in, give it power and wait. Four ingots make one plate."
+			]
+			id: "1FC315AC561A4F25"
+			rewards: [
+				{
+					count: 3
+					id: "5EBF18E41D48731B"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					id: "1B610EDE113524EE"
+					item: "kubejs:conductive_plate"
+					type: "item"
+				}
+				{
+					id: "37EF459276FE618C"
+					type: "xp"
+					xp: 20
+				}
+			]
+			size: 1.25d
+			tasks: [
+				{
+					id: "1356E7EF12532FD5"
+					icon: "exmachinis:flux_compactor"
+					observe_type: 0
+					timer: 0L
+					title: "Look at: Flux Compactor"
+					to_observe: "exmachinis:flux_compactor"
+					type: "observation"
+				}
+			]
+			title: "Flux Compactor"
+			x: -1.83d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1FC315AC561A4F25"]
+			description: ["Too hard for a hammer. The compactor does it without a sound."]
+			id: "1013CF2EC09EAB36"
+			rewards: [
+				{
+					count: 3
+					id: "3AA5CF0CF58BA607"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "1FC11D59E0A5DB93"
+					item: "minecraft:amethyst_shard"
+					type: "item"
+				}
+				{
+					id: "705A55EB7BBA98D3"
+					type: "xp"
+					xp: 20
+				}
+			]
+			size: 1.25d
+			tasks: [
+				{
+					id: "74D9F66C67CF82ED"
+					item: "kubejs:conductive_plate"
+					count: 2L
+					type: "item"
+				}
+			]
+			title: "Conductive Plates"
+			x: -0.08d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1013CF2EC09EAB36"]
+			description: ["Plates, redstone and glass. It hums when you hold it."]
+			id: "5E42A80B71B5A7DC"
+			rewards: [
+				{
+					count: 3
+					id: "101ABD153E79C11E"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "739F0A6CD39AF880"
+					item: "minecraft:copper_ingot"
+					type: "item"
+				}
+				{
+					id: "31455ACFAA4AE139"
+					type: "xp"
+					xp: 20
+				}
+			]
+			size: 1.25d
+			tasks: [
+				{
+					id: "711EADB734E77310"
+					item: "kubejs:power_cell"
+					type: "item"
+				}
+			]
+			title: "Power Cell"
+			x: 1.67d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1FC315AC561A4F25"]
+			description: ["The compactor also turns ore chunks into ore blocks. No more crafting grid."]
+			id: "34E46E6DA63F151A"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "3E476B10ECCE5994"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "37F05C0BE1EB8699"
+					item: "minecraft:iron_ingot"
+					type: "item"
+				}
+				{
+					id: "1314CCF4952CA321"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "5D217400B8E5B85E"
+					item: "minecraft:iron_ore"
+					count: 16L
+					type: "item"
+				}
+			]
+			title: "Chunks to Ore"
+			x: 0.08d
+			y: 1.2d
+		}
+		{
+			dependencies: ["1FC315AC561A4F25"]
+			description: ["A small stop between machines, so nothing jams."]
+			id: "330F17425E759288"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "1CD35688EDF29427"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "1A7148613DF444AF"
+					item: "minecraft:gold_ingot"
+					type: "item"
+				}
+				{
+					id: "721DC308E74B481B"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "1671A26780732097"
+					item: "exmachinis:item_buffer"
+					type: "item"
+				}
+			]
+			title: "Item Buffer"
+			x: 0.08d
+			y: 2.4d
+		}
+		{
+			dependencies: ["100ADD3A4CD4C24B"]
+			description: ["Four times the power of your first one."]
+			id: "553E24404C91C506"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "335F45239A7A46EE"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "3D72388C48048EAE"
+					item: "thermal:silver_ingot"
+					type: "item"
+				}
+				{
+					id: "5EDA88078BFB17C7"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "7E64D9940685E35B"
+					item: "generatorgalore:gold_generator"
+					type: "item"
+				}
+			]
+			title: "Golden Generator"
+			x: -3.43d
+			y: -2.4d
+		}
+		{
+			dependencies: ["100ADD3A4CD4C24B"]
+			description: ["It runs on food. The Kitchen chapter just became an energy source."]
+			id: "1DBF4A1B3F9BD694"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "7B5124EB71B16A8E"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "178AB497CB515B10"
+					item: "minecraft:glass"
+					type: "item"
+				}
+				{
+					id: "3CACF617DD75DAB0"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "3467DB9C2251D8B8"
+					item: "generatorgalore:culinary_generator"
+					type: "item"
+				}
+			]
+			title: "Culinary Generator"
+			x: -3.43d
+			y: -1.2d
+		}
+		{
+			dependencies: ["100ADD3A4CD4C24B"]
+			description: ["Your ore line has outgrown the iron one."]
+			id: "764E58A80E3D5DF8"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "5E46FD70C1EADDC0"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5DEE57141FC277D5"
+					item: "minecraft:paper"
+					type: "item"
+				}
+				{
+					id: "3A5397DED232B290"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "1282ACC682C3F9BE"
+					item: {
+						Count: 1b
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "ironfurnaces:silver_furnace"
+								}
+								{
+									Count: 1b
+									id: "ironfurnaces:gold_furnace"
+								}
+							]
+						}
+					}
+					title: "Any of These"
+					type: "item"
+				}
+			]
+			title: "Silver Furnace"
+			x: -2.03d
+			y: -2.4d
+		}
+		{
+			dependencies: ["100ADD3A4CD4C24B"]
+			description: ["Twice as fast, or half as hungry."]
+			id: "5651D6D26F233F6A"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "103A360BEE617148"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "7CB8978BF9DC7741"
+					item: "kubejs:conductive_plate"
+					type: "item"
+				}
+				{
+					id: "398ACCF3601BE323"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "35BCD3A959443D48"
+					item: {
+						Count: 1b
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "ironfurnaces:augment_speed"
+								}
+								{
+									Count: 1b
+									id: "ironfurnaces:augment_fuel"
+								}
+							]
+						}
+					}
+					title: "Any of These"
+					type: "item"
+				}
+			]
+			title: "Furnace Augments"
+			x: -2.03d
+			y: -1.2d
+		}
+		{
+			dependencies: [
+				"5E42A80B71B5A7DC"
+				"3C41A8F7FD5DCCD2"
+				"15612BDD33383722"
+			]
+			description: ["The core needs four things from magic or from the farm: Source Gem Blocks (First Spells) or hot meals (Kitchen). Either is fine, and you only need one of the two paths to finish this quest."]
+			id: "31A7E053AB2811E3"
+			min_required_dependencies: 2
+			rewards: [
+				{
+					count: 3
+					id: "73D12B94E5A5CA91"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					id: "5B49E3E2FF7D7714"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "diamond"
+			size: 1.5d
+			tasks: [
+				{
+					id: "549185FDB29CF470"
+					type: "checkmark"
+					title: "Ready"
+				}
+			]
+			title: "Pick a Path"
+			x: 3.58d
+			y: 0.0d
+		}
+		{
+			dependencies: ["31A7E053AB2811E3"]
+			description: [
+				"The first key. Your line gives you plenty of ore now, but only one ingot from each. Real machines will change that."
+				""
+				"&6How it works&r"
+				"Keep it safe, but do not be afraid to use it. A core stays in the grid when you craft with it, so one is enough for the whole game."
+				"It opens flux sieves, all Thermal machines, the infusion altar, mana pools, routers and laser nodes."
+				""
+				"&6Machine Frames and the Infusion Altar need this core.&r"
+				"It stays in the grid when you craft with it. One is enough."
+				""
+				"&7Opens: Sky Architect, First Spark, First Harvest, Flowers of Power&r"
+			]
+			id: "16E07E9C979FEB5B"
+			rewards: [
+				{
+					count: 10
+					id: "162BA703E91D1EEA"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					id: "191AB48C948E0585"
+					item: "sophisticatedbackpacks:iron_backpack"
+					type: "item"
+				}
+				{
+					id: "1AB41B6813D40185"
+					table_id: 3967165335198831980L
+					type: "choice"
+				}
+				{
+					id: "3FFC4FD9F6224C18"
+					type: "xp"
+					xp: 80
+				}
+			]
+			shape: "gear"
+			size: 2.25d
+			tasks: [
+				{
+					id: "1E14C42472DE02EE"
+					item: "kubejs:mechanical_core"
+					type: "item"
+				}
+			]
+			title: "Electric Core"
+			x: 5.33d
+			y: 0.0d
+		}
+	]
+	subtitle: ["A new metal and the first key."]
+	title: "★ Circuitry"
+}

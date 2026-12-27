@@ -9,8 +9,8 @@
 			item: "minecraft:diamond"
 		}
 		{
-			count: 4
-			item: "powah:steel_energized"
+			count: 8
+			item: "kubejs:conductive_ingot"
 		}
 		{
 			item: "minecraft:golden_apple"
@@ -28,7 +28,7 @@
 		}
 		{
 			count: 2
-			item: "powah:capacitor_basic"
+			item: "minecraft:redstone_block"
 		}
 	]
 	title: "Act II Supplies"
