@@ -742,7 +742,7 @@
 		}
 		{
 			dependencies: ["364605094AD66FFF"]
-			description: ["Slime Create belts, or grow them."]
+			description: ["Sticky pistons for the next act, or a very bouncy floor."]
 			id: "71F0871C97C3131D"
 			optional: true
 			rewards: [

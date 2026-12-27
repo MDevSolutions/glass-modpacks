@@ -9,8 +9,8 @@
 			item: "minecraft:diamond"
 		}
 		{
-			count: 8
-			item: "create:brass_ingot"
+			count: 4
+			item: "powah:steel_energized"
 		}
 		{
 			item: "minecraft:golden_apple"
@@ -27,8 +27,8 @@
 			item: "minecraft:experience_bottle"
 		}
 		{
-			count: 32
-			item: "create:andesite_alloy"
+			count: 2
+			item: "powah:capacitor_basic"
 		}
 	]
 	title: "Act II Supplies"

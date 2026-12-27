@@ -374,7 +374,7 @@
 		}
 		{
 			dependencies: ["5D9E75E53F6EAB3D"]
-			description: ["From the pyrolyzer or the coke oven. Weak fuel, great wood preservative."]
+			description: ["Straight from the pyrolyzer. Weak fuel, great wood preservative."]
 			id: "3363C65075D224A2"
 			optional: true
 			rewards: [

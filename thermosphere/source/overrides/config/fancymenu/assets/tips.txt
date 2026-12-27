@@ -5,9 +5,9 @@ Infest a tree with one silk worm and wait until every leaf turns white.
 Nine sieves in a square all work with a single click.
 A bigger mesh finds better things in the same gravel.
 Put lava under a crucible and stone melts much faster.
-Create machines tell you what is wrong when you wear goggles.
-Too much stress stops everything. A stressometer sees it coming.
-Bulk washing gravel and crushed ore pays off all game long.
+Three gold upgrades make a flux sieve work on eight blocks at once.
+A sieve with a full output stops working. Give it a pipe.
+Charge a battery before you start the Energizing Orb.
 Each core needs one path of your choice: magic or the farm.
 Hopper botany pots harvest themselves.
 Put a sapling in a botany pot and give your axe a holiday.

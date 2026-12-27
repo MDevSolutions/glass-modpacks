@@ -200,9 +200,9 @@
 					type: "item"
 				}
 				{
-					count: 16
+					count: 8
 					id: "3F7ED76DD6B45669"
-					item: "create:shaft"
+					item: "minecraft:iron_bars"
 					type: "item"
 				}
 				{
@@ -504,7 +504,7 @@
 				{
 					count: 8
 					id: "1CEA539E065B4F4C"
-					item: "create:andesite_alloy"
+					item: "powah:dielectric_paste"
 					type: "item"
 				}
 				{
@@ -787,9 +787,9 @@
 					type: "item"
 				}
 				{
-					count: 16
+					count: 8
 					id: "75D45CFDA02B0D4B"
-					item: "create:shaft"
+					item: "minecraft:iron_bars"
 					type: "item"
 				}
 				{
@@ -1093,7 +1093,7 @@
 				{
 					count: 8
 					id: "13359BC8EE3CF5FB"
-					item: "create:andesite_alloy"
+					item: "powah:dielectric_paste"
 					type: "item"
 				}
 				{

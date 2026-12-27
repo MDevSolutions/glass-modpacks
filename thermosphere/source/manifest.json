@@ -12,7 +12,7 @@
   "manifestType": "minecraftModpack",
   "manifestVersion": 1,
   "name": "Thermosphere",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "author": "Digitalio",
   "files": [
     {
@@ -146,11 +146,6 @@
       "required": true
     },
     {
-      "projectID": 575698,
-      "fileID": 6265696,
-      "required": true
-    },
-    {
       "projectID": 561470,
       "fileID": 7696902,
       "required": true
@@ -281,11 +276,6 @@
       "required": true
     },
     {
-      "projectID": 549381,
-      "fileID": 6603441,
-      "required": true
-    },
-    {
       "projectID": 383129,
       "fileID": 6811804,
       "required": true
@@ -318,81 +308,6 @@
     {
       "projectID": 577850,
       "fileID": 5429170,
-      "required": true
-    },
-    {
-      "projectID": 328085,
-      "fileID": 7178761,
-      "required": true
-    },
-    {
-      "projectID": 439890,
-      "fileID": 7208610,
-      "required": true
-    },
-    {
-      "projectID": 655608,
-      "fileID": 6583733,
-      "required": true
-    },
-    {
-      "projectID": 661938,
-      "fileID": 6657399,
-      "required": true
-    },
-    {
-      "projectID": 659674,
-      "fileID": 7070808,
-      "required": true
-    },
-    {
-      "projectID": 1256341,
-      "fileID": 8044768,
-      "required": true
-    },
-    {
-      "projectID": 820977,
-      "fileID": 6987710,
-      "required": true
-    },
-    {
-      "projectID": 947914,
-      "fileID": 9869508,
-      "required": true
-    },
-    {
-      "projectID": 968398,
-      "fileID": 8822431,
-      "required": true
-    },
-    {
-      "projectID": 869316,
-      "fileID": 7932785,
-      "required": true
-    },
-    {
-      "projectID": 688768,
-      "fileID": 6652836,
-      "required": true
-    },
-    {
-      "projectID": 840734,
-      "fileID": 8813194,
-      "required": true
-    },
-    {
-      "projectID": 1206040,
-      "fileID": 8569733,
-      "required": true
-    },
-    {
-      "projectID": 936020,
-      "fileID": 6549987,
-      "required": true
-    },
-    {
-      "projectID": 688231,
-      "fileID": 10082478,
       "required": true
     },
     {
@@ -621,11 +536,6 @@
       "required": true
     },
     {
-      "projectID": 231951,
-      "fileID": 6206989,
-      "required": true
-    },
-    {
       "projectID": 266515,
       "fileID": 7949862,
       "required": true
@@ -693,11 +603,6 @@
     {
       "projectID": 238086,
       "fileID": 5853326,
-      "required": true
-    },
-    {
-      "projectID": 429371,
-      "fileID": 6265498,
       "required": true
     },
     {
@@ -966,11 +871,6 @@
       "required": true
     },
     {
-      "projectID": 888624,
-      "fileID": 8302800,
-      "required": true
-    },
-    {
       "projectID": 70631,
       "fileID": 5372745,
       "required": true
@@ -1041,11 +941,6 @@
       "required": true
     },
     {
-      "projectID": 1238567,
-      "fileID": 9151525,
-      "required": true
-    },
-    {
       "projectID": 618298,
       "fileID": 10610676,
       "required": true
@@ -1053,11 +948,6 @@
     {
       "projectID": 619320,
       "fileID": 10610786,
-      "required": true
-    },
-    {
-      "projectID": 1226755,
-      "fileID": 10610882,
       "required": true
     },
     {

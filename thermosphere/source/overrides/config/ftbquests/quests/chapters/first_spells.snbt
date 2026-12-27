@@ -46,7 +46,7 @@
 				}
 			]
 			title: "Worn Notebook"
-			x: -8.9d
+			x: -8.28d
 			y: -2.1d
 		}
 		{
@@ -89,7 +89,7 @@
 				}
 			]
 			title: "Strange Saplings"
-			x: -7.15d
+			x: -6.53d
 			y: -2.1d
 		}
 		{
@@ -125,7 +125,7 @@
 				}
 			]
 			title: "Source Gem"
-			x: -5.4d
+			x: -4.78d
 			y: -2.1d
 		}
 		{
@@ -160,12 +160,12 @@
 				}
 			]
 			title: "Imbuement Chamber"
-			x: -3.65d
+			x: -3.03d
 			y: -2.1d
 		}
 		{
 			dependencies: ["5AA05EDA6984E2A8"]
-			description: ["This is one of the two things the Mechanical Core will accept."]
+			description: ["This is one of the two things the Electric Core will accept."]
 			id: "3C41A8F7FD5DCCD2"
 			optional: true
 			rewards: [
@@ -195,7 +195,7 @@
 				}
 			]
 			title: "Source Gem Block"
-			x: -1.9d
+			x: -1.28d
 			y: -2.1d
 		}
 		{
@@ -230,7 +230,7 @@
 				}
 			]
 			title: "Source Jar"
-			x: -1.75d
+			x: -1.12d
 			y: -0.9d
 		}
 		{
@@ -246,9 +246,9 @@
 					type: "item"
 				}
 				{
-					count: 16
+					count: 8
 					id: "74269DC8F512A879"
-					item: "create:shaft"
+					item: "minecraft:iron_bars"
 					type: "item"
 				}
 				{
@@ -265,7 +265,7 @@
 				}
 			]
 			title: "Growing Source"
-			x: 0.0d
+			x: 0.62d
 			y: -0.9d
 		}
 		{
@@ -301,7 +301,7 @@
 				}
 			]
 			title: "Fire Source"
-			x: 0.0d
+			x: 0.62d
 			y: -2.2d
 		}
 		{
@@ -337,7 +337,7 @@
 				}
 			]
 			title: "Potion Source"
-			x: 0.0d
+			x: 0.62d
 			y: 0.4d
 		}
 		{
@@ -373,7 +373,7 @@
 				}
 			]
 			title: "Mushroom Source"
-			x: 1.25d
+			x: 1.88d
 			y: -2.2d
 		}
 		{
@@ -409,7 +409,7 @@
 				}
 			]
 			title: "Life and Death"
-			x: 1.25d
+			x: 1.88d
 			y: 0.4d
 		}
 		{
@@ -445,7 +445,7 @@
 				}
 			]
 			title: "Relay"
-			x: 3.0d
+			x: 3.62d
 			y: -0.9d
 		}
 		{
@@ -480,7 +480,7 @@
 				}
 			]
 			title: "Dominion Wand"
-			x: 4.75d
+			x: 5.38d
 			y: -0.9d
 		}
 		{
@@ -515,7 +515,7 @@
 				}
 			]
 			title: "Novice Spell Book"
-			x: -3.5d
+			x: -2.88d
 			y: -5.1d
 		}
 		{
@@ -533,7 +533,7 @@
 				{
 					count: 8
 					id: "192EE77BA9564B76"
-					item: "create:andesite_alloy"
+					item: "powah:dielectric_paste"
 					type: "item"
 				}
 				{
@@ -550,7 +550,7 @@
 				}
 			]
 			title: "Scribe's Table"
-			x: -1.75d
+			x: -1.12d
 			y: -5.1d
 		}
 		{
@@ -585,7 +585,7 @@
 				}
 			]
 			title: "Break"
-			x: 0.0d
+			x: 0.62d
 			y: -5.1d
 		}
 		{
@@ -621,7 +621,7 @@
 				}
 			]
 			title: "Harm"
-			x: 0.0d
+			x: 0.62d
 			y: -6.4d
 		}
 		{
@@ -657,7 +657,7 @@
 				}
 			]
 			title: "Projectile"
-			x: 0.0d
+			x: 0.62d
 			y: -3.8d
 		}
 		{
@@ -693,7 +693,7 @@
 				}
 			]
 			title: "Conjure Water"
-			x: 1.25d
+			x: 1.88d
 			y: -6.4d
 		}
 		{
@@ -734,7 +734,7 @@
 				}
 			]
 			title: "Leap and Slowfall"
-			x: 1.25d
+			x: 1.88d
 			y: -3.8d
 		}
 		{
@@ -770,7 +770,7 @@
 				}
 			]
 			title: "Harvest"
-			x: 2.5d
+			x: 3.12d
 			y: -6.4d
 		}
 		{
@@ -811,7 +811,7 @@
 				}
 			]
 			title: "Amplify and AoE"
-			x: 2.5d
+			x: 3.12d
 			y: -3.8d
 		}
 		{
@@ -827,9 +827,9 @@
 					type: "item"
 				}
 				{
-					count: 16
+					count: 8
 					id: "32791B64F53FDD49"
-					item: "create:shaft"
+					item: "minecraft:iron_bars"
 					type: "item"
 				}
 				{
@@ -847,7 +847,7 @@
 				}
 			]
 			title: "Magelight"
-			x: 3.75d
+			x: 4.38d
 			y: -6.4d
 		}
 		{
@@ -882,7 +882,7 @@
 				}
 			]
 			title: "Ritual Brazier"
-			x: -5.25d
+			x: -4.62d
 			y: 0.3d
 		}
 		{
@@ -918,7 +918,7 @@
 				}
 			]
 			title: "Sunrise"
-			x: -5.25d
+			x: -4.62d
 			y: -1.0d
 		}
 		{
@@ -954,7 +954,7 @@
 				}
 			]
 			title: "Overgrowth"
-			x: -5.25d
+			x: -4.62d
 			y: 1.6d
 		}
 		{
@@ -990,7 +990,7 @@
 				}
 			]
 			title: "Call the Animals"
-			x: -4.0d
+			x: -3.38d
 			y: -1.0d
 		}
 		{
@@ -1025,7 +1025,7 @@
 				}
 			]
 			title: "Island in a Bottle"
-			x: -2.25d
+			x: -1.62d
 			y: 0.3d
 		}
 		{
@@ -1061,7 +1061,7 @@
 				}
 			]
 			title: "Arcane Pedestals"
-			x: 0.15d
+			x: 0.78d
 			y: 2.7d
 		}
 		{
@@ -1101,7 +1101,7 @@
 				}
 			]
 			title: "Enchanting Apparatus"
-			x: 1.9d
+			x: 2.53d
 			y: 2.7d
 		}
 		{
@@ -1119,7 +1119,7 @@
 				{
 					count: 8
 					id: "3611E9DFFBC58271"
-					item: "create:andesite_alloy"
+					item: "powah:dielectric_paste"
 					type: "item"
 				}
 				{
@@ -1137,7 +1137,7 @@
 				}
 			]
 			title: "Mana Regeneration"
-			x: 1.9d
+			x: 2.53d
 			y: 1.4d
 		}
 		{
@@ -1173,7 +1173,7 @@
 				}
 			]
 			title: "Mana Boost"
-			x: 1.9d
+			x: 2.53d
 			y: 4.0d
 		}
 		{
@@ -1210,7 +1210,7 @@
 				}
 			]
 			title: "Magebloom"
-			x: 3.15d
+			x: 3.78d
 			y: 1.4d
 		}
 		{
@@ -1265,7 +1265,7 @@
 				}
 			]
 			title: "Robes"
-			x: 4.9d
+			x: 5.53d
 			y: 2.7d
 		}
 		{
@@ -1300,7 +1300,7 @@
 				}
 			]
 			title: "Starbuncle"
-			x: 3.8d
+			x: 4.42d
 			y: 5.1d
 		}
 		{
@@ -1336,7 +1336,7 @@
 				}
 			]
 			title: "Whirlisprig"
-			x: 3.8d
+			x: 4.42d
 			y: 3.8d
 		}
 		{
@@ -1372,7 +1372,7 @@
 				}
 			]
 			title: "Drygmy"
-			x: 3.8d
+			x: 4.42d
 			y: 6.4d
 		}
 		{
@@ -1408,7 +1408,7 @@
 				}
 			]
 			title: "Wixie"
-			x: 5.05d
+			x: 5.67d
 			y: 3.8d
 		}
 		{
@@ -1424,9 +1424,9 @@
 					type: "item"
 				}
 				{
-					count: 16
+					count: 8
 					id: "587EB39EAE9BEBD9"
-					item: "create:shaft"
+					item: "minecraft:iron_bars"
 					type: "item"
 				}
 				{
@@ -1445,44 +1445,8 @@
 				}
 			]
 			title: "Warp Scroll"
-			x: 5.05d
+			x: 5.67d
 			y: 6.4d
-		}
-		{
-			dependencies: ["5311D4417406C2FD"]
-			description: ["Ars Creo. A happy little motor for your Create machines."]
-			id: "30FFC57C9EFF5E2F"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "518636EB4D550A61"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 8
-					id: "144A591DA0044BCB"
-					item: "minecraft:paper"
-					type: "item"
-				}
-				{
-					id: "791CCDB7D02A352C"
-					type: "xp"
-					xp: 10
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "3098E2A8C9DA26C2"
-					item: "ars_creo:starbuncle_wheel"
-					type: "item"
-				}
-			]
-			title: "Starbuncle Wheel"
-			x: 6.3d
-			y: 3.8d
 		}
 		{
 			dependencies: [
@@ -1526,7 +1490,7 @@
 				}
 			]
 			title: "Apprentice"
-			x: 8.9d
+			x: 8.28d
 			y: -1.2d
 		}
 	]

@@ -11,7 +11,7 @@
 		{
 			dependencies: [
 				"17B6708D603F72B1"
-				"52FE1DA168B4741D"
+				"7B48CC0292FBD261"
 			]
 			description: ["Three copper, one tin. The smelter is happy with dust as well."]
 			id: "38E3F48752EF680D"
@@ -834,7 +834,7 @@
 		}
 		{
 			dependencies: ["38E3F48752EF680D"]
-			description: ["Your blast furnace pays off."]
+			description: ["Your smelter line pays off."]
 			id: "1E9925A77F210B37"
 			rewards: [
 				{

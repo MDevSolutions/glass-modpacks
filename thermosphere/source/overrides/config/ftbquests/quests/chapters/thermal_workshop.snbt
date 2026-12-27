@@ -1439,7 +1439,7 @@
 			description: [
 				"The rest of the frames are optional, but none of them are useless."
 				""
-				"&7Opens: Alloys \\& Augments, Sap, Rubber \\& Fuel, Through the Portal&r"
+				"&7Opens: Steelworks, Alloys \\& Augments, Sap, Rubber \\& Fuel, Through the Portal&r"
 			]
 			id: "17B6708D603F72B1"
 			rewards: [

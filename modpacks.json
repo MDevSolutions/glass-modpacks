@@ -11,6 +11,16 @@
       "url": "https://github.com/MDevSolutions/glass-modpacks/tree/HEAD/thermosphere",
       "versions": [
         {
+          "version": "1.2.0",
+          "date": "2026-12-27",
+          "minecraft": "1.20.1",
+          "loader": "forge",
+          "file": "thermosphere/releases/Thermosphere-1.2.0.zip",
+          "size": 4625701,
+          "sha1": "5c49c43f466fd721d1c16f694e309bc777a0fe03",
+          "changelog": "Create, Immersive Engineering and all their add-ons are gone. The start of the game is electric now: generators, mechanical sieves and energized steel, with six new quest chapters. Install it as a new instance and start a new world."
+        },
+        {
           "version": "1.1.0",
           "date": "2026-12-27",
           "minecraft": "1.20.1",

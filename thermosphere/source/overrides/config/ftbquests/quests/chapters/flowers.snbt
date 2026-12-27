@@ -9,7 +9,7 @@
 	quest_links: [ ]
 	quests: [
 		{
-			dependencies: ["32C7D36DFFE0FBD5"]
+			dependencies: ["5D69C3A51C4241D3"]
 			description: [
 				"A book and any sapling. It is the best manual in the whole game."
 				""
@@ -119,51 +119,7 @@
 							items: [
 								{
 									Count: 1b
-									id: "botania:white_mystical_flower"
-								}
-								{
-									Count: 1b
-									id: "botania:light_gray_mystical_flower"
-								}
-								{
-									Count: 1b
-									id: "botania:gray_mystical_flower"
-								}
-								{
-									Count: 1b
 									id: "botania:black_mystical_flower"
-								}
-								{
-									Count: 1b
-									id: "botania:brown_mystical_flower"
-								}
-								{
-									Count: 1b
-									id: "botania:red_mystical_flower"
-								}
-								{
-									Count: 1b
-									id: "botania:orange_mystical_flower"
-								}
-								{
-									Count: 1b
-									id: "botania:yellow_mystical_flower"
-								}
-								{
-									Count: 1b
-									id: "botania:lime_mystical_flower"
-								}
-								{
-									Count: 1b
-									id: "botania:green_mystical_flower"
-								}
-								{
-									Count: 1b
-									id: "botania:cyan_mystical_flower"
-								}
-								{
-									Count: 1b
-									id: "botania:light_blue_mystical_flower"
 								}
 								{
 									Count: 1b
@@ -171,7 +127,31 @@
 								}
 								{
 									Count: 1b
-									id: "botania:purple_mystical_flower"
+									id: "botania:brown_mystical_flower"
+								}
+								{
+									Count: 1b
+									id: "botania:cyan_mystical_flower"
+								}
+								{
+									Count: 1b
+									id: "botania:gray_mystical_flower"
+								}
+								{
+									Count: 1b
+									id: "botania:green_mystical_flower"
+								}
+								{
+									Count: 1b
+									id: "botania:light_blue_mystical_flower"
+								}
+								{
+									Count: 1b
+									id: "botania:light_gray_mystical_flower"
+								}
+								{
+									Count: 1b
+									id: "botania:lime_mystical_flower"
 								}
 								{
 									Count: 1b
@@ -179,7 +159,27 @@
 								}
 								{
 									Count: 1b
+									id: "botania:orange_mystical_flower"
+								}
+								{
+									Count: 1b
 									id: "botania:pink_mystical_flower"
+								}
+								{
+									Count: 1b
+									id: "botania:purple_mystical_flower"
+								}
+								{
+									Count: 1b
+									id: "botania:red_mystical_flower"
+								}
+								{
+									Count: 1b
+									id: "botania:white_mystical_flower"
+								}
+								{
+									Count: 1b
+									id: "botania:yellow_mystical_flower"
 								}
 							]
 						}
@@ -270,27 +270,11 @@
 							items: [
 								{
 									Count: 1b
+									id: "botania:apothecary_deepslate"
+								}
+								{
+									Count: 1b
 									id: "botania:apothecary_default"
-								}
-								{
-									Count: 1b
-									id: "botania:apothecary_forest"
-								}
-								{
-									Count: 1b
-									id: "botania:apothecary_plains"
-								}
-								{
-									Count: 1b
-									id: "botania:apothecary_mountain"
-								}
-								{
-									Count: 1b
-									id: "botania:apothecary_fungal"
-								}
-								{
-									Count: 1b
-									id: "botania:apothecary_swamp"
 								}
 								{
 									Count: 1b
@@ -298,7 +282,15 @@
 								}
 								{
 									Count: 1b
-									id: "botania:apothecary_taiga"
+									id: "botania:apothecary_forest"
+								}
+								{
+									Count: 1b
+									id: "botania:apothecary_fungal"
+								}
+								{
+									Count: 1b
+									id: "botania:apothecary_livingrock"
 								}
 								{
 									Count: 1b
@@ -310,11 +302,19 @@
 								}
 								{
 									Count: 1b
-									id: "botania:apothecary_livingrock"
+									id: "botania:apothecary_mountain"
 								}
 								{
 									Count: 1b
-									id: "botania:apothecary_deepslate"
+									id: "botania:apothecary_plains"
+								}
+								{
+									Count: 1b
+									id: "botania:apothecary_swamp"
+								}
+								{
+									Count: 1b
+									id: "botania:apothecary_taiga"
 								}
 							]
 						}

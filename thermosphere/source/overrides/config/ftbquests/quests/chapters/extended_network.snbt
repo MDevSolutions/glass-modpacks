@@ -1330,42 +1330,6 @@
 			y: -6.65d
 		}
 		{
-			dependencies: ["156AD734473F3EC6"]
-			description: ["Create packages, straight from the ME network."]
-			id: "70ED8F7E9AA8D9E8"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "3086FF4EDC27A987"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 4
-					id: "19DAF86F6228CBC1"
-					item: "minecraft:emerald"
-					type: "item"
-				}
-				{
-					id: "3F2D19EBF897250F"
-					type: "xp"
-					xp: 25
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "5A6DEF3351570650"
-					item: "createstockbridge:ae_bridge"
-					type: "item"
-				}
-			]
-			title: "Stock Bridge"
-			x: -4.65d
-			y: 0.55d
-		}
-		{
 			dependencies: ["786684C6C838EB75"]
 			description: ["Neo ECO AE builds very large, very cold computers."]
 			id: "34C49AD07CC205CE"
@@ -1380,7 +1344,7 @@
 				{
 					count: 4
 					id: "7B6386D8CF0184C6"
-					item: "minecraft:redstone_block"
+					item: "minecraft:emerald"
 					type: "item"
 				}
 				{
@@ -1414,8 +1378,9 @@
 					type: "item"
 				}
 				{
+					count: 4
 					id: "75D6CB948A304A55"
-					item: "minecraft:ghast_tear"
+					item: "minecraft:redstone_block"
 					type: "item"
 				}
 				{
@@ -1449,9 +1414,8 @@
 					type: "item"
 				}
 				{
-					count: 16
 					id: "19B7318F72F8DC73"
-					item: "minecraft:obsidian"
+					item: "minecraft:ghast_tear"
 					type: "item"
 				}
 				{
@@ -1484,9 +1448,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 16
 					id: "5CE470C289E35C29"
-					item: "minecraft:experience_bottle"
+					item: "minecraft:obsidian"
 					type: "item"
 				}
 				{

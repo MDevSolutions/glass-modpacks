@@ -1,0 +1,1231 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "first_current"
+	group: "7CAADF4AD9502F37"
+	icon: "generatorgalore:copper_generator"
+	id: "1DD4A50EA16C98BD"
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"1B274BFF71B65137"
+				"1617D86743F97753"
+			]
+			description: ["Sifted dust is full of redstone. From here on everything you build runs on it."]
+			id: "3D283F784D34388A"
+			rewards: [
+				{
+					count: 3
+					id: "50F93D6A22DEAF3A"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "7ABB602A2CBD4D16"
+					item: "minecraft:bone_meal"
+					type: "item"
+				}
+				{
+					id: "5EA1B0783F2CF4F0"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "13EF953F87BE039E"
+					item: "minecraft:redstone"
+					count: 32L
+					type: "item"
+				}
+			]
+			title: "The Good Dust"
+			x: -8.97d
+			y: -0.55d
+		}
+		{
+			dependencies: ["3D283F784D34388A"]
+			description: ["Nine dust in one block. Generators have one at their core."]
+			id: "1CE69E836D18FAB8"
+			rewards: [
+				{
+					count: 3
+					id: "7F38A651B1204794"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "7DCB22219718F402"
+					item: "minecraft:iron_bars"
+					type: "item"
+				}
+				{
+					id: "549D5E63003397E6"
+					type: "xp"
+					xp: 20
+				}
+			]
+			size: 1.25d
+			tasks: [
+				{
+					id: "709812C56C69E2D3"
+					item: "minecraft:redstone_block"
+					count: 2L
+					type: "item"
+				}
+			]
+			title: "Pack It Tight"
+			x: -7.22d
+			y: -0.55d
+		}
+		{
+			dependencies: ["1CE69E836D18FAB8"]
+			description: ["Copper around a furnace. Put coal in and flux comes out. This is the moment the island wakes up."]
+			id: "74CBB5BC455BDF9F"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "165F8D2DE9EE5A60"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "1B3754C0C8CCCD05"
+					item: "minecraft:paper"
+					type: "item"
+				}
+				{
+					id: "3B8ADB976F8DCCFB"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "192A6DC0A49BC1A8"
+					item: "generatorgalore:copper_generator"
+					type: "item"
+				}
+			]
+			title: "First Generator"
+			x: -5.47d
+			y: -0.55d
+		}
+		{
+			dependencies: ["74CBB5BC455BDF9F"]
+			description: ["Smelt logs into charcoal and your trees pay the power bill."]
+			id: "1E66871D3F8FE7DD"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "330F626D54637AFD"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "7B884F5C7D5AD4B1"
+					item: "minecraft:leather"
+					type: "item"
+				}
+				{
+					id: "5869BDCC95F1A3C8"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "1F38EC61D268DBB1"
+					item: {
+						Count: 1b
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "minecraft:charcoal"
+								}
+								{
+									Count: 1b
+									id: "minecraft:coal"
+								}
+							]
+						}
+					}
+					title: "Any of These"
+					count: 32L
+					type: "item"
+				}
+			]
+			title: "Something to Burn"
+			x: -3.72d
+			y: -0.55d
+		}
+		{
+			dependencies: ["1E66871D3F8FE7DD"]
+			description: ["Upgrade the copper one in place. More power, same footprint."]
+			id: "75EB7588FA3E3426"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "5AD4538BC2482C13"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "3362619FC565F7BE"
+					item: "minecraft:charcoal"
+					type: "item"
+				}
+				{
+					id: "3453E797C1FD24A9"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "36910BB305B771F3"
+					item: "generatorgalore:iron_generator"
+					type: "item"
+				}
+			]
+			title: "Iron Generator"
+			x: -1.97d
+			y: -0.55d
+		}
+		{
+			dependencies: ["75EB7588FA3E3426"]
+			description: ["Generators next to one cable add up."]
+			id: "7A05971736A8EECE"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "5BB34B5B6C75B7C5"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "7115C272B4C58421"
+					item: "minecraft:slime_ball"
+					type: "item"
+				}
+				{
+					id: "317FABDDE553B84A"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "31C3D00730787C91"
+					item: {
+						Count: 1b
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "generatorgalore:copper_generator"
+								}
+								{
+									Count: 1b
+									id: "generatorgalore:iron_generator"
+								}
+							]
+						}
+					}
+					title: "Any of These"
+					count: 3L
+					type: "item"
+				}
+			]
+			title: "More Generators"
+			x: -1.97d
+			y: -1.85d
+		}
+		{
+			dependencies: ["75EB7588FA3E3426"]
+			description: ["Build it when you have gold to spare. The sieves of the next chapter will find it for you."]
+			id: "5561472F7124B96B"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "7E2379B05188FCE7"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 32
+					id: "100F23632D5F467D"
+					item: "minecraft:oak_planks"
+					type: "item"
+				}
+				{
+					id: "30B83A662DB42970"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "5E3742F2673FABDE"
+					item: "generatorgalore:gold_generator"
+					type: "item"
+				}
+			]
+			title: "Golden Generator"
+			x: -0.22d
+			y: -0.55d
+		}
+		{
+			dependencies: ["1CE69E836D18FAB8"]
+			description: ["Clay, coal and lava. Black, sticky and it keeps the current where it belongs. You get a lot from one batch."]
+			id: "7ACD711DD8360113"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "10C8C53E0A55B57D"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "3EAFFFFAA575F1A2"
+					item: "minecraft:lapis_lazuli"
+					type: "item"
+				}
+				{
+					id: "5C80EAADEA78F9C7"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "3E86515A70FC0228"
+					item: "powah:dielectric_paste"
+					count: 16L
+					type: "item"
+				}
+			]
+			title: "Dielectric Paste"
+			x: -5.32d
+			y: 0.65d
+		}
+		{
+			dependencies: ["1CE69E836D18FAB8"]
+			description: ["Paste pressed between iron bars."]
+			id: "1FBC195538D6D19E"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "7CBD89198B8CC615"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "33046D26C7C1F837"
+					item: "minecraft:amethyst_shard"
+					type: "item"
+				}
+				{
+					id: "541B3EEFAEEC5155"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "598423A04B80F109"
+					item: "powah:dielectric_rod"
+					count: 4L
+					type: "item"
+				}
+			]
+			title: "Dielectric Rods"
+			x: -5.32d
+			y: 1.85d
+		}
+		{
+			dependencies: ["1CE69E836D18FAB8"]
+			description: ["The body of every Powah machine."]
+			id: "77545C7074F7F8B9"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "319DE81336E0344A"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "5BF502D1499CBF99"
+					item: "powah:dielectric_paste"
+					type: "item"
+				}
+				{
+					id: "564BDD91D9B14571"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "79282F429BDC36EB"
+					item: "powah:dielectric_casing"
+					count: 2L
+					type: "item"
+				}
+			]
+			title: "Dielectric Casing"
+			x: -3.92d
+			y: 0.65d
+		}
+		{
+			dependencies: ["1CE69E836D18FAB8"]
+			description: ["It holds a charge and gives it back. You will make dozens of these."]
+			id: "71C28A00F935D312"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "13AA67D8CC0093AB"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 18
+					id: "3A2E80024E34B81C"
+					item: "minecraft:iron_nugget"
+					type: "item"
+				}
+				{
+					id: "5F125703E2BDE809"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "3CA4A20FB263E9A2"
+					item: "powah:capacitor_basic"
+					count: 2L
+					type: "item"
+				}
+			]
+			title: "Basic Capacitor"
+			x: -3.92d
+			y: 1.85d
+		}
+		{
+			dependencies: ["1CE69E836D18FAB8"]
+			description: ["Split one basic capacitor into small ones."]
+			id: "346566716E9E2DC4"
+			rewards: [
+				{
+					count: 3
+					id: "1BA4867DD45A2A68"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "5908BACF4A75538E"
+					item: "minecraft:redstone"
+					type: "item"
+				}
+				{
+					id: "18E9635A3F0E0026"
+					type: "xp"
+					xp: 20
+				}
+			]
+			size: 1.25d
+			tasks: [
+				{
+					id: "7F670287801941E3"
+					item: "powah:capacitor_basic_tiny"
+					count: 3L
+					type: "item"
+				}
+			]
+			title: "Tiny Capacitors"
+			x: -2.52d
+			y: 0.65d
+		}
+		{
+			dependencies: ["1CE69E836D18FAB8"]
+			description: ["Every Powah block, with pictures."]
+			id: "15D7E348DA8D01C1"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "355458D63CAAEBCF"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "17F6815956552175"
+					item: "minecraft:dried_kelp"
+					type: "item"
+				}
+				{
+					id: "56B2E48A5057BD06"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "57DCBB72039DE880"
+					item: "powah:book"
+					type: "item"
+				}
+			]
+			title: "Read the Manual"
+			x: -2.52d
+			y: 1.85d
+		}
+		{
+			dependencies: ["1CE69E836D18FAB8"]
+			description: ["Switches the sides of a block between input and output."]
+			id: "1A7F524A76FE35EF"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "74EC393F2CF47E4C"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "1613C0EA9DAC38E5"
+					item: "minecraft:cooked_beef"
+					type: "item"
+				}
+				{
+					id: "190300FF54938AB8"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "18D139894FDBD685"
+					item: "powah:wrench"
+					type: "item"
+				}
+			]
+			title: "Wrench"
+			x: -1.12d
+			y: 0.65d
+		}
+		{
+			dependencies: ["346566716E9E2DC4"]
+			description: ["Place them side by side and the power finds its way."]
+			id: "14D73FBA3B8AE2F1"
+			rewards: [
+				{
+					count: 3
+					id: "36CDF1AF860BC504"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "323A9165997DF5E8"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+				{
+					id: "7466D580519A17E7"
+					type: "xp"
+					xp: 20
+				}
+			]
+			size: 1.25d
+			tasks: [
+				{
+					id: "1B3DFE95F3860132"
+					item: "powah:energy_cable_starter"
+					count: 8L
+					type: "item"
+				}
+			]
+			title: "Energy Cables"
+			x: -0.62d
+			y: -1.75d
+		}
+		{
+			dependencies: ["14D73FBA3B8AE2F1"]
+			description: ["Pipez has a cable too. It can be told exactly where to pull from."]
+			id: "59965310B2B8C956"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "34787C87DDE52A2D"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "7FFD419F1216C0D7"
+					item: "minecraft:quartz"
+					type: "item"
+				}
+				{
+					id: "111CB8CFD0F04A5C"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "5688ED0A9DF60BAC"
+					item: "pipez:energy_pipe"
+					count: 2L
+					type: "item"
+				}
+			]
+			title: "Energy Pipe"
+			x: -0.62d
+			y: -3.05d
+		}
+		{
+			dependencies: ["346566716E9E2DC4"]
+			description: ["Generators run at full speed or not at all. A cell keeps what you do not use."]
+			id: "71DDEF56E31F5DE1"
+			rewards: [
+				{
+					count: 3
+					id: "7EFE4B1B16644004"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "59A1491AE991CCCC"
+					item: "minecraft:bone_meal"
+					type: "item"
+				}
+				{
+					id: "19DBC86837925B75"
+					type: "xp"
+					xp: 20
+				}
+			]
+			size: 1.25d
+			tasks: [
+				{
+					id: "150DAC1BC69DDC23"
+					item: "powah:energy_cell_starter"
+					type: "item"
+				}
+			]
+			title: "Energy Cell"
+			x: 1.12d
+			y: -1.75d
+		}
+		{
+			dependencies: ["346566716E9E2DC4"]
+			description: ["A generator that can be upgraded seven times without ever being replaced."]
+			id: "73E2693CB7778C5E"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "1FD49D83A3AE5DD4"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "1BA82A7021BB2795"
+					item: "minecraft:iron_bars"
+					type: "item"
+				}
+				{
+					id: "1B7A17C20F960DCE"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "5084FFECF9C7884D"
+					item: "powah:furnator_starter"
+					type: "item"
+				}
+			]
+			title: "Furnator"
+			x: 2.88d
+			y: -1.75d
+		}
+		{
+			dependencies: ["346566716E9E2DC4"]
+			description: ["The same, but it drinks lava. Your crucible has plenty."]
+			id: "7C2DC6B381359BC0"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "5396D94D9704CB91"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "349ABB2C4C822DA7"
+					item: "minecraft:paper"
+					type: "item"
+				}
+				{
+					id: "53E159AD4780D03C"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "55FD5644A0D0F2E4"
+					item: "powah:magmator_starter"
+					type: "item"
+				}
+			]
+			title: "Magmator"
+			x: 4.62d
+			y: -1.75d
+		}
+		{
+			dependencies: ["346566716E9E2DC4"]
+			description: ["Power for your pocket."]
+			id: "302BC7682869B257"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "51986BFCFDEDC124"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "788A3B68BFCA2703"
+					item: "minecraft:leather"
+					type: "item"
+				}
+				{
+					id: "1C357ABF5A354610"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "593C34788BBD0CA1"
+					item: "powah:battery_starter"
+					type: "item"
+				}
+			]
+			title: "Battery"
+			x: 6.38d
+			y: -1.75d
+		}
+		{
+			dependencies: ["3D283F784D34388A"]
+			description: ["The furnace you know, only quicker."]
+			id: "773CA532046F78A2"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "5F35B77395AAB938"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "197DD29691372B30"
+					item: "minecraft:charcoal"
+					type: "item"
+				}
+				{
+					id: "1BF91B1E61A99664"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "572CD402DF66268A"
+					item: "ironfurnaces:copper_furnace"
+					type: "item"
+				}
+			]
+			title: "Copper Furnace"
+			x: -7.07d
+			y: -2.95d
+		}
+		{
+			dependencies: ["3D283F784D34388A"]
+			description: ["Quicker again."]
+			id: "56A94B445A51E37F"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "3110198BC2D83BDA"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "53AF1891F11CEA4F"
+					item: "minecraft:slime_ball"
+					type: "item"
+				}
+				{
+					id: "1A4A680D4071CAC7"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "58D9C8DA2C87683A"
+					item: "ironfurnaces:iron_furnace"
+					type: "item"
+				}
+			]
+			title: "Iron Furnace"
+			x: -5.32d
+			y: -2.95d
+		}
+		{
+			dependencies: ["3D283F784D34388A"]
+			description: ["Bind the item to the heater, put it in the fuel slot, and the furnace runs on flux."]
+			id: "737BF1D7B5EF59A1"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "7D0B355C9A88179E"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 32
+					id: "54218F0280B7A0B9"
+					item: "minecraft:oak_planks"
+					type: "item"
+				}
+				{
+					id: "58B857C75F951B1E"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "7CF04BD1992FFFD0"
+					item: "ironfurnaces:heater"
+					type: "item"
+				}
+				{
+					id: "3EDF87FC7BC03FBA"
+					item: "ironfurnaces:item_heater"
+					type: "item"
+				}
+			]
+			title: "Wireless Heat"
+			x: -3.57d
+			y: -2.95d
+		}
+		{
+			dependencies: ["3D283F784D34388A"]
+			description: ["Turns an Iron Furnace into a blast furnace."]
+			id: "7166F44C3D86E7D2"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "7F7AD44552E40ACB"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "7F92C73B9B7CDB82"
+					item: "minecraft:lapis_lazuli"
+					type: "item"
+				}
+				{
+					id: "7CCA376FA68742DC"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "1830E25AC2D28E99"
+					item: "ironfurnaces:augment_blasting"
+					type: "item"
+				}
+			]
+			title: "Blasting Augment"
+			x: -1.82d
+			y: -2.95d
+		}
+		{
+			dependencies: ["7166F44C3D86E7D2"]
+			description: ["Turns it into a small power plant."]
+			id: "1E46132BBF8242C3"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "5E0136B1431F5B8E"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "77609C6F8A8E52E9"
+					item: "minecraft:amethyst_shard"
+					type: "item"
+				}
+				{
+					id: "5FD14CF621C81E87"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "31217FEAC93731DF"
+					item: "ironfurnaces:augment_generator"
+					type: "item"
+				}
+			]
+			title: "Generator Augment"
+			x: -1.82d
+			y: -4.25d
+		}
+		{
+			dependencies: ["1CE69E836D18FAB8"]
+			description: ["Delays, holds and points in one direction."]
+			id: "50B4C736791B947A"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "7607128EEED6B18B"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "74C7FA72D270256C"
+					item: "powah:dielectric_paste"
+					type: "item"
+				}
+				{
+					id: "3DB2F0D976F16880"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "7BFD0EEBCAEEE1A1"
+					item: "minecraft:repeater"
+					count: 2L
+					type: "item"
+				}
+			]
+			title: "Repeater"
+			x: -5.32d
+			y: 3.05d
+		}
+		{
+			dependencies: ["1CE69E836D18FAB8"]
+			description: ["It measures how full things are. You need quartz, so sift some soul sand."]
+			id: "1B98D8DDED4E0BA6"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "175731DFF7B9EC0E"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 18
+					id: "11B1EF68C1138455"
+					item: "minecraft:iron_nugget"
+					type: "item"
+				}
+				{
+					id: "5D19267CA25BFE7D"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "3AD2C854E9F9D7C7"
+					item: "minecraft:comparator"
+					count: 2L
+					type: "item"
+				}
+			]
+			title: "Comparator"
+			x: -5.32d
+			y: 4.25d
+		}
+		{
+			dependencies: ["1CE69E836D18FAB8"]
+			description: ["Light with a switch."]
+			id: "166EF142AC33E91C"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "51E24A370D9F8C25"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "12AFC27269E86300"
+					item: "minecraft:redstone"
+					type: "item"
+				}
+				{
+					id: "52A5D1D1EF4212D2"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "3448262432E3DEE4"
+					item: "minecraft:redstone_lamp"
+					count: 2L
+					type: "item"
+				}
+			]
+			title: "Redstone Lamp"
+			x: -3.92d
+			y: 3.05d
+		}
+		{
+			dependencies: ["1CE69E836D18FAB8"]
+			description: ["It knows when the sun is up. Soon your solar panels will care."]
+			id: "5CC459855953E664"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "11703EAEE2E4C21F"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "74B8F07F402D69FD"
+					item: "minecraft:dried_kelp"
+					type: "item"
+				}
+				{
+					id: "3A473F393188390C"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "398B5E5C0D018142"
+					item: "minecraft:daylight_detector"
+					type: "item"
+				}
+			]
+			title: "Daylight Sensor"
+			x: -3.92d
+			y: 4.25d
+		}
+		{
+			dependencies: ["1CE69E836D18FAB8"]
+			description: ["The first thing on this island that moves by itself."]
+			id: "3A84C0E95EDAB6BF"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "1EA87E466062535F"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "76F704D7BDA1B366"
+					item: "minecraft:cooked_beef"
+					type: "item"
+				}
+				{
+					id: "7EA660BFB9EE46AF"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "7AB0D2E8AB0D7504"
+					item: "minecraft:piston"
+					count: 2L
+					type: "item"
+				}
+			]
+			title: "Piston"
+			x: -2.52d
+			y: 3.05d
+		}
+		{
+			dependencies: ["1CE69E836D18FAB8"]
+			description: ["You will want one under almost every machine of the next chapter."]
+			id: "108FEE334B3E3A19"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "7DD9EA403793DDE5"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "799521CAD5B7947B"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+				{
+					id: "1C9051BFB5F17A2E"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "565700B6183C710D"
+					item: "minecraft:hopper"
+					count: 4L
+					type: "item"
+				}
+			]
+			title: "Hoppers"
+			x: -2.52d
+			y: 4.25d
+		}
+		{
+			dependencies: [
+				"14D73FBA3B8AE2F1"
+				"71DDEF56E31F5DE1"
+			]
+			description: [
+				"Power, wires and a battery. Now give them a job."
+				""
+				"&7Opens: Automatic Sifting&r"
+			]
+			id: "7DCC80CEA0D0DF19"
+			rewards: [
+				{
+					count: 10
+					id: "51611828A0EEEBB8"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					id: "75D7CB1A4894513C"
+					table_id: 3967165335198831980L
+					type: "choice"
+				}
+				{
+					id: "7251257F650BC7B7"
+					type: "xp"
+					xp: 80
+				}
+			]
+			shape: "hexagon"
+			size: 1.75d
+			tasks: [
+				{
+					id: "751F972350DB89BA"
+					item: {
+						Count: 1b
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "generatorgalore:copper_generator"
+								}
+								{
+									Count: 1b
+									id: "generatorgalore:iron_generator"
+								}
+							]
+						}
+					}
+					title: "Any of These"
+					type: "item"
+				}
+				{
+					id: "177E82F015EE2DA3"
+					item: "powah:energy_cable_starter"
+					count: 8L
+					type: "item"
+				}
+				{
+					id: "5383C864ABBFFC2D"
+					item: "powah:energy_cell_starter"
+					type: "item"
+				}
+			]
+			title: "The Lights Are On"
+			x: 8.97d
+			y: -1.75d
+		}
+	]
+	subtitle: ["A wire, a spark and no more clicking."]
+	title: "★ First Current"
+}

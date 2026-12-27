@@ -43,7 +43,7 @@
 			]
 			title: "Reinforced Kit"
 			x: -7.25d
-			y: 0.6d
+			y: 0.0d
 		}
 		{
 			dependencies: ["3B1AA6F225664BF3"]
@@ -79,7 +79,7 @@
 			]
 			title: "Signalum in Bulk"
 			x: -5.5d
-			y: 0.6d
+			y: 0.0d
 		}
 		{
 			dependencies: ["372B0AC86EAD6F61"]
@@ -115,7 +115,7 @@
 			]
 			title: "Signalum Gears"
 			x: -3.75d
-			y: 0.6d
+			y: 0.0d
 		}
 		{
 			dependencies: ["529E71014180C87C"]
@@ -151,7 +151,7 @@
 			]
 			title: "Lumium Gears"
 			x: -2.0d
-			y: 0.6d
+			y: 0.0d
 		}
 		{
 			dependencies: ["333E2DE733D4B1EE"]
@@ -193,7 +193,7 @@
 			]
 			title: "Heavy Plates"
 			x: -0.25d
-			y: 0.6d
+			y: 0.0d
 		}
 		{
 			dependencies: ["7BF4A407AA03DEC6"]
@@ -229,7 +229,7 @@
 			]
 			title: "Reinforced Line"
 			x: 1.5d
-			y: 0.6d
+			y: 0.0d
 		}
 		{
 			dependencies: ["3B1AA6F225664BF3"]
@@ -266,7 +266,7 @@
 			]
 			title: "Two Speeds"
 			x: -5.35d
-			y: 1.8d
+			y: 1.2d
 		}
 		{
 			dependencies: ["3B1AA6F225664BF3"]
@@ -303,7 +303,7 @@
 			]
 			title: "Two Outputs"
 			x: -5.35d
-			y: 3.0d
+			y: 2.4d
 		}
 		{
 			dependencies: ["3B1AA6F225664BF3"]
@@ -339,7 +339,7 @@
 			]
 			title: "Parallel Two"
 			x: -3.95d
-			y: 1.8d
+			y: 1.2d
 		}
 		{
 			dependencies: ["3B1AA6F225664BF3"]
@@ -375,7 +375,7 @@
 			]
 			title: "Endergy Kit"
 			x: -3.95d
-			y: 3.0d
+			y: 2.4d
 		}
 		{
 			dependencies: ["3B1AA6F225664BF3"]
@@ -411,7 +411,7 @@
 			]
 			title: "Vibrating Core"
 			x: -2.55d
-			y: 1.8d
+			y: 1.2d
 		}
 		{
 			dependencies: ["3B1AA6F225664BF3"]
@@ -447,7 +447,7 @@
 			]
 			title: "Range Augment"
 			x: -2.55d
-			y: 3.0d
+			y: 2.4d
 		}
 		{
 			dependencies: ["372B0AC86EAD6F61"]
@@ -483,7 +483,7 @@
 			]
 			title: "Soul Infused Metal"
 			x: -3.6d
-			y: -0.6d
+			y: -1.2d
 		}
 		{
 			dependencies: ["319B43694C6FA797"]
@@ -519,7 +519,7 @@
 			]
 			title: "Shellite"
 			x: -1.85d
-			y: -0.6d
+			y: -1.2d
 		}
 		{
 			dependencies: ["3EAB957264C8AC3C"]
@@ -555,7 +555,7 @@
 			]
 			title: "Twinite"
 			x: -0.1d
-			y: -0.6d
+			y: -1.2d
 		}
 		{
 			dependencies: ["70B83EB5E128ABB8"]
@@ -591,7 +591,7 @@
 			]
 			title: "Soul Coil"
 			x: -0.1d
-			y: -1.9d
+			y: -2.5d
 		}
 		{
 			dependencies: ["7BF4A407AA03DEC6"]
@@ -627,7 +627,7 @@
 			]
 			title: "Flux-Infused Metal"
 			x: 1.65d
-			y: 1.8d
+			y: 1.2d
 		}
 		{
 			dependencies: ["320EDB346CEABEB5"]
@@ -663,7 +663,7 @@
 			]
 			title: "Flux Crystal"
 			x: 3.4d
-			y: 1.8d
+			y: 1.2d
 		}
 		{
 			dependencies: ["3B8426CEC5FA7D9B"]
@@ -715,7 +715,7 @@
 			]
 			title: "Fluxed Pickaxe"
 			x: 3.4d
-			y: 0.5d
+			y: -0.1d
 		}
 		{
 			dependencies: ["3B8426CEC5FA7D9B"]
@@ -751,7 +751,7 @@
 			]
 			title: "Fluxed Sword"
 			x: 3.4d
-			y: 3.1d
+			y: 2.5d
 		}
 		{
 			dependencies: ["3B8426CEC5FA7D9B"]
@@ -811,7 +811,7 @@
 			]
 			title: "Fluxed Armour"
 			x: 4.65d
-			y: 0.5d
+			y: -0.1d
 		}
 		{
 			dependencies: ["3B8426CEC5FA7D9B"]
@@ -847,11 +847,11 @@
 			]
 			title: "Fluxed Elytra"
 			x: 4.65d
-			y: 3.1d
+			y: 2.5d
 		}
 		{
 			dependencies: ["3B1AA6F225664BF3"]
-			description: ["Ex Machinis. The sieve you started with, now on electricity."]
+			description: ["Ex Machinis again. A clear step above the golden ones."]
 			id: "7F05F9A7FFD96E93"
 			optional: true
 			rewards: [
@@ -876,17 +876,18 @@
 			tasks: [
 				{
 					id: "7A560D01D85640F8"
-					item: "exmachinis:flux_sieve"
+					item: "exmachinis:diamond_upgrade"
+					count: 2L
 					type: "item"
 				}
 			]
-			title: "Flux Sieve"
+			title: "Diamond Upgrades"
 			x: -5.35d
-			y: -1.8d
+			y: -2.4d
 		}
 		{
 			dependencies: ["7F05F9A7FFD96E93"]
-			description: ["Cobble to dust without a stop."]
+			description: ["Metal by the chest, not by the stack."]
 			id: "322245F2F36F9A18"
 			optional: true
 			rewards: [
@@ -911,17 +912,18 @@
 			tasks: [
 				{
 					id: "5F28247129A10331"
-					item: "redstone_arsenal:flux_hammer"
+					item: "exmachinis:flux_sieve"
+					count: 3L
 					type: "item"
 				}
 			]
-			title: "Flux Hammer"
+			title: "Three Flux Sieves"
 			x: -3.6d
-			y: -1.8d
+			y: -2.4d
 		}
 		{
 			dependencies: ["322245F2F36F9A18"]
-			description: ["Chunks into ore blocks."]
+			description: ["The last word in sifting."]
 			id: "1137D95685837845"
 			optional: true
 			rewards: [
@@ -946,50 +948,13 @@
 			tasks: [
 				{
 					id: "5DB351C71972B78C"
-					item: "exmachinis:flux_compactor"
+					item: "exmachinis:netherite_upgrade"
 					type: "item"
 				}
 			]
-			title: "Flux Compactor"
+			title: "Netherite Upgrade"
 			x: -1.85d
-			y: -1.8d
-		}
-		{
-			dependencies: ["1137D95685837845"]
-			description: ["Efficiency, speed and bulk."]
-			id: "1069EC7D89251232"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "3C0E33B0C90324F2"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 32
-					id: "510F6EA8B5975B42"
-					item: "minecraft:quartz"
-					type: "item"
-				}
-				{
-					id: "51AB31C3810B2768"
-					type: "xp"
-					xp: 20
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "3EFEE968D762B7F2"
-					item: "exmachinis:gold_upgrade"
-					count: 2L
-					type: "item"
-				}
-			]
-			title: "Sieve Upgrades"
-			x: -1.85d
-			y: -3.1d
+			y: -2.4d
 		}
 		{
 			dependencies: [
@@ -1044,7 +1009,7 @@
 			]
 			title: "Well Armed"
 			x: 7.25d
-			y: 0.6d
+			y: 0.0d
 		}
 	]
 	subtitle: ["The same machines, twice as good."]

@@ -227,7 +227,7 @@
 		}
 		{
 			dependencies: ["50B05EABB90D6543"]
-			description: ["Better mesh, better odds. It also catches andesite pebbles, and you will need plenty of those."]
+			description: ["Better mesh, better odds. Metals start with this one."]
 			id: "3992BF5F3B0B7B2F"
 			rewards: [
 				{
@@ -770,49 +770,6 @@
 		}
 		{
 			dependencies: ["3992BF5F3B0B7B2F"]
-			description: ["Together with copper it makes brass. Remember this one."]
-			id: "5BE884FA3CCE0FC6"
-			optional: true
-			rewards: [
-				{
-					count: 2
-					id: "1BC7107321B87E46"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 6
-					id: "16EAB070FE282029"
-					item: "minecraft:bone"
-					type: "item"
-				}
-				{
-					id: "3A0F809E7FD076B6"
-					type: "xp"
-					xp: 10
-				}
-			]
-			tasks: [
-				{
-					id: "7B9D7307C75B14DF"
-					item: {
-						Count: 1b
-						id: "itemfilters:tag"
-						tag: {
-							value: "forge:ingots/zinc"
-						}
-					}
-					title: "Any Zinc Ingot"
-					count: 4L
-					type: "item"
-				}
-			]
-			title: "Zinc"
-			x: -2.1d
-			y: -1.8d
-		}
-		{
-			dependencies: ["3992BF5F3B0B7B2F"]
 			description: ["Heavy, dull and perfect for storing energy."]
 			id: "300FA094DB981A7E"
 			optional: true
@@ -824,9 +781,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 6
 					id: "799FE183A5EF6787"
-					item: "minecraft:glass"
+					item: "minecraft:bone"
 					type: "item"
 				}
 				{
@@ -851,8 +808,8 @@
 				}
 			]
 			title: "Lead"
-			x: -0.7d
-			y: -3.0d
+			x: -2.1d
+			y: -1.8d
 		}
 		{
 			dependencies: ["3992BF5F3B0B7B2F"]
@@ -869,7 +826,7 @@
 				{
 					count: 8
 					id: "51C9198A57C698ED"
-					item: "minecraft:bone_meal"
+					item: "minecraft:glass"
 					type: "item"
 				}
 				{
@@ -895,7 +852,7 @@
 			]
 			title: "Silver"
 			x: -0.7d
-			y: -1.8d
+			y: -3.0d
 		}
 		{
 			dependencies: ["3992BF5F3B0B7B2F"]
@@ -910,9 +867,9 @@
 					type: "item"
 				}
 				{
-					count: 4
+					count: 8
 					id: "1363ED096FAC35C1"
-					item: "minecraft:oak_sapling"
+					item: "minecraft:bone_meal"
 					type: "item"
 				}
 				{
@@ -937,8 +894,8 @@
 				}
 			]
 			title: "Nickel"
-			x: 0.7d
-			y: -3.0d
+			x: -0.7d
+			y: -1.8d
 		}
 		{
 			dependencies: ["3992BF5F3B0B7B2F"]
@@ -953,9 +910,9 @@
 					type: "item"
 				}
 				{
-					count: 16
+					count: 4
 					id: "3045F8584CC206E9"
-					item: "minecraft:dirt"
+					item: "minecraft:oak_sapling"
 					type: "item"
 				}
 				{
@@ -981,7 +938,7 @@
 			]
 			title: "Aluminum"
 			x: 0.7d
-			y: -1.8d
+			y: -3.0d
 		}
 		{
 			dependencies: ["3992BF5F3B0B7B2F"]
@@ -996,9 +953,9 @@
 					type: "item"
 				}
 				{
-					count: 4
+					count: 16
 					id: "1A771A814A5774A9"
-					item: "minecraft:bread"
+					item: "minecraft:dirt"
 					type: "item"
 				}
 				{
@@ -1023,8 +980,8 @@
 				}
 			]
 			title: "Osmium"
-			x: 2.1d
-			y: -3.0d
+			x: 0.7d
+			y: -1.8d
 		}
 		{
 			dependencies: ["3992BF5F3B0B7B2F"]
@@ -1039,9 +996,9 @@
 					type: "item"
 				}
 				{
-					count: 16
+					count: 4
 					id: "3AA4565E17F4C153"
-					item: "exdeorum:stone_pebble"
+					item: "minecraft:bread"
 					type: "item"
 				}
 				{
@@ -1067,7 +1024,7 @@
 			]
 			title: "Uranium"
 			x: 2.1d
-			y: -1.8d
+			y: -3.0d
 		}
 		{
 			dependencies: ["3258DE27B1D8652B"]
@@ -1083,7 +1040,7 @@
 				{
 					count: 16
 					id: "7E81975564115517"
-					item: "minecraft:torch"
+					item: "exdeorum:stone_pebble"
 					type: "item"
 				}
 				{
@@ -1118,9 +1075,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 16
 					id: "7DC3290C46BE8C98"
-					item: "minecraft:string"
+					item: "minecraft:torch"
 					type: "item"
 				}
 				{
@@ -1154,9 +1111,9 @@
 					type: "item"
 				}
 				{
-					count: 4
+					count: 8
 					id: "786371AD6EFB4122"
-					item: "minecraft:apple"
+					item: "minecraft:string"
 					type: "item"
 				}
 				{
@@ -1193,7 +1150,7 @@
 				{
 					count: 4
 					id: "195BB468AA0B6FAA"
-					item: "exdeorum:grass_seeds"
+					item: "minecraft:apple"
 					type: "item"
 				}
 				{
@@ -1227,9 +1184,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 4
 					id: "1C01D35A627FD48A"
-					item: "minecraft:clay_ball"
+					item: "exdeorum:grass_seeds"
 					type: "item"
 				}
 				{
@@ -1260,7 +1217,7 @@
 			description: [
 				"You could keep clicking forever. Or you could build something that does it for you."
 				""
-				"&7Opens: Rotation, Everything in Its Place&r"
+				"&7Opens: First Current, Everything in Its Place&r"
 			]
 			id: "1B274BFF71B65137"
 			rewards: [
@@ -1292,7 +1249,7 @@
 				}
 				{
 					id: "1345D17DE5C2E1DC"
-					item: "minecraft:andesite"
+					item: "minecraft:redstone"
 					count: 16L
 					type: "item"
 				}

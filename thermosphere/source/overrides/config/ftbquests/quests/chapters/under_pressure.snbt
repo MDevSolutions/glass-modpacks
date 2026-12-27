@@ -48,7 +48,7 @@
 			]
 			title: "Compressed Iron"
 			x: -12.03d
-			y: -1.2d
+			y: -1.25d
 		}
 		{
 			dependencies: ["1878A1A88C33A3FB"]
@@ -83,7 +83,7 @@
 			]
 			title: "Air Compressor"
 			x: -10.28d
-			y: -1.2d
+			y: -1.25d
 		}
 		{
 			dependencies: ["5475DC3E355BDEFE"]
@@ -119,7 +119,7 @@
 			]
 			title: "Pressure Tubes"
 			x: -8.53d
-			y: -1.2d
+			y: -1.25d
 		}
 		{
 			dependencies: ["752009FE8332C8E9"]
@@ -154,7 +154,7 @@
 			]
 			title: "Manometer"
 			x: -6.78d
-			y: -1.2d
+			y: -1.25d
 		}
 		{
 			dependencies: ["7BDD0E188E387766"]
@@ -189,7 +189,7 @@
 			]
 			title: "Safety Valve"
 			x: -5.03d
-			y: -1.2d
+			y: -1.25d
 		}
 		{
 			dependencies: ["1A5AC76E742B05FC"]
@@ -225,7 +225,7 @@
 			]
 			title: "Volume Upgrade"
 			x: -3.28d
-			y: -1.2d
+			y: -1.25d
 		}
 		{
 			dependencies: ["1335B54C75718FA7"]
@@ -260,7 +260,7 @@
 			]
 			title: "Security Upgrade"
 			x: -1.53d
-			y: -1.2d
+			y: -1.25d
 		}
 		{
 			dependencies: ["752009FE8332C8E9"]
@@ -301,7 +301,7 @@
 			]
 			title: "Pressure Chamber"
 			x: -6.62d
-			y: 0.0d
+			y: -0.05d
 		}
 		{
 			dependencies: ["5D04B631190FBA58"]
@@ -337,7 +337,7 @@
 			]
 			title: "Interfaces"
 			x: -4.88d
-			y: 0.0d
+			y: -0.05d
 		}
 		{
 			dependencies: ["3607789DDDCED172"]
@@ -373,7 +373,7 @@
 			]
 			title: "Look Inside"
 			x: -3.12d
-			y: 0.0d
+			y: -0.05d
 		}
 		{
 			dependencies: ["303BC6EBEE1E513D"]
@@ -408,7 +408,7 @@
 			]
 			title: "Charging Station"
 			x: -1.38d
-			y: 0.0d
+			y: -0.05d
 		}
 		{
 			dependencies: ["5475DC3E355BDEFE"]
@@ -459,7 +459,7 @@
 			]
 			title: "Oil"
 			x: -8.38d
-			y: -2.4d
+			y: -2.45d
 		}
 		{
 			dependencies: ["12985E4D996AE46A"]
@@ -494,7 +494,7 @@
 			]
 			title: "Vortex Tube"
 			x: -6.62d
-			y: -2.4d
+			y: -2.45d
 		}
 		{
 			dependencies: ["164F8041C8F95A59"]
@@ -535,7 +535,7 @@
 			]
 			title: "Refinery"
 			x: -4.88d
-			y: -2.4d
+			y: -2.45d
 		}
 		{
 			dependencies: ["135886B3B14D1816"]
@@ -570,7 +570,7 @@
 			]
 			title: "Processing Plant"
 			x: -3.12d
-			y: -2.4d
+			y: -2.45d
 		}
 		{
 			dependencies: ["1E96CA1DBB334576"]
@@ -625,7 +625,7 @@
 			]
 			title: "Fuels"
 			x: -1.38d
-			y: -2.4d
+			y: -2.45d
 		}
 		{
 			dependencies: ["3B729999FFB4382E"]
@@ -660,7 +660,7 @@
 			]
 			title: "Lubricant"
 			x: 0.38d
-			y: -2.4d
+			y: -2.45d
 		}
 		{
 			dependencies: ["549C553DDC56C5B3"]
@@ -696,7 +696,7 @@
 			]
 			title: "Plastic"
 			x: 2.12d
-			y: -2.4d
+			y: -2.45d
 		}
 		{
 			dependencies: ["1C8957624144B3BC"]
@@ -732,7 +732,7 @@
 			]
 			title: "Heat Sink"
 			x: 3.88d
-			y: -2.4d
+			y: -2.45d
 		}
 		{
 			dependencies: ["5D04B631190FBA58"]
@@ -768,7 +768,7 @@
 			]
 			title: "Empty PCB"
 			x: -4.73d
-			y: 1.2d
+			y: 1.15d
 		}
 		{
 			dependencies: ["774E62AF3F81B817"]
@@ -803,7 +803,7 @@
 			]
 			title: "UV Light Box"
 			x: -2.97d
-			y: 1.2d
+			y: 1.15d
 		}
 		{
 			dependencies: ["7B32E7B66F2775AF"]
@@ -838,7 +838,7 @@
 			]
 			title: "Etching"
 			x: -1.22d
-			y: 1.2d
+			y: 1.15d
 		}
 		{
 			dependencies: ["5AD7156A3B03FDC9"]
@@ -880,7 +880,7 @@
 			]
 			title: "Transistors and Capacitors"
 			x: 0.53d
-			y: 1.2d
+			y: 1.15d
 		}
 		{
 			dependencies: ["1FDDBFE92265242B"]
@@ -915,7 +915,7 @@
 			]
 			title: "Printed Circuit"
 			x: 2.28d
-			y: 1.2d
+			y: 1.15d
 		}
 		{
 			dependencies: ["5FF25F5972D07DA6"]
@@ -950,7 +950,7 @@
 			]
 			title: "Assembly Controller"
 			x: 4.17d
-			y: 1.2d
+			y: 1.15d
 		}
 		{
 			dependencies: ["31E945F04E49A917"]
@@ -995,7 +995,7 @@
 			]
 			title: "Assembly Platform"
 			x: 5.92d
-			y: 1.2d
+			y: 1.15d
 		}
 		{
 			dependencies: ["3A1C4EBF14D4F76A"]
@@ -1035,7 +1035,7 @@
 			]
 			title: "Drill and Laser"
 			x: 7.67d
-			y: 1.2d
+			y: 1.15d
 		}
 		{
 			dependencies: ["79167723DEBB3EDC"]
@@ -1070,7 +1070,7 @@
 			]
 			title: "Assembly Program"
 			x: 9.42d
-			y: 1.2d
+			y: 1.15d
 		}
 		{
 			dependencies: ["3E7DE4EBAF0C6186"]
@@ -1105,7 +1105,7 @@
 			]
 			title: "Pneumatic Wrench"
 			x: 0.53d
-			y: 3.6d
+			y: 3.55d
 		}
 		{
 			dependencies: ["7148F4BEA822E81B"]
@@ -1141,7 +1141,7 @@
 			]
 			title: "Jackhammer"
 			x: 0.53d
-			y: 2.3d
+			y: 2.25d
 		}
 		{
 			dependencies: ["7148F4BEA822E81B"]
@@ -1177,7 +1177,7 @@
 			]
 			title: "Minigun"
 			x: 0.53d
-			y: 4.9d
+			y: 4.85d
 		}
 		{
 			dependencies: ["7148F4BEA822E81B"]
@@ -1213,7 +1213,7 @@
 			]
 			title: "Vortex Cannon"
 			x: 1.78d
-			y: 2.3d
+			y: 2.25d
 		}
 		{
 			dependencies: ["7148F4BEA822E81B"]
@@ -1249,7 +1249,7 @@
 			]
 			title: "Air Cannon"
 			x: 1.78d
-			y: 4.9d
+			y: 4.85d
 		}
 		{
 			dependencies: ["5FF25F5972D07DA6"]
@@ -1284,7 +1284,7 @@
 			]
 			title: "Programmer"
 			x: 4.17d
-			y: -1.2d
+			y: -1.25d
 		}
 		{
 			dependencies: ["3DFA614BB6D6204C"]
@@ -1319,7 +1319,7 @@
 			]
 			title: "Drone"
 			x: 5.92d
-			y: -1.2d
+			y: -1.25d
 		}
 		{
 			dependencies: ["13DF021D1D7A642D"]
@@ -1355,7 +1355,7 @@
 			]
 			title: "Logistics Drone"
 			x: 5.92d
-			y: -2.5d
+			y: -2.55d
 		}
 		{
 			dependencies: ["13DF021D1D7A642D"]
@@ -1391,7 +1391,7 @@
 			]
 			title: "Harvesting Drone"
 			x: 5.92d
-			y: 0.1d
+			y: 0.05d
 		}
 		{
 			dependencies: ["13DF021D1D7A642D"]
@@ -1426,7 +1426,7 @@
 			]
 			title: "Amadron"
 			x: 7.67d
-			y: -1.2d
+			y: -1.25d
 		}
 		{
 			dependencies: ["5FF25F5972D07DA6"]
@@ -1485,7 +1485,7 @@
 			]
 			title: "Pneumatic Armour"
 			x: 4.17d
-			y: 3.6d
+			y: 3.55d
 		}
 		{
 			dependencies: ["51B02BAF66F1DBDF"]
@@ -1521,7 +1521,7 @@
 			]
 			title: "Jet Boots"
 			x: 4.17d
-			y: 2.3d
+			y: 2.25d
 		}
 		{
 			dependencies: ["51B02BAF66F1DBDF"]
@@ -1564,7 +1564,7 @@
 			]
 			title: "Elevator"
 			x: 4.17d
-			y: 4.9d
+			y: 4.85d
 		}
 		{
 			dependencies: ["5475DC3E355BDEFE"]
@@ -1599,7 +1599,7 @@
 			]
 			title: "Electrostatic Compressor"
 			x: -8.38d
-			y: -3.6d
+			y: -4.85d
 		}
 		{
 			dependencies: ["5475DC3E355BDEFE"]
@@ -1633,8 +1633,8 @@
 				}
 			]
 			title: "Flux Compressor"
-			x: -6.62d
-			y: -3.6d
+			x: -8.38d
+			y: -3.65d
 		}
 		{
 			dependencies: ["5475DC3E355BDEFE"]
@@ -1668,79 +1668,8 @@
 				}
 			]
 			title: "Pneumatic Dynamo"
-			x: -4.88d
-			y: -3.6d
-		}
-		{
-			dependencies: ["5475DC3E355BDEFE"]
-			description: ["Rotation to air. From Compressed Creativity."]
-			id: "312559EFD8EC1D79"
-			optional: true
-			rewards: [
-				{
-					count: 2
-					id: "38419F785A405A18"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 8
-					id: "547CE80842381265"
-					item: "ae2:certus_quartz_crystal"
-					type: "item"
-				}
-				{
-					id: "53D4D9D8702180E3"
-					type: "xp"
-					xp: 40
-				}
-			]
-			tasks: [
-				{
-					id: "114416B64083772A"
-					item: "compressedcreativity:rotational_compressor"
-					type: "item"
-				}
-			]
-			title: "Rotational Compressor"
-			x: -3.12d
-			y: -3.6d
-		}
-		{
-			dependencies: ["312559EFD8EC1D79"]
-			description: ["A fan without the fan."]
-			id: "553C576DA0DC9EC1"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "37D195AD4564CCC5"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 4
-					id: "394F456EA5166231"
-					item: "minecraft:ender_pearl"
-					type: "item"
-				}
-				{
-					id: "320BC724174A6B79"
-					type: "xp"
-					xp: 20
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "30F7032B228983F8"
-					item: "compressedcreativity:air_blower"
-					type: "item"
-				}
-			]
-			title: "Air Blower"
-			x: -3.12d
-			y: -4.9d
+			x: -6.98d
+			y: -4.85d
 		}
 		{
 			dependencies: [
@@ -1786,7 +1715,7 @@
 			]
 			title: "Handle With Care"
 			x: 12.03d
-			y: -0.6d
+			y: -0.65d
 		}
 	]
 	subtitle: ["Air is just a spring you cannot see."]

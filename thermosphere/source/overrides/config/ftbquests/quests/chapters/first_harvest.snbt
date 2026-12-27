@@ -9,7 +9,7 @@
 	quest_links: [ ]
 	quests: [
 		{
-			dependencies: ["32C7D36DFFE0FBD5"]
+			dependencies: ["5D69C3A51C4241D3"]
 			description: [
 				"Sift gravel. These little crystals are in everything from here on."
 				""
@@ -419,7 +419,7 @@
 		}
 		{
 			dependencies: ["574075AFBBAA491B"]
-			description: ["One of the things that needs the Mechanical Core."]
+			description: ["One of the things that needs the Electric Core."]
 			id: "3EC77F479C6D036F"
 			optional: true
 			rewards: [
@@ -815,7 +815,7 @@
 								}
 								{
 									Count: 1b
-									id: "mysticalagriculture:zinc_seeds"
+									id: "mysticalagriculture:nickel_seeds"
 								}
 							]
 						}
@@ -824,7 +824,7 @@
 					type: "item"
 				}
 			]
-			title: "Tin or Zinc"
+			title: "Tin or Nickel"
 			x: 1.55d
 			y: 2.35d
 		}

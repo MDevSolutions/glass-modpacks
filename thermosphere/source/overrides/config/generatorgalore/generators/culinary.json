@@ -1,0 +1,8 @@
+{
+  "generationRate": 80,
+  "transferRate": 320,
+  "consumptionRate": 1,
+  "previousTier": "gold",
+  "bufferCapacity": 100000,
+  "fuelType": "FOOD"
+}

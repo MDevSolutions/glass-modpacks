@@ -1,0 +1,1280 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "sky_architect"
+	group: "7CAADF4AD9502F37"
+	icon: "buildinggadgets2:gadget_building"
+	id: "5EF19DE58A75132B"
+	order_index: 8
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["5D69C3A51C4241D3"]
+			description: [
+				"You have more stone than you can count. Time to stop living on a dirt platform."
+				""
+				"&7This chapter is optional.&r"
+			]
+			id: "360B21119EFB8A28"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "5BFA04B5F9FF35E2"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "170F446A0A30F9D6"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+				{
+					id: "5EA9EA9C45B2F012"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "77F53522B0472C5D"
+					item: "minecraft:stone_bricks"
+					count: 64L
+					type: "item"
+				}
+			]
+			title: "Room to Think"
+			x: -7.42d
+			y: 0.0d
+		}
+		{
+			dependencies: ["360B21119EFB8A28"]
+			description: ["Lines, walls and floors from a distance. It runs on flux, so charge it first."]
+			id: "30632E44AF718638"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "3E02E4CFE4042D28"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "1D7851396F4923E6"
+					item: "minecraft:quartz"
+					type: "item"
+				}
+				{
+					id: "72FDB176359A0E94"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "59E66858DE4AF3D6"
+					item: "buildinggadgets2:gadget_building"
+					type: "item"
+				}
+			]
+			title: "Building Gadget"
+			x: -5.67d
+			y: 0.0d
+		}
+		{
+			dependencies: ["30632E44AF718638"]
+			description: ["Swaps blocks that are already placed. Dirt to stone bricks in a minute."]
+			id: "1114C5BC0E40ABCB"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "7BE3444EE1E9587B"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "546708987214BFE9"
+					item: "minecraft:bone_meal"
+					type: "item"
+				}
+				{
+					id: "39EA248431C941AC"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "132DDAED752D8565"
+					item: "buildinggadgets2:gadget_exchanging"
+					type: "item"
+				}
+			]
+			title: "Exchanging Gadget"
+			x: -3.92d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1114C5BC0E40ABCB"]
+			description: ["For second thoughts. It has an undo button."]
+			id: "5AA84BC4A2BF811A"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "32626986676EDAA3"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "55DB4F82CE9C1C2D"
+					item: "minecraft:iron_bars"
+					type: "item"
+				}
+				{
+					id: "74A8EAB94639A025"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "7A66F87DC0F537FE"
+					item: "buildinggadgets2:gadget_destruction"
+					type: "item"
+				}
+			]
+			title: "Destruction Gadget"
+			x: -2.17d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5AA84BC4A2BF811A"]
+			description: ["Build one tower, then paste nine more."]
+			id: "3B507F66A761CE41"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "566B5F1785B2EABD"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "11B434FEF0A1C8A4"
+					item: "minecraft:paper"
+					type: "item"
+				}
+				{
+					id: "508B37FE2931DB4F"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "75EA620855635AAF"
+					item: "buildinggadgets2:gadget_copy_paste"
+					type: "item"
+				}
+			]
+			title: "Copy and Paste"
+			x: -0.42d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3B507F66A761CE41"]
+			description: ["Moves a whole building, chests included."]
+			id: "759D0B29F6EF20C1"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "7D9DE7627CF7F84D"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "320489D890150F16"
+					item: "minecraft:leather"
+					type: "item"
+				}
+				{
+					id: "3BB5EF8766E514A8"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "5A95E39E72A0C052"
+					item: "buildinggadgets2:gadget_cut_paste"
+					type: "item"
+				}
+			]
+			title: "Cut and Paste"
+			x: 1.33d
+			y: 0.0d
+		}
+		{
+			dependencies: ["759D0B29F6EF20C1"]
+			description: ["Saves a build so you can share it."]
+			id: "11C5FD5D6DF789D0"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "3BCC338C87371279"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "323F64AD971AC869"
+					item: "minecraft:charcoal"
+					type: "item"
+				}
+				{
+					id: "3894DF615E8E15B4"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "7E54F2C4592BA8CD"
+					item: "buildinggadgets2:template_manager"
+					type: "item"
+				}
+			]
+			title: "Template Manager"
+			x: 3.08d
+			y: 0.0d
+		}
+		{
+			dependencies: ["11C5FD5D6DF789D0"]
+			description: ["The simple alternative. It extends whatever you point at."]
+			id: "35B8D048AA6E040D"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "591831F3FBF733AE"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "3C79328053BDC4F8"
+					item: "minecraft:slime_ball"
+					type: "item"
+				}
+				{
+					id: "3E886FDED1DF8E9F"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "1B9761FA4FDEAA1A"
+					item: "constructionwand:iron_wand"
+					type: "item"
+				}
+			]
+			title: "Iron Wand"
+			x: 4.83d
+			y: 0.0d
+		}
+		{
+			dependencies: ["360B21119EFB8A28"]
+			description: ["Dozens of patterns for every stone and metal."]
+			id: "164517BFDE70796B"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "123F314BE32797FA"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 32
+					id: "7A25FD9790E5D50F"
+					item: "minecraft:oak_planks"
+					type: "item"
+				}
+				{
+					id: "73B30B251571A6D4"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "7FFA019FBBD941F7"
+					item: "rechiseled:chisel"
+					type: "item"
+				}
+			]
+			title: "Chisel"
+			x: -5.53d
+			y: 2.4d
+		}
+		{
+			dependencies: ["360B21119EFB8A28"]
+			description: ["Chipped gives almost every block a hundred looks."]
+			id: "3D0B6F5E68DAC467"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "503C3E7E56577ADB"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "3DEC1034CB9CDB8D"
+					item: "minecraft:lapis_lazuli"
+					type: "item"
+				}
+				{
+					id: "7E7AA4A2713D7BDD"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "3FC5E21A31A17EFE"
+					item: "chipped:mason_table"
+					type: "item"
+				}
+			]
+			title: "Mason Table"
+			x: -3.77d
+			y: 2.4d
+		}
+		{
+			dependencies: ["3D0B6F5E68DAC467"]
+			description: ["The same for wood."]
+			id: "3C5F3AD45B56CD3D"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "7C107CA1260A5DEF"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "59612CDB3E64CB63"
+					item: "minecraft:amethyst_shard"
+					type: "item"
+				}
+				{
+					id: "3B7D054D892EF626"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "3AA87B2B643314CD"
+					item: "chipped:carpenters_table"
+					type: "item"
+				}
+			]
+			title: "Carpenter's Table"
+			x: -3.77d
+			y: 1.1d
+		}
+		{
+			dependencies: ["3D0B6F5E68DAC467"]
+			description: ["And for wool, glass and the rest."]
+			id: "152E73BF164FB495"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "5673B90C3B159D76"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "5FEE7CE91E27619F"
+					item: "powah:dielectric_paste"
+					type: "item"
+				}
+				{
+					id: "18D5DD82F721D733"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "50587D1F8D6B49F6"
+					item: {
+						Count: 1b
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "chipped:loom_table"
+								}
+								{
+									Count: 1b
+									id: "chipped:alchemy_bench"
+								}
+							]
+						}
+					}
+					title: "Any of These"
+					type: "item"
+				}
+			]
+			title: "Glassblower"
+			x: -3.77d
+			y: 3.7d
+		}
+		{
+			dependencies: ["360B21119EFB8A28"]
+			description: ["Any shape, wearing any block you click on it."]
+			id: "744598225BCC28EA"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "7EB061DD7D308511"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 18
+					id: "1E9CA2CE12B873E8"
+					item: "minecraft:iron_nugget"
+					type: "item"
+				}
+				{
+					id: "1921304BB013CB1E"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "3BCD4FDCE0995B06"
+					item: "framedblocks:framed_cube"
+					count: 4L
+					type: "item"
+				}
+				{
+					id: "35056231C5E9BEDF"
+					item: "framedblocks:framed_slope"
+					count: 4L
+					type: "item"
+				}
+			]
+			title: "Framed Blocks"
+			x: -2.02d
+			y: 2.4d
+		}
+		{
+			dependencies: ["360B21119EFB8A28"]
+			description: ["Every framed shape from one table."]
+			id: "7702FAABD9B29796"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "1C63A4F6D3D0B3F5"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "73E0BC522D7A68A1"
+					item: "minecraft:redstone"
+					type: "item"
+				}
+				{
+					id: "102DB5020150B94C"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "7EDE6818519BD900"
+					item: "framedblocks:framing_saw"
+					type: "item"
+				}
+			]
+			title: "Framing Saw"
+			x: -0.27d
+			y: 2.4d
+		}
+		{
+			dependencies: ["360B21119EFB8A28"]
+			description: ["A clean white light that fits a factory floor."]
+			id: "377E4FAD70067120"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "3129FA85C0292366"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "56DDE427447F5C27"
+					item: "minecraft:dried_kelp"
+					type: "item"
+				}
+				{
+					id: "52CE41622CA9F87B"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "7686AB0C12BFAADA"
+					item: "simplylight:illuminant_block"
+					count: 4L
+					type: "item"
+				}
+			]
+			title: "Illuminant Blocks"
+			x: -5.53d
+			y: -2.4d
+		}
+		{
+			dependencies: ["360B21119EFB8A28"]
+			description: ["Flat ones for ceilings."]
+			id: "10A4303FD871C936"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "1A998C6671518083"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "5B5BEA96DCF44E37"
+					item: "minecraft:cooked_beef"
+					type: "item"
+				}
+				{
+					id: "35A80CACD5558CEB"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "7B045734BFBD0E84"
+					item: "simplylight:illuminant_panel"
+					count: 4L
+					type: "item"
+				}
+			]
+			title: "Light Panels"
+			x: -5.53d
+			y: -1.2d
+		}
+		{
+			dependencies: ["360B21119EFB8A28"]
+			description: ["They follow the edge of a platform, so nobody walks off it at night."]
+			id: "390139E938C563D7"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "37BC37B55805A30A"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "75623744A6FE943B"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+				{
+					id: "7BF643FC66F9FC11"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "540A7FDE024BB551"
+					item: "simplylight:edge_light"
+					count: 4L
+					type: "item"
+				}
+			]
+			title: "Edge Lights"
+			x: -4.12d
+			y: -2.4d
+		}
+		{
+			dependencies: ["360B21119EFB8A28"]
+			description: ["A window without lines."]
+			id: "77EBA870EE09DEC5"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "5ED9301012415DFE"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "365D814688C994A7"
+					item: "minecraft:quartz"
+					type: "item"
+				}
+				{
+					id: "31E50F410E726C8D"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "594FB6DFF52D127E"
+					item: "connectedglass:borderless_glass"
+					count: 8L
+					type: "item"
+				}
+			]
+			title: "Borderless Glass"
+			x: -4.12d
+			y: -1.2d
+		}
+		{
+			dependencies: ["360B21119EFB8A28"]
+			description: ["Changes the style of handmade furniture."]
+			id: "5E01EE26813E102B"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "18E839A79D40E8EB"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "52E9C7E23342FAE6"
+					item: "minecraft:bone_meal"
+					type: "item"
+				}
+				{
+					id: "314E3A889D522AB0"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "1977D9456F34215D"
+					item: "handcrafted:hammer"
+					type: "item"
+				}
+			]
+			title: "Furniture Hammer"
+			x: -5.53d
+			y: -3.6d
+		}
+		{
+			dependencies: ["360B21119EFB8A28"]
+			description: ["Machines work. You can sit down."]
+			id: "5E7ACC7870CEED6F"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "554F0F3984DF3724"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "1906CB929CA2138E"
+					item: "minecraft:iron_bars"
+					type: "item"
+				}
+				{
+					id: "386948D66BAFEE03"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "530104CA76FE7ABF"
+					item: {
+						Count: 1b
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "handcrafted:oak_couch"
+								}
+								{
+									Count: 1b
+									id: "handcrafted:oak_chair"
+								}
+								{
+									Count: 1b
+									id: "handcrafted:oak_bench"
+								}
+							]
+						}
+					}
+					title: "Any of These"
+					type: "item"
+				}
+			]
+			title: "Somewhere to Sit"
+			x: -3.77d
+			y: -3.6d
+		}
+		{
+			dependencies: ["360B21119EFB8A28"]
+			description: ["Between islands, for people who dislike flying."]
+			id: "1E5BBE25A0D6FB07"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "52ABC3516FCA1D95"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "3061F9DC862D12CB"
+					item: "minecraft:paper"
+					type: "item"
+				}
+				{
+					id: "7E90FDE1823138A7"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "1557F6211FAB6FC1"
+					item: {
+						Count: 1b
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "mcwbridges:oak_log_bridge_middle"
+								}
+								{
+									Count: 1b
+									id: "mcwbridges:iron_bridge"
+								}
+								{
+									Count: 1b
+									id: "mcwbridges:rope_oak_bridge"
+								}
+							]
+						}
+					}
+					title: "Any of These"
+					count: 8L
+					type: "item"
+				}
+			]
+			title: "Bridge"
+			x: -2.02d
+			y: -3.6d
+		}
+		{
+			dependencies: ["1E5BBE25A0D6FB07"]
+			description: ["It never rains sideways, but still."]
+			id: "3CCC5B49610CA0D8"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "38E09ACBC31DBFC8"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "5FD88B0E69FF1334"
+					item: "minecraft:leather"
+					type: "item"
+				}
+				{
+					id: "7E284BAF4F054927"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "3C23A124B9DE9200"
+					item: "mcwroofs:oak_roof"
+					count: 8L
+					type: "item"
+				}
+			]
+			title: "Roof"
+			x: -2.02d
+			y: -4.9d
+		}
+		{
+			dependencies: ["1E5BBE25A0D6FB07"]
+			description: ["A view of absolutely nothing. Lovely."]
+			id: "57BF8FFB43068095"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "1F065AF37E901578"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "19056CC472D30868"
+					item: "minecraft:charcoal"
+					type: "item"
+				}
+				{
+					id: "12A50283AA3F5E8C"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "36603CA0FFC3C538"
+					item: "mcwwindows:oak_window"
+					count: 4L
+					type: "item"
+				}
+			]
+			title: "Windows"
+			x: -2.02d
+			y: -2.3d
+		}
+		{
+			dependencies: ["360B21119EFB8A28"]
+			description: ["Jump to go up, sneak to go down. One wool colour for each shaft."]
+			id: "3D778A939C16DB78"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "3D4F1C2FADBFAC6F"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "16C3994FB3DE6440"
+					item: "minecraft:slime_ball"
+					type: "item"
+				}
+				{
+					id: "55CC341397EB1AAE"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "5247F9AFC394ED19"
+					item: "elevatorid:elevator_white"
+					count: 2L
+					type: "item"
+				}
+			]
+			title: "Elevators"
+			x: -5.53d
+			y: -6.0d
+		}
+		{
+			dependencies: [
+				"360B21119EFB8A28"
+				"70678459954065DE"
+			]
+			description: [
+				"One block outside, a whole room inside. Pipes and cables pass through its walls."
+				""
+				"&7Needs the Thermal Core.&r"
+			]
+			id: "733237F7BA230196"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "7BBE644F820E6EE8"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "16FCFC621CB6200E"
+					item: "minecraft:ender_pearl"
+					type: "item"
+				}
+				{
+					id: "79670CBD9B6D56D4"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "39140C5C9E073E79"
+					item: "hyperbox:hyperbox"
+					type: "item"
+				}
+			]
+			title: "Hyperbox"
+			x: -5.53d
+			y: -4.8d
+		}
+		{
+			dependencies: [
+				"360B21119EFB8A28"
+				"70678459954065DE"
+			]
+			description: [
+				"One for each factory. Your island stays tidy."
+				""
+				"&7Needs the Thermal Core.&r"
+			]
+			id: "7A34BE99035B3890"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "597B49EE3EC8974A"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 32
+					id: "70D7BE8F46C70DC9"
+					item: "minecraft:oak_planks"
+					type: "item"
+				}
+				{
+					id: "176C2313D0764EFC"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "3CBE86B7F062308D"
+					item: "hyperbox:hyperbox"
+					count: 2L
+					type: "item"
+				}
+			]
+			title: "Second Hyperbox"
+			x: -4.12d
+			y: -6.0d
+		}
+		{
+			dependencies: ["360B21119EFB8A28"]
+			description: ["Soft storage that looks the part."]
+			id: "7CFCCD509CCAA2D9"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "50C6439426E93F92"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "71710B9FA4AAD040"
+					item: "minecraft:lapis_lazuli"
+					type: "item"
+				}
+				{
+					id: "30DB05AFB8688A13"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "3CC00E242767FA23"
+					item: "supplementaries:sack"
+					count: 2L
+					type: "item"
+				}
+			]
+			title: "Sack"
+			x: -5.53d
+			y: 4.8d
+		}
+		{
+			dependencies: ["360B21119EFB8A28"]
+			description: ["Show off the good stuff."]
+			id: "59D023D49EA957E0"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "1E1470B0B7ED8730"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "58F75ADF1028BCAA"
+					item: "minecraft:amethyst_shard"
+					type: "item"
+				}
+				{
+					id: "105D5B06FA8E11D4"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "54961EF2E197D093"
+					item: "supplementaries:pedestal"
+					count: 2L
+					type: "item"
+				}
+			]
+			title: "Pedestal"
+			x: -5.53d
+			y: 6.0d
+		}
+		{
+			dependencies: ["360B21119EFB8A28"]
+			description: ["Cookies, fish or potions."]
+			id: "181015ABC2D95B68"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "70F7FD7769532B4E"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "5D29C5455D9C044D"
+					item: "powah:dielectric_paste"
+					type: "item"
+				}
+				{
+					id: "1CB22E1206D6C492"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "398D2E897B870208"
+					item: "supplementaries:jar"
+					count: 2L
+					type: "item"
+				}
+			]
+			title: "Jar"
+			x: -4.12d
+			y: 4.8d
+		}
+		{
+			dependencies: ["360B21119EFB8A28"]
+			description: ["For the things that have no use but deserve a place."]
+			id: "3C50572FDA905CDD"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "72D8C4FB42CA9158"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 18
+					id: "5942CAAFF35A70E8"
+					item: "minecraft:iron_nugget"
+					type: "item"
+				}
+				{
+					id: "7F5791DBD648D0BC"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "53114DBB918E1D28"
+					item: "supplementaries:item_shelf"
+					count: 4L
+					type: "item"
+				}
+			]
+			title: "Item Shelf"
+			x: -4.12d
+			y: 6.0d
+		}
+		{
+			dependencies: ["360B21119EFB8A28"]
+			description: ["You may lose track of time here."]
+			id: "1E3576EC5F0EE630"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "178EFB792B712635"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "1C899396FC3841D7"
+					item: "minecraft:redstone"
+					type: "item"
+				}
+				{
+					id: "103B3E727F010559"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "1F3200AF51F585A9"
+					item: "supplementaries:clock_block"
+					type: "item"
+				}
+			]
+			title: "Clock Block"
+			x: -2.72d
+			y: 4.8d
+		}
+		{
+			dependencies: ["360B21119EFB8A28"]
+			description: ["It collects the minutes you spend here. Spend them on a slow machine."]
+			id: "36FA0DE2F9CB16E5"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "3A65651206AA61E6"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "76DD3625B531AADF"
+					item: "minecraft:dried_kelp"
+					type: "item"
+				}
+				{
+					id: "1993FF766AED6F5D"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "79EAFE6BD4590112"
+					item: "tiab:time_in_a_bottle"
+					type: "item"
+				}
+			]
+			title: "Time in a Bottle"
+			x: -2.72d
+			y: 6.0d
+		}
+		{
+			dependencies: [
+				"30632E44AF718638"
+				"377E4FAD70067120"
+			]
+			description: ["It started as a tree and some dirt."]
+			id: "14C24A1E29C69738"
+			optional: true
+			rewards: [
+				{
+					count: 10
+					id: "51069CBA9E3C7267"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					id: "144E769C635BF3C2"
+					table_id: 3967165335198831980L
+					type: "choice"
+				}
+				{
+					id: "7E80F6E251281379"
+					type: "xp"
+					xp: 80
+				}
+			]
+			shape: "hexagon"
+			size: 1.75d
+			tasks: [
+				{
+					id: "5F93D0FF3A4613D6"
+					item: "buildinggadgets2:gadget_building"
+					type: "item"
+				}
+				{
+					id: "50E42911AD3A3B2C"
+					item: "simplylight:illuminant_block"
+					count: 16L
+					type: "item"
+				}
+			]
+			title: "Home"
+			x: 7.42d
+			y: -1.2d
+		}
+	]
+	subtitle: ["A base should also look like one."]
+	title: "Sky Architect"
+}

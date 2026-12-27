@@ -157,7 +157,7 @@
 		}
 		{
 			dependencies: ["37C6CE198F4B2BE6"]
-			description: ["Any real dish counts. It keeps you full for days, and one meal can replace the magic part of the Mechanical Core."]
+			description: ["Any real dish counts. It keeps you full for days, and one meal can replace the magic part of the Electric Core."]
 			id: "15612BDD33383722"
 			optional: true
 			rewards: [
@@ -283,9 +283,9 @@
 					type: "item"
 				}
 				{
-					count: 16
+					count: 8
 					id: "78B1C5FD6677877F"
-					item: "create:shaft"
+					item: "minecraft:iron_bars"
 					type: "item"
 				}
 				{
@@ -572,7 +572,7 @@
 				{
 					count: 8
 					id: "7AA4BB33ABE9A6D7"
-					item: "create:andesite_alloy"
+					item: "powah:dielectric_paste"
 					type: "item"
 				}
 				{
@@ -859,9 +859,9 @@
 					type: "item"
 				}
 				{
-					count: 16
+					count: 8
 					id: "30FB44669FD4B440"
-					item: "create:shaft"
+					item: "minecraft:iron_bars"
 					type: "item"
 				}
 				{
@@ -1170,7 +1170,7 @@
 				{
 					count: 8
 					id: "5A48EB326A447C28"
-					item: "create:andesite_alloy"
+					item: "powah:dielectric_paste"
 					type: "item"
 				}
 				{

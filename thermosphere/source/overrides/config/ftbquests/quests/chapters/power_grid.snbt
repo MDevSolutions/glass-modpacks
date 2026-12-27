@@ -42,8 +42,8 @@
 				}
 			]
 			title: "Flux Core"
-			x: -9.25d
-			y: -0.55d
+			x: -5.75d
+			y: -1.8d
 		}
 		{
 			dependencies: ["13394550CC3CDD9F"]
@@ -78,8 +78,8 @@
 				}
 			]
 			title: "Flux Block"
-			x: -7.5d
-			y: -0.55d
+			x: -4.0d
+			y: -1.8d
 		}
 		{
 			dependencies: ["719EBE4C0DC1185C"]
@@ -113,8 +113,8 @@
 				}
 			]
 			title: "Flux Plug"
-			x: -5.75d
-			y: -0.55d
+			x: -2.25d
+			y: -1.8d
 		}
 		{
 			dependencies: ["3318B7983B456678"]
@@ -148,8 +148,8 @@
 				}
 			]
 			title: "Flux Point"
-			x: -4.0d
-			y: -0.55d
+			x: -0.5d
+			y: -1.8d
 		}
 		{
 			dependencies: ["39EF4A1042FE028F"]
@@ -184,8 +184,8 @@
 				}
 			]
 			title: "Flux Controller"
-			x: -4.0d
-			y: -1.85d
+			x: -0.5d
+			y: -3.1d
 		}
 		{
 			dependencies: ["39EF4A1042FE028F"]
@@ -219,8 +219,8 @@
 				}
 			]
 			title: "Flux Storage"
-			x: -2.25d
-			y: -0.55d
+			x: 1.25d
+			y: -1.8d
 		}
 		{
 			dependencies: ["77F5CA38E9EF9DD0"]
@@ -255,8 +255,8 @@
 				}
 			]
 			title: "Herculean Storage"
-			x: -2.25d
-			y: -1.85d
+			x: 1.25d
+			y: -3.1d
 		}
 		{
 			dependencies: ["77F5CA38E9EF9DD0"]
@@ -290,8 +290,8 @@
 				}
 			]
 			title: "Gargantuan Storage"
-			x: -2.25d
-			y: 0.75d
+			x: 1.25d
+			y: -0.5d
 		}
 		{
 			dependencies: ["77F5CA38E9EF9DD0"]
@@ -326,119 +326,12 @@
 				}
 			]
 			title: "Configurator"
-			x: -1.0d
-			y: -1.85d
+			x: 2.5d
+			y: -3.1d
 		}
 		{
 			dependencies: ["13394550CC3CDD9F"]
-			description: ["Clay, coal and lava."]
-			id: "56FD7451F2818F0D"
-			optional: true
-			rewards: [
-				{
-					count: 2
-					id: "1D4AFCF0688501F9"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 8
-					id: "1FBBDFDA6ADBA57A"
-					item: "minecraft:ender_pearl"
-					type: "item"
-				}
-				{
-					id: "387328D76F37E634"
-					type: "xp"
-					xp: 50
-				}
-			]
-			tasks: [
-				{
-					id: "73D51F218E0AA10A"
-					item: "powah:dielectric_paste"
-					count: 8L
-					type: "item"
-				}
-			]
-			title: "Dielectric Paste"
-			x: -7.35d
-			y: 1.85d
-		}
-		{
-			dependencies: ["56FD7451F2818F0D"]
-			description: ["Things go in, flux from the rods goes in too, better things come out."]
-			id: "156665E6D893EAFF"
-			optional: true
-			rewards: [
-				{
-					count: 2
-					id: "5ADF011B4AADD7A4"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 4
-					id: "3CF865A1CFAF15A7"
-					item: "mysticalagriculture:mystical_fertilizer"
-					type: "item"
-				}
-				{
-					id: "373C5EFB0FE904EC"
-					type: "xp"
-					xp: 50
-				}
-			]
-			tasks: [
-				{
-					id: "38770B15D227D0EB"
-					item: "powah:energizing_orb"
-					type: "item"
-				}
-			]
-			title: "Energizing Orb"
-			x: -5.6d
-			y: 1.85d
-		}
-		{
-			dependencies: ["156665E6D893EAFF"]
-			description: ["More rods, less waiting."]
-			id: "5BB36C1278BF0D96"
-			optional: true
-			rewards: [
-				{
-					count: 2
-					id: "55C980569E9526E6"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 8
-					id: "33E29FF5FA4549B0"
-					item: "thermal:rich_slag"
-					type: "item"
-				}
-				{
-					id: "3536E97E27CD357C"
-					type: "xp"
-					xp: 50
-				}
-			]
-			tasks: [
-				{
-					id: "1DE468A7A684C193"
-					item: "powah:energizing_rod_basic"
-					count: 2L
-					type: "item"
-				}
-			]
-			title: "Energizing Rods"
-			x: -3.85d
-			y: 1.85d
-		}
-		{
-			dependencies: ["5BB36C1278BF0D96"]
-			description: ["Iron and gold that got lucky."]
+			description: ["The orb never really gets a day off."]
 			id: "17D41D5276C735E5"
 			optional: true
 			rewards: [
@@ -449,9 +342,9 @@
 					type: "item"
 				}
 				{
-					count: 4
+					count: 8
 					id: "7CC8FF54D40E9CAB"
-					item: "minecraft:blaze_rod"
+					item: "minecraft:ender_pearl"
 					type: "item"
 				}
 				{
@@ -464,72 +357,17 @@
 				{
 					id: "3585CD6000A46811"
 					item: "powah:steel_energized"
-					count: 4L
+					count: 16L
 					type: "item"
 				}
 			]
-			title: "Energized Steel"
-			x: -2.1d
-			y: 1.85d
+			title: "Reactor Money"
+			x: -3.85d
+			y: 0.6d
 		}
 		{
 			dependencies: ["17D41D5276C735E5"]
-			description: ["Second level."]
-			id: "33F22B90F3589EED"
-			optional: true
-			rewards: [
-				{
-					count: 2
-					id: "5319C897A6B70369"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 4
-					id: "371CD9A6C0E58755"
-					item: "minecraft:emerald"
-					type: "item"
-				}
-				{
-					id: "7A6ACC1E38AB13FD"
-					type: "xp"
-					xp: 50
-				}
-			]
-			tasks: [
-				{
-					id: "3BA12B24F7C316F0"
-					item: {
-						Count: 1b
-						id: "itemfilters:or"
-						tag: {
-							items: [
-								{
-									Count: 1b
-									id: "powah:energy_cell_hardened"
-								}
-								{
-									Count: 1b
-									id: "powah:energizing_rod_hardened"
-								}
-								{
-									Count: 1b
-									id: "powah:solar_panel_hardened"
-								}
-							]
-						}
-					}
-					title: "Any of These"
-					type: "item"
-				}
-			]
-			title: "Hardened Tier"
-			x: -0.35d
-			y: 1.85d
-		}
-		{
-			dependencies: ["33F22B90F3589EED"]
-			description: ["Third level. Warm to the touch."]
+			description: ["The tier above hardened. Warm to the touch."]
 			id: "529E75524AF48DFE"
 			optional: true
 			rewards: [
@@ -542,7 +380,7 @@
 				{
 					count: 4
 					id: "7C430727DB950B2B"
-					item: "minecraft:redstone_block"
+					item: "mysticalagriculture:mystical_fertilizer"
 					type: "item"
 				}
 				{
@@ -560,12 +398,12 @@
 				}
 			]
 			title: "Blazing Crystal"
-			x: 1.4d
-			y: 1.85d
+			x: -2.1d
+			y: 0.6d
 		}
 		{
 			dependencies: ["529E75524AF48DFE"]
-			description: ["Fourth level. A diamond with ambition."]
+			description: ["One more up. A diamond with ambition."]
 			id: "731E54DB465F024F"
 			optional: true
 			rewards: [
@@ -576,8 +414,9 @@
 					type: "item"
 				}
 				{
+					count: 8
 					id: "72E4DB1E00528BD1"
-					item: "minecraft:ghast_tear"
+					item: "thermal:rich_slag"
 					type: "item"
 				}
 				{
@@ -595,12 +434,12 @@
 				}
 			]
 			title: "Niotic Crystal"
-			x: 3.15d
-			y: 1.85d
+			x: -0.35d
+			y: 0.6d
 		}
 		{
 			dependencies: ["731E54DB465F024F"]
-			description: ["Fifth level. It looks back at you."]
+			description: ["And another. It looks back at you."]
 			id: "1FEA6583F5BB3B6E"
 			optional: true
 			rewards: [
@@ -611,9 +450,9 @@
 					type: "item"
 				}
 				{
-					count: 16
+					count: 4
 					id: "1CC42FB991C4E667"
-					item: "minecraft:obsidian"
+					item: "minecraft:blaze_rod"
 					type: "item"
 				}
 				{
@@ -631,44 +470,8 @@
 				}
 			]
 			title: "Spirited Crystal"
-			x: 4.9d
-			y: 1.85d
-		}
-		{
-			dependencies: ["1FEA6583F5BB3B6E"]
-			description: ["Every block here can be upgraded on a crafting table without losing its content."]
-			id: "11A47F46FB5258D7"
-			optional: true
-			rewards: [
-				{
-					count: 2
-					id: "7B2F856712815455"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 8
-					id: "57B0C637105158B3"
-					item: "minecraft:experience_bottle"
-					type: "item"
-				}
-				{
-					id: "33645215782F0CCA"
-					type: "xp"
-					xp: 50
-				}
-			]
-			tasks: [
-				{
-					id: "346B040BB9453CA4"
-					item: "powah:energy_cable_starter"
-					count: 8L
-					type: "item"
-				}
-			]
-			title: "Starting Over"
-			x: 6.65d
-			y: 1.85d
+			x: 1.4d
+			y: 0.6d
 		}
 		{
 			dependencies: ["17D41D5276C735E5"]
@@ -683,9 +486,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 4
 					id: "568DD6CB39FA8E84"
-					item: "bigreactors:graphite_ingot"
+					item: "minecraft:emerald"
 					type: "item"
 				}
 				{
@@ -697,13 +500,13 @@
 			tasks: [
 				{
 					id: "7A69D74209E78C8B"
-					item: "powah:furnator_basic"
+					item: "powah:furnator_blazing"
 					type: "item"
 				}
 			]
 			title: "Furnator"
-			x: -0.2d
-			y: -0.55d
+			x: -1.95d
+			y: 1.8d
 		}
 		{
 			dependencies: ["17D41D5276C735E5"]
@@ -718,8 +521,9 @@
 					type: "item"
 				}
 				{
+					count: 4
 					id: "550CFE77207979AA"
-					item: "minecraft:golden_apple"
+					item: "minecraft:redstone_block"
 					type: "item"
 				}
 				{
@@ -731,13 +535,13 @@
 			tasks: [
 				{
 					id: "7E701E7FF69BA5BA"
-					item: "powah:magmator_basic"
+					item: "powah:magmator_blazing"
 					type: "item"
 				}
 			]
 			title: "Magmator"
-			x: -0.2d
-			y: 0.65d
+			x: -1.95d
+			y: 3.0d
 		}
 		{
 			dependencies: ["17D41D5276C735E5"]
@@ -752,9 +556,8 @@
 					type: "item"
 				}
 				{
-					count: 2
 					id: "3F35763B1CFDE150"
-					item: "minecraft:diamond"
+					item: "minecraft:ghast_tear"
 					type: "item"
 				}
 				{
@@ -766,13 +569,13 @@
 			tasks: [
 				{
 					id: "5E045D82C0B283F5"
-					item: "powah:thermo_generator_basic"
+					item: "powah:thermo_generator_blazing"
 					type: "item"
 				}
 			]
 			title: "Thermo Generator"
-			x: 1.2d
-			y: -0.55d
+			x: -0.55d
+			y: 1.8d
 		}
 		{
 			dependencies: ["17D41D5276C735E5"]
@@ -787,9 +590,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 16
 					id: "53850265C6C374B5"
-					item: "minecraft:ender_pearl"
+					item: "minecraft:obsidian"
 					type: "item"
 				}
 				{
@@ -801,13 +604,13 @@
 			tasks: [
 				{
 					id: "71E4BD674B94F2FC"
-					item: "powah:solar_panel_basic"
+					item: "powah:solar_panel_blazing"
 					type: "item"
 				}
 			]
 			title: "Solar Panel"
-			x: 1.2d
-			y: 0.65d
+			x: -0.55d
+			y: 3.0d
 		}
 		{
 			dependencies: ["17D41D5276C735E5"]
@@ -822,9 +625,9 @@
 					type: "item"
 				}
 				{
-					count: 4
+					count: 8
 					id: "568418430021058C"
-					item: "mysticalagriculture:mystical_fertilizer"
+					item: "minecraft:experience_bottle"
 					type: "item"
 				}
 				{
@@ -842,8 +645,8 @@
 				}
 			]
 			title: "Powah Reactor"
-			x: 2.6d
-			y: -0.55d
+			x: 0.85d
+			y: 1.8d
 		}
 		{
 			dependencies: ["17D41D5276C735E5"]
@@ -860,7 +663,7 @@
 				{
 					count: 8
 					id: "5F807A1D5059780F"
-					item: "thermal:rich_slag"
+					item: "bigreactors:graphite_ingot"
 					type: "item"
 				}
 				{
@@ -873,13 +676,13 @@
 			tasks: [
 				{
 					id: "53B33CEECAF08226"
-					item: "powah:ender_cell_basic"
+					item: "powah:ender_cell_hardened"
 					type: "item"
 				}
 			]
 			title: "Ender Cell"
-			x: -0.2d
-			y: 3.05d
+			x: -1.95d
+			y: 4.2d
 		}
 		{
 			dependencies: ["17D41D5276C735E5"]
@@ -894,9 +697,8 @@
 					type: "item"
 				}
 				{
-					count: 4
 					id: "3E890E1674F2239D"
-					item: "minecraft:blaze_rod"
+					item: "minecraft:golden_apple"
 					type: "item"
 				}
 				{
@@ -909,18 +711,13 @@
 			tasks: [
 				{
 					id: "101077EFC763E2B0"
-					item: "powah:player_transmitter_basic"
-					type: "item"
-				}
-				{
-					id: "33C99C9B67721D5B"
-					item: "powah:binding_card"
+					item: "powah:player_transmitter_hardened"
 					type: "item"
 				}
 			]
 			title: "Player Transmitter"
-			x: -0.2d
-			y: 4.25d
+			x: -1.95d
+			y: 5.4d
 		}
 		{
 			dependencies: ["17D41D5276C735E5"]
@@ -935,9 +732,9 @@
 					type: "item"
 				}
 				{
-					count: 4
+					count: 2
 					id: "54481D694CD3E7E4"
-					item: "minecraft:emerald"
+					item: "minecraft:diamond"
 					type: "item"
 				}
 				{
@@ -957,11 +754,11 @@
 							items: [
 								{
 									Count: 1b
-									id: "powah:energy_hopper_basic"
+									id: "powah:energy_hopper_hardened"
 								}
 								{
 									Count: 1b
-									id: "powah:energy_discharger_basic"
+									id: "powah:energy_discharger_hardened"
 								}
 							]
 						}
@@ -971,44 +768,8 @@
 				}
 			]
 			title: "Hopper and Discharger"
-			x: 1.2d
-			y: 3.05d
-		}
-		{
-			dependencies: ["17D41D5276C735E5"]
-			description: ["For moving other people. Politely."]
-			id: "3B88E1C64C81EFDB"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "58A2CACE7C67D885"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 4
-					id: "7B23D31F769DF7F2"
-					item: "minecraft:redstone_block"
-					type: "item"
-				}
-				{
-					id: "7BF98B9C6CF9EDD5"
-					type: "xp"
-					xp: 25
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "3240D4EF5EF3923A"
-					item: "powah:aerial_pearl"
-					type: "item"
-				}
-			]
-			title: "Aerial Pearl"
-			x: 1.2d
-			y: 4.25d
+			x: -0.55d
+			y: 4.2d
 		}
 		{
 			dependencies: ["17D41D5276C735E5"]
@@ -1023,8 +784,9 @@
 					type: "item"
 				}
 				{
+					count: 8
 					id: "5A86AF084A97D8DB"
-					item: "minecraft:ghast_tear"
+					item: "minecraft:ender_pearl"
 					type: "item"
 				}
 				{
@@ -1043,8 +805,8 @@
 				}
 			]
 			title: "Uraninite"
-			x: 2.6d
-			y: 3.05d
+			x: -0.55d
+			y: 5.4d
 		}
 		{
 			dependencies: ["17D41D5276C735E5"]
@@ -1059,9 +821,9 @@
 					type: "item"
 				}
 				{
-					count: 16
+					count: 4
 					id: "77B4999C489C76CE"
-					item: "minecraft:obsidian"
+					item: "mysticalagriculture:mystical_fertilizer"
 					type: "item"
 				}
 				{
@@ -1080,8 +842,8 @@
 				}
 			]
 			title: "Dry Ice"
-			x: 2.6d
-			y: 4.25d
+			x: 0.85d
+			y: 4.2d
 		}
 		{
 			dependencies: ["13394550CC3CDD9F"]
@@ -1098,7 +860,7 @@
 				{
 					count: 8
 					id: "5A9E479DCC948FFE"
-					item: "minecraft:experience_bottle"
+					item: "thermal:rich_slag"
 					type: "item"
 				}
 				{
@@ -1122,8 +884,8 @@
 				}
 			]
 			title: "Induction Casing"
-			x: -7.35d
-			y: -1.75d
+			x: -3.85d
+			y: -3.0d
 		}
 		{
 			dependencies: ["349C7A47E8B0585A"]
@@ -1138,9 +900,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 4
 					id: "3B2E8022F6409793"
-					item: "bigreactors:graphite_ingot"
+					item: "minecraft:blaze_rod"
 					type: "item"
 				}
 				{
@@ -1163,8 +925,8 @@
 				}
 			]
 			title: "Induction Cells"
-			x: -5.6d
-			y: -1.75d
+			x: -2.1d
+			y: -3.0d
 		}
 		{
 			dependencies: ["711E6FF7D54F83D6"]
@@ -1179,8 +941,9 @@
 					type: "item"
 				}
 				{
+					count: 4
 					id: "562C8780F14E77F7"
-					item: "minecraft:golden_apple"
+					item: "minecraft:emerald"
 					type: "item"
 				}
 				{
@@ -1199,8 +962,8 @@
 				}
 			]
 			title: "Advanced Matrix"
-			x: -5.6d
-			y: -3.05d
+			x: -2.1d
+			y: -4.3d
 		}
 		{
 			dependencies: ["13394550CC3CDD9F"]
@@ -1215,9 +978,9 @@
 					type: "item"
 				}
 				{
-					count: 2
+					count: 4
 					id: "5BF3137B23A19485"
-					item: "minecraft:diamond"
+					item: "minecraft:redstone_block"
 					type: "item"
 				}
 				{
@@ -1235,8 +998,8 @@
 				}
 			]
 			title: "Advanced Solar"
-			x: -7.35d
-			y: -4.15d
+			x: -3.85d
+			y: -5.4d
 		}
 		{
 			dependencies: ["13394550CC3CDD9F"]
@@ -1251,9 +1014,8 @@
 					type: "item"
 				}
 				{
-					count: 8
 					id: "54DC5093064AA94D"
-					item: "minecraft:ender_pearl"
+					item: "minecraft:ghast_tear"
 					type: "item"
 				}
 				{
@@ -1272,8 +1034,8 @@
 				}
 			]
 			title: "Heavy Wind"
-			x: -7.35d
-			y: -2.95d
+			x: -3.85d
+			y: -4.2d
 		}
 		{
 			dependencies: ["13394550CC3CDD9F"]
@@ -1288,9 +1050,9 @@
 					type: "item"
 				}
 				{
-					count: 4
+					count: 16
 					id: "1A8DEC172D28308C"
-					item: "mysticalagriculture:mystical_fertilizer"
+					item: "minecraft:obsidian"
 					type: "item"
 				}
 				{
@@ -1308,8 +1070,8 @@
 				}
 			]
 			title: "Biggest Cube"
-			x: -5.95d
-			y: -4.15d
+			x: -2.45d
+			y: -5.4d
 		}
 		{
 			dependencies: ["77F5CA38E9EF9DD0"]
@@ -1326,7 +1088,7 @@
 				{
 					count: 8
 					id: "5BBFAE348A723D73"
-					item: "thermal:rich_slag"
+					item: "minecraft:experience_bottle"
 					type: "item"
 				}
 				{
@@ -1349,8 +1111,8 @@
 				}
 			]
 			title: "Energizer"
-			x: -0.35d
-			y: -2.95d
+			x: 3.15d
+			y: -0.6d
 		}
 		{
 			dependencies: [
@@ -1372,9 +1134,9 @@
 					type: "item"
 				}
 				{
-					count: 4
+					count: 8
 					id: "56D2147BD52B0D26"
-					item: "minecraft:blaze_rod"
+					item: "bigreactors:graphite_ingot"
 					type: "item"
 				}
 				{
@@ -1393,8 +1155,8 @@
 				}
 			]
 			title: "Energizer Cell"
-			x: -0.35d
-			y: -4.25d
+			x: 3.15d
+			y: -1.9d
 		}
 		{
 			dependencies: [
@@ -1447,8 +1209,8 @@
 				}
 			]
 			title: "Lights On"
-			x: 9.25d
-			y: -0.55d
+			x: 5.75d
+			y: -1.8d
 		}
 	]
 	subtitle: ["Power everywhere, cables nowhere."]

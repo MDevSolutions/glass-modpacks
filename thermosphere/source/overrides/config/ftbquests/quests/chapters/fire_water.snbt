@@ -259,7 +259,7 @@
 		}
 		{
 			dependencies: ["1A63C4700F279DFD"]
-			description: ["While the furnace is hot anyway. Coke ovens will want a lot of them."]
+			description: ["While the furnace is hot anyway. They look better than cobblestone."]
 			id: "198786B56DBE86DD"
 			optional: true
 			rewards: [
@@ -904,7 +904,7 @@
 		}
 		{
 			dependencies: ["70D7C75DB45D1905"]
-			description: ["Sift sand with an iron mesh. Dried kelp becomes conveyor belts."]
+			description: ["Sift sand with an iron mesh. Dried and pressed, it is a decent furnace fuel."]
 			id: "1BE851AFF76DF300"
 			optional: true
 			rewards: [
@@ -945,9 +945,9 @@
 				"70D7C75DB45D1905"
 			]
 			description: [
-				"Endless water, endless stone. Water can push a wheel, and a wheel can push everything else."
+				"Endless water, endless stone. What is missing is power."
 				""
-				"&7Opens: Rotation, Green Thumb, First Spells&r"
+				"&7Opens: First Current, Green Thumb, First Spells&r"
 			]
 			id: "1617D86743F97753"
 			rewards: [

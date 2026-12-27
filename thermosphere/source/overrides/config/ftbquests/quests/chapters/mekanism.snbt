@@ -161,7 +161,7 @@
 		}
 		{
 			dependencies: ["567D59D8F272C9DD"]
-			description: ["Your blast furnace already does this. The infuser can too."]
+			description: ["Your induction smelter already does this. The infuser can too."]
 			id: "1A167EF0A4DD6990"
 			rewards: [
 				{

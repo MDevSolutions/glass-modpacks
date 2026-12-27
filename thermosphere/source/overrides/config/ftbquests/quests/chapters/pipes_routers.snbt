@@ -1177,42 +1177,6 @@
 		}
 		{
 			dependencies: ["347EF228576600F4"]
-			description: ["Create is still the cheapest sorter you own."]
-			id: "7D68177525F4AB93"
-			optional: true
-			rewards: [
-				{
-					count: 1
-					id: "1F8F2CAB2E30F04A"
-					item: "kubejs:thermo_coin"
-					type: "item"
-				}
-				{
-					count: 2
-					id: "7C91EAE9B4A8C1F3"
-					item: "minecraft:ender_pearl"
-					type: "item"
-				}
-				{
-					id: "52BA2CC9A8D5B2A8"
-					type: "xp"
-					xp: 15
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "342EEFDEC1D75703"
-					item: "create:brass_tunnel"
-					type: "item"
-				}
-			]
-			title: "Brass Tunnel Sorting"
-			x: -6.6d
-			y: 1.2d
-		}
-		{
-			dependencies: ["347EF228576600F4"]
 			description: ["Thermal Dynamics also pulls, neatly."]
 			id: "113763D2407B235D"
 			optional: true
@@ -1224,9 +1188,9 @@
 					type: "item"
 				}
 				{
-					count: 32
+					count: 2
 					id: "7E9461CAF147F38E"
-					item: "minecraft:charcoal"
+					item: "minecraft:ender_pearl"
 					type: "item"
 				}
 				{
@@ -1245,7 +1209,7 @@
 			]
 			title: "Servo Attachment"
 			x: -6.6d
-			y: -3.6d
+			y: 1.2d
 		}
 		{
 			dependencies: ["132247F62E3C2D29"]

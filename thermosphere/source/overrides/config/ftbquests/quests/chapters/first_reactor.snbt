@@ -828,23 +828,7 @@
 			tasks: [
 				{
 					id: "73FFC8AB59609F3B"
-					item: {
-						Count: 1b
-						id: "itemfilters:or"
-						tag: {
-							items: [
-								{
-									Count: 1b
-									id: "thermal:energy_cell"
-								}
-								{
-									Count: 1b
-									id: "immersiveengineering:capacitor_hv"
-								}
-							]
-						}
-					}
-					title: "Any of These"
+					item: "thermal:energy_cell"
 					count: 2L
 					type: "item"
 				}

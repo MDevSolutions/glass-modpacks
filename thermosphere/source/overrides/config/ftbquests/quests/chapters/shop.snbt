@@ -675,8 +675,8 @@
 			y: -3.0d
 		}
 		{
-			dependencies: ["32C7D36DFFE0FBD5"]
-			description: ["Opens with the Mechanical Core."]
+			dependencies: ["5D69C3A51C4241D3"]
+			description: ["Opens with the Electric Core."]
 			icon: "minecraft:iron_pickaxe"
 			id: "5CF8068ADC285A66"
 			optional: true
