@@ -714,9 +714,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 4
 					id: "3C2ACED346F23956"
-					item: "minecraft:clay_ball"
+					item: "minecraft:flint"
 					type: "item"
 				}
 				{

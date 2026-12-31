@@ -203,8 +203,15 @@
 		}
 		{
 			can_repeat: true
-			dependencies: ["3A91FBBFB7151E5C"]
-			description: ["Costs 4 Thermo Coins. You can buy it as often as you like."]
+			dependencies: [
+				"3A91FBBFB7151E5C"
+				"3BE722F7A621BF2A"
+			]
+			description: [
+				"Costs 4 Thermo Coins. You can buy it as often as you like."
+				""
+				"&7Opens after the quest Playing With Clay in Fire \\& Water.&r"
+			]
 			hide_dependency_lines: true
 			icon: "minecraft:clay_ball"
 			id: "5A1EAD6CD41BFD35"
@@ -302,8 +309,15 @@
 		}
 		{
 			can_repeat: true
-			dependencies: ["3A91FBBFB7151E5C"]
-			description: ["Costs 3 Thermo Coins. You can buy it as often as you like."]
+			dependencies: [
+				"3A91FBBFB7151E5C"
+				"70D7C75DB45D1905"
+			]
+			description: [
+				"Costs 3 Thermo Coins. You can buy it as often as you like."
+				""
+				"&7Opens after the quest Water, Finally in Fire \\& Water.&r"
+			]
 			hide_dependency_lines: true
 			icon: "minecraft:ice"
 			id: "580618565A19C332"
@@ -331,8 +345,15 @@
 		}
 		{
 			can_repeat: true
-			dependencies: ["3A91FBBFB7151E5C"]
-			description: ["Costs 5 Thermo Coins. You can buy it as often as you like."]
+			dependencies: [
+				"3A91FBBFB7151E5C"
+				"1A27314EF3D3D3F9"
+			]
+			description: [
+				"Costs 5 Thermo Coins. You can buy it as often as you like."
+				""
+				"&7Opens after the quest Melt the Rock in Fire \\& Water.&r"
+			]
 			hide_dependency_lines: true
 			icon: "minecraft:lava_bucket"
 			id: "1055AEAF5B01634D"
@@ -926,8 +947,15 @@
 		}
 		{
 			can_repeat: true
-			dependencies: ["5CF8068ADC285A66"]
-			description: ["Costs 80 Thermo Coins. You can buy it as often as you like."]
+			dependencies: [
+				"5CF8068ADC285A66"
+				"70678459954065DE"
+			]
+			description: [
+				"Costs 80 Thermo Coins. You can buy it as often as you like."
+				""
+				"&7Opens after the quest Thermal Core in Alloys \\& Augments.&r"
+			]
 			hide_dependency_lines: true
 			icon: "tiab:time_in_a_bottle"
 			id: "3B6805A79E864D7E"
