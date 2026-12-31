@@ -11,6 +11,16 @@
       "url": "https://github.com/MDevSolutions/glass-modpacks/tree/HEAD/thermosphere",
       "versions": [
         {
+          "version": "1.4.1",
+          "date": "2026-12-31",
+          "minecraft": "1.20.1",
+          "loader": "forge",
+          "file": "thermosphere/releases/Thermosphere-1.4.1.zip",
+          "size": 4594415,
+          "sha1": "7f54c68cbb7d73d9a299683608b8fc143fbb733e",
+          "changelog": "Adds SquatGrow (crouch next to plants to make them grow) and Crafting Tweaks (buttons to rotate, spread and clear the crafting grid). Safe to update an existing 1.4.0 world."
+        },
+        {
           "version": "1.4.0",
           "date": "2026-12-27",
           "minecraft": "1.20.1",
