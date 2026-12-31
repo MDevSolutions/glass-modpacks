@@ -119,4 +119,20 @@ ServerEvents.recipes(event => {
   pack('exdeorum:compressed_moss_block', 'kubejs:compressed_moss_block_x2')
   pack('kubejs:compressed_moss_block_x2', 'kubejs:compressed_moss_block_x3')
   pack('kubejs:compressed_moss_block_x3', 'kubejs:compressed_moss_block_x4')
+  // every size can be sieved: nine times the loot for every step, only the pebbles stay few
+  const big = ["cobblestone", "diorite", "granite", "andesite", "gravel", "sand", "red_sand", "netherrack", "crushed_netherrack", "blackstone", "deepslate", "cobbled_deepslate", "end_stone", "crushed_blackstone", "crushed_deepslate", "crushed_end_stone", "dust", "dirt", "soul_sand", "moss_block"]
+  let base = []
+  event.forEachRecipe({type: 'exdeorum:compressed_sieve'}, r => { base.push(['' + r.getId(), '' + r.json.toString()]) })
+  base.forEach(b => {
+    if (b[0].startsWith('thermosphere:') || b[0].endsWith('/yellorium_dust')) return
+    let block = (b[1].match(/exdeorum:compressed\/([a-z_]+)/) || [])[1]
+    if (!big.includes(block)) return
+    ;[2, 3, 4].forEach(t => {
+      let j = JSON.parse(b[1]), a = j.result_amount, k = b[1].includes('_pebble"') ? 1 : Math.pow(9, t - 1)
+      j.ingredient = {item: 'kubejs:compressed_' + block + '_x' + t}
+      if (typeof a == 'number') j.result_amount = a * k
+      else ['n', 'min', 'max', 'value'].forEach(x => { if (typeof a[x] == 'number') a[x] = a[x] * k })
+      event.custom(j).id('thermosphere:big_sieve_x' + t + '/' + b[0].replace(':', '/'))
+    })
+  })
 })

@@ -11,6 +11,16 @@
       "url": "https://github.com/MDevSolutions/glass-modpacks/tree/HEAD/thermosphere",
       "versions": [
         {
+          "version": "1.4.4",
+          "date": "2026-12-31",
+          "minecraft": "1.20.1",
+          "loader": "forge",
+          "file": "thermosphere/releases/Thermosphere-1.4.4.zip",
+          "size": 4700253,
+          "sha1": "7975cce3749acedec5a58da1a98521aaca6c0be2",
+          "changelog": "Compressed sieves take double, triple and quadruple compressed blocks. Every step gives nine times the loot of the one before, only pebbles stay few. Safe to update an existing 1.4.x world."
+        },
+        {
           "version": "1.4.3",
           "date": "2026-12-31",
           "minecraft": "1.20.1",

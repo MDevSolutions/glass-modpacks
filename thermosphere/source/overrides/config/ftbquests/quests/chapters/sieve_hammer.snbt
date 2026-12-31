@@ -708,7 +708,9 @@
 				""
 				"&6How it works&r"
 				"The compressed hammer crushes every size in one hit and keeps the size."
-				"Compressed sieves take the first size only. Put a bigger block in the crafting grid to get nine of the smaller one back."
+				"Compressed sieves take every size too. Each step gives nine times the loot of the one before."
+				"A quadruple block fills dozens of stacks at once, so collect the drops with a machine and not with your pockets."
+				"Put a bigger block in the crafting grid to get nine of the smaller one back."
 			]
 			id: "7B4DEB092964FB07"
 			optional: true
