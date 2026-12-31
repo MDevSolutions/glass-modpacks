@@ -739,7 +739,7 @@ vanilla_button {
 
 element {
   interactable = false
-  source = Thermosphere 1.4.2
+  source = Thermosphere 1.4.3
   source_mode = direct
   markdown_style_text_shadow = true
   scale = 1.0

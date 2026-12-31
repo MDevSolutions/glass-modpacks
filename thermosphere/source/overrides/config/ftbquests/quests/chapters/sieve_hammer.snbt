@@ -667,7 +667,7 @@
 				"Nine stone hammers in one. It crushes a compressed block in a single hit, so nine blocks turn to gravel at once."
 				""
 				"&6How it works&r"
-				"Craft nine cobblestone into compressed cobblestone, place it and hit it with this hammer. You get compressed gravel, then sand, then dust, and each block unpacks into nine."
+				"Craft nine cobblestone into compressed cobblestone, place it and hit it with this hammer. You get compressed gravel, then sand, then dust. The block stays compressed all the way, and nine of them press into the next size."
 			]
 			id: "3526463E0D3FAAC7"
 			rewards: [
@@ -702,6 +702,48 @@
 			y: 3.65d
 		}
 		{
+			dependencies: ["3526463E0D3FAAC7"]
+			description: [
+				"Nine compressed blocks make a double one, and it goes on up to quadruple. That is 6561 blocks in a single slot."
+				""
+				"&6How it works&r"
+				"The compressed hammer crushes every size in one hit and keeps the size."
+				"Compressed sieves take the first size only. Put a bigger block in the crafting grid to get nine of the smaller one back."
+			]
+			id: "7B4DEB092964FB07"
+			optional: true
+			rewards: [
+				{
+					count: 1
+					id: "79E40241CF2D2C5E"
+					item: "kubejs:thermo_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "3DD2B36B75DA3BD8"
+					item: "minecraft:flint"
+					type: "item"
+				}
+				{
+					id: "56550AAA1626027C"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "16F6BA0362E0C7B8"
+					item: "kubejs:compressed_gravel_x2"
+					type: "item"
+				}
+			]
+			title: "Squeeze Harder"
+			x: 4.9d
+			y: 2.35d
+		}
+		{
 			dependencies: ["3992BF5F3B0B7B2F"]
 			description: ["The heart of every Thermal machine frame."]
 			id: "5927C5E944AF79B0"
@@ -714,9 +756,9 @@
 					type: "item"
 				}
 				{
-					count: 4
+					count: 8
 					id: "3C2ACED346F23956"
-					item: "minecraft:flint"
+					item: "minecraft:coal"
 					type: "item"
 				}
 				{
@@ -757,9 +799,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 16
 					id: "799FE183A5EF6787"
-					item: "minecraft:coal"
+					item: "minecraft:gravel"
 					type: "item"
 				}
 				{
@@ -800,9 +842,9 @@
 					type: "item"
 				}
 				{
-					count: 16
+					count: 6
 					id: "51C9198A57C698ED"
-					item: "minecraft:gravel"
+					item: "minecraft:bone"
 					type: "item"
 				}
 				{
@@ -843,9 +885,9 @@
 					type: "item"
 				}
 				{
-					count: 6
+					count: 8
 					id: "1363ED096FAC35C1"
-					item: "minecraft:bone"
+					item: "minecraft:glass"
 					type: "item"
 				}
 				{
@@ -888,7 +930,7 @@
 				{
 					count: 8
 					id: "3045F8584CC206E9"
-					item: "minecraft:glass"
+					item: "minecraft:bone_meal"
 					type: "item"
 				}
 				{
@@ -929,9 +971,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 4
 					id: "1A771A814A5774A9"
-					item: "minecraft:bone_meal"
+					item: "minecraft:oak_sapling"
 					type: "item"
 				}
 				{
@@ -1013,9 +1055,9 @@
 					type: "item"
 				}
 				{
-					count: 4
+					count: 16
 					id: "7E81975564115517"
-					item: "minecraft:oak_sapling"
+					item: "minecraft:dirt"
 					type: "item"
 				}
 				{
@@ -1050,9 +1092,9 @@
 					type: "item"
 				}
 				{
-					count: 16
+					count: 4
 					id: "7DC3290C46BE8C98"
-					item: "minecraft:dirt"
+					item: "minecraft:bread"
 					type: "item"
 				}
 				{
@@ -1157,9 +1199,9 @@
 					type: "item"
 				}
 				{
-					count: 4
+					count: 16
 					id: "1C01D35A627FD48A"
-					item: "minecraft:bread"
+					item: "exdeorum:stone_pebble"
 					type: "item"
 				}
 				{
